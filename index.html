@@ -2978,10 +2978,14 @@ async function loadWB(){
     if (r.ok){ WB = await r.json(); document.querySelectorAll('.facets').forEach(refreshFacet); }
   } catch(e){}
 }
+// what the automatic news check flagged (repeats, off-topic items; scripts/newscheck.py) is hidden everywhere
+var HIDE = new Set(), hideReady;
+async function loadHide(){ try { const r = await fetch('data/newscheck.json', {cache: 'no-cache'}); if (r.ok) HIDE = new Set(((await r.json()).items || []).map(x => x.k).filter(Boolean)); } catch(e){} }
+hideReady = loadHide();
 loadWB(); loadLive(); loadNews(); loadPolitics();
 // every 10 minutes while someone is looking, and right away when they come back to the tab after longer
 let dataAt = Date.now();
-function refreshData(){ if (document.hidden || Date.now() - dataAt < 10*60*1000) return; dataAt = Date.now(); loadLive(); loadNews(); }
+function refreshData(){ if (document.hidden || Date.now() - dataAt < 10*60*1000) return; dataAt = Date.now(); loadLive(); loadNews(); hideReady = loadHide(); }
 setInterval(refreshData, 60*1000); document.addEventListener('visibilitychange', refreshData);
 
 /* AI runs through the shared Worker for everyone; keys saved by older versions of the site are forgotten */
@@ -4324,7 +4328,8 @@ async function loadFeed(){
   let items = [];
   try {
     const r = await fetch(`${AI_PROXY}/live?lang=${LANG}`);
-    if (r.ok){ const d = await r.json(); items = d.items || []; feedAt = d.generated; }
+    await hideReady;
+    if (r.ok){ const d = await r.json(); items = (d.items || []).filter(x => !HIDE.has(x.u)); feedAt = d.generated; }
   } catch(e){}
   if (!items.length){   // older Worker without /live: use the flagged headlines the site already has
     items = ((NEWS && NEWS.alerts) || []).filter(confirmedNews).filter(oneStory()).map(a => ({t: a.t, u: a.u, s: a.s, d: a.d, c: a.c, kw: a.kw, imp: true, k: a.k, o: a.o}));
@@ -4416,7 +4421,8 @@ async function loadTop(t){
   let stories = [];
   try {
     const r = await fetch(`${AI_PROXY}/top?lang=${LANG}&q=${encodeURIComponent(t.q)}&en=${encodeURIComponent(t.en)}`);
-    if (r.ok) stories = (await r.json()).stories || [];
+    await hideReady;
+    if (r.ok) stories = ((await r.json()).stories || []).filter(s => !HIDE.has(s.u));
   } catch(e){}
   if (!stories.length){   // nothing from the outlets right now (or an older Worker): the site's own headlines
     if (t.id){   // the site's confirmed headlines that actually name this country
@@ -4541,7 +4547,7 @@ async function loadVideos(t){
   const ck = LANG + '|' + t.key, c = vidCache.get(ck);
   if (c && Date.now() - c.at < 10 * 60e3) return c.videos;
   let videos = [];
-  try { const r = await fetch(`${AI_PROXY}/videos?lang=${LANG}&q=${encodeURIComponent(t.q)}&en=${encodeURIComponent(t.en)}`); if (r.ok) videos = ((await r.json()).videos || []).filter(v => /^[\w-]{6,20}$/.test(v.id)); } catch(e){}
+  try { const r = await fetch(`${AI_PROXY}/videos?lang=${LANG}&q=${encodeURIComponent(t.q)}&en=${encodeURIComponent(t.en)}`); await hideReady; if (r.ok) videos = ((await r.json()).videos || []).filter(v => /^[\w-]{6,20}$/.test(v.id) && !HIDE.has(v.id)); } catch(e){}
   videos = videos.filter(v => /^[\w-]{11}$/.test(v.id || ''));
   if (videos.length) vidCache.set(ck, {at: Date.now(), videos});
   return videos;

@@ -236,6 +236,16 @@ def check_sources() -> None:
         good, s = working(f"https://www.youtube.com/feeds/videos.xml?channel_id={cid}", lambda b: b"<entry>" in b)
         if not good:
             bad.append(f"{name} ({s})")
+    # the quick news check (repeats, off-topic items): what it flags is hidden on the site, so it's never a problem
+    try:
+        import newscheck
+        r = newscheck.run()
+        newscheck.save(r)
+        add("sources", "News check", "ok" if r["failed"] < 18 else "warn",
+            f"{r['checked']} items in the ticker, Top Story and videos; {len(r['items'])} repeats or off-topic items hidden"
+            + (f"; {r['failed']} lists unreachable" if r["failed"] else ""))
+    except Exception as e:
+        add("sources", "News check", "warn", f"could not run: {str(e)[:150]}")
     add("sources", "YouTube news channels", "ok" if not bad else "warn" if len(bad) < len(yts) * 0.3 else "fail",
         f"{len(yts) - len(bad)}/{len(yts)} working" + (f"; not working: {', '.join(bad[:8])}" if bad else ""))
     checks[-1]["items"] = [re.sub(r" \(\d+\)$", "", x) for x in bad]

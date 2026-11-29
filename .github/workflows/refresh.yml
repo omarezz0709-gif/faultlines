@@ -49,6 +49,10 @@ jobs:
           GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
 
+      - name: News check (repeats and off-topic items in the ticker, Top Story and videos get hidden)
+        continue-on-error: true
+        run: python scripts/newscheck.py
+
       - name: Leaders and parties (Wikidata, midnight only)
         continue-on-error: true
         run: python scripts/wikidata.py
