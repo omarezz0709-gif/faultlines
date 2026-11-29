@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-11-29T02:47:43Z",
+  "lastRun": "2026-11-29T14:01:43Z",
   "log": [
    {
     "date": "2026-11-29",
@@ -29,6 +29,16 @@
       "label": "Spain",
       "change": "Election recorded: snap general election held on 29 November 2026",
       "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aNXZwbTFQQVlHcWdlS2IwMVNNbXA5LXVyTzFhNjdCSnhvbmhaSzIxaEloaXJMc0lWZnBJdHJ1SUdtUTJlbnFCcm45a01MVW1fT0E4V0o3c2NMQmdRek1yeTVrQWhjMzQ3bndmWU93?oc=5"
+     },
+     {
+      "label": "Kuwait–Iran",
+      "change": "Normal/mixed → Hostile: deadly drone attack kills two Italians in Kuwait",
+      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZF9sNllaUU9IUlRESWJTYVE1dnNpLWQ4ZWZVanBUbTYyVDhCR2RGSnFjaGVmRnRTLURPYTVDRURpUk9jMTVFMWRCT09qWUQtZVpxLTQ4bWhzMHlNVTU5UWdBTzFQc3gzbVBOb1FkMm9RVElrRDU5Y3BBb3lvSVc0YURTSGpuVUhWLUZGb3pCQmlKN0wzUG14ZjREdUkzZVF6bnBzag?oc=5"
+     },
+     {
+      "label": "Italy–Iran",
+      "change": "Normal/mixed → Tense: Italian citizens killed in Iran-linked drone strike",
+      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xX2d3dlI5WmhrRVo5V2pMRkxfQzZrWUVOc19yX094ZWtRN1FtSjlnelVfTGtPbzFQM3BMZG9Tam95N2RkT0l2MHRTTFRSTnVrU0VCTmVvcTdRY2Fp?oc=5"
      }
     ]
    },
@@ -1383,7 +1393,7 @@
     ]
    }
   ],
-  "summary": "Updated the Saudi–Turkish alliance and Saudi–Yemen conflict notes following Turkish parliamentary approval of the Mecca pact and fresh Houthi missile strikes on Riyadh, tracked $400M damage at NSA Bahrain, and recorded national elections in Spain and The Gambia."
+  "summary": "Pakistan deploys troops to Saudi Arabia under the Mecca defense pact following Houthi strikes, while regional tensions flare over a drone attack in Kuwait and Poland expresses readiness to assist Baltic defense."
  },
  "relations": {
   "DNK-USA": {
@@ -3214,9 +3224,9 @@
    "a": "IRN",
    "b": "KWT",
    "s": "H",
-   "note": "Tensions turn hostile after an Iranian drone attack in Kuwait kills two Italian technicians, drawing Gulf condemnation.",
-   "updated": "2026-11-26",
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaFA1eHM2MXluV05sMGhwVFMtb0xxRXVkLWlsZF9lM2duOE5KdmhpSlZJeHFmOE5saXBzdWxMX1ppSUZyZDYxNjBVamFzZW9DYnFYOWRrU2VJQklQcXZyd1dmWjlqb09pNlJybnhaYnNxT1BGT1loQWxQTWg2LUM4azZpOWtEazhoa0pJcG1oV1R3TUpSTXk5VUln?oc=5"
+   "note": "Kuwait and Iran trade blame after an alleged Iranian drone attack on Kuwait kills two Italian technicians.",
+   "updated": "2026-11-29",
+   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZF9sNllaUU9IUlRESWJTYVE1dnNpLWQ4ZWZVanBUbTYyVDhCR2RGSnFjaGVmRnRTLURPYTVDRURpUk9jMTVFMWRCT09qWUQtZVpxLTQ4bWhzMHlNVTU5UWdBTzFQc3gzbVBOb1FkMm9RVElrRDU5Y3BBb3lvSVc0YURTSGpuVUhWLUZGb3pCQmlKN0wzUG14ZjREdUkzZVF6bnBzag?oc=5"
   },
   "CHL-PHL": {
    "a": "CHL",
@@ -3449,6 +3459,14 @@
    "note": "Kenya and Zimbabwe deepen bilateral ties, signing seven agreements spanning trade, media, housing, and immigration.",
    "updated": "2026-11-28",
    "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVkJNRlY2d2VTeFVIR0QxSnZPRGlYSTl1ZmpiamVlWkFqaHJmclFVdEQ0OXRhNUJWcDRlNlNiUWgxNWdQemhGNmdQU012RlQ4cElvV3FkM3ZRaEp6aThfeFRqZUpwUnM1aFlnZThXUXY5YjlocjZtWWtUWTlqUHlKRGpjdVJ4MDQtaEhmNzgzREozWF9wb3pxdm1Ka1lhVFR1elo1MHM4QnFxRXNKTFAtZ29nd3JsV01GR19xeUpjbF9zSjZ6Q01WY3VGYkg2a3M?oc=5"
+  },
+  "IRN-ITA": {
+   "a": "IRN",
+   "b": "ITA",
+   "s": "T",
+   "note": "Tensions rise between Italy and Iran following a deadly drone attack in Kuwait that killed two Italian nationals.",
+   "updated": "2026-11-29",
+   "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xX2d3dlI5WmhrRVo5V2pMRkxfQzZrWUVOc19yX094ZWtRN1FtSjlnelVfTGtPbzFQM3BMZG9Tam95N2RkT0l2MHRTTFRSTnVrU0VCTmVvcTdRY2Fp?oc=5"
   }
  },
  "threads": {
