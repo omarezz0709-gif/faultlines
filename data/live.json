@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-11-29T14:01:43Z",
+  "lastRun": "2026-11-29T18:38:48Z",
   "log": [
    {
     "date": "2026-11-29",
@@ -39,6 +39,41 @@
       "label": "Italy–Iran",
       "change": "Normal/mixed → Tense: Italian citizens killed in Iran-linked drone strike",
       "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xX2d3dlI5WmhrRVo5V2pMRkxfQzZrWUVOc19yX094ZWtRN1FtSjlnelVfTGtPbzFQM3BMZG9Tam95N2RkT0l2MHRTTFRSTnVrU0VCTmVvcTdRY2Fp?oc=5"
+     },
+     {
+      "label": "Libya–Ukraine",
+      "change": "None → Tense: Libya recalls ambassador to Kyiv after Benghazi port strike",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm5uNXFMY2FObGtibUxGcTQ1NVZtWkgwTHJSeGRWd09ncFRHQXhOb1FlRkd0OExhbXJlNFdMYVpUSjFzSG1jaUVwNXhLVFk3dUFONUpqREtHZWRZSTl6cTdQWXBaQ19LQlVuMnpfeWR3bWFFWWhoc2lDenZHVFlsMVhOSjh1b0ZNS0dXeTNqa3lma0ZTR2xXWVB2VQ?oc=5"
+     },
+     {
+      "label": "Bosnia and Herzegovina–Iran",
+      "change": "Normal → Tense: Bosnia expels Iranian diplomats over suspected espionage",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2dzb1BxSlduSzVuQTJJUlhiS2oyT2VMUjNBck13SldVZVM2VU52ZXRrYzdzM2ZnSnVrclJKS2hsYmFmTGtMV25EcHl0bHhFbW9oVUZBU0VRSktSZ0Z1SkN0b19kOTBvcUkxYl9rZVZ2b09yZUFSRWkwZU94V0J6enBnNmlTY0JDdm52Mkx2QUJZbzFnbWM2M1k4T0Z0bXF5LUprZ0F6N1FieEJiWWpmdnl6bC1ndy1W?oc=5"
+     },
+     {
+      "label": "Algeria–France",
+      "change": "Note update: Algeria accuses France of economic warfare targeting exports",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2l5TFVlclBGSmtnVWRPOVl4eFJZTVRSbWhCRE15UkdSMDZiOGw0cXRueERRRmE0cGtRSThkSG1OVFBRd3BURTJUU19wN2FuR1luQ2djeWxKV3gyU3pRQVdRUk0tcWVjVHZnSTlOSFdiR01nS2E1aEZzcUVUeDJZNTZuWC1aRk1wazFmMjJScG82RnItTV8yRUg0OGkyZw?oc=5"
+     },
+     {
+      "label": "Houthi Red Sea campaign",
+      "change": "Updated description with Houthi threats to Red Sea ports and Pakistani troop deployment",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rcGxkUE5RV3Z4RUpzU0xTdHh6enFydzRFLXB6MFlMaTlYbXFrZ1NfTFlqMXFUN3U4Wm1lWGhsbDQwNElKOWtPbTRXODBNV05yUnhPRnNIN2tpN2ZkeEVaaG12bE9oNVZ6RVE1QmxRX2tXaWpTMFpORGEwSQ?oc=5"
+     },
+     {
+      "label": "New Zealand",
+      "change": "Recorded general election producing hung parliament in Nov 2026",
+      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hS2hSQVhtS1R4WUJycWJ3TzlHTl9HVm9oajlsbUVBNTJaaG5BTUctLUVvZC0tMTBCZUdiWmRQMDlqXzBlMVVibmZSU0NvSnl0Tk51ZDEtTmEtdjZHNFloS3pFMW1IanNHVUVn?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Recorded general election scheduled for 16 Dec 2026",
+      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXVQVkR2M3Joc3J1c01TNkp3eFNzQ3p0M25ISVhsOVVERVFPd295U01lTzhWb3lVWXFzdFphbUZKUjVBV1JoMHNzQ3ZwNkdKYjlFSGdrZ244bGhIZUk0SXNCVHVDXzlMYjNlRlZneHFDTVNTbHFvNkNDMy1wRkJEZ2pMZmJsTnhnTFZSTnh0b1hiMmdIUGd0cE5aTm56YkxZRmZ5eERMWQ?oc=5"
+     },
+     {
+      "label": "Guinea-Bissau",
+      "change": "Recorded presidential election postponed to 2028",
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNel9ESDV1SEJPNk9kV3V5eHdVZW1RaENUS0VaRmVmM1NXMzlyZ0FRdnZOUGJRMm5Bdk94WV9CNzRRUVFIckhYTzZ6M3NzYmRzS3Y5V2NuYkF1cDZXMEItazgtSl8zd29vcmZoYUxCY1gwYkNQbUZFbmhqb0lURVJnalF0NEMzWmtJOGRkYU1faVN4dHZ5N25KVTJfQzllejBId2Vic0FEczdRY0k2cm00?oc=5"
      }
     ]
    },
@@ -1393,7 +1428,7 @@
     ]
    }
   ],
-  "summary": "Pakistan deploys troops to Saudi Arabia under the Mecca defense pact following Houthi strikes, while regional tensions flare over a drone attack in Kuwait and Poland expresses readiness to assist Baltic defense."
+  "summary": "Libya recalls its ambassador to Ukraine over strikes on Russian vessels in Benghazi, Bosnia expels Iranian diplomats for suspected espionage, and Pakistan confirms troop deployments to Saudi Arabia under the Mecca pact."
  },
  "relations": {
   "DNK-USA": {
@@ -2792,9 +2827,9 @@
    "a": "DZA",
    "b": "FRA",
    "s": "T",
-   "note": "Tensions persist as Algeria moves to halt urea exports to France amid an ongoing diplomatic rift.",
-   "updated": "2026-10-25",
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVEIzcE1McnBUOG83c3dMUi1UMkxFMmVyRjlTZVh4Tk1mVXY0c1ZmTnBqMkxVOEFyMWFYTnM3UTJLWHh0d0liazZZR0ViMnFsOVZpc1JDdmtrR2dHc2w1VjJHVV9mM1cwQXl6SlgwRTQ0bVlOa1dXMUNxWW5ZTG9Gb0tSUjQ1ZVRzWDFpbUlwN0Jkb3VFQ3gtVA?oc=5"
+   "note": "Algeria accuses France of economic warfare and targeting Algerian non-hydrocarbon exports to Europe as diplomatic tensions persist.",
+   "updated": "2026-11-29",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2l5TFVlclBGSmtnVWRPOVl4eFJZTVRSbWhCRE15UkdSMDZiOGw0cXRueERRRmE0cGtRSThkSG1OVFBRd3BURTJUU19wN2FuR1luQ2djeWxKV3gyU3pRQVdRUk0tcWVjVHZnSTlOSFdiR01nS2E1aEZzcUVUeDJZNTZuWC1aRk1wazFmMjJScG82RnItTV8yRUg0OGkyZw?oc=5"
   },
   "POL-VNM": {
    "a": "POL",
@@ -3467,6 +3502,22 @@
    "note": "Tensions rise between Italy and Iran following a deadly drone attack in Kuwait that killed two Italian nationals.",
    "updated": "2026-11-29",
    "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xX2d3dlI5WmhrRVo5V2pMRkxfQzZrWUVOc19yX094ZWtRN1FtSjlnelVfTGtPbzFQM3BMZG9Tam95N2RkT0l2MHRTTFRSTnVrU0VCTmVvcTdRY2Fp?oc=5"
+  },
+  "LBY-UKR": {
+   "a": "LBY",
+   "b": "UKR",
+   "s": "T",
+   "note": "Libya recalls its ambassador to Kyiv after Ukrainian strikes on Russian vessels in Benghazi port kill two Libyan soldiers.",
+   "updated": "2026-11-29",
+   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm5uNXFMY2FObGtibUxGcTQ1NVZtWkgwTHJSeGRWd09ncFRHQXhOb1FlRkd0OExhbXJlNFdMYVpUSjFzSG1jaUVwNXhLVFk3dUFONUpqREtHZWRZSTl6cTdQWXBaQ19LQlVuMnpfeWR3bWFFWWhoc2lDenZHVFlsMVhOSjh1b0ZNS0dXeTNqa3lma0ZTR2xXWVB2VQ?oc=5"
+  },
+  "BIH-IRN": {
+   "a": "BIH",
+   "b": "IRN",
+   "s": "T",
+   "note": "Bosnia and Herzegovina expels Iranian diplomats over suspected espionage activities.",
+   "updated": "2026-11-29",
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2dzb1BxSlduSzVuQTJJUlhiS2oyT2VMUjNBck13SldVZVM2VU52ZXRrYzdzM2ZnSnVrclJKS2hsYmFmTGtMV25EcHl0bHhFbW9oVUZBU0VRSktSZ0Z1SkN0b19kOTBvcUkxYl9rZVZ2b09yZUFSRWkwZU94V0J6enBnNmlTY0JDdm52Mkx2QUJZbzFnbWM2M1k4T0Z0bXF5LUprZ0F6N1FieEJiWWpmdnl6bC1ndy1W?oc=5"
   }
  },
  "threads": {
@@ -3486,9 +3537,9 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi missiles target Riyadh and Saudi energy sites while the Mecca pact allies pledge defensive support and the coalition strikes Sanaa.",
+   "d": "Houthi forces threaten strikes across Saudi Red Sea ports following coalition attacks on Ras Isa, as Pakistan deploys troops to Saudi Arabia under the Mecca defence pact and coalition air operations continue.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNjAtakoyOWlhWlBHX2ZYTVBuVUZhQWU3LVI3eDJ2N3BVVzBWbzRZXzhoQXIwSnZTNXVRMTdIaW5KYklXcG9CQVZSTWk0VGp2dFJkaHAtQmtzZV96dUctb3o4R3p3SzE0b1Q1NFBzb0pXd9IBd0FVX3lxTE16VlhIR2lRbng5VzgyTlMtMXplaHp3bnFTTTFzSWpBck5UOC00WFdISEhFcldLMVVWdmNMcmQwY28xSUg2elB5OXFlTkE5VnpHSEVSM3ZBcE1rYzg3aThuVjNkck5BamF2aUZvZ3lXeU1GODBBNHo0?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rcGxkUE5RV3Z4RUpzU0xTdHh6enFydzRFLXB6MFlMaTlYbXFrZ1NfTFlqMXFUN3U4Wm1lWGhsbDQwNElKOWtPbTRXODBNV05yUnhPRnNIN2tpN2ZkeEVaaG12bE9oNVZ6RVE1QmxRX2tXaWpTMFpORGEwSQ?oc=5",
    "t": "security",
    "updated": "2026-11-29"
   },
@@ -4072,9 +4123,9 @@
   },
   "NZL": {
    "nextelec": "general, Nov 2029",
-   "updated": "2026-11-28",
-   "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNbHRnLUhzVlBpTHdPOTdvS1VSdDVBSGh1bjU4SHV2WTVqcUxDQUZybWh4MXpobmMtMWp6aHRYOGw1M19kZlNlYnZyNG1iOUpvbnJkQ2ExdlpoSy1FSUVuTWZYN1JVVzItdEJOcEJBM0p0N1JWbTlTUGNPS3hzYkF3UjhWc3VZS2FETTR6S3VBS3hwQVljNnVlTjVhZmh1dnl5bnlmVnpCc3lVWUlfOEhudXdOWDBLVnBXTnBPYllhenhmc1JtSlJIYXhtS2xhVEd4bVFzMTVGc2tDdWljS0t0RGI3QWtQMWdUWk8zanp5dk5admxmOEE?oc=5",
-   "lastelec": "general, November 2026, hung parliament"
+   "updated": "2026-11-29",
+   "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hS2hSQVhtS1R4WUJycWJ3TzlHTl9HVm9oajlsbUVBNTJaaG5BTUctLUVvZC0tMTBCZUdiWmRQMDlqXzBlMVVibmZSU0NvSnl0Tk51ZDEtTmEtdjZHNFloS3pFMW1IanNHVUVn?oc=5",
+   "lastelec": "general Nov 2026, hung parliament"
   },
   "GRD": {
    "nextelec": "general, Nov 2031",
@@ -4111,8 +4162,8 @@
    "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN2tPN2FYN25QYkwweTJiaV8yY3hTQlZDRlFkWXFONGlkdDhiSzh6a0N2ZFVCUmdta2xhaE1pUDl2M3RzQl9BazZYR0o0bjVZaFFpX1hveDJiT0ZvRy0tdkI3OHdab2k1bDBLWXEtTG9GY2JmR1N0dTRuQ1A4dEFhWlo1TmNuVnpKOHpPYU1pYVMxLVQwQ2dSVFRRUVktX05Bd0otemNrcnl2MkdpNS1fMUhCVzc3T08xbnMxVm1Od3dyUE1RQUs0Nk5wcDh6OTBURGd0SWVMSQ?oc=5"
   },
   "GNB": {
-   "nextelec": "presidential and parliamentary, 2028",
-   "updated": "2026-11-28",
+   "nextelec": "presidential 2028",
+   "updated": "2026-11-29",
    "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNel9ESDV1SEJPNk9kV3V5eHdVZW1RaENUS0VaRmVmM1NXMzlyZ0FRdnZOUGJRMm5Bdk94WV9CNzRRUVFIckhYTzZ6M3NzYmRzS3Y5V2NuYkF1cDZXMEItazgtSl8zd29vcmZoYUxCY1gwYkNQbUZFbmhqb0lURVJnalF0NEMzWmtJOGRkYU1faVN4dHZ5N25KVTJfQzllejBId2Vic0FEczdRY0k2cm00?oc=5"
   },
   "PSE": {
@@ -4205,9 +4256,9 @@
    "nextelec": "snap presidential, December 2026"
   },
   "DMA": {
-   "nextelec": "general election, December 2026",
-   "updated": "2026-11-27",
-   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOE1YSDh1UnliOEZYNDVYUW9wbFhVaEhpdXVoamVveFFTWFBZOWN6dmFPT2ROVlViZEJuMmQ3eF9YNzBIQU9zNV8xRTNsR1VhS0NZRURKV3l4VnpqcG9ZRlRiblVMRDdnbXhuNXNWczlRM2xvdjBqVnhadkFvMzkzdGVpLXZSWS1GeGR5RG1MWm9Ielk0ZEQ2aUZXMU9YZ01BUVd2YnFoclpiZHBweklfcFNWczBsWFVxNnc?oc=5"
+   "nextelec": "general 16 Dec 2026",
+   "updated": "2026-11-29",
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXVQVkR2M3Joc3J1c01TNkp3eFNzQ3p0M25ISVhsOVVERVFPd295U01lTzhWb3lVWXFzdFphbUZKUjVBV1JoMHNzQ3ZwNkdKYjlFSGdrZ244bGhIZUk0SXNCVHVDXzlMYjNlRlZneHFDTVNTbHFvNkNDMy1wRkJEZ2pMZmJsTnhnTFZSTnh0b1hiMmdIUGd0cE5aTm56YkxZRmZ5eERMWQ?oc=5"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
