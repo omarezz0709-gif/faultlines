@@ -470,7 +470,7 @@ async function liveFeed(lang, ctx){
   const pool = await newsPool(lang, ctx);
   // confirmed stories only (2+ independent outlets), newest first
   const recent = pool.items.filter(it => !it.d || Date.now() - Date.parse(it.d) < 2 * 864e5);
-  const items = scoreStories(recent, null).filter(st => st.political).map(st => {
+  const items = onePerStory(scoreStories(recent, null).filter(st => st.political), 80, false, null, storyText).map(st => {
     const lead = st.members.find(m => trusted(m.s)) || st.lead;
     return { t: lead.t || st.t, u: lead.u, s: lead.s, d: st.d, n: st.n, also: st.srcs.filter(x => x !== lead.s).slice(0, 4) };
   });
@@ -589,11 +589,12 @@ const LOOSE = W(String.raw`attacks?|attacked|cyber-?attacks?|hack\p{L}*|killed|k
 const LEADERS = W(String.raw`trump|biden|vance|putin\p{L}*|xi jinping|netanyahu|netanjahu|zelensk\p{L}*|selenskyj|macron|starmer|merz|meloni|erdo[gğ]an|modi|kim jong[ -]un|khamenei|chamenei|pezeshkian|lula|bolsonaro|milei|maduro|orb[aá]n|lukashenko|lukaschenko|loukachenko|tusk`,
   "ترامب|بوتين|نتنياهو|زيلينسكي|ماكرون|أردوغان");
 // other countries and blocs named in a story: the more foreign actors, the more "foreign policy" it is
-const ACTORS = W(String.raw`united states|u\.s\.|us|usa|america|washington|russia|moscow|kremlin|ukraine|kyiv|china|beijing|taiwan|iran|tehran|israel|gaza|palestin\p{L}*|lebanon|hezbollah|hamas|syria|iraq|yemen|houthis?|saudi|emirates|uae|qatar|turkey|türkiye|egypt|libya|sudan|ethiopia|somalia|india|pakistan|afghanistan|north korea|south korea|japan|germany|france|britain|uk|poland|baltic|estonia|latvia|lithuania|finland|belarus|georgia|armenia|azerbaijan|venezuela|cuba|mexico|nato|european union|eu|united nations|un|g7|brics|sahel|mali|niger|vereinigte staaten|russland|moskau|kiew|peking|teheran|libanon|syrien|irak|jemen|saudi-arabien|katar|türkei|ägypten|libyen|äthiopien|indien|nordkorea|südkorea|deutschland|frankreich|großbritannien|polen|mexiko|kuba|brasilien|uno|états-unis|russie|kiev|pékin|chine|téhéran|liban|syrie|yémen|arabie saoudite|turquie|égypte|libye|éthiopie|inde|corée du nord|corée du sud|japon|allemagne|royaume-uni|pologne|mexique|brésil|otan|onu|ue|estados unidos|ee\.? ?uu\.?|rusia|ucrania|pekín|irán|teherán|líbano|siria|arabia saudí|turquía|egipto|libia|etiopía|corea del norte|corea del sur|japón|alemania|francia|reino unido|polonia|méxico|brasil|nahost|nahen osten|naher osten|middle east|moyen-orient|proche-orient|oriente medio|medio oriente|persian gulf|persischen golf|persischer golf|golfe persique|golfo pérsico|golfo persico|hormuz|hormus|ormuz|stati uniti|mosca|ucraina|pechino|cina|israele|libano|arabia saudita|turchia|egitto|etiopia|corea del nord|giappone|germania|regno unito|messico|brasile`,
-  "روسيا|أوكرانيا|الصين|إيران|إسرائيل|غزة|أمريكا|الولايات المتحدة|تركيا|السعودية|الناتو", "giu");
+const ACTORS = W(String.raw`united states|u\.s\.|us|usa|america|washington|russia|moscow|kremlin|ukraine|kyiv|china|beijing|taiwan|iran|tehran|israel|gaza|palestin\p{L}*|lebanon|hezbollah|hamas|syria|iraq|yemen|houthis?|saudi|emirates|uae|qatar|turkey|türkiye|egypt|libya|sudan|ethiopia|somalia|india|pakistan|afghanistan|north korea|south korea|japan|germany|france|britain|uk|poland|baltic|estonia|latvia|lithuania|finland|belarus|georgia|armenia|azerbaijan|venezuela|cuba|mexico|nato|european union|eu|united nations|un|g7|brics|sahel|mali|niger|vereinigte staaten|russland|moskau|kiew|peking|teheran|libanon|syrien|irak|jemen|saudi-arabien|katar|türkei|ägypten|libyen|äthiopien|indien|nordkorea|südkorea|deutschland|frankreich|großbritannien|polen|mexiko|kuba|brasilien|uno|états-unis|russie|kiev|pékin|chine|téhéran|liban|syrie|yémen|arabie saoudite|turquie|égypte|libye|éthiopie|inde|corée du nord|corée du sud|japon|allemagne|royaume-uni|pologne|mexique|brésil|otan|onu|ue|estados unidos|ee\.? ?uu\.?|rusia|ucrania|pekín|irán|teherán|líbano|siria|arabia saudí|turquía|egipto|libia|etiopía|corea del norte|corea del sur|japón|alemania|francia|reino unido|polonia|méxico|brasil|nahost|nahen osten|naher osten|middle east|moyen-orient|proche-orient|oriente medio|medio oriente|persian gulf|persischen golf|persischer golf|golfe persique|golfo pérsico|golfo persico|hormuz|hormus|ormuz|spain|spanish|spanien|espagne|españa|spagna|italy|italien|italie|italia|canada|kanada|australia|australien|australie|philippines|philippinen|filipinas|filippine|bulgaria|bulgarien|bulgarie|hungary|ungarn|hongrie|hungría|ungheria|romania|rumänien|roumanie|rumania|serbia|serbien|serbie|albania|albanien|albanie|greece|griechenland|grèce|grecia|netherlands|niederlande|pays-bas|países bajos|paesi bassi|belgium|belgien|belgique|bélgica|belgio|sweden|schweden|suède|suecia|svezia|austria|österreich|autriche|switzerland|schweiz|suisse|suiza|svizzera|argentina|argentinien|argentine|colombia|kolumbien|colombie|chile|peru|bangladesh|myanmar|thailand|vietnam|indonesia|indonesien|indonésie|nigeria|kenya|kenia|south africa|südafrika|afrique du sud|sudáfrica|sudafrica|congo|kongo|haiti|haïti|ecuador|bolivia|bolivien|bolivie|nicaragua|kosovo|moldova|moldau|jordan|jordanien|jordanie|jordania|giordania|morocco|marokko|maroc|marruecos|marocco|algeria|algerien|algérie|argelia|tunisia|tunesien|tunisie|túnez|kuwait|oman|bahrain|cyprus|zypern|chypre|chipre|cipro|stati uniti|mosca|ucraina|pechino|cina|israele|libano|arabia saudita|turchia|egitto|etiopia|corea del nord|giappone|germania|regno unito|messico|brasile`,
+  "روسيا|أوكرانيا|الصين|إيران|إسرائيل|غزة|أمريكا|الولايات المتحدة|تركيا|السعودية|الناتو|إسبان|فرنس|ألمان|بريطان|إيطالي|باكستان|الهند|سوريا|لبنان|العراق|اليمن|مصر|قطر|السودان|ليبيا|فنزويلا", "giu");
 // the countries named in a text: "us" and "un" only in capitals and "usa" or "uno" with a capital, or every "tell us"
 // and every Italian "uno" would count as a country
-const actorsIn = text => (text.match(ACTORS) || []).filter(a => a.length > 3 || a === a.toUpperCase() || (a.length === 3 && a[0] !== a[0].toLowerCase())).map(a => a.toLowerCase());
+const realName = a => a.length > 3 || a === a.toUpperCase() || (a.length === 3 && a[0] !== a[0].toLowerCase());
+const actorsIn = text => (text.match(ACTORS) || []).filter(realName).map(a => a.toLowerCase());
 function isPolitical(text, extraPlaces = 0){
   if (SOFT.test(text)) return false;
   if (STATE.test(text)) return true;
@@ -661,6 +662,41 @@ function scoreStories(items, focus, minSources = MIN_SOURCES){
   // confirmed stories only: several independent outlets, at least one of them trusted
   return stories.filter(st => st.n >= minSources && st.trustedN >= 1).sort((a, b) => b.score - a.score);
 }
+/* One item per story. Outlets word the same story very differently ("Spain's Feijoo proclaims victory", "Sánchez concedes
+   Spain election", "Spain heads to the polls"), so word matching alone left three Spain videos out of five.
+   Short lists (Top Story, videos): one item per country or leader besides the selected one, or per two shared words.
+   The ticker, a long list: only near-repeats go (two shared names and a shared word, or three shared words). */
+const LEADERS_ALL = new RegExp(LEADERS.source, "giu");
+const LIST_STOP = new Set("news live video videos watch breaking latest update full report reports analysis interview explained today tonight week weekly daily what know livestream stream nachrichten aktuell actualités noticias notizie أخبار killed dead deaths people says said plus après avant depuis contre entre sans selon leur leurs elle elles mais sont aussi encore morts tués deux trois two three zwei drei dos tres due tre más tras ante desde sobre según hasta muertos dopo prima contro più sono anche ancora oltre morti nach gegen seit mehr noch auch bereits tote toten".split(" "));   // everyday words: sharing them says nothing
+const stem = w => /\p{Script=Arabic}/u.test(w)
+  ? w.replace(/[أإآ]/g, "ا").replace(/ى/g, "ي").replace(/ة$/, "ه").replace(/^و(?=\p{L}{4})/u, "").replace(/^ال(?=\p{L}{3})/u, "")
+  : w.replace(/(?<=\p{L}{4})s$/u, "");
+function storyKeys(text, focus){
+  const ents = new Set([...(text.match(ACTORS) || []).filter(realName), ...(text.match(LEADERS_ALL) || [])]
+    .filter(x => !focus || !focus.test(x)).map(x => stem(x.toLowerCase())));
+  const ws = new Set([...words(text)].filter(w => !LIST_STOP.has(w)).map(stem).filter(w => !ents.has(w) && !LIST_STOP.has(w)));
+  const nm = new Set([...(text.match(/(?<!^)(?<![\p{L}\p{N}])\p{Lu}[\p{L}'’-]{4,}/gu) || []).filter(x => !focus || !focus.test(x)).map(x => stem(x.toLowerCase().replace(/['’]s$/, ""))),
+                      ...[...ws].filter(w => /\p{Script=Arabic}/u.test(w) && w.length >= 6)].filter(x => !ents.has(x) && !LIST_STOP.has(x)));
+  return { ents, ws, nm };
+}
+function sameStory(a, b, short){
+  let e = 0, w = 0, n = 0;
+  a.ents.forEach(x => { if (b.ents.has(x)) e++; });
+  a.ws.forEach(x => { if (b.ws.has(x)) w++; });
+  a.nm.forEach(x => { if (b.nm.has(x)) n++; });
+  return short ? e + n >= 1 || w >= 2 : (e >= 2 && w >= 1) || (w >= 3 && w / Math.min(a.ws.size, b.ws.size) >= 0.4);   // the long ticker: only clear repeats
+}
+function onePerStory(list, n, short, focus, textOf){
+  const kept = [];
+  for (const it of list){
+    const k = storyKeys(textOf(it), focus);
+    if (kept.some(o => sameStory(o.k, k, short))) continue;
+    kept.push({ it, k });
+    if (kept.length >= n) break;
+  }
+  return kept.map(o => o.it);
+}
+const storyText = st => st.t + " " + st.members.map(m => m.t).join(" ");
 async function topStories(lang, q, en, ctx){
   if (!Object.hasOwn(NEWS_LANG, lang)) lang = "en";
   // both names in the key: with q alone, one crafted request could fill "Germany" with another country's stories for everyone
@@ -673,7 +709,7 @@ async function topStories(lang, q, en, ctx){
   const recent = it => !it.d || Date.now() - Date.parse(it.d) < (focus ? 5 : 2) * 864e5;
   const items = pool.items.filter(it => recent(it) && (!focus || focus.test(it.t + " " + it.members.map(m => m.t + " " + (m.x || "")).join(" "))));
   const ranked = scoreStories(items, focus).filter(st => st.political);   // politics only (nothing left: the site falls back to the world's top stories)
-  const stories = ranked.slice(0, 6).map(st => {
+  const stories = onePerStory(ranked, 6, true, focus, storyText).map(st => {
     const lead = st.members.find(m => trusted(m.s) && m.img) || st.lead;   // prefer a trusted outlet with a photo
     return { t: lead.t || st.t, u: lead.u, s: lead.s, d: st.d, n: st.n, img: (st.members.find(m => m.img) || {}).img || "",
              also: st.srcs.filter(x => x !== lead.s).slice(0, 6) };
@@ -770,7 +806,8 @@ async function topVideos(lang, q, en, ctx){
   const newsStories = scoreStories(newsItems, focus, 1);
   const topWords = scoreStories(newsItems, focus).slice(0, 8).map(st => st.nm);
   const overlap = (tw, st) => { let names = 0, ws = 0; st.nm.forEach(x => tw.has(x) && names++); st.w.forEach(x => tw.has(x) && ws++); return names >= 2 || ws >= 3; };
-  const stories = scoreStories(items, focus, 1).filter(st => st.political).filter(st => {
+  const wholeShow = /\bfull (?:episode|broadcast|show)\b|heute journal vom|tagesschau \d|nachrichten vom|journal de \d+h|telegiornale|\bTG\d/i;   // a whole show, not a report on one story
+  const ranked = scoreStories(items, focus, 1).filter(st => st.political && !wholeShow.test(st.t)).filter(st => {
     const tw = words(st.t + " " + st.members.map(m => m.t).join(" "));
     const orgs = new Set(st.srcs.map(org));
     newsStories.filter(ns => overlap(tw, ns)).forEach(ns => ns.srcs.forEach(s => orgs.add(org(s))));
@@ -779,9 +816,10 @@ async function topVideos(lang, q, en, ctx){
   }).map(st => {
     const tw = words(st.t + " " + st.members.map(m => m.t).join(" "));
     const hot = focus ? 0 : topWords.reduce((a, nms) => { let k = 0; nms.forEach(x => tw.has(x) && k++); return Math.max(a, k); }, 0);
-    const format = /\b(replay|highlights|podcast|full episode|compilation)\b/i.test(st.t) ? 6 : 0;   // prefer news reports over recordings
+    const format = /\b(replay|highlights|podcast|compilation)\b/i.test(st.t) ? 6 : 0;   // prefer news reports over recordings
     return Object.assign(st, { score: st.score + Math.min(hot, 3) * 4 - format });
-  }).sort((a, b) => b.score - a.score).slice(0, 5).map(st => {
+  }).sort((a, b) => b.score - a.score);
+  const stories = onePerStory(ranked, 5, true, focus, st => st.members.map(m => unbrand(m.t)).join(" ")).map(st => {
     const lead = st.members.slice().sort((a, b) => (b.d || "").localeCompare(a.d || ""))[0];   // newest video on the story
     return { id: lead.id, t: lead.t, s: lead.s, d: lead.d || st.d, n: st.confirmedBy || st.n, also: st.srcs.filter(x => x !== lead.s).slice(0, 4) };
   });
