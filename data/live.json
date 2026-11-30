@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-11-30T16:42:20Z",
+  "lastRun": "2026-11-30T23:15:15Z",
   "log": [
    {
     "date": "2026-11-30",
@@ -21,11 +21,6 @@
       "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNk9zU25vRTlEeU5vY1NXUm9qazhzclB0azQ0UHJYVFUtNHVSNEgyTEFtX0ZmWkxYN3VYWlVvV0VyM1lTdWdWTU5GOFE0NWZMMFdLeXF5c2RIYlVPQTZwcjVxdE14dFBMblYzaHZlNHdPMGxMMXo1Z2VjZmQ5R0FDOERHWmlmcU1LOGpzaEFxOWtXSnRWcS1icUJEdEJnUklTaUlIZ0Yta19ia3R2eHZwTVJmUQ?oc=5"
      },
      {
-      "label": "Spain",
-      "change": "Election recorded: Right-wing bloc wins snap election",
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ1F5alVBYzRndnpMZTZuSHNMZlVKVWpRaE44VWxQSXlpblVXMl9ybldWZUhhQ2c3S1dhZU16Y2EtQ2NfdFp4c3I1R3VHbjd1TVdiVFpWU3Q5cmdwcWRjYVBmZ0xCby1vLUQ2d3BSazZkVkF2QVNJWG1WSThHaXJRZkFyc0ZSNHcwZHFsQnRaLXBaY0d4dTdCY0dZU0pqRzF0bmVuWDVINDhaVHZpeGYyNDZlMmTSAboBQVVfeXFMTVJnZEk4TTY1VGpWcGM3VlBXU0JMaFYyam5NV1Z5cEt3Z2hLZFRlVE94em9WUU9hN01vZ0w0OHA3WDNZRUlCVDVlR1dVRDJucG5QS1F5cWJ0bUpweTVKYTlqNFVuTXV3YW83aHp2SkpVU0dXbXNXNklIX05Fc2pmbmdkU0o1RU1EMkl5TlpfT1NGZEt3dEM2Mi14V2NlVzU2T1A1cmp0RHRXYjFDZF9IdzZ3X1NMZ09jdTJ3?oc=5"
-     },
-     {
       "label": "New Zealand",
       "change": "Election recorded: Parliamentary election results in deadlock",
       "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWcxNjM3Z1ExTUNsbFctY1Fuemstb1MxUERDUlZpWUE2RlE1RUtNTFRlU3Jib2RTeUNSclE0NnJWX19nOFdzT2FpMGFQX2ExTmVfNlhya18zLWRSQURvYUkwQVZ2cW9SWldYVW53Zy10dlB4elZXRVRBMnJKclJJd3Z1NDVNMnZiSi0zc3BTM2dWVThiYlpjMG1jYw?oc=5"
@@ -34,6 +29,26 @@
       "label": "Estonia–Russia",
       "change": "Normal → Hostile: Border closure over sabotage allegations",
       "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcV9WSTh5MFQ0WUVSUWo3Zk5rN2ZSc1BRRUJDN1hqNUIzZ1ZPeW1ISUlYUTNrV19teEVyX3BDcGVpbFN1VE9KaDZKdTRoaldKMkI2b21vanNRSk1mcUhrOUpqcHpGR1p2Z0VGZ09mSHFBYW1Kd0hrc3p5a1FVX0ZnQXg5bVpISmMwMk9ldjJ5QTduYUQ1RlFwRUF5eWFfVDZvVnc?oc=5"
+     },
+     {
+      "label": "Papua New Guinea–Taiwan",
+      "change": "Tense → Removed: PNG closes Taiwan representative office under Chinese pressure",
+      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBMWlMWVVJS193akhyV1VZZ3dCUFA0ZjhEcEFUNWczY0VzRTQ2TzhOcFVqUFdQRVBNVFFia1N4T2JQODZXazA2T191UjlNQ21Rb3BUQzA5aF84ZDJHS2ZfVHlGQ3VLdHgtZHdPOGRJNF9GVHNFbTctVg?oc=5"
+     },
+     {
+      "label": "China–Niger",
+      "change": "Normal → Tense: Niger revokes CNPC oilfield rights",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbERvWXNXU1pybXFKTm5NbDYtVEFCOVlPcUg4XzFhWUlHRGw5clM3eDZ2eDFvYmZjLXN5elhVSFc0Y1EtYWt3eTUxSEUxS3Q2Z0RFUjI2WUpJMjA2SkN3bUdPcHA5SkdpSWN2NEpkdGxycERBR1pHNjEySDQyS2dxelBYdHlzRUhwZFlrRk1tbVBpREtfNkxhZ2loOGtVUWsxQ2t2TnMwZkpFVWZLaDE2a1N1RHMzWENGY0FrekpVbmpMdw?oc=5"
+     },
+     {
+      "label": "Armenia–Russia",
+      "change": "Tense: Pashinyan states Russian military base is no longer needed",
+      "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGQxUW5hX1FUQ3h5UkZuNFZJcmFUSXFTLWlvZE5tcmRudzMwVEJjTTRBenFQbTl3THRPU3VIdkEwc2VKVUo4OFpqamNydlVJVXM5c0hzUV9pOC1ualNuM05ram5BaEFSZGRtVlMxSXBUMXN5VXdHa1B5NUh0QkxFa2lhaTc0TURsbEpzV0FGVUd0dmtNWUs4MEU3NzVKT1dwZUJ3bGZFbmpCSTlqWG04ZkJ3OGY0b3l0eEFDWXdKMFo?oc=5"
+     },
+     {
+      "label": "Spain",
+      "change": "General election: Conservative People's Party wins vote as Sánchez concedes defeat",
+      "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUFZJT0ExX0FLbENDQk1rWWl0aVNBdV9zak82RzdlSGRzU1RmN3F2eHJRUDJwcEw5WE1seF84VXQyRDZkRVpWazVvR2pBckk3eHZ5YkdjeXQwWTl1VTdCRThVX05BTmtDNWtZUE0xSGl1STR0cjRhTDRNWHh3dUYyb2VJNXlhQjVEckU0eE4tTERYZlA2dXh0d2pmNU5ZWWQxaFZvdDVqTHpxS1g3c2VTNHduMWpwdFNhTE5ESDdRd3dQNEdnaFZPSnNqOGRwNmt1Y1BOQmxFVXFnWm5sMXNYRGt0NF95RWhqby1OeTlHX3R2VEw2dGhPOA?oc=5"
      }
     ]
    },
@@ -1418,7 +1433,7 @@
     ]
    }
   ],
-  "summary": "Estonia closes its border with Russia over sabotage, while Israel approves an international stabilization force for Gaza involving Uganda and Morocco."
+  "summary": "Spain's conservative People's Party wins the general election, Niger revokes Chinese oilfield licenses, and Armenia calls for the removal of Russian military bases."
  },
  "relations": {
   "DNK-USA": {
@@ -1993,9 +2008,9 @@
    "a": "ARM",
    "b": "RUS",
    "s": "T",
-   "note": "Armenia announces the complete withdrawal of Russian border guards from its frontiers with Türkiye and Iran.",
-   "updated": "2026-11-26",
-   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUtXLU5EMWhfczRiMlNiRWdzU0Q4NEpqQWtCbm41S0Q2bTBqelJ5NXVYZFhZc2RwTEZYelYtRTYtcFFPWHp2S0tLQXVIQ1RRcVhhamM1MHo3YXdub3ZvT0c1SDlKQVlwZVpuS09zZm5CRjM0OWxHN0pXQlF1RzRENjQ1S1p1Y0lhVFBIRDM5YzZKYmpYbW5r?oc=5"
+   "note": "Armenian Prime Minister Nikol Pashinyan states there is no need for Russian military bases to remain on Armenian territory.",
+   "updated": "2026-11-30",
+   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGQxUW5hX1FUQ3h5UkZuNFZJcmFUSXFTLWlvZE5tcmRudzMwVEJjTTRBenFQbTl3THRPU3VIdkEwc2VKVUo4OFpqamNydlVJVXM5c0hzUV9pOC1ualNuM05ram5BaEFSZGRtVlMxSXBUMXN5VXdHa1B5NUh0QkxFa2lhaTc0TURsbEpzV0FGVUd0dmtNWUs4MEU3NzVKT1dwZUJ3bGZFbmpCSTlqWG04ZkJ3OGY0b3l0eEFDWXdKMFo?oc=5"
   },
   "LTU-RUS": {
    "a": "LTU",
@@ -2992,10 +3007,10 @@
   "PNG-TWN": {
    "a": "PNG",
    "b": "TWN",
-   "s": "T",
-   "note": "Taiwan closes its representative office in Papua New Guinea and halts LNG (liquefied natural gas) imports, citing pressure from China.",
-   "updated": "2026-11-06",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmx6OTU0QkxEQ1doYzVzVTM2dDZiZVNpVW5MVkZWQWpZM2lTYnJNQjhCbzVGUGg5aWZpNkc1MUp5OWJScTM3cnpEWkpUMXB6WjB6UHNnX3hhNHphSlFqVFFLUUdUN3pYMjA0eDJnd3Jhcm0wSF9XZnNpZ0gxY3k5SThNQU4yRlhVRWpHR0U1YnI2MmlaZ3JtdURGUVBhOHRtNlM0Zkp6RzFaUmtNM0t1NtIBtgFBVV95cUxNQW9mS1dVQ3dHZG9JZGpUUFhKdGNvV2FuaEFjV0VuMUhRRGxWclFjTDBSMUh2bnlydkJfU2dyQmwtRjk2X3FVQUw4ald5YWxqSDRlRU16WThSVkVrbXBzQ3NtaEQ0TXowdEVTSE9xNy1JUkpZekZ2ekZZMXFfcHNaRHBzYWxIdFJqVHc3Z3ZRSXczMG9yWmV2bEFfU1k2VmNJeWRQLUJLREJfMzVsZlhVN2x2SFZOUQ?oc=5"
+   "s": "none",
+   "note": "Papua New Guinea (PNG) closes Taiwan's representative office, severing unofficial ties following Chinese diplomatic pressure.",
+   "updated": "2026-11-30",
+   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBMWlMWVVJS193akhyV1VZZ3dCUFA0ZjhEcEFUNWczY0VzRTQ2TzhOcFVqUFdQRVBNVFFia1N4T2JQODZXazA2T191UjlNQ21Rb3BUQzA5aF84ZDJHS2ZfVHlGQ3VLdHgtZHdPOGRJNF9GVHNFbTctVg?oc=5"
   },
   "PAK-SDN": {
    "a": "PAK",
@@ -3524,6 +3539,14 @@
    "note": "Bangladesh and Pakistan sign a five-year memorandum of understanding for government-to-government trade in essential goods.",
    "updated": "2026-11-30",
    "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNk9zU25vRTlEeU5vY1NXUm9qazhzclB0azQ0UHJYVFUtNHVSNEgyTEFtX0ZmWkxYN3VYWlVvV0VyM1lTdWdWTU5GOFE0NWZMMFdLeXF5c2RIYlVPQTZwcjVxdE14dFBMblYzaHZlNHdPMGxMMXo1Z2VjZmQ5R0FDOERHWmlmcU1LOGpzaEFxOWtXSnRWcS1icUJEdEJnUklTaUlIZ0Yta19ia3R2eHZwTVJmUQ?oc=5"
+  },
+  "CHN-NER": {
+   "a": "CHN",
+   "b": "NER",
+   "s": "T",
+   "note": "Niger strips Chinese state firm CNPC (China National Petroleum Corporation) of undeveloped oilfield rights over production disputes.",
+   "updated": "2026-11-30",
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbERvWXNXU1pybXFKTm5NbDYtVEFCOVlPcUg4XzFhWUlHRGw5clM3eDZ2eDFvYmZjLXN5elhVSFc0Y1EtYWt3eTUxSEUxS3Q2Z0RFUjI2WUpJMjA2SkN3bUdPcHA5SkdpSWN2NEpkdGxycERBR1pHNjEySDQyS2dxelBYdHlzRUhwZFlrRk1tbVBpREtfNkxhZ2loOGtVUWsxQ2t2TnMwZkpFVWZLaDE2a1N1RHMzWENGY0FrekpVbmpMdw?oc=5"
   }
  },
  "threads": {
@@ -3727,7 +3750,7 @@
   "central-med": {
    "t": "migration",
    "n": "Central Mediterranean migration route",
-   "d": "Migrants from Africa and Asia transit eastern Libya and Tunisia toward Italy and Greece as the European Union (EU) funds regional interdiction.",
+   "d": "Migrants transit eastern Libya and North Africa toward Italy and Greece, driving a surge of arrivals on Crete and prompting tighter border interdictions.",
    "c": [
     "GIN",
     "CIV",
@@ -3742,8 +3765,8 @@
     "MLT",
     "GRC"
    ],
-   "updated": "2026-10-15",
-   "source": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQWTNQOFBrc2txLUdiLWdRSEM1QU5FZi1iRWxVeVZIeGJvemt4bDVTNk5PeUI2TXNhQlRIeHowcURhQ2V5d3psU25JdGNsdXVDWFBDZ2M3eDFNcmhGRXBKdlAtMERVWHJIcjlZVFZMVE5WRVljamhNZDdsRDBXSkZ5SHNkb294bTFaSDl2MER5S3p6NVpXNFhGd3FkZUplUTJRemtJM3Q0NnYzVllfQ2VzOXdoZnNSU1ZnaVJSa0dRdjVmQks3djU2ek45WDZkWFNTUGtHUFJfXzZWUkc3SXpaR1Y1TFdCS1drRVdIdDlDQW9jM2hJc0w1VTJyTm80VXIwT0NYLW9HUXFUdFk0Skw0N3R3TjJpU2Vq?oc=5"
+   "updated": "2026-11-30",
+   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjM1dXZIVm1yN1Y0aXdSVDN0ODBnckljdGtQVE9wc0hzOWw2YUxyNkRsUGlMOUQ5QnZzNVk2TkNzRGVkdkZmS1JtTl8ybmRicWR1bllfZGRyWTVzWXBCOTI3VTVSQl9qUnM0MjFtVTc2ZUVwQzByQkpGbk9CN2loQQ?oc=5"
   },
   "baloch": {
    "t": "security",
@@ -3890,10 +3913,10 @@
   },
   "eastern-dr-congo": {
    "n": "Eastern DR Congo",
-   "s": "Ugandan troop withdrawal announced",
-   "d": "Uganda announces it will withdraw its forces from Lubero in eastern DR Congo within two weeks.",
-   "updated": "2026-11-27",
-   "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zbXFMYVRRWG90VG05SURqbUl1TXVJeWZla2JSbEVfMHFhWGVBOWtBTTd6Y0N0ZEloM3BfeUY1QXZqaHFjenFqVEFQaUFHelZRNENaTmxoVFBPRTJmckRtSXVXUEJXVTI3Yi1N?oc=5",
+   "s": "Rebels capture strategic town",
+   "d": "Rebel forces advance in eastern Democratic Republic of the Congo (DRC), capturing key towns in a renewed offensive against army positions.",
+   "updated": "2026-11-30",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEY5MHExajVpRWFETV9pLVUzdHQ1ZzIyNkJUYll2STJVcjJZNEFMeG5DYnhpZ1lvSWxxQWZuUERPaFJXLXhaX1puc18wWWFtQjlPOFFZcDQ2THVCOUdiYndvQXdtTzFrVDcxYU1iX3F5MDBFLU9iRUlLVWhianlsMjV6ODE2aHRKX1hEU3dkTjMzTVhPa3lZVTVUNUtMbV9ORFVn?oc=5",
    "t": "flash",
    "lat": -1.68,
    "lng": 29.22,
@@ -4153,8 +4176,8 @@
   "ESP": {
    "nextelec": "General, November 2026",
    "updated": "2026-11-30",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQ1F5alVBYzRndnpMZTZuSHNMZlVKVWpRaE44VWxQSXlpblVXMl9ybldWZUhhQ2c3S1dhZU16Y2EtQ2NfdFp4c3I1R3VHbjd1TVdiVFpWU3Q5cmdwcWRjYVBmZ0xCby1vLUQ2d3BSazZkVkF2QVNJWG1WSThHaXJRZkFyc0ZSNHcwZHFsQnRaLXBaY0d4dTdCY0dZU0pqRzF0bmVuWDVINDhaVHZpeGYyNDZlMmTSAboBQVVfeXFMTVJnZEk4TTY1VGpWcGM3VlBXU0JMaFYyam5NV1Z5cEt3Z2hLZFRlVE94em9WUU9hN01vZ0w0OHA3WDNZRUlCVDVlR1dVRDJucG5QS1F5cWJ0bUpweTVKYTlqNFVuTXV3YW83aHp2SkpVU0dXbXNXNklIX05Fc2pmbmdkU0o1RU1EMkl5TlpfT1NGZEt3dEM2Mi14V2NlVzU2T1A1cmp0RHRXYjFDZF9IdzZ3X1NMZ09jdTJ3?oc=5",
-   "lastelec": "snap parliamentary, Nov 2026, People's Party"
+   "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUFZJT0ExX0FLbENDQk1rWWl0aVNBdV9zak82RzdlSGRzU1RmN3F2eHJRUDJwcEw5WE1seF84VXQyRDZkRVpWazVvR2pBckk3eHZ5YkdjeXQwWTl1VTdCRThVX05BTmtDNWtZUE0xSGl1STR0cjRhTDRNWHh3dUYyb2VJNXlhQjVEckU0eE4tTERYZlA2dXh0d2pmNU5ZWWQxaFZvdDVqTHpxS1g3c2VTNHduMWpwdFNhTE5ESDdRd3dQNEdnaFZPSnNqOGRwNmt1Y1BOQmxFVXFnWm5sMXNYRGt0NF95RWhqby1OeTlHX3R2VEw2dGhPOA?oc=5",
+   "lastelec": "general, November 2026, People's Party (PP)"
   },
   "XKX": {
    "lastelec": "presidential, October 2026, Justina Shiroka Pula",
@@ -4246,8 +4269,8 @@
   "GMB": {
    "lastelec": "presidential, Dec 2021, Adama Barrow",
    "nextelec": "presidential, December 2026",
-   "updated": "2026-11-29",
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSUhZckZQaG53ZjRIaEQyOEdfWVRrZkNidXgwU2FpMjc0cFo1aERvRDEzT05TUEQ4eDlEYUtCUW5WVWhQTFFtR0ZCQTEtNW41Qk44ZlJrSlFOYmJUVGpXU3lWcHBhUFlwMEM4YW1jeWhWRU1GQlVxNG8yVjBlREpMdjh2TXZyTjlDbHZfRkJFdWwxWGVxMUU4cnhYMGlnOTd0eTQ1TkZRa05CeGpac0hpelBPRlVQUGc?oc=5"
+   "updated": "2026-11-30",
+   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkpaaXk0bzlVNUx5enhHTFFuaWQtZ3c2QXB2ZkJXOEpBbjBUNUhza1hRQW53RWpvSU1mN0NPQjhHYTV3NWJaQldmZG4zeVF3QXp3Rk9LRTQ1cFZOemFHZW52Nl9zMS1VMGNNWHIzTjlhSkNvSXNINTRwNDEwUEpnYW91a1ZQemlUeVl0WlB6MDFFUTdTay14aUhQMDBTQ3lFbkVMRWphWWN5NWhYaWZ5dE1xOUJtUXRydDdPSmFuVl9idGM?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
