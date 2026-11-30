@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-11-30T03:06:26Z",
+  "lastRun": "2026-11-30T16:42:20Z",
   "log": [
    {
     "date": "2026-11-30",
@@ -29,6 +29,11 @@
       "label": "New Zealand",
       "change": "Election recorded: Parliamentary election results in deadlock",
       "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWcxNjM3Z1ExTUNsbFctY1Fuemstb1MxUERDUlZpWUE2RlE1RUtNTFRlU3Jib2RTeUNSclE0NnJWX19nOFdzT2FpMGFQX2ExTmVfNlhya18zLWRSQURvYUkwQVZ2cW9SWldYVW53Zy10dlB4elZXRVRBMnJKclJJd3Z1NDVNMnZiSi0zc3BTM2dWVThiYlpjMG1jYw?oc=5"
+     },
+     {
+      "label": "Estonia–Russia",
+      "change": "Normal → Hostile: Border closure over sabotage allegations",
+      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcV9WSTh5MFQ0WUVSUWo3Zk5rN2ZSc1BRRUJDN1hqNUIzZ1ZPeW1ISUlYUTNrV19teEVyX3BDcGVpbFN1VE9KaDZKdTRoaldKMkI2b21vanNRSk1mcUhrOUpqcHpGR1p2Z0VGZ09mSHFBYW1Kd0hrc3p5a1FVX0ZnQXg5bVpISmMwMk9ldjJ5QTduYUQ1RlFwRUF5eWFfVDZvVnc?oc=5"
      }
     ]
    },
@@ -1413,7 +1418,7 @@
     ]
    }
   ],
-  "summary": "Pakistan deploys military forces to Saudi Arabia under a joint defence pact, Thailand bans chemical exports to Myanmar over river pollution, and right-wing parties win Spain's snap election."
+  "summary": "Estonia closes its border with Russia over sabotage, while Israel approves an international stabilization force for Gaza involving Uganda and Morocco."
  },
  "relations": {
   "DNK-USA": {
@@ -1740,9 +1745,9 @@
    "a": "EST",
    "b": "RUS",
    "s": "H",
-   "note": "Estonia closes all border crossings with Russia, drawing warnings from Moscow of actions on the verge of open war.",
-   "updated": "2026-11-23",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGRpc084TlZaVFlGNkhyWGF1TEpuUXg2elNYQ1VJMFVSckJVNnVyaGN5RF9vSklDZzhDbmNWNF8wak1uUFBUeDM5c09PWk1RZWZyckhFTDYwaDJTUFZoVFpnS1JxUExjSVUtU25VbHhfVEpxdnFwTnYxWDh6TVpyWGZrZlJuYmRIQmotUnBlSVFOOU8tcHZkb2RkaFZ3X2dEbXNxYWloMnJSWjlOYk5TQ1RIV2c?oc=5"
+   "note": "Estonia closes all border crossings with Russia following sabotage and hybrid attacks.",
+   "updated": "2026-11-30",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcV9WSTh5MFQ0WUVSUWo3Zk5rN2ZSc1BRRUJDN1hqNUIzZ1ZPeW1ISUlYUTNrV19teEVyX3BDcGVpbFN1VE9KaDZKdTRoaldKMkI2b21vanNRSk1mcUhrOUpqcHpGR1p2Z0VGZ09mSHFBYW1Kd0hrc3p5a1FVX0ZnQXg5bVpISmMwMk9ldjJ5QTduYUQ1RlFwRUF5eWFfVDZvVnc?oc=5"
   },
   "KOR-PRK": {
    "a": "KOR",
