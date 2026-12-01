@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-01T06:17:47Z",
+  "lastRun": "2026-12-01T23:35:29Z",
   "log": [
    {
     "date": "2026-12-01",
@@ -11,14 +11,54 @@
       "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelRKTXd6Nk1OVTRkaXZWNXFDcEVwcFBsTGwwb2NsRlBrVWtyTHVHeWZiWjFlTDNDMl9nb09kYW1HQjdERFpmeElyYS1SS1plZ0FZQy1LajZ0cFl4YzRVWF8tUm1xbm5CNXpUUjJCWEFWMW5rNGs1TGIwYkJoQVZxaXdYZEJocFFSbTlUa1BudWdNd04wWkx4OU11ZkZsNE5HakY5NDlVYWJ6MGJ5cTJ3MjJ3?oc=5"
      },
      {
-      "label": "Azerbaijan–United States",
-      "change": "Partner: US prepares to sign strategic partnership charter and lift cooperation limits",
-      "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa3ZzM3R1OXZWOHp6T1Bia09RdjF0WDJaSkF0ekNUaHBmR08tWkpiRkVRMXp1UVJCZTY5NUs4LU53UFBrdGIwRWttQWRCQno3ODY3cDRTSGRoUDdBcEF6bTNuSDV4d0FpR0tQQTJ4WlA4UTZ0VURQUU5JcEtPbm56dE1ieHpJUXlhdEZoSE5OSFE0X3pqbXRBdEFqY2xvQ0ZLSE1BdTdzY01ESWQyQXoyRVBGLXBwVzlCOFJnTEt4cU9pamFIeWFzYVBwb3Z6U2k0NkhrYXRTWE9WcmhMVTdRSE1XeE1BU0NCSnBETjRTVzA3blpI?oc=5"
-     },
-     {
       "label": "India–Nepal",
       "change": "Note updated: Corrected Prime Minister leadership details",
       "source": "https://www.wikidata.org/wiki/Q837"
+     },
+     {
+      "label": "Qatar–Saudi Arabia",
+      "change": "Partner → Ally: bilateral defense cooperation agreement signed",
+      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04S0wxckNJSm1ZTjhPWnBRLXgzUTJHQ2VCSmUzZi1TRUpZVXg1SjNjcjdUVk93UmJVTXFoSDdRYnBsX0lLWUZEV211Sjhld3BMUGFPb1pnWklNcFV2?oc=5"
+     },
+     {
+      "label": "Turkey–United States",
+      "change": "Note updated: Trump approves F-35 deal as Turkey agrees to relinquish Russian S-400s",
+      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOelprUFV0UmFncG8ycDNUWDhtazNfRzZxUDg3T3Rzb095R1c0djlkRkhSSEhVT0dNeWhQV1RxeTdRVnVmdXR6VFN2LUZRS1RKOFI5WnRhRmtvaEtXbmJ5ZnhrSWlQZ0s4c1Z5QzI2bFB1SVh4S2RUWW9nYWtPZngtLUZGdElaamtyc2pOZUZ2MDJJZVU?oc=5"
+     },
+     {
+      "label": "Azerbaijan–United States",
+      "change": "Note updated: strategic partnership signed and 1992 defense aid curbs permanently lifted",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUJoNGJyaGhVdFVmdkwyVFVRX2RJS2NsSGJnRjctSWYxamZITHZ5TXVXOFpxNkVoNkZYb3ZWRXVaNDdsV1pVTTJ6d1R4R0JQeFNaaHFSSjNMOW85SHNLTGJFVm1idHhjdjQtQng1T0hQTkNfQldsYUYzaGQxd2N1aFJXOE91OVhaMDhhYjFMbngwQmtBZk02MzBOQk1sTE1lZ1NFMlNidXpCcGpkVjRTbGlkX0NGRGc?oc=5"
+     },
+     {
+      "label": "Denmark–Russia",
+      "change": "Note updated: Moscow expels Danish defense attaché in tit-for-tat move",
+      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ05JMlR0VVc4MDlZbmhSLURGMENDbmNMMGtVdWtGc3FTWlpNZHdfX0J3OFhKNnFNdXhUQjl5SHY4eFBvQ28xMjQ5a3E2X1QzY2x4UXo5NFZhbHYtb0JCcmM3aVRqZzB3WTVPRGNMR3lEblBHU0V4Y2k5dU9xWi1CRjNNY1YyZTFvTUlHT0l6dEM1d092OWMwbWZQZ3I0YlJmNUNOa2tzNlVPOVNjSHc?oc=5"
+     },
+     {
+      "label": "Atlantic route to the Canary Islands",
+      "change": "Thread updated: boat capsizes off Mauritania with over 100 dead",
+      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVjBXWGxTRTNHYjg2czA4VDIzaXJtQ19KRWt6RUVVaHR5ZEthWFNVcEMyZVZZRktuZnVTdkkxbW9tNE02WmlTd2g4OHpWOUdJLWRkSHhqVV9qaDhVMHg1blhCZnNuUEY5bHpZal9ER3lrcnJ3czZQMjNxdVNpTmJlOXhGdkNEMmJrYzZjOGRtS2o5aEJBTXJCVVJQS3l2NFowcHk0VlFyMnlRWlcyWklMS1FGZlpSR2pjcTRpNzhrMmJLRXFVRGZvdWJuSGZxdDDSAdMBQVVfeXFMUGdvWTRITmNnZDFVb1FPb2xjT2ttNVdlLXc1VzljeV9UZDh4ZmFRX0lTMFBUcHpRdVNRUk1STjdQNWhBMmQ2RnppMFNCUmMtZW5zaHIwdl84T3podmQ1Tlp0eWV1a2dwLWdUR0sxUmpiOWp4WHM0ZWlCWFRoSVY1TzF3YkxiSGpwM2F5eDdEYVZKN3B3WWV6c2xBWDdZdkhhelVIRGVzaHlPSEFHTlBSNWtmekVXdjNUdFNHa1ctTThSOGxOZFNhdW9YcktwNE5MN0piQQ?oc=5"
+     },
+     {
+      "label": "Eastern DR Congo",
+      "change": "Location updated: rebels capture towns near Uvira, displacing thousands to Burundi",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlAzMnNTUUc1WXFxZjlrMFZXSkwwVEplbVhwUTlRSDFXUXVtY2h2VWRtMTJfUHZsVXFVMjhjandGQW0yblo1a3YzSWtRRld3eURKSVNKNE9KTXdDZFZpZ1R0TElkRE1KOXhKVk9QdEhoVlpsLXJCS2plbVdWZTVIUVl2TWdBc3Rtc0RWTU0xR252NGcycVk3UjNVZVJIbmhQY1lR0gGrAUFVX3lxTE9Qakp3RGhZbWxnRkd2RThGWmd0eUZ0YllFanAwd0w5RmExaVBWRUVNcjY1R0dMY1RnMlEyMTNMVFI4WkowbkEwOXM5YUp1TjExdmdxRkRYMTZiY0k1VzlnOTFpNTgzNHVFcjhOQm5RajBmSDdYa3UzdzYxejdqNmc5ZmdRTFZnekw4NkhNNXJVR3dSYnFxczdXMElVdGp0M0ttb1VaQWdMUWo0NA?oc=5"
+     },
+     {
+      "label": "Spain",
+      "change": "Election logged: PP wins general election, Sánchez resigns",
+      "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUFZJT0ExX0FLbENDQk1rWWl0aVNBdV9zak82RzdlSGRzU1RmN3F2eHJRUDJwcEw5WE1seF84VXQyRDZkRVpWazVvR2pBckk3eHZ5YkdjeXQwWTl1VTdCRThVX05BTmtDNWtZUE0xSGl1STR0cjRhTDRNWHh3dUYyb2VJNXlhQjVEckU0eE4tTERYZlA2dXh0d2pmNU5ZWWQxaFZvdDVqTHpxS1g3c2VTNHduMWpwdFNhTE5ESDdRd3dQNEdnaFZPSnNqOGRwNmt1Y1BOQmxFVXFnWm5sMXNYRGt0NF95RWhqby1OeTlHX3R2VEw2dGhPOA?oc=5"
+     },
+     {
+      "label": "The Gambia",
+      "change": "Election scheduled: presidential election on 5 Dec 2026",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbk9IeUZPX0lUbE9DQnhjcmFPWms5LUJ5T3EtSGNmaWFnU1hfY0J3M0c2REhIdHp4bTFsdzJha1pzWV92TUlmM2VrQUZzVXcxcmt4TTlkbU42cHY4SzJJRldMVGsyVjBvTElJanZVYi1Ra25JM0pqekh4VjVVU19veE5BRmNSZGdzUEFjYVg4N3c3RDBmRTFPUVU0aHlEdw?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Election scheduled: general election on 16 Dec 2026",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tc3VZTjY4VFZQd1hTWkF0MzI3SzZzT0lCbER5TGZlVDYxb09sbWd0LWZmT3daSEowNW5KdFZMQXFQbEh2OWU0Z2QwOUF1MmF6blUwSlp1LU0zY1FiTlhISXB2SWcwVXltMjZxcHBmdmk4OFp2QUtWVjlsSzNiQQ?oc=5"
      }
     ]
    },
@@ -1398,7 +1438,7 @@
     ]
    }
   ],
-  "summary": "Recent updates highlight Brazil and Venezuela resuming trade and political dialogue, the United States preparing a strategic partnership charter with Azerbaijan, conservative and far-right election victories in Spain, and ongoing Houthi strikes targeting Saudi energy infrastructure."
+  "summary": "Saudi Arabia and Qatar sign a bilateral defense cooperation agreement, the US signs a strategic partnership with Azerbaijan while approving F-35 sales to Turkey, and Spain's conservatives win the general election."
  },
  "relations": {
   "DNK-USA": {
@@ -3253,9 +3293,9 @@
    "a": "DNK",
    "b": "RUS",
    "s": "H",
-   "note": "Denmark expels Russia's military attaché and restricts visas following an alleged murder plot.",
-   "updated": "2026-11-20",
-   "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSG9fUGR3V3dUQ3lMUlRKWG1oRTJMclNoMVRkeVNQZTVwdFRCWWY3WHUyU2h5dnRJMlgzLWM4OS1zamtqMXVoR2U4U256MTZYVjljLWVlZmh5V21YdDFHaUEzZ19ELWJXemFfaDFHSm42WThENUR0NDBCYXlMR3djTS1lQmt0R0JUTUc2anFDWUhlNllBVzNCNFM3SVFXVHJ5a3ozNEJzd1RnVEFVNDV6Z0YxS1pKajZFNW5tMXFmVFBHbW9SdHVMNFZZWHBrRGJN?oc=5"
+   "note": "Russia expels Denmark's defense attaché in retaliation for Copenhagen removing Russia's military attaché.",
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ05JMlR0VVc4MDlZbmhSLURGMENDbmNMMGtVdWtGc3FTWlpNZHdfX0J3OFhKNnFNdXhUQjl5SHY4eFBvQ28xMjQ5a3E2X1QzY2x4UXo5NFZhbHYtb0JCcmM3aVRqZzB3WTVPRGNMR3lEblBHU0V4Y2k5dU9xWi1CRjNNY1YyZTFvTUlHT0l6dEM1d092OWMwbWZQZ3I0YlJmNUNOa2tzNlVPOVNjSHc?oc=5"
   },
   "DEU-QAT": {
    "a": "DEU",
@@ -3525,9 +3565,25 @@
    "a": "AZE",
    "b": "USA",
    "s": "F",
-   "note": "The United States (US) prepares to sign a strategic partnership charter with Azerbaijan and expand bilateral cooperation.",
+   "note": "The US and Azerbaijan sign a strategic partnership agreement as President Trump permanently lifts 1992 restrictions on US defense aid.",
    "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa3ZzM3R1OXZWOHp6T1Bia09RdjF0WDJaSkF0ekNUaHBmR08tWkpiRkVRMXp1UVJCZTY5NUs4LU53UFBrdGIwRWttQWRCQno3ODY3cDRTSGRoUDdBcEF6bTNuSDV4d0FpR0tQQTJ4WlA4UTZ0VURQUU5JcEtPbm56dE1ieHpJUXlhdEZoSE5OSFE0X3pqbXRBdEFqY2xvQ0ZLSE1BdTdzY01ESWQyQXoyRVBGLXBwVzlCOFJnTEt4cU9pamFIeWFzYVBwb3Z6U2k0NkhrYXRTWE9WcmhMVTdRSE1XeE1BU0NCSnBETjRTVzA3blpI?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUJoNGJyaGhVdFVmdkwyVFVRX2RJS2NsSGJnRjctSWYxamZITHZ5TXVXOFpxNkVoNkZYb3ZWRXVaNDdsV1pVTTJ6d1R4R0JQeFNaaHFSSjNMOW85SHNLTGJFVm1idHhjdjQtQng1T0hQTkNfQldsYUYzaGQxd2N1aFJXOE91OVhaMDhhYjFMbngwQmtBZk02MzBOQk1sTE1lZ1NFMlNidXpCcGpkVjRTbGlkX0NGRGc?oc=5"
+  },
+  "QAT-SAU": {
+   "a": "QAT",
+   "b": "SAU",
+   "s": "A",
+   "note": "Saudi Arabia and Qatar sign a bilateral defense cooperation agreement to strengthen military ties and Gulf security.",
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04S0wxckNJSm1ZTjhPWnBRLXgzUTJHQ2VCSmUzZi1TRUpZVXg1SjNjcjdUVk93UmJVTXFoSDdRYnBsX0lLWUZEV211Sjhld3BMUGFPb1pnWklNcFV2?oc=5"
+  },
+  "TUR-USA": {
+   "a": "TUR",
+   "b": "USA",
+   "s": "A",
+   "note": "NATO allies; President Trump approves F-35 jet sales to Türkiye after Ankara agrees to relinquish Russian S-400 systems.",
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOelprUFV0UmFncG8ycDNUWDhtazNfRzZxUDg3T3Rzb095R1c0djlkRkhSSEhVT0dNeWhQV1RxeTdRVnVmdXR6VFN2LUZRS1RKOFI5WnRhRmtvaEtXbmJ5ZnhrSWlQZ0s4c1Z5QzI2bFB1SVh4S2RUWW9nYWtPZngtLUZGdElaamtyc2pOZUZ2MDJJZVU?oc=5"
   }
  },
  "threads": {
@@ -3783,7 +3839,7 @@
   "atlantic-route": {
    "t": "migration",
    "n": "Atlantic route to the Canary Islands",
-   "d": "Migrants travel via hazardous Atlantic routes to Spain's Canary Islands; a ship wreck off Senegal kills at least 39 people.",
+   "d": "Migrants travel via hazardous Atlantic routes to Spain's Canary Islands; a boat carrying hundreds from Senegal capsizes off Mauritania, killing over 100.",
    "c": [
     "SEN",
     "GMB",
@@ -3792,8 +3848,8 @@
     "MAR",
     "ESP"
    ],
-   "updated": "2026-11-09",
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeEItYnpBajlIWWQ4dkhqVzRJdVVkXzhZLTFpTU03ZmtfYm5RVWdTQ1IzRVZiMmFvemx0NUJKV3l4VHdITVotM25CbGhXRXA3Um9hUVh6UFRtTnBJYWcyRElHRnZRNXUzRFJfd2hRVW1tcTlFQ29OUnViek1TWUowc3hMeHhOdUhUUlJhangwTkFkTGVBVUhDaWZB?oc=5"
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVjBXWGxTRTNHYjg2czA4VDIzaXJtQ19KRWt6RUVVaHR5ZEthWFNVcEMyZVZZRktuZnVTdkkxbW9tNE02WmlTd2g4OHpWOUdJLWRkSHhqVV9qaDhVMHg1blhCZnNuUEY5bHpZal9ER3lrcnJ3czZQMjNxdVNpTmJlOXhGdkNEMmJrYzZjOGRtS2o5aEJBTXJCVVJQS3l2NFowcHk0VlFyMnlRWlcyWklMS1FGZlpSR2pjcTRpNzhrMmJLRXFVRGZvdWJuSGZxdDDSAdMBQVVfeXFMUGdvWTRITmNnZDFVb1FPb2xjT2ttNVdlLXc1VzljeV9UZDh4ZmFRX0lTMFBUcHpRdVNRUk1STjdQNWhBMmQ2RnppMFNCUmMtZW5zaHIwdl84T3podmQ1Tlp0eWV1a2dwLWdUR0sxUmpiOWp4WHM0ZWlCWFRoSVY1TzF3YkxiSGpwM2F5eDdEYVZKN3B3WWV6c2xBWDdZdkhhelVIRGVzaHlPSEFHTlBSNWtmekVXdjNUdFNHa1ctTThSOGxOZFNhdW9YcktwNE5MN0piQQ?oc=5"
   },
   "libya-war": {
    "t": "proxy",
@@ -3894,10 +3950,10 @@
   },
   "eastern-dr-congo": {
    "n": "Eastern DR Congo",
-   "s": "Rebels capture strategic town",
-   "d": "Rebel forces advance in eastern Democratic Republic of the Congo (DRC), capturing key towns in a renewed offensive against army positions.",
-   "updated": "2026-11-30",
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOEY5MHExajVpRWFETV9pLVUzdHQ1ZzIyNkJUYll2STJVcjJZNEFMeG5DYnhpZ1lvSWxxQWZuUERPaFJXLXhaX1puc18wWWFtQjlPOFFZcDQ2THVCOUdiYndvQXdtTzFrVDcxYU1iX3F5MDBFLU9iRUlLVWhianlsMjV6ODE2aHRKX1hEU3dkTjMzTVhPa3lZVTVUNUtMbV9ORFVn?oc=5",
+   "s": "Rebels advance near Uvira",
+   "d": "Rebels capture towns near Uvira in eastern Democratic Republic of the Congo (DRC), sending thousands of refugees fleeing into Burundi.",
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlAzMnNTUUc1WXFxZjlrMFZXSkwwVEplbVhwUTlRSDFXUXVtY2h2VWRtMTJfUHZsVXFVMjhjandGQW0yblo1a3YzSWtRRld3eURKSVNKNE9KTXdDZFZpZ1R0TElkRE1KOXhKVk9QdEhoVlpsLXJCS2plbVdWZTVIUVl2TWdBc3Rtc0RWTU0xR252NGcycVk3UjNVZVJIbmhQY1lR0gGrAUFVX3lxTE9Qakp3RGhZbWxnRkd2RThGWmd0eUZ0YllFanAwd0w5RmExaVBWRUVNcjY1R0dMY1RnMlEyMTNMVFI4WkowbkEwOXM5YUp1TjExdmdxRkRYMTZiY0k1VzlnOTFpNTgzNHVFcjhOQm5RajBmSDdYa3UzdzYxejdqNmc5ZmdRTFZnekw4NkhNNXJVR3dSYnFxczdXMElVdGp0M0ttb1VaQWdMUWo0NA?oc=5",
    "t": "flash",
    "lat": -1.68,
    "lng": 29.22,
@@ -4157,8 +4213,8 @@
   "ESP": {
    "nextelec": "General, November 2026",
    "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90MFRzeDNpRl85TGgyakNhQXpDNl8wY3g5dmtpWjVSQXR4cDltQ0xOQzYycU5nQzhOTTZXaWh4bUxsWWpaeHd6dHR1SWtBbjhVVFVlZlhHcw?oc=5",
-   "lastelec": "general election, November 2026, People's Party"
+   "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUFZJT0ExX0FLbENDQk1rWWl0aVNBdV9zak82RzdlSGRzU1RmN3F2eHJRUDJwcEw5WE1seF84VXQyRDZkRVpWazVvR2pBckk3eHZ5YkdjeXQwWTl1VTdCRThVX05BTmtDNWtZUE0xSGl1STR0cjRhTDRNWHh3dUYyb2VJNXlhQjVEckU0eE4tTERYZlA2dXh0d2pmNU5ZWWQxaFZvdDVqTHpxS1g3c2VTNHduMWpwdFNhTE5ESDdRd3dQNEdnaFZPSnNqOGRwNmt1Y1BOQmxFVXFnWm5sMXNYRGt0NF95RWhqby1OeTlHX3R2VEw2dGhPOA?oc=5",
+   "lastelec": "general, Nov 2026, Alberto Núñez Feijóo (PP)"
   },
   "XKX": {
    "lastelec": "presidential, October 2026, Justina Shiroka Pula",
@@ -4249,9 +4305,9 @@
   },
   "GMB": {
    "lastelec": "presidential, Dec 2021, Adama Barrow",
-   "nextelec": "presidential, December 2026",
-   "updated": "2026-11-30",
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRkpaaXk0bzlVNUx5enhHTFFuaWQtZ3c2QXB2ZkJXOEpBbjBUNUhza1hRQW53RWpvSU1mN0NPQjhHYTV3NWJaQldmZG4zeVF3QXp3Rk9LRTQ1cFZOemFHZW52Nl9zMS1VMGNNWHIzTjlhSkNvSXNINTRwNDEwUEpnYW91a1ZQemlUeVl0WlB6MDFFUTdTay14aUhQMDBTQ3lFbkVMRWphWWN5NWhYaWZ5dE1xOUJtUXRydDdPSmFuVl9idGM?oc=5"
+   "nextelec": "presidential 5 Dec 2026",
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbk9IeUZPX0lUbE9DQnhjcmFPWms5LUJ5T3EtSGNmaWFnU1hfY0J3M0c2REhIdHp4bTFsdzJha1pzWV92TUlmM2VrQUZzVXcxcmt4TTlkbU42cHY4SzJJRldMVGsyVjBvTElJanZVYi1Ra25JM0pqekh4VjVVU19veE5BRmNSZGdzUEFjYVg4N3c3RDBmRTFPUVU0aHlEdw?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4267,8 +4323,8 @@
   },
   "DMA": {
    "nextelec": "general 16 Dec 2026",
-   "updated": "2026-11-29",
-   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXVQVkR2M3Joc3J1c01TNkp3eFNzQ3p0M25ISVhsOVVERVFPd295U01lTzhWb3lVWXFzdFphbUZKUjVBV1JoMHNzQ3ZwNkdKYjlFSGdrZ244bGhIZUk0SXNCVHVDXzlMYjNlRlZneHFDTVNTbHFvNkNDMy1wRkJEZ2pMZmJsTnhnTFZSTnh0b1hiMmdIUGd0cE5aTm56YkxZRmZ5eERMWQ?oc=5"
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tc3VZTjY4VFZQd1hTWkF0MzI3SzZzT0lCbER5TGZlVDYxb09sbWd0LWZmT3daSEowNW5KdFZMQXFQbEh2OWU0Z2QwOUF1MmF6blUwSlp1LU0zY1FiTlhISXB2SWcwVXltMjZxcHBmdmk4OFp2QUtWVjlsSzNiQQ?oc=5"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",

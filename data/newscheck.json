@@ -1,5 +1,13 @@
 {
- "generated": "2026-11-30T03:07:05Z",
- "checked": 154,
- "items": []
+ "generated": "2026-12-01T23:36:21Z",
+ "checked": 166,
+ "items": [
+  {
+   "where": "videos",
+   "lang": "fr",
+   "k": "fxDxByZ2OqQ",
+   "t": "Nvidia, symbole de la guerre technologique entre les Etats-Unis et la Chine • FRANCE 24",
+   "why": "same story as: Guerre en Ukraine : des drones armés de lames menacent-ils vraiment le Kremlin ? • FRANCE "
+  }
+ ]
 }
