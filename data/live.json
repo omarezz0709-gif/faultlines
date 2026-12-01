@@ -1,7 +1,27 @@
 {
  "meta": {
-  "lastRun": "2026-11-30T23:15:15Z",
+  "lastRun": "2026-12-01T06:17:47Z",
   "log": [
+   {
+    "date": "2026-12-01",
+    "items": [
+     {
+      "label": "Brazil–Venezuela",
+      "change": "Normal → Partner: Agree to resume political dialogue and trade talks",
+      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelRKTXd6Nk1OVTRkaXZWNXFDcEVwcFBsTGwwb2NsRlBrVWtyTHVHeWZiWjFlTDNDMl9nb09kYW1HQjdERFpmeElyYS1SS1plZ0FZQy1LajZ0cFl4YzRVWF8tUm1xbm5CNXpUUjJCWEFWMW5rNGs1TGIwYkJoQVZxaXdYZEJocFFSbTlUa1BudWdNd04wWkx4OU11ZkZsNE5HakY5NDlVYWJ6MGJ5cTJ3MjJ3?oc=5"
+     },
+     {
+      "label": "Azerbaijan–United States",
+      "change": "Partner: US prepares to sign strategic partnership charter and lift cooperation limits",
+      "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa3ZzM3R1OXZWOHp6T1Bia09RdjF0WDJaSkF0ekNUaHBmR08tWkpiRkVRMXp1UVJCZTY5NUs4LU53UFBrdGIwRWttQWRCQno3ODY3cDRTSGRoUDdBcEF6bTNuSDV4d0FpR0tQQTJ4WlA4UTZ0VURQUU5JcEtPbm56dE1ieHpJUXlhdEZoSE5OSFE0X3pqbXRBdEFqY2xvQ0ZLSE1BdTdzY01ESWQyQXoyRVBGLXBwVzlCOFJnTEt4cU9pamFIeWFzYVBwb3Z6U2k0NkhrYXRTWE9WcmhMVTdRSE1XeE1BU0NCSnBETjRTVzA3blpI?oc=5"
+     },
+     {
+      "label": "India–Nepal",
+      "change": "Note updated: Corrected Prime Minister leadership details",
+      "source": "https://www.wikidata.org/wiki/Q837"
+     }
+    ]
+   },
    {
     "date": "2026-11-30",
     "items": [
@@ -1376,64 +1396,9 @@
       "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSUktVkZhbEhiTTF3V1hiVXpWMm1BNVVvY1RvSjJiVE03aE5TdFN6WElkdWdqRy0xV3NzT1dRalg0ZE1TYjNnU0d5YlY0d0M5QnV2cDlIX2EwMmtKemo3QzZGUGJiT1lMdG9rUGNQQzZJcEF1ZFoyNXlObUk4VjY4by0zVFhDeDRZMFJ1TGh4b09KYnZoQzI5b2JSTVE5MU9lNU8xbmIwV1prMnJjWmlJWlhESlVVQ05LU0Q0MWExZXdHS3FXMnZTaGdB?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-01",
-    "items": [
-     {
-      "label": "Ghana–Russia",
-      "change": "Normal → Partner: Russia agrees to support Ghana's 2,000 MW nuclear power plant project",
-      "source": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPMUFCOTdXRGl6LXQzOTk4UF9aYUFQcHJ6M091OTlsVlRDLVdDY0dGNWY3aU91UkZzSUoxMDZBSlBnVV9WSUN6T29wdW1SQl84NE1CT3E1T0ZVNFN5a08zWVdKbHRXSEFQVUkxa29xWDVTdjlsWjVSUE1YcnRqTlI5bDhn?oc=5"
-     },
-     {
-      "label": "Serbia",
-      "change": "Recorded October 2026 parliamentary election victory by Student List",
-      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbm9scGV5WUx5YkNkQ1U4RXczUVhwTlpUQ0gzZzd6NEtBVGYyWEJTRzZXVXhNcWdQMkxyWFc3dTJNME5CRjBMcVQ5OTlKOEJzNUtXWUtOcXc2MDFpbmxtbXh6WWJPRlpUQ0lWRjZQZ2RMNDBoU2N5VGw5dHpncEYzUVBKQzdsRmZQYlBaejJKMXNMZHVPcFFDZVJqMFZrUU1vb01R?oc=5"
-     },
-     {
-      "label": "Albania",
-      "change": "Scheduled May 2027 local elections",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQnNfZmZ3dzNlX0g1cEhQNjRDS1pqUl9iVHI1bS1lNjRlY2w1cjdPaGRHbkJpRUpFQ21oLUNBeS1qNkppMGFPZ1NOQlNCUUc2bzU1elFSTGFVSEV1WjB5TGhSc3JlR19OUmdBcWY1QjBCMW1KNTVDWTdJZ0dpdlUwZWlFQ3lyMnJwSW5qMDJ3WV9YNnl3MTZEaTFn?oc=5"
-     },
-     {
-      "label": "United Kingdom–Iran",
-      "change": "Hostile: Iran designates RAF, Royal Navy, and MI6 as terrorist entities",
-      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQU03cEViUlBtOW1GX09UNGZLbDVNRVFiTW5VNnU5TGlTemh1NnpqdHhwT0N1UXFMQUxpRktta0ZMZ1VIc09Da0tyTHhEVVdKaEdsWjlZM1M1cXNxdGwwWEhiVGNsYm1JanI4dV94OVdxQmRScVEzcE8ydjBuajNQdUVyZkVUWkMxRHIxMzN4OTZxa3NKNkxtTzhNVUdXRGxLN1VsRGk3N0twQlZ6c05ldTdkeV9rSXB5R21HREdjaDNXZlZFREhwaDdUWWNSZjJFOVRmUVRFRjROSXlVQUNYVlVCdm1jcXYzdDNsYURn0gHuAUFVX3lxTE1BTTdwRWJSUG05bUZfT1Q0ZktsNU1FUWJNblU2dTlMaVN6aHU2emp0eHBPQ3VRcUxBTGlGS21rRkxnVUhzT0NrS3JMeERVV0poR2xaOVkzUzVxc3F0bDBYSGJUY2xibUlqcjh1X3g5V3FCZFJxUTNwTzJ2MG5qM1B1RXJmRVRaQzFEcjEzM3g5NnFrc0o2TG1POE1VR1dEbEs3VWxEaTc3S3BCVnpzTmV1N2R5X2tJcHlHbUdER2NoM1dmVkVESHBoN1RZY1JmMkU5VGZRVEVGNE5JeVVBQ1hWVUJ2bWNxdjN0M2xhRGc?oc=5"
-     },
-     {
-      "label": "Israel–Somaliland",
-      "change": "Partner: Israeli ambassador presents credentials to advance diplomatic ties",
-      "source": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9lTHpRbjQxaXFYV0J6M0c0LXBlZHFmSVdyX1B1NVpXMHM5VTJMcE1jbkV5eEdrM1d4RUs2RWQxSE95bnJBei1UdmxDb1JoZy04V2JJcA?oc=5"
-     },
-     {
-      "label": "Strait of Hormuz",
-      "change": "Updated status to reflect LNG carrier strike and Qatari reopening talks",
-      "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNSFZLdUJOcWxrbEx3N1VFZlFvd1NaLW9PWndnbXUwXzlDLUtoUTRxY2tCelQyMllzQ3NXamo3RWs3T05uQzhtNzVLbXRxTmZpUmM3enZ3T3V1dTNLMWZNejJSeElsYnJsY0VyVW1WdUh5Z1Z1WE5OanNvMWJ0QjNSUHBqOERWeThsREZjZ2Nta1dfS3VYVWt3WnN4TjdzNHRRanZ4UVhvSExhdlhuVHFqUjVlQWE2b0dHcGl5Mm9lUUdSaUxNSTJUdk5CYUdLWlNDdE5mZ18yN2lLTFZWb3NlRGhUbWZEbzRNeVE?oc=5"
-     },
-     {
-      "label": "New Zealand",
-      "change": "Recorded upcoming general election scheduled for November 7, 2026",
-      "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS3hvd0FLZlJhT2R0aEpuaHhFdWJWQXdOVkpCbnpwOE1ocmVaYlF3aVZhSlZlUlJXWVdIWWNOMGw0aS12RUVzR2pmUk4zNVRDYzY0N2ZZSm1XZXNFQmgxQ1Z2aU52WmZFaGdsODl0ZmRhN3pBYkdjUTFOb0pCOXZiS2VjaDJac2JmUzJHWG5vTVBXZjJVUEdFT1RPZ21kV1Bfa0ZRZG56VFc0LTl2VGZ0aENNdzVVRjJOZjhjZVlMZUxRRWt1WHZET1FHRUpLRDJ1dzdBMlVwQldMbUxZejJYSVEwMURmS0Z2V1Z3UjR5WlZlempwZkNrRGNNWXZnNnPSAf8BQVVfeXFMT0t4b3dBS2ZSYU9kdGhKbmh4RXViVkF3TlZKQm56cDhNaHJlWmJRd2lWYUpWZVJSV1lXSFljTjBsNGktdkVFc0dqZlJOMzVUQ2M2NDdmWUptV2VzRUJoMUNWdmlOdlpmRWhnbDg5dGZkYTd6QWJHY1ExTm9KQjl2YktlY2gyWnNiZlMyR1hub01QV2YyVVBHRU9UT2dtZFdQX2tGUWRuelRXNC05dlRmdGhDTXc1VUYyTmY4Y2VZTGVMUUVrdVh2RE9RR0VKS0QydXc3QTJVcEJXTG1MWXoyWElRMDFEZktGdldWd1I0eVpWZXpqcGZDa0RjTVl2ZzZz?oc=5"
-     },
-     {
-      "label": "Russia–Ukraine",
-      "change": "Armed conflict note refreshed: Oleshky ceasefire expires as strikes resume",
-      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTXVzeUFMZWpCb2RqV0tLVGJ4NzZMUTlSRDdyaGVhLVBkNGdjXzdCQjNmN2NLWlM4cU95UWhLUnQtT3VqRnZua29lSGQtekxJU2FudWg4dGt2NmFOa1poNl9CQjBJY3dwX2VNWXlRY213NzAzWWw2bUpSVlRET20zMVZkMEdPR1ZvVGFF?oc=5"
-     },
-     {
-      "label": "Afghanistan–Pakistan",
-      "change": "Armed conflict note refreshed: Cross-border clashes flare as US offers mediation",
-      "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHBzalpKRmZpd0JzSkZma1BZT3BnNXJSNUh1MlZqRERJMjVFTnhDb0p1U3RIN0dyVGZob2QxdEk0YTdVWWtxOFBtOWx1ZXdpb3dLb3Rja05MZkJfckdvQ29qSVkxajJWVldRVFFBUW82MmtLUzdjSTM5YzVPTlp0aXl6NzdXU1hnTC1nY3RwSkl4N0sxQ0RZa3VuTlNkS0Z4U2tjeXFWeEhBUmpUak1UNmNxZEhSWHZSQzBoMjJyb1pFWnJhQTRCMXZLelFma1drSlVCdU02M0pXOU1KSnVuT1VUd0IxWms?oc=5"
-     },
-     {
-      "label": "Bulgaria",
-      "change": "Election recorded: Presidential runoff held with Iliana Iotova leading exit polls",
-      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMmIwY3p2SmVILTFvWXlKbHNkdHhLSnpqYk5jMXlkMHdKQzU0NEw2YXh6UlJ5TDhMSXY0Y3pVQjdUNTJSa1VtZG1jZ20wWEk2WXNEemNTSlJod1VzNE8zazUtSUM4eXR2UGpGLVlGR0M3TXhMLUNtSHp1a1NDbnBXNktZaGdzUVFhb1l6MHo4aWM4a18ySWJlclh1WlNhZGNJeS1oYVNn?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Spain's conservative People's Party wins the general election, Niger revokes Chinese oilfield licenses, and Armenia calls for the removal of Russian military bases."
+  "summary": "Recent updates highlight Brazil and Venezuela resuming trade and political dialogue, the United States preparing a strategic partnership charter with Azerbaijan, conservative and far-right election victories in Spain, and ongoing Houthi strikes targeting Saudi energy infrastructure."
  },
  "relations": {
   "DNK-USA": {
@@ -3184,9 +3149,9 @@
    "a": "IND",
    "b": "NPL",
    "s": "N",
-   "note": "India and Nepal exchange MoUs and launch the Ayodhya-Janakpur express train during Prime Minister Balen Shah's state visit.",
-   "updated": "2026-11-22",
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTHAxQ0pGeTVRejVMNGNibS1aMndJdUZ1Q2UxeFlGd1c5VmFHZS1FZkhLVnZOMnY5M2VvSnBiQmRYSWxnbnhUZFJmZ3Z6QWJoTTlIZXRPb3JWN2IyRWw0ejdzZGFwN0ZQd1oxVW02Rk5zZ3NuSXdYVUFoOXNheklNQnQ5UGRpMGpOSldhNjBvRWxnZ0dKa0E?oc=5"
+   "note": "India and Nepal maintain diplomatic and trade cooperation under Prime Minister Pushpa Kamal Dahal.",
+   "updated": "2026-12-01",
+   "source": "https://www.wikidata.org/wiki/Q837"
   },
   "BGR-UKR": {
    "a": "BGR",
@@ -3547,6 +3512,22 @@
    "note": "Niger strips Chinese state firm CNPC (China National Petroleum Corporation) of undeveloped oilfield rights over production disputes.",
    "updated": "2026-11-30",
    "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbERvWXNXU1pybXFKTm5NbDYtVEFCOVlPcUg4XzFhWUlHRGw5clM3eDZ2eDFvYmZjLXN5elhVSFc0Y1EtYWt3eTUxSEUxS3Q2Z0RFUjI2WUpJMjA2SkN3bUdPcHA5SkdpSWN2NEpkdGxycERBR1pHNjEySDQyS2dxelBYdHlzRUhwZFlrRk1tbVBpREtfNkxhZ2loOGtVUWsxQ2t2TnMwZkpFVWZLaDE2a1N1RHMzWENGY0FrekpVbmpMdw?oc=5"
+  },
+  "BRA-VEN": {
+   "a": "BRA",
+   "b": "VEN",
+   "s": "F",
+   "note": "Brazil and Venezuela agree to resume political dialogue and trade negotiations, improving bilateral economic relations.",
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelRKTXd6Nk1OVTRkaXZWNXFDcEVwcFBsTGwwb2NsRlBrVWtyTHVHeWZiWjFlTDNDMl9nb09kYW1HQjdERFpmeElyYS1SS1plZ0FZQy1LajZ0cFl4YzRVWF8tUm1xbm5CNXpUUjJCWEFWMW5rNGs1TGIwYkJoQVZxaXdYZEJocFFSbTlUa1BudWdNd04wWkx4OU11ZkZsNE5HakY5NDlVYWJ6MGJ5cTJ3MjJ3?oc=5"
+  },
+  "AZE-USA": {
+   "a": "AZE",
+   "b": "USA",
+   "s": "F",
+   "note": "The United States (US) prepares to sign a strategic partnership charter with Azerbaijan and expand bilateral cooperation.",
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa3ZzM3R1OXZWOHp6T1Bia09RdjF0WDJaSkF0ekNUaHBmR08tWkpiRkVRMXp1UVJCZTY5NUs4LU53UFBrdGIwRWttQWRCQno3ODY3cDRTSGRoUDdBcEF6bTNuSDV4d0FpR0tQQTJ4WlA4UTZ0VURQUU5JcEtPbm56dE1ieHpJUXlhdEZoSE5OSFE0X3pqbXRBdEFqY2xvQ0ZLSE1BdTdzY01ESWQyQXoyRVBGLXBwVzlCOFJnTEt4cU9pamFIeWFzYVBwb3Z6U2k0NkhrYXRTWE9WcmhMVTdRSE1XeE1BU0NCSnBETjRTVzA3blpI?oc=5"
   }
  },
  "threads": {
@@ -3566,11 +3547,11 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi forces threaten strikes across Saudi Red Sea ports following coalition attacks on Ras Isa, as Pakistan deploys troops to Saudi Arabia under the Mecca defence pact and coalition air operations continue.",
+   "d": "Houthi drone and missile strikes target Saudi gas facilities and ports as the Saudi-led coalition intercepts attacks and Pakistan deploys troops under the Makkah defence pact.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rcGxkUE5RV3Z4RUpzU0xTdHh6enFydzRFLXB6MFlMaTlYbXFrZ1NfTFlqMXFUN3U4Wm1lWGhsbDQwNElKOWtPbTRXODBNV05yUnhPRnNIN2tpN2ZkeEVaaG12bE9oNVZ6RVE1QmxRX2tXaWpTMFpORGEwSQ?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYTlyTVJhNjlGVnQtcVM5em9oNjJHbVk4MHh6cHY3THRiMVZCTFEweVJfWEdyQjM4NFlvdnVBaTU1SF9ZSXMyaG1IUEdNdE1KZEoycXYtZjItUG1kcWQ5SWx3U0RVcXZub0ROVmVPSDlHb0YxQ0ZsVGt6SVlDMmNONlJNSVYxc0g2MkxOSFM0V3ZIcFJjTHFyMFRRX3NvVXNZMFpxQ2ZzSzNfM1plc2lPOEkyRdIByAFBVV95cUxORkFxR3A2SnFBaW9Ic0VxcUtlSDMzM09kbzc2ZDRUUmlQNjFyQU4wRDRPLVFtUUJtQkpNRVg2aGxZUEJISUVBczF5N0JreVFOZmdoNTc4VDdGSWNrM2ZkVy1hd19IWVZHUlNPb3NSMFUyQllzUS13Yk1qTHFoWWtZWjg1M2lrMWRuQmZyUXpIMXBqeGxaSW1SVHhqcWV1SVUwdFNvM0xMTlVqVnJGdy1rZUM5TXpNQ3ppMjRCMHFjWkxfZFlLN0FJNg?oc=5",
    "t": "security",
-   "updated": "2026-11-29"
+   "updated": "2026-12-01"
   },
   "afpak-jihad": {
    "t": "security",
@@ -4175,9 +4156,9 @@
   },
   "ESP": {
    "nextelec": "General, November 2026",
-   "updated": "2026-11-30",
-   "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUFZJT0ExX0FLbENDQk1rWWl0aVNBdV9zak82RzdlSGRzU1RmN3F2eHJRUDJwcEw5WE1seF84VXQyRDZkRVpWazVvR2pBckk3eHZ5YkdjeXQwWTl1VTdCRThVX05BTmtDNWtZUE0xSGl1STR0cjRhTDRNWHh3dUYyb2VJNXlhQjVEckU0eE4tTERYZlA2dXh0d2pmNU5ZWWQxaFZvdDVqTHpxS1g3c2VTNHduMWpwdFNhTE5ESDdRd3dQNEdnaFZPSnNqOGRwNmt1Y1BOQmxFVXFnWm5sMXNYRGt0NF95RWhqby1OeTlHX3R2VEw2dGhPOA?oc=5",
-   "lastelec": "general, November 2026, People's Party (PP)"
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE90MFRzeDNpRl85TGgyakNhQXpDNl8wY3g5dmtpWjVSQXR4cDltQ0xOQzYycU5nQzhOTTZXaWh4bUxsWWpaeHd6dHR1SWtBbjhVVFVlZlhHcw?oc=5",
+   "lastelec": "general election, November 2026, People's Party"
   },
   "XKX": {
    "lastelec": "presidential, October 2026, Justina Shiroka Pula",
@@ -4313,6 +4294,11 @@
    "nextelec": "presidential, 2027",
    "updated": "2026-11-28",
    "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBueU0xSDhjcVlVS21GY2tpenZxM0dvT1AwbnBQcGdPWmUxMVpTckZGeFEtSWFCV3hPMzlCLUVqN0lNT1RWSWZOazRPQldybk4zMnFacmlaZUtTV1NFc2ZqM25aX3E?oc=5"
+  },
+  "SWE": {
+   "lastelec": "general election, November 2026, Ulf Kristersson",
+   "updated": "2026-12-01",
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmRmZWtXVG5mNnJmTG5nZlRaMGFqd04ydGdFSlh5QTR1QWpLMzBybTBnWmh3ZHZSZFRXWS1vTUlvN08wai1JcE5BQ1JqU0RsQVl2N1prVlhRTl9sQXVLZXFrdjZwZVhsekxzSEdTOGhRU0J0UENkRHdmNW5HVUs1VHZ3SFpwckZ1WlhMNHNSelVkSUhrN2xVM2h6UHkzOG93emRfR2RGZWVJdUJBUVBzaw?oc=5"
   }
  }
 }
