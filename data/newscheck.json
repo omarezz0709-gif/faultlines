@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T23:36:21Z",
- "checked": 166,
+ "generated": "2026-12-02T07:47:22Z",
+ "checked": 169,
  "items": [
   {
    "where": "videos",
@@ -8,6 +8,13 @@
    "k": "fxDxByZ2OqQ",
    "t": "Nvidia, symbole de la guerre technologique entre les Etats-Unis et la Chine • FRANCE 24",
    "why": "same story as: Guerre en Ukraine : des drones armés de lames menacent-ils vraiment le Kremlin ? • FRANCE "
+  },
+  {
+   "where": "ticker",
+   "lang": "es",
+   "k": "https://elpais.com/internacional/2026-12-01/el-nuevo-telon-de-acero-en-europa-concertinas-dientes-de-dragon-y-bloques-de-hormigon-blindan-la-frontera-de-estonia-con-rusia.html",
+   "t": "El nuevo telón de acero en Europa: concertinas, dientes de dragón y bloques de hormigón blindan la frontera de Estonia con Rusia",
+   "why": "off-topic word: concertinas"
   }
  ]
 }
