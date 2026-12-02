@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-02T07:46:10Z",
+  "lastRun": "2026-12-02T13:22:13Z",
   "log": [
    {
     "date": "2026-12-02",
@@ -24,6 +24,31 @@
       "label": "The Gambia",
       "change": "Added next presidential election date (December 2026)",
       "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hQUVBa3FNWGRjcHpKRXdJd1ZqUFNIdk5WRDhNa0dsOFE5OG9CZnNWOFMyVTAyQ3pwQ3htVkpJaVNMakRhNDdiYVZiLXl2OVlweHNvNjVidE9PUDZYbGUzR1FZZjJNWmRGcVI5XzZvcHFTX09ocXRSSQ?oc=5"
+     },
+     {
+      "label": "Italy–Israel",
+      "change": "Normal → Tense: Italy warns of sanctions over settler attacks",
+      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZklDd1ZGUHhWc1Jnc0I3Y09oN0l0N3lzSTR4RWNfNUFlOUpfTWFSMVpQYUgtY2d3NDZjRWd0RGNLdjk3UGpjdm15QThlQ3FwOGNPMDB6OTBvbGRVS1VpcEJYVHlURm9YNE5wQ1E3UjZtSEU3R2owTUpqeEF0MjhGY2laNHl4T0VSRFI0RllPRzNyaVdF?oc=5"
+     },
+     {
+      "label": "Morocco–Palestine",
+      "change": "Normal → Partner: Morocco agrees to send troops to Gaza stabilization force",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXdyNGhsdTBuQkRaQmwzMi1ZdGZub2VUbW1XYk9nd2l0cjdfdmlELUp5a3Z5MEhwNnpIdWw5MGF0bUllNUI5UFBybm9NajNNNlJidGRGNXpMZnIwc1dENzZvenNOdnh1VG8zTHM0S1Mxd0VpSXZaUFhVY2UwOXdiYWdTT1VFVm8?oc=5"
+     },
+     {
+      "label": "UAE–Sudan",
+      "change": "Note update: UAE withdraws from Sudan Quad mechanism",
+      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TdXdScEFtNGw2T0lFbUxOYUdQNTAxVmNSdEJrcUFmMDBjVHR0TGZVU1pPSkxxamlkRURNZ2J3aXdnRTlLQmIwLTBwZ0RoclVhT0w3d09keWlWYnk0MWFoN2RkQ3U1QjlMV3pHb3A5ZWVZUGNaamc?oc=5"
+     },
+     {
+      "label": "Spain",
+      "change": "Election: Alberto Núñez Feijóo wins general election",
+      "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOU1BWbmZCbE9aRm1JelhXd3ZHU2ZHWnFBM3JLa0x1U3dBeDU5c0ttTkxsUEdXQlA1VHoyaHVzd2ZFbDdOTDhCbk0yWktBdDVRd2JFZGJQNVREeGhMdjVKYVd2V3p6aTVFRDJqaExEVU1FME45cm0xcnJMTVhlS3ZESVhrMjhkLUtWdTd4SHdvR19uc2R5VzFvdDYxZFAwMU9TTm41TUlQY2Y3U1FsYXBqWDhFUGlxV2YtMWM2NFhsRjUzX21iNW1Kb2V1c0J4OVpWQ09HX055cGVibzExVVZNTGhpS3cwTUJVQmpmbVkxMlFPN1lSMkJfWEo3eDJUQQ?oc=5"
+     },
+     {
+      "label": "Sweden",
+      "change": "Election: Ulf Kristersson re-elected as Prime Minister",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRHJaa1lSem5GNVMyNnFWcUxYSVJ3b0xjdjJsNnR4Q0wwSzQ5RFV5ZkNUbzE3OHhTQTdkejRUS0NITHlGd3lOY2RjUjlZZmU0NHF3SEhrVDBYV2g1M3NheEotMDJ5VnY5UHVsNVRDamduY1N0Ty1xOHF6cjBrT2ZzRGtzTE1Hc0ZJZkkxWGVfRUYxU3RQZGxqb0w4R2pfV1NkS1dlR1hsMUs0RjlFa3JIbXp4MDFEd9IBuwFBVV95cUxOWGxpZ2ZwZEQycUJiUzB1dWgwSm9hNllYa2RNX25BR2pqTWJVNm9ub0RPT1h6aktjR05uR1l2ZW5NODNaaUJnbjlHQzFlQzFDdzV2bUZXTVIxcDh5SDI5QTl3WXFzMkQwWllZUXZha0NGdEw4UTduQkN0azdqR0xSYmJ0blpKMGpGRzItcVBfNEkxanFYQnplby1qRDFMT2dJTjdyT3U1dmtfQl8wRGQxM2Y1NFA4enJ0cTNj?oc=5"
      }
     ]
    },
@@ -1413,7 +1438,7 @@
     ]
    }
   ],
-  "summary": "Pakistan and Russia deepen bilateral ties during a Moscow summit, Benin and Algeria sign nine cooperation agreements, and two oil tankers explode in the Strait of Hormuz from naval mines."
+  "summary": "This update tracks the UAE's withdrawal from the Sudan Quad, election results in Spain and Sweden, and new security commitments in Gaza and the Horn of Africa."
  },
  "relations": {
   "DNK-USA": {
@@ -1596,9 +1621,9 @@
    "a": "ERI",
    "b": "ETH",
    "s": "W",
-   "note": "Ethiopian Prime Minister Abiy Ahmed warns Eritrea against arming rebel groups while denying plans for a military invasion.",
-   "updated": "2026-11-27",
-   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORGxaMXFSNHFIVGVyMnFHdlZTNjBqSkVFT01FYjc4OUtkRjlkUmt0eHMwMXBjZ0pDVW9waEp4VnZWS3A0S3JiTlg5SjRqTEVCNTY2aHN4YUNSRm1VYmlfRHlTSWNnUFJQVEZ0c3ptTkt5SzhnUHFRZS12WVRId0NXMElDeUMydDd2N3FkQ0M3N25GcVRpQW9kRlVWWXRoSWtCdGFfd3IzRWZ1a2M?oc=5"
+   "note": "Tensions remain high as Tigray forces claim nearly 100 killed in an airstrike near the Eritrean border.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PWkVBTXFNei15OGJ2bmI3bzRFNHNZbmFGNVRRSjlCdGYxbUduQkpMZDR6S1pFN0xKaDd6bTVUSVBRU2FYT2tzY045RjN1X213bUlvY2lZajE?oc=5"
   },
   "AFG-PAK": {
    "a": "AFG",
@@ -1796,9 +1821,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "United States (US) President Trump hints at using military force against Cuba, further escalating bilateral tensions.",
-   "updated": "2026-11-13",
-   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRjY5aWtvSUEwTFQ3b1pKaVdOYWk2UEozaV9LVkd1eTJpQlloTWdwQVBHYWNnbzZKeXJpTUZtUmJkb0ZVUHkzU0xkZWFRdzVFZjdySHlNdUxvRkVFcmt6c18tVVVxWDAzaG5PRnVUQTM3UFc2NUdJNGFZbFk5NExUQTJtaXJ2R3F5SlRENlN3S0E2bkFrek1tbnhlclVTcjNmSWhYWUZiYmVXX2w2ZWtwdTduaFBub2Vlc3Z5YVZMMzFYUW1TdTgwT3JlNm1hRGZuMGN0NXdvMGFtd9IB3wFBVV95cUxNdHppcExHOFVZOUozczZ6V2htQm9ONXBrcGdBV1RCeFUtMXllUHptZjJ5M2oxRy1jQjVuVXB3eXRUTEk4VTd4VU51NTlLanVrQTNkQl96TVhuTVM3OHBoUkx3eTdPZVpoV0pNTGphdFB1d2tnWHpiN09RTUFHS0dxaVZ0TTBoV25lZ29LeVl2M2xXTTN6Tkpsek9ERnc4Y0FYVE4yV2RhdkFYREp2c3FhaGFQNFVrcjdTQmcxdFdNX3NyM1ZrNnNXQ1ZCNWswVnk1WGY5QkZiSUtJb1U2eERR?oc=5"
+   "note": "Tensions escalate as President Trump weighs an airborne military operation against Cuba.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BWFFKcjh6S2VJUnhZMWdWX2drT1FZUVVPWk90clN0bVFNYmZGbUYxSVg3U3ZpR21nN1Bxdjdfd1VUSUlpbzhpSVBQaGFjTDFzYmhSVXpITHBmc2RVenN2NzdBbWx0S1ZoNDhhRnNR?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -1844,17 +1869,17 @@
    "a": "GBR",
    "b": "ISR",
    "s": "T",
-   "note": "Britain imposes sanctions on Israeli companies and entities involved in West Bank settlement construction.",
-   "updated": "2026-11-17",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObEVDWHBSU1REbnl0MmstS0F0ejN5em05UkgxbjctNmVoWjZZZU1WbHhGbE02OXRWS3RVandocHQwTnpYQkxhRE1jNzFmUXpndF9uam5iYmRJLWVHZU4tajh6cmZnTV96OFJMWEhVbGVrZERJenJUaGhhMHhBVjZVYVJLTVRhVFJZbTc4NGcyb3k0NGladGxwX0FVd2xTdW41dTVhVU5tZ0lsX2RWdGxYMdIBtgFBVV95cUxOeHYya19iX3BIbGYyMUhUVzFwaXljdmxQNi1mQkxSeGk0bjFGZWlSQkV0NkZpR2ozXzJFZmtDZS02V3RaR1k4SVZYYkR2UUkwWmhTcFZ3VjcyMm5hR3dNb0lLZEFuVDI0ODBnOERQeGY0dE0yU0YwLTBmaTV6UXQ3eTFZbDc3NXN0UVlRVzZLR1pqdVl2czJfbnhoMzRGa2hiaVZrcUNld000NjhBdWQ1R1AyaFBtUQ?oc=5"
+   "note": "The UK (United Kingdom) issues sanctions warnings against Israel over settler violence and aid restrictions in Gaza.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZklDd1ZGUHhWc1Jnc0I3Y09oN0l0N3lzSTR4RWNfNUFlOUpfTWFSMVpQYUgtY2d3NDZjRWd0RGNLdjk3UGpjdm15QThlQ3FwOGNPMDB6OTBvbGRVS1VpcEJYVHlURm9YNE5wQ1E3UjZtSEU3R2owTUpqeEF0MjhGY2laNHl4T0VSRFI0RllPRzNyaVdF?oc=5"
   },
   "SYR-USA": {
    "a": "SYR",
    "b": "USA",
    "s": "N",
-   "note": "The United States lifts its long-standing arms export ban on Syria following the fall of the Assad regime.",
-   "updated": "2026-10-01",
-   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTWJya0JHWHhMSnFWSjFvVS0wSkUyazlqX2NhZ1dzOC1mVjZuZFVfc2JySU9oeFo4V1BSRjRIXzdKa2xIUnhhUkI1S2sxd2hoTFpTMXluMEM3WFlzYjY5RzE0dVl5OHhFWXFMaGlITHJwZHRJaGtEQXliR2ZEemFBMw?oc=5"
+   "note": "The United States (US) deems Syria eligible for military aid following the fall of the Assad regime.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEp6d3pXZXladEhnc0hvM2RTM25FTkR0REhnOTdMMm5HUTJ3MGpIUUpObWRsbF9MZURzdG5XY0Z4aDZVZ0FfV2p6R0xWWXprYUtZanFOWDB1WE96VENrUnkwbGdWeFVQTVBqeXdnaXJyWk4xdFNtcmRIZUU2MERUSkkyZ1kwM3p2ZUNvcGxpOGRGemVNZkE?oc=5"
   },
   "BOL-USA": {
    "a": "BOL",
@@ -2380,9 +2405,9 @@
    "a": "CHN",
    "b": "PRK",
    "s": "A",
-   "note": "North Korean leader Kim Jong Un visits China via the newly opened Dandong bridge for high-level talks.",
-   "updated": "2026-10-24",
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOEh3cHAwTkFieTJ1dFVabU9DM283WGxaUGxHaGdvNUlaRzRlNThGM3hGcGt6RnZWbmItcDdjQXpYRENXTFByRGVNRC00R1F3WlZsd2xhdzdMU3gzWVFLeUo3RWNUZzV4NFR6RGZXSmZFWDM0NjNPSl9BUmZKUEhQcjFEeHJWRUs5N2xTbXZ2ZG10UU9pd3BxdGNSbWp1a0tnMUtOdk1WQlJxdXE5cXVIVHR5ajhqVDZPRG9fMw?oc=5"
+   "note": "Kim Jong Un and Xi Jinping agree to jointly defend sovereignty and security during a state visit to China.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPamdPdnZBSXhQbzk4Z203Q2RqYkdxTVVLREpwSHM3aVlUajFRX3IyaFFGOUY2Ti1TUHFraVhTV1ExZ2daR3AwNHpuV0N0WVN6d2tWWFBWcS05bWN0OE9sS0RIanRMWFBMMDBrUzFnS0c3REhGZnZVZ1p5ZVpOejIxUFluTFZYN2h0ZVdqNzRid0FVenljMHhFUDY0LUxWa0hTNGZaVXNqUnM4TVNvdHh3LXBDN3NMSVJHVWVFMXFqcndBVzlMMEJzSw?oc=5"
   },
   "LSO-OMN": {
    "a": "LSO",
@@ -2828,9 +2853,9 @@
    "a": "JOR",
    "b": "SYR",
    "s": "N",
-   "note": "Jordan and Syria sign 11 cooperation agreements in Damascus to mend ties following deadly cross-border strikes.",
-   "updated": "2026-11-09",
-   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkdRX3ZKb0hFX0EtM25yamlZYWJ3dVh4UlZJelZWMmpSOVlSR3dzdVg1TEFoNmJoZFM4Q2dDeUtkQ1RCYWs1cFNsRlctRl9XeEF2VzM0N29BRzBMMlVhUVBEQmdHV0hwand0N0xGQ2JKZE0tR0NYaS1yRzBqN1JxcDg1ckxhRm96SThIeGVYcUlOY1ZLWVl3UG9senBxOGtOdk11TlMwT2haVEdoa1hvYXIwZjhZZXJCZkVmYUtfay1oS3lnOFJR?oc=5"
+   "note": "Jordan and Syria settle the fallout from cross-border airstrikes with a compensation agreement.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVkxmZlZjcndGLU9GRU45akY3dnRoUGxMWmNnck9DUU55RXg3U3NDNFJaN3JRMi1lRV9kNlR2M3B5aDdINEEzclE2UjBvbjNBdU9pSHVwOFBXM3FGRWQ2MHFRUDlHSmdybnVpdUhHa0hzVU5mZTVZakM1R3MtWHFxM3NwcHVVU3JGQUhYTGtzLXZjMVV0TmNxMmt1TVgxMFJncm5vaVNTVXd4dnpNZWRpc2NzYW1zOVdQaTg2bURxT1M?oc=5"
   },
   "ARE-CAN": {
    "a": "ARE",
@@ -2876,9 +2901,9 @@
    "a": "ARE",
    "b": "SDN",
    "s": "H",
-   "note": "Hostility deepens as an Abu Dhabi court sentences eight Sudanese nationals, including the army deputy chief, to life over arms deals.",
-   "updated": "2026-10-31",
-   "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeG9raU1zVlBGRzdCY01RNFZxaHAtX29OY2Z1R3lUTlRhNHNWWnd3Y2stdDhmNWthcWxmdHpEYWhZVVNrTUxwQ0ItZHJnOE1sVWFSSlhaaFQxbzkzVzYxS0hiLVpRTmpNVGljUTZibGl4eGpqVUE2WW85emN6N2pkZV9YbmVYQU9CY2s2ZTFlRnVwV0hHcERKWV9EaUtqanNJZGlnQzBjM1NVS09zaHNycXRxSDZwUndQOURZeGpxMWNRSFRhWFp4NnZQQ2dIRDJpMFhCMmNVQTZXbzBhNGdF?oc=5"
+   "note": "The UAE (United Arab Emirates) withdraws from the Sudan Quad peace mechanism amid disagreements over political priorities.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TdXdScEFtNGw2T0lFbUxOYUdQNTAxVmNSdEJrcUFmMDBjVHR0TGZVU1pPSkxxamlkRURNZ2J3aXdnRTlLQmIwLTBwZ0RoclVhT0w3d09keWlWYnk0MWFoN2RkQ3U1QjlMV3pHb3A5ZWVZUGNaamc?oc=5"
   },
   "GHA-RUS": {
    "a": "GHA",
@@ -3115,10 +3140,10 @@
   "ARM-IRN": {
    "a": "ARM",
    "b": "IRN",
-   "s": "T",
-   "note": "Iran warns Armenia of peril as the US-run 'Trump Route' transit corridor through Syunik passes the Armenian parliament.",
-   "updated": "2026-11-13",
-   "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MWUdLWFd2VVgwNVZTZS1Sd3JseUN1ZDFqakxEZzN5Mkp6SVE1TWRmUEI0NHgyZ3h0SUg2ZFd3eXEwV0FxVW42WmluS0V6d21yWFE?oc=5"
+   "s": "F",
+   "note": "Armenia and Iran reaffirm their commitment to a strategic partnership despite tensions over transit routes.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYWhadk52dTJjWl9wbGpOaHM4c1N3S1JPX0RULWV4Ri1QcVNjZEZIOXV3N0JYS2hkV3ZydzQ1THJaNnVSR0l3dGQxNkdOZ1F2R0RQQ0JkcUJhY1JoYzl5aWRtYkVOSEh1X1hiWnBad3h1NEwwMHQtWHBZd3IyeUxEblN3Y3VYRlV2bVJWYzFHZ1M3aVE5NU1pblFaX3dFZ0NESVh0OFdxS0lrY0pPSy1HeXNiSko5VG1WdC01Z9IBvAFBVV95cUxNYWhadk52dTJjWl9wbGpOaHM4c1N3S1JPX0RULWV4Ri1QcVNjZEZIOXV3N0JYS2hkV3ZydzQ1THJaNnVSR0l3dGQxNkdOZ1F2R0RQQ0JkcUJhY1JoYzl5aWRtYkVOSEh1X1hiWnBad3h1NEwwMHQtWHBZd3IyeUxEblN3Y3VYRlV2bVJWYzFHZ1M3aVE5NU1pblFaX3dFZ0NESVh0OFdxS0lrY0pPSy1HeXNiSko5VG1WdC01Zw?oc=5"
   },
   "SOM-USA": {
    "a": "SOM",
@@ -3540,17 +3565,17 @@
    "a": "AZE",
    "b": "USA",
    "s": "F",
-   "note": "The US and Azerbaijan sign a strategic partnership agreement as President Trump permanently lifts 1992 restrictions on US defense aid.",
-   "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUJoNGJyaGhVdFVmdkwyVFVRX2RJS2NsSGJnRjctSWYxamZITHZ5TXVXOFpxNkVoNkZYb3ZWRXVaNDdsV1pVTTJ6d1R4R0JQeFNaaHFSSjNMOW85SHNLTGJFVm1idHhjdjQtQng1T0hQTkNfQldsYUYzaGQxd2N1aFJXOE91OVhaMDhhYjFMbngwQmtBZk02MzBOQk1sTE1lZ1NFMlNidXpCcGpkVjRTbGlkX0NGRGc?oc=5"
+   "note": "The US (United States) and Azerbaijan establish a Strategic Partnership Commission as Trump ends restrictions on defense aid.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeV8xbTJpaTNuNHVJZmtBQk5sU3RHalBaV0dTMFlWbkk4eDZfd2lRQ1ctdjZGZUlCWXVpVS14THE4Nk4zOWNXU2plcDJ0RzFkcGpYUTJncmtyNy10bHpIQXQ5YmRBTFRRakVnU1VPTzl5RUpLWVdHM255VzVCUEkzazVDdEcyRC0zQjZvZDRzTS01VjIyNUhWcEh4ejNwbVNZZmtTMDdRTQ?oc=5"
   },
   "QAT-SAU": {
    "a": "QAT",
    "b": "SAU",
    "s": "A",
    "note": "Saudi Arabia and Qatar sign a bilateral defense cooperation agreement to strengthen military ties and Gulf security.",
-   "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04S0wxckNJSm1ZTjhPWnBRLXgzUTJHQ2VCSmUzZi1TRUpZVXg1SjNjcjdUVk93UmJVTXFoSDdRYnBsX0lLWUZEV211Sjhld3BMUGFPb1pnWklNcFV2?oc=5"
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMmNzTWNMR1Y3Y3lVXzlpYUxGLU81R1VpektGQnN2WEE4VDV1dDU4OVluMHM4cGRueEgxTVhzY0RKOG9DelNCYnRQSTJVTWdMQi1JLXplbkJrZ2xxRHVCUHFHckNsOWJPQWVnWTNiSmJESERoZm1VekJQWlZsUHQ3dy1oazNhUQ?oc=5"
   },
   "TUR-USA": {
    "a": "TUR",
@@ -3575,6 +3600,102 @@
    "note": "Benin and Algeria sign nine bilateral agreements to strengthen economic and diplomatic cooperation.",
    "updated": "2026-12-02",
    "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTy1reTFVVmpnUE14Z0swSE1FRFdfTkNOTmk2MDlCYVBIRExGa2lKdXVNNEJyMFBYRzYxZFlWaGRVVHk4ZHZOZ0ZwdlNRdEU5SEZfOVZ6Sk5NbUMwUkc1VXd2aksySUdYa3VpTDdwS3Vyd0FsU3E1Z0h3ZUoxazNwcGtVV0tEdnlBWTFGNVhR?oc=5"
+  },
+  "ISR-ITA": {
+   "a": "ISR",
+   "b": "ITA",
+   "s": "T",
+   "note": "Italy warns Israel of sanctions and condemns extremist settler attacks on West Bank churches.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZklDd1ZGUHhWc1Jnc0I3Y09oN0l0N3lzSTR4RWNfNUFlOUpfTWFSMVpQYUgtY2d3NDZjRWd0RGNLdjk3UGpjdm15QThlQ3FwOGNPMDB6OTBvbGRVS1VpcEJYVHlURm9YNE5wQ1E3UjZtSEU3R2owTUpqeEF0MjhGY2laNHl4T0VSRFI0RllPRzNyaVdF?oc=5"
+  },
+  "ETH-IND": {
+   "a": "ETH",
+   "b": "IND",
+   "s": "F",
+   "note": "India and Ethiopia agree to deepen cooperation in defense, technology, and peacekeeping.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbTMtZVY1ak1lUmdodmJ4ZUw4Vno0em9zaGJxSHZzVlhpQ19lUTBMM2dzdW5TbmVEdWZIdFVoMGRYVlY3MmVZNy1MYlRXSDdnWVdIbl9YbjZzNHpFbTMzR2ZySldkWktFSUoxcVBjN3YtWGQ0UDFUQnlMbFBnOC1QV2d5T1UxX09DakpxaEFaQ2xna21tOTVFd0l0c2dBNkM1b2pwNkpkTEdvTm1wV3fSAa4BQVVfeXFMT20zLWVWNWpNZVJnaHZieGVMOFZ6NHpvc2hicUh2c1ZYaUNfZVEwTDNnc3VuU25lRHVmSHRVaDBkWFZWNzJlWTctTGJUV0g3Z1lXSG5fWG42czR6RW0zM0dmckpXZFpLRUlKMXFQYzd2LVhkNFAxVEJ5TGxQZzgtUFdneU9VMV9PQ2pKcWhBWkNsZ2ttbTk1RXdJdHNnQTZDNW9qcDZKZExHb05tcFd3?oc=5"
+  },
+  "VAT-VNM": {
+   "a": "VAT",
+   "b": "VNM",
+   "s": "F",
+   "note": "Vietnam and the Holy See advance talks on full diplomatic relations and a possible papal visit.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVFqSHl4bkFPVTNSS2tFdDg4V3dZc1hPTWh2STBaQ1JqcDJlY1ZuREk3enZnaVRCMUQ0dWVGcjllLTdCUWt5cl9uakU0alVfbUF0MnpINlp5eWVQMTdiUlR3R3FTZi1oVzh5SFlVTkpueVh4S185TS0yQ1BTVzVQalYxTXVuOTl1UzZQOTgxaGlMd2lxWDQwNTR6aEp4aEHSAZ8BQVVfeXFMTnVRakh5eG5BT1UzUktrRXQ4OFd3WXNYT01odkkwWkNSanAyZWNWbkRJN3p2Z2lUQjFENHVlRnI5ZS03QlFreXJfbmpFNGpVX21BdDJ6SDZaeXllUDE3YlJUd0dxU2YtaFc4eUhZVU5KbnlYeEtfOU0tMkNQU1c1UGpWMU11bjk5dVM2UDk4MWhpTHdpcVg0MDU0emhKeGhB?oc=5"
+  },
+  "BLR-VNM": {
+   "a": "BLR",
+   "b": "VNM",
+   "s": "F",
+   "note": "Vietnam and Belarus elevate ties to a robust Strategic Partnership to boost trade and economic cooperation.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNDFMeVNHRnVNMk14Z2tmUWR6RTUxeUpuRjdnY1dBWTdJUG5Oa0ZuRjY0UTh6cFFBeEZXcTBrVzctSmZDZVpOSU5uLUczVzV5QUswT0ppSFl3OGFwTHR6bHA2bEVaRUMtcUZuZDRIYktnV1dTOEhlYWZOTGlWbDR3RmNxc2dmMGphcWdBU3g0NmQ3dm1MOUhFLU1zSVJTOE1sbnZXU1BmMzhwRmMxV3hXUk5ZSnNHOGZsMllySXBfT2UyOFluRVRRN3RR?oc=5"
+  },
+  "MOZ-ZAF": {
+   "a": "MOZ",
+   "b": "ZAF",
+   "s": "F",
+   "note": "South Africa and Mozambique expand joint maritime patrols to enhance regional security.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQakd6bGZ1NkQteWF2akQyeWd3RmdkSmM2VnRRY3NaREdGU3dHUjIzc2pQbDkwU1BQVVVlMmlHU2JwVXhkTVppM0JDRkUtOHJPY0ltQ0ZhNllKVE5WOHZlSzJVOGJjU0tfVko2VHlld0dqc1JQZG9vZjRBOG1hWG5ScUJ3RFR6WGZQVlAzZ0dla2hlZw?oc=5"
+  },
+  "BRA-CAN": {
+   "a": "BRA",
+   "b": "CAN",
+   "s": "N",
+   "note": "Brazil seeks a direct trade deal with Canada, signaling a potential exit from the Mercosur framework.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TR3RiLUR2RDY2YW5vY0FrYzhIQzFHbV8xNmdpSjRwUzFHYm1JeXBTY21BUU5JMGhrbERxZEh6Wm1aS3o1bDdKQXJyNWRsa1Mwanc1NHFxSlU3bEtCRS1yODFCYjVZT3VUQXp4eldZUFhDbFNvRHc?oc=5"
+  },
+  "MAR-PSE": {
+   "a": "MAR",
+   "b": "PSE",
+   "s": "F",
+   "note": "Morocco agrees to contribute troops to an international stabilization force in Gaza.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXdyNGhsdTBuQkRaQmwzMi1ZdGZub2VUbW1XYk9nd2l0cjdfdmlELUp5a3Z5MEhwNnpIdWw5MGF0bUllNUI5UFBybm9NajNNNlJidGRGNXpMZnIwc1dENzZvenNOdnh1VG8zTHM0S1Mxd0VpSXZaUFhVY2UwOXdiYWdTT1VFVm8?oc=5"
+  },
+  "PSE-UGA": {
+   "a": "PSE",
+   "b": "UGA",
+   "s": "F",
+   "note": "Uganda agrees to provide troops for a Gaza stabilization force following Israeli approval.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOT2xWRWVlM3dPaWFYamVMbHdWSUQwVlJKMWt1cDBFdW4zYjdBcDc1aGdVMkJDRGx2Y01Ra0JSekdpM2JEMEdwSUltemhGLTBuYWdLUjJHQXZyTTU5YVlDWFFUd1llT2g4Q2NSaGpUWHZjODRHallyR2xJWTFtb3p6RVh0Nkt6RGc1WkNqanpnYXlDRVgxXzBTYnFabGVoWHY1T3ZRN2taVQ?oc=5"
+  },
+  "PSE-XKX": {
+   "a": "PSE",
+   "b": "XKX",
+   "s": "F",
+   "note": "Kosovo agrees to contribute troops to an international stabilization force in Gaza.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXdyNGhsdTBuQkRaQmwzMi1ZdGZub2VUbW1XYk9nd2l0cjdfdmlELUp5a3Z5MEhwNnpIdWw5MGF0bUllNUI5UFBybm9NajNNNlJidGRGNXpMZnIwc1dENzZvenNOdnh1VG8zTHM0S1Mxd0VpSXZaUFhVY2UwOXdiYWdTT1VFVm8?oc=5"
+  },
+  "ALB-PSE": {
+   "a": "ALB",
+   "b": "PSE",
+   "s": "F",
+   "note": "Albania agrees to contribute troops to an international stabilization force in Gaza.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXdyNGhsdTBuQkRaQmwzMi1ZdGZub2VUbW1XYk9nd2l0cjdfdmlELUp5a3Z5MEhwNnpIdWw5MGF0bUllNUI5UFBybm9NajNNNlJidGRGNXpMZnIwc1dENzZvenNOdnh1VG8zTHM0S1Mxd0VpSXZaUFhVY2UwOXdiYWdTT1VFVm8?oc=5"
+  },
+  "ESH-MRT": {
+   "a": "ESH",
+   "b": "MRT",
+   "s": "F",
+   "note": "Mauritania's president receives an envoy from the Polisario Front, maintaining engagement with the group.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSUJ2SHRoS3FuT09NVTE0OFo4c1ZOTUZXeTQtdmZPeVNHWlVnUmVnVzNSLW9jNWdqb2lFZnNNTjB2TVZjTVNtUjE2SEpYRk9yYjVHb0xzWHdmaXZPWlVnSFBvdWEtOC1YMkxGeEZudVRhakN3OHNGQ3Rva3dmU1hMRkpNQXFqZWlYaEhud1ZzS3NYM0E?oc=5"
+  },
+  "ARE-IND": {
+   "a": "ARE",
+   "b": "IND",
+   "s": "F",
+   "note": "The UAE (United Arab Emirates) is in advanced talks to purchase India's BrahMos missiles in an $800 million deal.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEpSTGwtMmtrZGx3Z1gzaUtKb09DVWhCeXhxQzRVaHhITTFmX01iUEI5YnpuSW9MUmpJZHpRX2xnNFl6bk5hbGgyZDZjNFNrdzEtQlZKSkllYzA2Nk9zVUt1dFc3WThBMXNNaExkRVVtaTBtSUxQUkxOa294VENEZTVoYmh3SDN5aGllZjZoU2FXb25JVlVz?oc=5"
   }
  },
  "threads": {
@@ -3633,7 +3754,7 @@
   "sudan-war": {
    "t": "proxy",
    "n": "Sudan's war and its outside backers",
-   "d": "Sudan's war intensifies as RSF (Rapid Support Forces) drones strike Blue Nile, while Khartoum rejects Ethiopian mediation and Egypt pledges defence support.",
+   "d": "Sudan's war intensifies as the UAE (United Arab Emirates) withdraws from the US-led Quad peace mechanism; Egypt and Saudi Arabia continue to support the army.",
    "c": [
     "SDN",
     "ARE",
@@ -3649,8 +3770,8 @@
     "SOM",
     "COL"
    ],
-   "updated": "2026-11-25",
-   "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUEtVMTB0cTBqMEVyaVJCOGs3SmxSSWQzdjZDZlN6X2dYN0VVWVpqLUIyNGpLSTJoN1E4MC1Jc0NCam5fQ2NfekNYSzJnbGw0MGt2Y1hPc1YxNGVwb040TTFQcFd1cTZMQmI4a2FHZ1VGYVFoUUZORmNyS0k1Q185VWtkbVFwVElVZU1CQjFhS3ZvSmRkTjRiUU84THpMQjVmUTMwWU54cTk1WDVGMXY1NWY4WTBJMDJTTEhLX3ZWYmEzdmdZNzJJbllQV085SkNyaHVwVnpDRkp3U3RsSHFJbUk4MDA?oc=5"
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TdXdScEFtNGw2T0lFbUxOYUdQNTAxVmNSdEJrcUFmMDBjVHR0TGZVU1pPSkxxamlkRURNZ2J3aXdnRTlLQmIwLTBwZ0RoclVhT0w3d09keWlWYnk0MWFoN2RkQ3U1QjlMV3pHb3A5ZWVZUGNaamc?oc=5"
   },
   "cocaine-europe": {
    "t": "trafficking",
@@ -3697,7 +3818,7 @@
   "africa-corps": {
    "t": "proxy",
    "n": "Russia's security footprint in Africa",
-   "d": "Russia's Africa Corps expands its influence, with reports linking African women from Ghana and DRC to the production of attack drones.",
+   "d": "Russia's security footprint expands with tank deliveries to Myanmar and naval presence in Libya, despite Ukrainian strikes on ships off Egypt.",
    "c": [
     "RUS",
     "MLI",
@@ -3708,10 +3829,12 @@
     "SDN",
     "FRA",
     "GHA",
-    "COD"
+    "COD",
+    "MMR",
+    "EGY"
    ],
-   "updated": "2026-11-16",
-   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQdlUtb0N0LTY5OTdiLTJkSEZJX1RMUWZrdFZUX001c3A4dlNfUTdRWG5CaWRabTdtV1UyRHJTYUExLWhfWHRMSFNaV0xCU0dKMmdXN2s5ZEVVSDJPblpoTGNHSjAwNWhQSFVhSC1WRlN2bDZURUcwTDVKVDZ3MTRoQ1pEZUxwT19tTmtFTE5KczVQcmhzcTZ5TWVlcG1Oa05xc1RDTFdKM25GeFVvNUNiVm94TjZDOWtwVlRYOFFrTW1hTVMwUFY4SnBmRFZCTndKa2FXbWE5bU4?oc=5"
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tekNZakpoLWJXcVlLU1l0d3FRUGU2QmVKSjRtbGNmTS04Q1Q4bnowTy1YWlpSenZxSVRXX2FFS0pRUzNvRlJCeDlCemc1REg3UXdJYjRYS0RRSjQ4eUxCcTY4SWhMMVdMUWNwWVpRQlEzUQ?oc=5"
   },
   "captagon": {
    "t": "trafficking",
@@ -3830,7 +3953,7 @@
   "atlantic-route": {
    "t": "migration",
    "n": "Atlantic route to the Canary Islands",
-   "d": "Migrants travel via hazardous Atlantic routes to Spain's Canary Islands; a boat carrying hundreds from Senegal capsizes off Mauritania, killing over 100.",
+   "d": "Migrants transit hazardous Atlantic routes; over 200 die after a boat from Senegal capsizes off the coast of Mauritania.",
    "c": [
     "SEN",
     "GMB",
@@ -3839,8 +3962,8 @@
     "MAR",
     "ESP"
    ],
-   "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVjBXWGxTRTNHYjg2czA4VDIzaXJtQ19KRWt6RUVVaHR5ZEthWFNVcEMyZVZZRktuZnVTdkkxbW9tNE02WmlTd2g4OHpWOUdJLWRkSHhqVV9qaDhVMHg1blhCZnNuUEY5bHpZal9ER3lrcnJ3czZQMjNxdVNpTmJlOXhGdkNEMmJrYzZjOGRtS2o5aEJBTXJCVVJQS3l2NFowcHk0VlFyMnlRWlcyWklMS1FGZlpSR2pjcTRpNzhrMmJLRXFVRGZvdWJuSGZxdDDSAdMBQVVfeXFMUGdvWTRITmNnZDFVb1FPb2xjT2ttNVdlLXc1VzljeV9UZDh4ZmFRX0lTMFBUcHpRdVNRUk1STjdQNWhBMmQ2RnppMFNCUmMtZW5zaHIwdl84T3podmQ1Tlp0eWV1a2dwLWdUR0sxUmpiOWp4WHM0ZWlCWFRoSVY1TzF3YkxiSGpwM2F5eDdEYVZKN3B3WWV6c2xBWDdZdkhhelVIRGVzaHlPSEFHTlBSNWtmekVXdjNUdFNHa1ctTThSOGxOZFNhdW9YcktwNE5MN0piQQ?oc=5"
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vNUc2em44TFdlQkZkVTRUNkhwbmtCaEQ3TWdPbmVBeHFfZVJseks0NXNhS0VhUlFvN0R3NGV3aVNEM1dEdkxwdWFHV1VBclJhcGQ0emNpMkUzRzJibW5TM0x6aWp6cWRsRXcxZEhBVkhDWEFN?oc=5"
   },
   "libya-war": {
    "t": "proxy",
@@ -3896,10 +4019,10 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "Two oil tankers explode after striking naval mines in the Strait of Hormuz amid escalating Persian Gulf tensions.",
+   "d": "Ten Indian seafarers are safe after a drone attack on the Liberia-flagged tanker MT Leader in the strategic waterway.",
    "n": "Strait of Hormuz",
-   "s": "Two oil tankers explode from naval mines",
-   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1pmM0VwU090YUNHX2lnTDZMUFBjS3pIZlI3N0lJREVMZ0tBcDBwWS1KTklrSEtJeG81LTNFTjFYRVo1OWE4eXNhdEN1UGZVX1VQUlNOMkhibG1SNmhjNXhIdHVKTE1RSTl6dXBNTTBLcTZtS1lORWVmd2RJQkh0WjVNcUUyMnFRbFpuWWl1c3BPMk44ZXg4WlJpQU55OEF1N0p2TThMbWQ0ZmtMTFZZdVMtcXAzRVNqYkxzZnk3ZGtJZw?oc=5",
+   "s": "Drone attack on MT Leader",
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPa1NfUFFYUEx4UVo0Nmp6SWRybXJtMzNkNHFfTEtvdFJmZXdyVmU3d0JpS0Q3d1BWNzYtZ0haLWNLMWMtcEhER3lsMTBWYWhralRZOEZyakJDd3JjbXhKUFdMRlcwVFdUeVZsMmxKNVJnWmc3R29QbEstRnowTWM0aFVVSGFWWUw2WVhqY1Y1RVF2WGs?oc=5",
    "updated": "2026-12-02",
    "t": "strait",
    "lat": 26.57,
@@ -3943,8 +4066,8 @@
    "n": "Eastern DR Congo",
    "s": "Rebels advance near Uvira",
    "d": "Rebels capture towns near Uvira in eastern Democratic Republic of the Congo (DRC), sending thousands of refugees fleeing into Burundi.",
-   "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlAzMnNTUUc1WXFxZjlrMFZXSkwwVEplbVhwUTlRSDFXUXVtY2h2VWRtMTJfUHZsVXFVMjhjandGQW0yblo1a3YzSWtRRld3eURKSVNKNE9KTXdDZFZpZ1R0TElkRE1KOXhKVk9QdEhoVlpsLXJCS2plbVdWZTVIUVl2TWdBc3Rtc0RWTU0xR252NGcycVk3UjNVZVJIbmhQY1lR0gGrAUFVX3lxTE9Qakp3RGhZbWxnRkd2RThGWmd0eUZ0YllFanAwd0w5RmExaVBWRUVNcjY1R0dMY1RnMlEyMTNMVFI4WkowbkEwOXM5YUp1TjExdmdxRkRYMTZiY0k1VzlnOTFpNTgzNHVFcjhOQm5RajBmSDdYa3UzdzYxejdqNmc5ZmdRTFZnekw4NkhNNXJVR3dSYnFxczdXMElVdGp0M0ttb1VaQWdMUWo0NA?oc=5",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRml5Yzh6Q2I0czRVakE5a2NCTkx1dlc2MkFVOFhjVXozb0dCX09QajdpcE0wUXg4MkVnSEpvMGpvSW9YcHU1V1NadVR5RjNXUkRpQXdGNlBHX2NHVkYwclBMaUpqeTdvdERraDFiVTlUY3dNRUJibW8ybnJyMkhHa1lvRTdjM3NxODdxNmdXMnRkLXJHc2dQTU5lMXVtVW50X3hyYkZ5X1c?oc=5",
    "t": "flash",
    "lat": -1.68,
    "lng": 29.22,
@@ -4202,10 +4325,10 @@
    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGtaN0YzYTJnMjB2WGU1X1Z0Q0hwYmNjel9ZOXdiLU1yQmpNOXdTdlIwYnRlazZLXy1vQ05EUWsxbkhGUlpVYWhwR2x2a1FNcUpFaktWZXBOc2dfSDh6aEtFbGRDY3RsRDRnNHZwMGRGdUlfM050VkhZXy1SNXBfSXJvNmRpejdyS3c?oc=5"
   },
   "ESP": {
-   "nextelec": "General, November 2026",
-   "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUFZJT0ExX0FLbENDQk1rWWl0aVNBdV9zak82RzdlSGRzU1RmN3F2eHJRUDJwcEw5WE1seF84VXQyRDZkRVpWazVvR2pBckk3eHZ5YkdjeXQwWTl1VTdCRThVX05BTmtDNWtZUE0xSGl1STR0cjRhTDRNWHh3dUYyb2VJNXlhQjVEckU0eE4tTERYZlA2dXh0d2pmNU5ZWWQxaFZvdDVqTHpxS1g3c2VTNHduMWpwdFNhTE5ESDdRd3dQNEdnaFZPSnNqOGRwNmt1Y1BOQmxFVXFnWm5sMXNYRGt0NF95RWhqby1OeTlHX3R2VEw2dGhPOA?oc=5",
-   "lastelec": "general, Nov 2026, Alberto Núñez Feijóo (PP)"
+   "nextelec": "General, 2030",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOU1BWbmZCbE9aRm1JelhXd3ZHU2ZHWnFBM3JLa0x1U3dBeDU5c0ttTkxsUEdXQlA1VHoyaHVzd2ZFbDdOTDhCbk0yWktBdDVRd2JFZGJQNVREeGhMdjVKYVd2V3p6aTVFRDJqaExEVU1FME45cm0xcnJMTVhlS3ZESVhrMjhkLUtWdTd4SHdvR19uc2R5VzFvdDYxZFAwMU9TTm41TUlQY2Y3U1FsYXBqWDhFUGlxV2YtMWM2NFhsRjUzX21iNW1Kb2V1c0J4OVpWQ09HX055cGVibzExVVZNTGhpS3cwTUJVQmpmbVkxMlFPN1lSMkJfWEo3eDJUQQ?oc=5",
+   "lastelec": "General, December 2026, Alberto Núñez Feijóo (Partido Popular)"
   },
   "XKX": {
    "lastelec": "presidential, October 2026, Justina Shiroka Pula",
@@ -4245,9 +4368,9 @@
    "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTFhmT1NGRTRCTkVtTW9sQmlBVllYR0lseWp2bVl5NkRDVjhGQ3FYMFJSVXp0N2tvMmxWeWs1X0loV0VCVUNzZFRaN2N2RlZqa1Y2NlVpVVRFZlVNb0lXWmVXUUsxQWtqS1hGR0lHWkVNcXVCU1FwcGRXc0kxLTJ2SG1mTEUzR3dXVUhQS0tqZGNRd2V6ODl6ZDhIWDl3cUJVSGpQUXNMTTQ3Rld4dFV0M3JJcFY?oc=5"
   },
   "ISR": {
-   "nextelec": "General, 2026",
-   "updated": "2026-11-25",
-   "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSUQ4bGZQZV9SNTdSSWQ4R2dyRzRkVVpnQWJOSWhXakdFVFQxWnB3X3BvMWJxQk9aeURmd0dCMW9raWkyY1NUbGZXLXZJSzR0LWdkbEVIUUlzMzRsT3J3aXlvREp2TmVVcEY5QlNNdHE1c293SzJObzFOZEM2TnFxWGhlcGRQY3ZvRnlsazRaeHJqdVl5alczUUtHdW11SUZ1UElveWZURldYdjFvc3ZoZnZXMkZNQzJuMk9MYWI3NWlMdWpaRkxnNlg3VmVQZG1DZWt4Z3FnTTN6WUN6dVJtTXEtT0l0S1pVU0E?oc=5",
+   "nextelec": "General, 2026 (forming government)",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vR3A1WUpuWUV1SUt0cUN2dDRtU1hNNXBIUXZodXVSbmVPUm4wUjZOX0w1QzdaSUpWdF96Rmgta2JpSzREVU5tX0lJb2xBNzQ3YXlOYnhxMFBkQkFYMk1ScnR4QWZQYXVqazhDdm82d1F5dm9LejY4enNHYTlzdw?oc=5",
    "lastelec": "legislative, Oct 2026, deadlock"
   },
   "OMN": {
@@ -4296,9 +4419,9 @@
   },
   "GMB": {
    "lastelec": "presidential, Dec 2021, Adama Barrow",
-   "nextelec": "presidential, December 2026",
+   "nextelec": "Presidential, December 5, 2026",
    "updated": "2026-12-02",
-   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hQUVBa3FNWGRjcHpKRXdJd1ZqUFNIdk5WRDhNa0dsOFE5OG9CZnNWOFMyVTAyQ3pwQ3htVkpJaVNMakRhNDdiYVZiLXl2OVlweHNvNjVidE9PUDZYbGUzR1FZZjJNWmRGcVI5XzZvcHFTX09ocXRSSQ?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0LTJEeXRHV0VZaGdlQ1VraXVYU1NQcWpWRU82c09WLTdrdFp6TDc4OGJFUEpULWVZR29DLWRiLUJjdW81dWpQRXJnZmRuVDlkQmJlc2xCN1ZBSTd3MTZhNnVCSVRTVXQzSVpubDNZaU1KMHE5NWNmdGxvN0s?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4343,9 +4466,15 @@
    "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBueU0xSDhjcVlVS21GY2tpenZxM0dvT1AwbnBQcGdPWmUxMVpTckZGeFEtSWFCV3hPMzlCLUVqN0lNT1RWSWZOazRPQldybk4zMnFacmlaZUtTV1NFc2ZqM25aX3E?oc=5"
   },
   "SWE": {
-   "lastelec": "general election, November 2026, Ulf Kristersson",
-   "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmRmZWtXVG5mNnJmTG5nZlRaMGFqd04ydGdFSlh5QTR1QWpLMzBybTBnWmh3ZHZSZFRXWS1vTUlvN08wai1JcE5BQ1JqU0RsQVl2N1prVlhRTl9sQXVLZXFrdjZwZVhsekxzSEdTOGhRU0J0UENkRHdmNW5HVUs1VHZ3SFpwckZ1WlhMNHNSelVkSUhrN2xVM2h6UHkzOG93emRfR2RGZWVJdUJBUVBzaw?oc=5"
+   "lastelec": "Parliamentary, December 2026, Ulf Kristersson",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRHJaa1lSem5GNVMyNnFWcUxYSVJ3b0xjdjJsNnR4Q0wwSzQ5RFV5ZkNUbzE3OHhTQTdkejRUS0NITHlGd3lOY2RjUjlZZmU0NHF3SEhrVDBYV2g1M3NheEotMDJ5VnY5UHVsNVRDamduY1N0Ty1xOHF6cjBrT2ZzRGtzTE1Hc0ZJZkkxWGVfRUYxU3RQZGxqb0w4R2pfV1NkS1dlR1hsMUs0RjlFa3JIbXp4MDFEd9IBuwFBVV95cUxOWGxpZ2ZwZEQycUJiUzB1dWgwSm9hNllYa2RNX25BR2pqTWJVNm9ub0RPT1h6aktjR05uR1l2ZW5NODNaaUJnbjlHQzFlQzFDdzV2bUZXTVIxcDh5SDI5QTl3WXFzMkQwWllZUXZha0NGdEw4UTduQkN0azdqR0xSYmJ0blpKMGpGRzItcVBfNEkxanFYQnplby1qRDFMT2dJTjdyT3U1dmtfQl8wRGQxM2Y1NFA4enJ0cTNj?oc=5",
+   "nextelec": "Parliamentary, 2030"
+  },
+  "SEN": {
+   "lastelec": "Presidential, March 2026, Bassirou Diomaye Faye",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb00xODBncHY0LURvU0U0ZE85YVBjTG50V1U5eUtvN3NaQzBpeEktdFFMN2szWXlYRTVCdnF2cVlkTXdMWlEydGtiWk44WEV4Mlg3SFlUc0d5Sm5RMmRHQWFXUi1iZU1uM3JVQ0d4Ukttb2lpQ1E3bmRyMXZqanJDWlYyWW9LQ3liWEx1bnJSaTRBSFdYNW5VcHhPVlo3eVppc2Y5Wk5LZ0VDVjlWeGNCaXFCRld3YV8yZVpZX3B2clB6X3ZGYXNJRGVoak9IblppQ3dFR0VCNmNTQkRGNXc?oc=5"
   }
  }
 }

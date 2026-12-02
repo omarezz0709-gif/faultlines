@@ -1,13 +1,5 @@
 {
- "generated": "2026-12-02T08:11:03Z",
- "checked": 163,
- "items": [
-  {
-   "where": "ticker",
-   "lang": "es",
-   "k": "https://elpais.com/internacional/2026-12-01/el-nuevo-telon-de-acero-en-europa-concertinas-dientes-de-dragon-y-bloques-de-hormigon-blindan-la-frontera-de-estonia-con-rusia.html",
-   "t": "El nuevo telón de acero en Europa: concertinas, dientes de dragón y bloques de hormigón blindan la frontera de Estonia con Rusia",
-   "why": "off-topic word: concertinas"
-  }
- ]
+ "generated": "2026-12-02T13:24:01Z",
+ "checked": 134,
+ "items": []
 }
