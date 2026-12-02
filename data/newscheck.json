@@ -1,13 +1,5 @@
 {
- "generated": "2026-12-02T14:01:30Z",
- "checked": 131,
- "items": [
-  {
-   "where": "videos",
-   "lang": "ar",
-   "k": "JlICghPnVU0",
-   "t": "الرئيس الصيني يستضيف زعيم كوريا الشمالية في حفل شاي",
-   "why": "off-topic word: حفل"
-  }
- ]
+ "generated": "2026-12-02T17:14:55Z",
+ "checked": 142,
+ "items": []
 }

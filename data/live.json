@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-02T13:22:13Z",
+  "lastRun": "2026-12-02T17:13:08Z",
   "log": [
    {
     "date": "2026-12-02",
@@ -49,6 +49,16 @@
       "label": "Sweden",
       "change": "Election: Ulf Kristersson re-elected as Prime Minister",
       "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRHJaa1lSem5GNVMyNnFWcUxYSVJ3b0xjdjJsNnR4Q0wwSzQ5RFV5ZkNUbzE3OHhTQTdkejRUS0NITHlGd3lOY2RjUjlZZmU0NHF3SEhrVDBYV2g1M3NheEotMDJ5VnY5UHVsNVRDamduY1N0Ty1xOHF6cjBrT2ZzRGtzTE1Hc0ZJZkkxWGVfRUYxU3RQZGxqb0w4R2pfV1NkS1dlR1hsMUs0RjlFa3JIbXp4MDFEd9IBuwFBVV95cUxOWGxpZ2ZwZEQycUJiUzB1dWgwSm9hNllYa2RNX25BR2pqTWJVNm9ub0RPT1h6aktjR05uR1l2ZW5NODNaaUJnbjlHQzFlQzFDdzV2bUZXTVIxcDh5SDI5QTl3WXFzMkQwWllZUXZha0NGdEw4UTduQkN0azdqR0xSYmJ0blpKMGpGRzItcVBfNEkxanFYQnplby1qRDFMT2dJTjdyT3U1dmtfQl8wRGQxM2Y1NFA4enJ0cTNj?oc=5"
+     },
+     {
+      "label": "United Arab Emirates–Sudan",
+      "change": "Partner → Hostile: UAE withdraws from Sudan Quad peace initiative",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWk5dlFxYy1iZnNDRmxFZlF2N2ZkMWFTLU03V3BXT3pMZ0JDdzRqVzVQYXRVNUk5bnJoU3A2SDExeUdROU5PRXpFWlgwUVdONnVBYmRLVENBdjFHbURUQy1DdTlTMm9VVDg5VGJhZXdkRmtNV2diblhDZWRKTHJBREhPejdGZnZtWHBPSjQyMVNmYTF2OGhfVmxJVUk4UQ?oc=5"
+     },
+     {
+      "label": "Syria–Türkiye",
+      "change": "Normal → Partner: Syria reopens embassy in Ankara after 14 years",
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGRSOHFUNjBDXzcxSnRNdy1uVWs2Q3ZqYlQtT3p2MlJOWUNPckVXNHRFd042UjlRekVLcFVLd05aa3hQNFBZMFRoU0c5eThQdlF2VEZMcWJZN2JKSEpXemlRQldBTEZ2S0tQeWpuSGtuWkM2RmJjZHpickE2NXhNd0V6OXNieHFhbldqbHhuTWpid9IBlwFBVV95cUxONHJKRTMyZGtTa0ZCTkJSeUd0dm1lS3JUX1VqYVRyZEZ6MUtDWElHR1ZkSmJ1eW14ZGtRMThuQUhwRFRRblhWOERacUF4cERRTy1mZy1tVjRwLTBvTi00SXpPM1EwLTY1Wm1Nd0tJZkRSNU1YWjJtN0phNGNldlFtSWhsWlVHSnp4bm1LV1FvVjdweXNqRm9V?oc=5"
      }
     ]
    },
@@ -1438,7 +1448,7 @@
     ]
    }
   ],
-  "summary": "This update tracks the UAE's withdrawal from the Sudan Quad, election results in Spain and Sweden, and new security commitments in Gaza and the Horn of Africa."
+  "summary": "The United Arab Emirates withdrew from the Sudan peace Quad, while Syria reopened its embassy in Türkiye after 14 years."
  },
  "relations": {
   "DNK-USA": {
@@ -2901,9 +2911,9 @@
    "a": "ARE",
    "b": "SDN",
    "s": "H",
-   "note": "The UAE (United Arab Emirates) withdraws from the Sudan Quad peace mechanism amid disagreements over political priorities.",
+   "note": "The United Arab Emirates (UAE) formally withdraws from the Sudan Quad peace mechanism amid ongoing civil war.",
    "updated": "2026-12-02",
-   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TdXdScEFtNGw2T0lFbUxOYUdQNTAxVmNSdEJrcUFmMDBjVHR0TGZVU1pPSkxxamlkRURNZ2J3aXdnRTlLQmIwLTBwZ0RoclVhT0w3d09keWlWYnk0MWFoN2RkQ3U1QjlMV3pHb3A5ZWVZUGNaamc?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWk5dlFxYy1iZnNDRmxFZlF2N2ZkMWFTLU03V3BXT3pMZ0JDdzRqVzVQYXRVNUk5bnJoU3A2SDExeUdROU5PRXpFWlgwUVdONnVBYmRLVENBdjFHbURUQy1DdTlTMm9VVDg5VGJhZXdkRmtNV2diblhDZWRKTHJBREhPejdGZnZtWHBPSjQyMVNmYTF2OGhfVmxJVUk4UQ?oc=5"
   },
   "GHA-RUS": {
    "a": "GHA",
@@ -3696,6 +3706,14 @@
    "note": "The UAE (United Arab Emirates) is in advanced talks to purchase India's BrahMos missiles in an $800 million deal.",
    "updated": "2026-12-02",
    "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNEpSTGwtMmtrZGx3Z1gzaUtKb09DVWhCeXhxQzRVaHhITTFmX01iUEI5YnpuSW9MUmpJZHpRX2xnNFl6bk5hbGgyZDZjNFNrdzEtQlZKSkllYzA2Nk9zVUt1dFc3WThBMXNNaExkRVVtaTBtSUxQUkxOa294VENEZTVoYmh3SDN5aGllZjZoU2FXb25JVlVz?oc=5"
+  },
+  "SYR-TUR": {
+   "a": "SYR",
+   "b": "TUR",
+   "s": "F",
+   "note": "Syria reopens its embassy in the Turkish capital after a 14-year closure following the fall of the Assad regime.",
+   "updated": "2026-12-02",
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGRSOHFUNjBDXzcxSnRNdy1uVWs2Q3ZqYlQtT3p2MlJOWUNPckVXNHRFd042UjlRekVLcFVLd05aa3hQNFBZMFRoU0c5eThQdlF2VEZMcWJZN2JKSEpXemlRQldBTEZ2S0tQeWpuSGtuWkM2RmJjZHpickE2NXhNd0V6OXNieHFhbldqbHhuTWpid9IBlwFBVV95cUxONHJKRTMyZGtTa0ZCTkJSeUd0dm1lS3JUX1VqYVRyZEZ6MUtDWElHR1ZkSmJ1eW14ZGtRMThuQUhwRFRRblhWOERacUF4cERRTy1mZy1tVjRwLTBvTi00SXpPM1EwLTY1Wm1Nd0tJZkRSNU1YWjJtN0phNGNldlFtSWhsWlVHSnp4bm1LV1FvVjdweXNqRm9V?oc=5"
   }
  },
  "threads": {
