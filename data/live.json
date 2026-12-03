@@ -1,7 +1,22 @@
 {
  "meta": {
-  "lastRun": "2026-12-02T17:13:08Z",
+  "lastRun": "2026-12-03T17:37:28Z",
   "log": [
+   {
+    "date": "2026-12-03",
+    "items": [
+     {
+      "label": "Armenia–Russia",
+      "change": "Normal/mixed → Tense: Pashinyan confirms Russian border guard withdrawal by 2029",
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMVBqT0Nkd255c1JRdGdiYVhOQ19NdzB3ckcwek5YenpCLVROcU5PaXBCbjFzRzZRTTF3eFVfVVFKZC1vam1UWlRTTW5aTUtCTzBrdC0tVlV4cEZXdWZtaUxRY2dQREZtdmgzaDJBOUhyUTVPMlNqUG1zOHRyeGFsQ2Q1WENLNGxxSzdIa29fcjdFM185aDRKVmQ4dXBaOXdhUXlhbDNiQlhKOTdpc2JwLTZDTkUzOUNjVHhWUTJfU3VETVQyaW1SR1h2N2daY1RR?oc=5"
+     },
+     {
+      "label": "Denmark–France",
+      "change": "Partner → Ally: Denmark joins French nuclear deterrence scheme",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzQwMDExRkZXNmFualB2TGdyV3RkcWhwTWJpbDVhcFhPaDQ5TzFPQnJtX2ZhZUl5X0M2M0FQMW8weE43WkxHMThvdF9SeGdEREdqemQ0UTVNZHRXd2FGSkZ2ZG9rTW53Y0NDUGdFWERKeGxJa2NrdkRRRGRuZmRyV25TWE5pRGY2aHFuOFVndmYtRm1ibTdyY2k3eWY4UQ?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-02",
     "items": [
@@ -1406,49 +1421,9 @@
       "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTDRydzVjMTVIU291UmpwZ1AtajVHOVNuRTllQWVVMFR3X3p3QWg1ZzNGVXQ0QXVybjEtazdQVlhXV1hXRWc0NzcwMndPdG9HcEtkVUtkc0tUNC1nSkxGaG12WVlQWEdjc2c5Y0U0eFNBR2NFRVJNWVdzZjBjZlh0OVJxdnZQRG1nQ2RSYnluYndnR2lSX2FQMTBKQmpDT250NWt5NHByRGtrdw?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-03",
-    "items": [
-     {
-      "label": "Iran–United States",
-      "change": "War: US carries out strikes on Qeshm Island",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOW0tRlhmb3AtbjI2TGE0dGJjWURQVHN6RVNoLUlfYkJ5a1VFc2JhYlR2Q1BndmFNYXJoaWZYRVdYaDdVNUJlUTluSEV3YXJaY2g1Z0N5T2JvNTFITHRheF9vRkhwT3QzaHZ1TGpSMUdmMkRPQVJsNXVLdHdMSmpXVHhUeWxMaWNJR3VuQzJOQ3pEVDVHdXFWZnNpWkVxZDFwX3MzNnpwUG3SAa4BQVVfeXFMUDcyeGVGUHVlbXlUejZrcU9IMnlpdlpKcW9IZjV5VzgwWERlWHJ1cVZHbHF3TGRLU0J5bVNVQTRmSnF6UUJWVmpVbFR2MkdfREZQeHotbnljdzU1b3Z4RVo1c0tIeWloTWotZnFsa3o0LXdtaGg5TVJaR0NhWm14UGhpOG1rQllwUnFZVVhvT200b2tVYnlqSHFTd1JMSmQ2NlMxR3l2dVVwenZyS3BB?oc=5"
-     },
-     {
-      "label": "Rwanda–United States",
-      "change": "Partner → Tense: US suspends AGOA trade benefits",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFI0R1Nac18yOHFKTnI2eU5PMXE1WkJRZEtHZGl2bVFVNDhFWC1KcXBwQlBuQXJRaFZfcmMyblFqb3RFN2UzQzA4ZWVTUTRza2FRNmx2NzBsSWt5QVpPZVhrX0pSU2FHVjdYMC1sRDcyMjgzSlFSbTV0RkpxYlFLajFuSlN4MXlnU21uT2tMQjlYZGc?oc=5"
-     },
-     {
-      "label": "South Africa–United States",
-      "change": "Tense: US suspends AGOA trade benefits",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFI0R1Nac18yOHFKTnI2eU5PMXE1WkJRZEtHZGl2bVFVNDhFWC1KcXBwQlBuQXJRaFZfcmMyblFqb3RFN2UzQzA4ZWVTUTRza2FRNmx2NzBsSWt5QVpPZVhrX0pSU2FHVjdYMC1sRDcyMjgzSlFSbTV0RkpxYlFLajFuSlN4MXlnU21uT2tMQjlYZGc?oc=5"
-     },
-     {
-      "label": "United States–Israel",
-      "change": "Updated note: US announces plan to end annual military aid by year-end.",
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSm9Na1Vzb1FkYzlmX1RnMkdfVUswaENBUHlwOUdQMzZhenFtWjNLQklad1BNOHFUSXQtU0tsMkZJZHVaeU1KQmdtWVJkY19xQ3ZBQXdmcEdPZktFV0JZamdVMWNnRWt2YTdOX2hCWGthbjV5WWI1bkxhWjRoTUYwN0RjYUdxQ2hvbFQ3dlVuOXN1Rlk5RGQ0VHl4NnRveV9jWko3bnEtdm5rR0Y3MFhsS2tyNm0?oc=5"
-     },
-     {
-      "label": "Ethiopia–Sudan",
-      "change": "Updated note: Sudan files UN complaint over drone attacks from Ethiopian territory.",
-      "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQWUdCeEVpazFmLURTclRlZ3d5TDVuQ2dRLWFERW1mSEoxNi1DdWItbXF3eVRQODhpbkpCT2RucHZwTE5NYlV4WEVUQ3RSV1QtejVLMnlzb2p2UDB6Yk1kZWw1WWNSa0dmanYzTDRmUzdrb0twdENLRU9OdzgxVXdVcXdJLTdQeFpWZDdZWEtIT29ZQTVMcjY3eVpIWkF6U2VIVDA2WGhEZWNQWFVhdm5YMVBPNEpEUkdCSWRiWlptQ3Q3RHU5RDhOanlLaW1OcnFwZTc3aHZKNzZvVjlVWGtORllDd3A1eHRhdmdzM2ZB0gHuAUFVX3lxTFBZR0J4RWlrMWYtRFNyVGVnd3lMNW5DZ1EtYURFbWZISjE2LUN1Yi1tcXd5VFA4OGluSkJPZG5wdnBMTk1iVXhYRVRDdFJXVC16NUsyeXNvanZQMHpiTWRlbDVZY1JrR2ZqdjNMNGZTN2tvS3B0Q0tFT053ODFVd1Vxd0ktN1B4WlZkN1lYS0hPb1lBNUxyNjd5WkhaQXpTZUhUMDZYaERlY1BYVWF2blgxUE80SkRSR0JJZGJaWm1DdDdEdTlEOE5qeUtpbU5ycXBlNzdodko3Nm9WOVVYa05GWUN3cDV4dGF2Z3MzZkE?oc=5"
-     },
-     {
-      "label": "Poland–Russia",
-      "change": "Updated note: Poland launches border operation near Kaliningrad amid provocation concerns.",
-      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQb04yOUY3M0N4NGx0YlJTVkNnTzExdEpUZVBlbjB4TlYzSWNxRmcyQVZOYnIyanJNeF8tUUxDa3BOdWhaOWRLNWRCLWpqSnZmTkRRd0lvRUtMSEV3VDJVV2JEa3BKR25lZG9jRS1mTFpRaW8ybklDdDZxTGhVbnRUTVE1b2VxbW14Rzd4bzdyd0pmdjY0V0NUNGp2ZEpJT00?oc=5"
-     },
-     {
-      "label": "Bulgaria",
-      "change": "Election result: Iliana Yotova wins presidential election.",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb2FNS1E5bVpxVGpIOFhWdmIwRkU3R21yc1A3R2pkd2toZk1pVGtORFBLQTYwYjJUU0o3dGZ1bjd6N09GMEdBMXdFdWdsY3M3bmEyVUI1UFNDajJDWldnOVdWMzBDV0hGbDlfQTlBbjZ6RWZ0UmNVMmotRkpHRVE1WURCd3VmVHlLNG81WVJ6Z3JtNFZFZE5WXzFDZjNlemhxekVmaQ?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "The United Arab Emirates withdrew from the Sudan peace Quad, while Syria reopened its embassy in Türkiye after 14 years."
+  "summary": "Armenia moves to remove Russian border guards by 2029, while Denmark joins the French nuclear deterrence initiative."
  },
  "relations": {
   "DNK-USA": {
@@ -2023,9 +1998,9 @@
    "a": "ARM",
    "b": "RUS",
    "s": "T",
-   "note": "Armenian Prime Minister Nikol Pashinyan states there is no need for Russian military bases to remain on Armenian territory.",
-   "updated": "2026-11-30",
-   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGQxUW5hX1FUQ3h5UkZuNFZJcmFUSXFTLWlvZE5tcmRudzMwVEJjTTRBenFQbTl3THRPU3VIdkEwc2VKVUo4OFpqamNydlVJVXM5c0hzUV9pOC1ualNuM05ram5BaEFSZGRtVlMxSXBUMXN5VXdHa1B5NUh0QkxFa2lhaTc0TURsbEpzV0FGVUd0dmtNWUs4MEU3NzVKT1dwZUJ3bGZFbmpCSTlqWG04ZkJ3OGY0b3l0eEFDWXdKMFo?oc=5"
+   "note": "Armenia confirms Russian border guards will be completely withdrawn from its borders by January 2029.",
+   "updated": "2026-12-03",
+   "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMVBqT0Nkd255c1JRdGdiYVhOQ19NdzB3ckcwek5YenpCLVROcU5PaXBCbjFzRzZRTTF3eFVfVVFKZC1vam1UWlRTTW5aTUtCTzBrdC0tVlV4cEZXdWZtaUxRY2dQREZtdmgzaDJBOUhyUTVPMlNqUG1zOHRyeGFsQ2Q1WENLNGxxSzdIa29fcjdFM185aDRKVmQ4dXBaOXdhUXlhbDNiQlhKOTdpc2JwLTZDTkUzOUNjVHhWUTJfU3VETVQyaW1SR1h2N2daY1RR?oc=5"
   },
   "LTU-RUS": {
    "a": "LTU",
@@ -3714,6 +3689,14 @@
    "note": "Syria reopens its embassy in the Turkish capital after a 14-year closure following the fall of the Assad regime.",
    "updated": "2026-12-02",
    "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGRSOHFUNjBDXzcxSnRNdy1uVWs2Q3ZqYlQtT3p2MlJOWUNPckVXNHRFd042UjlRekVLcFVLd05aa3hQNFBZMFRoU0c5eThQdlF2VEZMcWJZN2JKSEpXemlRQldBTEZ2S0tQeWpuSGtuWkM2RmJjZHpickE2NXhNd0V6OXNieHFhbldqbHhuTWpid9IBlwFBVV95cUxONHJKRTMyZGtTa0ZCTkJSeUd0dm1lS3JUX1VqYVRyZEZ6MUtDWElHR1ZkSmJ1eW14ZGtRMThuQUhwRFRRblhWOERacUF4cERRTy1mZy1tVjRwLTBvTi00SXpPM1EwLTY1Wm1Nd0tJZkRSNU1YWjJtN0phNGNldlFtSWhsWlVHSnp4bm1LV1FvVjdweXNqRm9V?oc=5"
+  },
+  "DNK-FRA": {
+   "a": "DNK",
+   "b": "FRA",
+   "s": "A",
+   "note": "Denmark joins the French-led European nuclear deterrence initiative amid fraying trust in US security guarantees.",
+   "updated": "2026-12-03",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzQwMDExRkZXNmFualB2TGdyV3RkcWhwTWJpbDVhcFhPaDQ5TzFPQnJtX2ZhZUl5X0M2M0FQMW8weE43WkxHMThvdF9SeGdEREdqemQ0UTVNZHRXd2FGSkZ2ZG9rTW53Y0NDUGdFWERKeGxJa2NrdkRRRGRuZmRyV25TWE5pRGY2aHFuOFVndmYtRm1ibTdyY2k3eWY4UQ?oc=5"
   }
  },
  "threads": {
