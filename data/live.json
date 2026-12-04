@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-04T14:32:05Z",
+  "lastRun": "2026-12-04T22:50:07Z",
   "log": [
    {
     "date": "2026-12-04",
@@ -24,6 +24,21 @@
       "label": "Gambia",
       "change": "Election: held presidential election in December 2026",
       "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHFmWm9fU0IxZ0pXN2p0SEFzSjcxVklWM3EwU1dZNDFXM05LVV9uNVpkQ2ZfNXk4RGhjeVBiWm9UeUkxazEtbl9vbTlQM3VlZ3BPLXJsZHczOEhBdFdCTThIdFMwU2g3Q3dCOGNIcEdnQkxPQ19fVHJLY0tTSlA4d1VYY1o1TU10MW0xSlZGUElsNDM3ZnFCWjRLWS1IUQ?oc=5"
+     },
+     {
+      "label": "Denmark–France",
+      "change": "Normal → Ally: Denmark signs nuclear deterrence cooperation pact with France",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmoyd1FSR1ZPUE1ST1lEUmJzOEFKU3JMTWpsdlh6aVc0bS1fN3U3NWNSUTVOWl9RQ1M0bW5wbmFwV2pSeVFkTnJ3ek1iTEdfT3RBOWtFSHVKMXRqQVFVblZWeHhoYlB5cWhhMVR0R21uMFlZWkFESTFOWGRMVUVvOV9Gamc2THlueGUtUg?oc=5"
+     },
+     {
+      "label": "Russia's \"shadow fleet\" oil trade",
+      "change": "Updated description and countries to reflect 40-nation Paris summit targeting sanctions evasion",
+      "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jVWFtX014b2k2TUhPaEZaRmJfY21kX3hwSURHVjY5dWJHeVFGcUxrVWltcW5QRVVzVW9NSFBvaUs5TWJPQ0l5XzR4Zw?oc=5"
+     },
+     {
+      "label": "Ethiopia",
+      "change": "Politics updated: lawmakers pass constitutional amendment transitioning prime minister post to presidential system in April 2027",
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
      }
     ]
    },
@@ -1398,7 +1413,7 @@
     ]
    }
   ],
-  "summary": "Updated relations for Angola–India, Lithuania–Russia, and Bangladesh–Libya following bilateral agreements, border military adjustments, and new travel bans, alongside Gambia's national election."
+  "summary": "Denmark joins France's nuclear deterrence initiative, international talks in Paris target Russia's shadow fleet, and Ethiopia approves constitutional changes transitioning Abiy Ahmed to the presidency in 2027."
  },
  "relations": {
   "DNK-USA": {
@@ -3669,9 +3684,9 @@
    "a": "DNK",
    "b": "FRA",
    "s": "A",
-   "note": "Denmark joins the French-led European nuclear deterrence initiative amid fraying trust in US security guarantees.",
-   "updated": "2026-12-03",
-   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzQwMDExRkZXNmFualB2TGdyV3RkcWhwTWJpbDVhcFhPaDQ5TzFPQnJtX2ZhZUl5X0M2M0FQMW8weE43WkxHMThvdF9SeGdEREdqemQ0UTVNZHRXd2FGSkZ2ZG9rTW53Y0NDUGdFWERKeGxJa2NrdkRRRGRuZmRyV25TWE5pRGY2aHFuOFVndmYtRm1ibTdyY2k3eWY4UQ?oc=5"
+   "note": "Denmark joins France's nuclear deterrence initiative to strengthen European security cooperation.",
+   "updated": "2026-12-04",
+   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmoyd1FSR1ZPUE1ST1lEUmJzOEFKU3JMTWpsdlh6aVc0bS1fN3U3NWNSUTVOWl9RQ1M0bW5wbmFwV2pSeVFkTnJ3ek1iTEdfT3RBOWtFSHVKMXRqQVFVblZWeHhoYlB5cWhhMVR0R21uMFlZWkFESTFOWGRMVUVvOV9Gamc2THlueGUtUg?oc=5"
   },
   "AGO-IND": {
    "a": "AGO",
@@ -3978,6 +3993,26 @@
    ],
    "updated": "2026-11-27",
    "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5"
+  },
+  "shadow-fleet": {
+   "t": "resource",
+   "n": "Russia's \"shadow fleet\" oil trade",
+   "d": "Russian oil is transported via illicit tankers using false flags and ship-to-ship transfers, prompting a 40-nation crackdown led by France and the UK (United Kingdom).",
+   "c": [
+    "RUS",
+    "IND",
+    "CHN",
+    "TUR",
+    "ARE",
+    "GRC",
+    "DNK",
+    "EST",
+    "FIN",
+    "FRA",
+    "GBR"
+   ],
+   "updated": "2026-12-04",
+   "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1jVWFtX014b2k2TUhPaEZaRmJfY21kX3hwSURHVjY5dWJHeVFGcUxrVWltcW5QRVVzVW9NSFBvaUs5TWJPQ0l5XzR4Zw?oc=5"
   }
  },
  "pois": {
@@ -4256,9 +4291,9 @@
    "lastelec": "presidential, November 2026, Iliana Iotova"
   },
   "SSD": {
-   "nextelec": "General, February 2027",
-   "updated": "2026-11-16",
-   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYk8wSTJNSU5jTGItWUxYdGxDbHJMRHJJTUdMMmhrTTdoNFAxcU1aM1F6UDd0OHRLX1Zuc2ZyRV9MQUpORVJBRENldXpGSlRsdENRdDdqUVdJa3VJRzBkVjBrWmdBU3VoRmdPRWNvNVVqOThqUGh4VVgwZTgxMVQzQnVDX2ZmQjVJR0JLdTFmLVZTd0k?oc=5"
+   "nextelec": "presidential and parliamentary, Feb 2027",
+   "updated": "2026-12-04",
+   "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
   },
   "SRB": {
    "nextelec": "presidential election, December 2026",
@@ -4410,7 +4445,7 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026, Adama Barrow",
+   "lastelec": "presidential, Dec 2026",
    "nextelec": "Presidential, December 5, 2026",
    "updated": "2026-12-04",
    "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHFmWm9fU0IxZ0pXN2p0SEFzSjcxVklWM3EwU1dZNDFXM05LVV9uNVpkQ2ZfNXk4RGhjeVBiWm9UeUkxazEtbl9vbTlQM3VlZ3BPLXJsZHczOEhBdFdCTThIdFMwU2g3Q3dCOGNIcEdnQkxPQ19fVHJLY0tTSlA4d1VYY1o1TU10MW0xSlZGUElsNDM3ZnFCWjRLWS1IUQ?oc=5"
@@ -4467,6 +4502,12 @@
    "lastelec": "Presidential, March 2026, Bassirou Diomaye Faye",
    "updated": "2026-12-02",
    "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOb00xODBncHY0LURvU0U0ZE85YVBjTG50V1U5eUtvN3NaQzBpeEktdFFMN2szWXlYRTVCdnF2cVlkTXdMWlEydGtiWk44WEV4Mlg3SFlUc0d5Sm5RMmRHQWFXUi1iZU1uM3JVQ0d4Ukttb2lpQ1E3bmRyMXZqanJDWlYyWW9LQ3liWEx1bnJSaTRBSFdYNW5VcHhPVlo3eVppc2Y5Wk5LZ0VDVjlWeGNCaXFCRld3YV8yZVpZX3B2clB6X3ZGYXNJRGVoak9IblppQ3dFR0VCNmNTQkRGNXc?oc=5"
+  },
+  "ETH": {
+   "lastelec": "constitutional amendment, Dec 2026",
+   "nextelec": "presidential transition, Apr 2027",
+   "updated": "2026-12-04",
+   "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
   }
  }
 }
