@@ -1,20 +1,5 @@
 {
- "generated": "2026-12-05T14:12:04Z",
- "checked": 136,
- "items": [
-  {
-   "where": "videos",
-   "lang": "en",
-   "k": "GQVPKEHY6gM",
-   "t": "Independence claims, cost of living... What sparked Papua's unrest in Indonesia? • FRANCE 24",
-   "why": "same story as: Russia mocked over “fake” claims that UK and France plotting to prolong Ukraine war | BBC "
-  },
-  {
-   "where": "ticker",
-   "lang": "it",
-   "k": "https://www.repubblica.it/esteri/2026/12/04/news/india-pakistan_scontro_arriva_su_netflix_modi_vieta_serie_minaccia_sicurezza-425771260/?rss",
-   "t": "India-Pakistan, lo scontro arriva su Netflix: Modi vieta una serie tv “per minaccia alla sicurezza”",
-   "why": "off-topic word: Netflix"
-  }
- ]
+ "generated": "2026-12-05T18:44:54Z",
+ "checked": 140,
+ "items": []
 }

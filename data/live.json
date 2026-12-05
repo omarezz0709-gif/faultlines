@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-05T14:06:34Z",
+  "lastRun": "2026-12-05T18:44:30Z",
   "log": [
    {
     "date": "2026-12-05",
@@ -44,6 +44,16 @@
       "label": "South Sudan",
       "change": "Rescheduled general election to February 2027",
       "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
+     },
+     {
+      "label": "The Gambia",
+      "change": "Election recorded: presidential election held in December 2026",
+      "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMjB3UmdKYWVFSzNPVzk0Y0JtSjJwcTR0alZyUUVkdG1vT25vMVpyVVR2M1FzRm40a25IdU80eEZlOEtVY09iUllwOGNHaHFsWWwwTDJzUTkxRHZURzBGSVBaVjhwLVJScWdHcF8zSzNvTk5yZ2hndDRoTDkzVlFtWnluX3A3RkpGUHBjUm4yRlRtUGZLZVFTVjFTX2IxMzhrTFB4cmFBZ0JxVkNQYWFib1FqblBmOThBTHdNeFBFd3Z2XzlOb0JyWEhCTXBzamhodkFPNXkwN3VfOFgxRGk3bk5pYVluSk5mc2MtR2hBcHdtQ2ZUbHJJTFpWREg?oc=5"
+     },
+     {
+      "label": "Baloch insurgency",
+      "change": "Thread updated: BLA insurgents attack Reko Diq mining site in Pakistan",
+      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5"
      }
     ]
    },
@@ -1393,7 +1403,7 @@
     ]
    }
   ],
-  "summary": "Updated the Strait of Hormuz POI following projectile attacks on tankers off the UAE coast, noted Argentina's sanctions on Israeli firms over Falklands drilling, and recorded election updates for Spain, Gambia, and South Sudan."
+  "summary": "Recorded presidential elections in The Gambia and updated the Baloch insurgency thread following a deadly attack on the Reko Diq mining site in Pakistan."
  },
  "relations": {
   "DNK-USA": {
@@ -3909,15 +3919,17 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "BLA (Balochistan Liberation Army) insurgents strike Pakistani infrastructure, CPEC (China-Pakistan Economic Corridor) assets, and mining sites like Reko Diq, taking foreign hostages.",
+   "d": "BLA (Balochistan Liberation Army) insurgents strike Pakistani infrastructure and foreign-operated mining sites such as Reko Diq, taking hostages and causing casualties.",
    "c": [
     "PAK",
     "IRN",
     "AFG",
-    "CHN"
+    "CHN",
+    "CAN",
+    "AUS"
    ],
    "updated": "2026-12-05",
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0VsMGIzNmFCN3l2MUpONzhxcmR4U0k3ODRWZjJuRGZXTWV0UjVSV3RJUXduMW5zZncza3NnU3N1Y3JJa09qLTJZTU5jYUU3d2tmRE1CSUY4bWphNHpCZ1VRdGtWTW4tWHNSTjJzbHpydHNIWjRnbVUxMElSSjdpeDlNV21oOHNrMjRPRDUzMWJ2NGRhTzc4TE9aMENXOFlLT2daWXd4cFNXcko0R2c?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5"
   },
   "al-shabaab": {
    "t": "security",
@@ -4425,10 +4437,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026",
+   "lastelec": "presidential, December 2026, Adama Barrow",
    "nextelec": "presidential December 2026",
    "updated": "2026-12-05",
-   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWEZkN0FsWDNfTlJPMFhLZld5RlJYeTVDU3FjalAwVTR0SFpDcEs3anlDckNnSTQ1NWljeHJ4aVp5Mm1PSXNYV2NUbXZLMzN6Y1VsaWVtR2tOVnpENXpFX2dHV0tMZHFPOXpTSFcwVDVmdDctVnhldHd5SEM3anNrRkxGRjBuQzhkcnZtNF96TFE2NjVYZld6Y3llV2FGS1kwdkZnc3hYZ2d1UdIBrwFBVV95cUxNQmNLWjJ0am9YR2cwbVRzTHZsTXpvOGpfdUQteTg5THVuVkhFVENITndicnhFZ0NSQU83QjNUaXFka3lZdkdxb1ZVSF9Lb1dHYjJqLXl3TFAtc1ZkQ2xMMUU3RDRVUy1BTGh2TmZBMWljVFVIRTNGU3dkUjRtaEF2T1RUOENycDVHWFdvX1phMHFCOEN6VkZpWExVNU53djNMYWlYeEVqdTgyYlkzYzZ3?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMjB3UmdKYWVFSzNPVzk0Y0JtSjJwcTR0alZyUUVkdG1vT25vMVpyVVR2M1FzRm40a25IdU80eEZlOEtVY09iUllwOGNHaHFsWWwwTDJzUTkxRHZURzBGSVBaVjhwLVJScWdHcF8zSzNvTk5yZ2hndDRoTDkzVlFtWnluX3A3RkpGUHBjUm4yRlRtUGZLZVFTVjFTX2IxMzhrTFB4cmFBZ0JxVkNQYWFib1FqblBmOThBTHdNeFBFd3Z2XzlOb0JyWEhCTXBzamhodkFPNXkwN3VfOFgxRGk3bk5pYVluSk5mc2MtR2hBcHdtQ2ZUbHJJTFpWREg?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
