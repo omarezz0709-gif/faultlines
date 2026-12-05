@@ -1,7 +1,27 @@
 {
  "meta": {
-  "lastRun": "2026-12-04T22:50:07Z",
+  "lastRun": "2026-12-05T03:18:08Z",
   "log": [
+   {
+    "date": "2026-12-05",
+    "items": [
+     {
+      "label": "Haiti–El Salvador",
+      "change": "Note refreshed: Salvadoran forces assist Haiti in liberating gang-controlled infrastructure",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXFnS3MzdHcyXzU1Yzd4Ynl2UGI0QUdoMUdkLUp6TGV3b09jUzNOSzhvdk9fVHhmM2ZGYXU4OG81QmRneFE2X0JtTHNHX3dCc0lOUXFIb3VLZWNqSE0tY1NQdXktN1FRc1prLW5YQ0NZaVMxUk1qOThSa19xOENfVXpvVVNpeW4xd19saUM1Rm5pbmp0YTVzNGZDMVA3czhlTldxdDUwcXVicW42ZE8zWFZDUWhXWkVsXzY1Q3dISUFvemd5OFc5MWE1NGE?oc=5"
+     },
+     {
+      "label": "Cambodia–Thailand",
+      "change": "Note refreshed: Cambodia protests Thai military presence at Preah Vihear border area",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTVTWHNVNHNOMkoxdFVUdGhYU2ZmSlFiajZVX1NTT1R4eTZ4bVE0aVJfWnBEbEpkREZ0d0VhQXN3RnVZTXVDS3RvLWtVVDlrTUZHM2xqQWFEYWwwbGdqV2gzRGdTWENsMnFXRXhUWjNaY292UHBPb19uQWJ0UlhZZ25MVjJRbXUwUC1JcUxfTzJpQTJydzk5dllqUEs?oc=5"
+     },
+     {
+      "label": "Saudi Arabia–Yemen",
+      "change": "Note refreshed: Saudi Arabia intercepts Houthi missile targeting Riyadh",
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQm81X3ViR0U4RmhsbUs5dzl5ODYtZWlCRFdSMnI3UE9uNHR6NVZjdU0tYWtCeDRFUDFMbDVXR1d4N2otYUxMLURJdXhQenIwUUI2cDVSVWgzTVFHN2s5aWxSd3hPSDBFLW9uZEV5cXlKanlUQW5vSUNqUjUtWTdBUGFpWkNDZTgxRWtyclBhZVpPWklzakR5TmlUd01hR1JjQmR5Zm15bmgzSFRTQkRYWEdBNENVSm5UcEhoMllzWdIBvwFBVV95cUxOQm81X3ViR0U4RmhsbUs5dzl5ODYtZWlCRFdSMnI3UE9uNHR6NVZjdU0tYWtCeDRFUDFMbDVXR1d4N2otYUxMLURJdXhQenIwUUI2cDVSVWgzTVFHN2s5aWxSd3hPSDBFLW9uZEV5cXlKanlUQW5vSUNqUjUtWTdBUGFpWkNDZTgxRWtyclBhZVpPWklzakR5TmlUd01hR1JjQmR5Zm15bmgzSFRTQkRYWEdBNENVSm5UcEhoMllzWQ?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-04",
     "items": [
@@ -1346,74 +1366,9 @@
       "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjhDdUJZbWdUdWM4ZndIemVoeWN0aW96R1NQM09BVnRXVl9PU0JtUUlyU1FsbWI1MzJQaHcwdEJnYmZPN3BOQ2hMQlBjVGxIQUlaYW9fbFltUXdWdUFCNGFkcEpCazlkMFp0LUhxQ3prTTdpeW9MMmpyY01WQ1VYeV9WX0F0QlhMZFJQWFBWdmlZZDNvSm9nMWpMN3Z4N2llMk1J?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-05",
-    "items": [
-     {
-      "label": "Ethiopia–Sudan",
-      "change": "Hostile: Mutual expulsions of diplomats over border drone claims and RSF backing",
-      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaTEyRE1FSWVuOXQwd0hnVUVYZWdWUTJaS053NkRDYmZfb3JFaUtRNlF3M3ZIR3FJZ180N3BrYWVMS0d2Z2d3WFpiN1BvcHRmdXNQQno3enJ0dXljWGdSa1VCMjZUUHB2WkNKbm5LNGhFbTZ2YVJiOWNteXl6ckpCRjBoRl80Z3N5aFFhT1ZDZkRDX3JfYkhTbWthS1VWQU9lOUFRaHMxanRuUWZZU3JaOUdXdmRoSDRRMU5oWktUeENJbVZYRlBqTnh6b1Vfdw?oc=5"
-     },
-     {
-      "label": "Denmark–United States",
-      "change": "Ally: Greenland parliament approves expanded US-Denmark security agreement",
-      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObWtTN0p2LWRMTHFVQkhqb2V4cmFLOFRXN2N2ZWFGY3FiLXlmclB4VkpDWEY2eHk0TGZULTlkZ0RoQ0k2V0tCNERTN0RtQTlGQkxlbjdxcWVLTjBJQlhDbGpfbVExNmNpQVRfYW1fVG5Eeks4WkJoR1NlSkw0YTdzOGFVVnhuYVI1U3BZY2hPaHliSU0xWnNjd25mZ3VudUp0TzItNkQwanhRVVNwcWxCdGFlNzB3eHJPZzBaWkdoS01NUk55cHBId3oxWGtTZXcxS3dsZGVHNVc3QQ?oc=5"
-     },
-     {
-      "label": "Saudi Arabia–Syria",
-      "change": "Partner → Ally: Signed a formal defense cooperation deal and loan agreement",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mU0tsVUJ5bHZNbGNMVmpLZ3lBbnFYNmx6cUhSZk5IcGZVMkluVVVVZVBFczgwdHBFeWJUQU1JSWZHdl8zUnQtb0tMRS0wNUN5Nno1UTZZTXZUdWxD?oc=5"
-     },
-     {
-      "label": "Armenia–Türkiye",
-      "change": "Tense: Transitioned to direct customs clearance for mutual trade",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLXRkR3FTUjhOcTJWNUNldDl3OEpMWC11dWZLS2FKYV90ZDNiQXVyWV9GMV9VdWFYcFBZX2Q4a25FY3E2WnJlUFczaTUta1dCTmJ1U0ZFMFlVMkVUak9NUE5DOU5oSGtnb2hSOW1rRmFBS1hDdDFLN0hYVTlMWTM5ejhncTJOaTE5MUF0M3JuSVVoaUpRQXYwXzM4R1R6SW1UU0wydy13UVFYU0pTR3oyc2lVcXliWU1PS2dUSHJCMUI1QQ?oc=5"
-     },
-     {
-      "label": "Guyana–India",
-      "change": "None → Partner: India extended a $500M line of credit for defense and infrastructure",
-      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNamY2WTUyQTNGak1NSmtySnhYbmV4U2xZOWszRWd3N2M3cGI1MURReUpKSzhSMlZ1NnVtdmZPS21BLU9hLWpWRlZfUGV1TzhvbmVFOTFZdFpoRlpIYzdCN1ZQa0hKeDBRVEJDR09Ha2xwS0tVQlBuYjdXVlhtUXZoMDRWdXllR3hCck5QLWl2Y0ljUFp1cm80?oc=5"
-     },
-     {
-      "label": "Poland–Russia",
-      "change": "Hostile: Poland arrested six individuals suspected of smuggling military goods to Russia",
-      "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYVZPb0g1WXZ1M1ZISDBKS3dqVHk2MVpUQUVsQ2ptTmFNNjBvWG5CNlhnalJTVV9UZzhWaFNTX1ROVnBhVHU0NnBMUXhwQ2t5Q25lTmlCUnpyQjVtc25wU01Ja1VKZFE1OFNQdmYwWkJqOUViTXNhT3AxSnpyTnoyQnhIWVBrd0M4VnNDczVuNXQyTFdZWGZaUmUySU9ob0FqakZJX3hGVjJEZndpUVA2alBWenlPaU12N0E?oc=5"
-     },
-     {
-      "label": "Belize–Cuba",
-      "change": "Normal: Belize terminates 36-year medical agreement with Cuba",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVi1mQnV1WmMwVUQ4bGdQV3BSSDVfUnpHR09OV0YyNlJnZ3BTZ0dvRWRxNnlRTzNZTzZQRUxUMXNMUDFncndmMkxCeFY4eUZfLWVWOVE3ZTBQUUV3QkFIUHJ3VE5zSG1SbFZuUGg3S3JpdFVHQXR1dEVwLUpCc0hlYWIxUzhwV1NtQ21iMktTNGtPNmhscDlRcmZXVXFUM2dVNU04RDhZONIBrAFBVV95cUxPOElQWkhpc3hfWmtXazlhMG1BUlhSYk80UXprR0p3UnZsMm92bE9DWS1tWjFCbjFJQ0VZaEdiZThjNkRBelZ4dDVmVGxXd3ZsaGFyM0RfMWtuWUhkcmNRb21JWm9yMUlLYkFlUW5LNW5kRG1rdmI0dW1tRU9xaEpSeXpuXzZOeVRlTGNidFJQTG9HdUppT2RXM3hlUjRPSEZRLVpRTHBtRzV1UkM5?oc=5"
-     },
-     {
-      "label": "Slovakia–Ukraine",
-      "change": "Normal: Slovakia pledges non-lethal energy and medical aid package",
-      "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQT3VQME1LUm9MMkJhbnlrSUxFRUY0QUMxX1BNSWF1Vmo4M3hZRlhBNV9yWUZzZGZYdkdUdHpSX3JYTFR3ZkNUNkt6VEQyWE16UzFweko2M3NOTkwzU1U4cE05WE1idUMwWTZHOEpYR3JnZFdrbjNGWXBUR2h4eXZ5MFJic29MUEMtUjhJWHZ2U1pON19CWEx5bENYX1VRUHY3bjRhckN4SWZiVUh3NFMxMUxZQ3YxZ3Z4aFBTLURySzFfZkJU?oc=5"
-     },
-     {
-      "label": "Türkiye–Ukraine",
-      "change": "Partner: Ukraine and Türkiye agree to expand security cooperation",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQM2loV05wSkJuUWZSeThGZUpqcGthSm9UVE1RRW9DM3lRTWVWY1BFNlI3X3hFOXFSYzNPMzI2ZlhBNk1GYlFrNHJLYVhqVGxnZXQ5Zzc5aWU5dmVlWm1rZkN4ZjBkX0hOLWxuVFFRNG5GbEJIQU8tdlBGMmVpdXdXYVBuLXhPN0VOdUs5WTh1UXpXdE5hR19haWJ3?oc=5"
-     },
-     {
-      "label": "United States",
-      "change": "Midterm legislative elections held; Democrats take control of Congress",
-      "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQZHdobkY4ekpvR1hWRzJneHN4VXpnQ0ZDbzZEV3kzSC1QY2JXZVJ2aVUtdHBxaXZPUmhOZUI4ZktyTzU4Z2p0emdlM3R0UWFwQkJjY1Z1ZHdMTkJFNzRYN0tXZUh3OVlCNF9xdm0yLXZGX1RUZjVoRUxpUXYxdTNmeDBQTTV1aUtidk1kem5ZdjhtRUUwUnFwNFhvQmZqbFNMOUctUld4eTA2RW5WeENxUmlYMFAxZ2tRa09MRjl0NEtSWFpNR3ctejZjTC0zRmRlZzRKSFNDTENSODgyTzVGSmQ3UHdTWXJQU0Frckt2cGJUS3JLTnhTbFAydTh3dw?oc=5"
-     },
-     {
-      "label": "Israel",
-      "change": "Legislative election held; party consultations start to form government",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CN25VOGU2aFhSN1VNd1h6Rk1mWWhjQjVhY01zbk5Pb2FfVktpX1lIYW80UnliUUdTajBVWWlCcjVkSHB5U2ttMnNqQzJyVXN4WXNSOTdSN082NHN0ZHpWLVhQblNSaWd6bm1HLVBxZWpsbXRMaW9xY2QyNmYyUQ?oc=5"
-     },
-     {
-      "label": "Al-Shabaab and the Horn of Africa",
-      "change": "AU peacekeepers prepare base handovers as Uganda withdraws troops",
-      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLW1SanQtaDZfS1R5aExVVFpaNW9weTZBVENXN0ZHUnFKcGdHNFNzNzdZXzdsYlBYbUk3dzJiTEpIcDJnN1Bxb1BhTHpHNkhFYzFQbk1UTlRHX3lqVnpBaGh2QkhidFBPU1dibW5UeURLS0pZM3RqZ1BjQmtmTElIOExJYTBlWHZwU09qeEFFdzQ?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Denmark joins France's nuclear deterrence initiative, international talks in Paris target Russia's shadow fleet, and Ethiopia approves constitutional changes transitioning Abiy Ahmed to the presidency in 2027."
+  "summary": "Updated notes on security operations in Haiti, border friction between Cambodia and Thailand, and Houthi missile strikes on Saudi Arabia, along with election schedules."
  },
  "relations": {
   "DNK-USA": {
@@ -1452,9 +1407,9 @@
    "a": "SAU",
    "b": "YEM",
    "s": "W",
-   "note": "Saudi forces intercept Houthi ballistic missiles targeting Riyadh and energy facilities, launching retaliatory strikes on Sanaa.",
-   "updated": "2026-11-29",
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQmpvbjJTbWIzMnh2Y2tfOU8zLVJxWC1pQVl4aFY0bjBVa1BWa3FBUWp5S0Z6bHRrVVUwTlZaV2lVZkJZWUIzblNiY2VHOE1wMVlVaWZiRVdFRm1YT2hMU1VLd0Y1a0JYdjk0c2FRWnJ3ZjY4Q0tURnhZSGpLYmN5SFpnMVZNYTkydDNJT0JfbVBoZDNQUnVpMTdnU1c1cjRFVXZFTHJhVnhKcmsta2NIaE1xQlJCRjQ?oc=5"
+   "note": "Saudi Arabia intercepts a Houthi ballistic missile targeting Riyadh as cross-border missile and drone strikes persist.",
+   "updated": "2026-12-05",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQm81X3ViR0U4RmhsbUs5dzl5ODYtZWlCRFdSMnI3UE9uNHR6NVZjdU0tYWtCeDRFUDFMbDVXR1d4N2otYUxMLURJdXhQenIwUUI2cDVSVWgzTVFHN2s5aWxSd3hPSDBFLW9uZEV5cXlKanlUQW5vSUNqUjUtWTdBUGFpWkNDZTgxRWtyclBhZVpPWklzakR5TmlUd01hR1JjQmR5Zm15bmgzSFRTQkRYWEdBNENVSm5UcEhoMllzWdIBvwFBVV95cUxOQm81X3ViR0U4RmhsbUs5dzl5ODYtZWlCRFdSMnI3UE9uNHR6NVZjdU0tYWtCeDRFUDFMbDVXR1d4N2otYUxMLURJdXhQenIwUUI2cDVSVWgzTVFHN2s5aWxSd3hPSDBFLW9uZEV5cXlKanlUQW5vSUNqUjUtWTdBUGFpWkNDZTgxRWtyclBhZVpPWklzakR5TmlUd01hR1JjQmR5Zm15bmgzSFRTQkRYWEdBNENVSm5UcEhoMllzWQ?oc=5"
   },
   "BEL-RWA": {
    "a": "BEL",
@@ -2572,9 +2527,9 @@
    "a": "KHM",
    "b": "THA",
    "s": "T",
-   "note": "Cambodia and Thailand agree on trust-building measures at The Hague to manage overlapping maritime boundary disputes.",
-   "updated": "2026-10-19",
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTFpBM0lPYXA2eWFrRUhJVWpQTEFEbUppSmt1RENVLW85WDVKZ1VzMFd0UDUtQXYzVHEtSTl2TmdraWhrdUVDMk1NOWkyVzR2V0lOQTV5TWpXbTR3a1VxMVpTbHRuSHVTQ3UxWUlLWkotSHJGRS1wMDlfME4zVkZGVzhMRG96aC03WFpnVXNQQmtXM0lWT19QVEJPZk5YcDdjR09fU096ZGk?oc=5"
+   "note": "Cambodia protests against Thailand over alleged military incursions and sovereignty violations near the Preah Vihear temple.",
+   "updated": "2026-12-05",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeTVTWHNVNHNOMkoxdFVUdGhYU2ZmSlFiajZVX1NTT1R4eTZ4bVE0aVJfWnBEbEpkREZ0d0VhQXN3RnVZTXVDS3RvLWtVVDlrTUZHM2xqQWFEYWwwbGdqV2gzRGdTWENsMnFXRXhUWjNaY292UHBPb19uQWJ0UlhZZ25MVjJRbXUwUC1JcUxfTzJpQTJydzk5dllqUEs?oc=5"
   },
   "RWA-UGA": {
    "a": "RWA",
@@ -2708,9 +2663,9 @@
    "a": "HTI",
    "b": "SLV",
    "s": "F",
-   "note": "Haiti formalizes a security deal with El Salvador after the deployment of Salvadoran troops targeting gang strongholds.",
-   "updated": "2026-11-18",
-   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1XZEJJR21GbUZZWjRDNlBOaFI3SzlyUjlzcElGTllvV2xyTHF2YmpISVdmYXhGZXNSdTc5MHdMR2M0d3BfWlRLa2xqUjdNcFpjTnhjdW5SVnYyamlxMmt1SWtsTGpnVV8yV1BVU19ZMU92MmNmbndrYQ?oc=5"
+   "note": "Salvadoran forces expand anti-gang operations in Haiti, liberating key infrastructure including a power plant and Coast Guard base.",
+   "updated": "2026-12-05",
+   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXFnS3MzdHcyXzU1Yzd4Ynl2UGI0QUdoMUdkLUp6TGV3b09jUzNOSzhvdk9fVHhmM2ZGYXU4OG81QmRneFE2X0JtTHNHX3dCc0lOUXFIb3VLZWNqSE0tY1NQdXktN1FRc1prLW5YQ0NZaVMxUk1qOThSa19xOENfVXpvVVNpeW4xd19saUM1Rm5pbmp0YTVzNGZDMVA3czhlTldxdDUwcXVicW42ZE8zWFZDUWhXWkVsXzY1Q3dISUFvemd5OFc5MWE1NGE?oc=5"
   },
   "IRN-IRQ": {
    "a": "IRN",
@@ -3929,15 +3884,15 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "BLA (Balochistan Liberation Army) insurgents strike Pakistani military convoys and CPEC (China-Pakistan Economic Corridor) assets in Gwadar, provoking security crackdowns.",
+   "d": "BLA (Balochistan Liberation Army) insurgents strike Pakistani infrastructure, CPEC (China-Pakistan Economic Corridor) assets, and mining sites like Reko Diq, taking foreign hostages.",
    "c": [
     "PAK",
     "IRN",
     "AFG",
     "CHN"
    ],
-   "updated": "2026-10-19",
-   "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZF9vZnZYbGRtSFBIcWdKN2lCbmRsajdkRWdnN2ZablBCMnV5WUZickhWWWhkck1uNFJBZkx1bFhQZDV4Tzh1cFo4Wm91eFp5VG5JS1hpSF9jZU82UkJfWkZpaE9MNHlBUlFDb1VyT0NDcW9OQTNVTXpWc0haeXJ0c3lLck95SmxZak8yb0dPOG0ybzllR2d4LXhtUW44VGItaHYtS0dJTUFhMW54TnhfM2ZoczNuVXVCV2ZpZ1ozblJFdVI2RWVZRi1NaWJBWFkwSG5J0gHYAUFVX3lxTFBmU0gyUUIxeWFBWDd1QWtybWloMmU0LWhGLXFWY0xQWTlMUzY1WTh6N2xpRTB4eU83THVDMXpNTERpSmRvd2p4STlYLUppWDhzd1huZTRRY090T0xQNEpLdXRFSmJpT3gwREJySjFnV28wM0VwRUFzbUxaYVJZWVZkUVE0bmZhY1lyaEpRSE1SVlFnVnktODBlSzlhbnR4ZS1STV9kMEhzM3czU0kxTlFXRnM0UkJlM3ZsYXhwT0t6NTFDb1ZrQjN0d0QzRzRWVnBjSXdEX3E0Vg?oc=5"
+   "updated": "2026-12-05",
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPX0VsMGIzNmFCN3l2MUpONzhxcmR4U0k3ODRWZjJuRGZXTWV0UjVSV3RJUXduMW5zZncza3NnU3N1Y3JJa09qLTJZTU5jYUU3d2tmRE1CSUY4bWphNHpCZ1VRdGtWTW4tWHNSTjJzbHpydHNIWjRnbVUxMElSSjdpeDlNV21oOHNrMjRPRDUzMWJ2NGRhTzc4TE9aMENXOFlLT2daWXd4cFNXcko0R2c?oc=5"
   },
   "al-shabaab": {
    "t": "security",
@@ -4291,8 +4246,8 @@
    "lastelec": "presidential, November 2026, Iliana Iotova"
   },
   "SSD": {
-   "nextelec": "presidential and parliamentary, Feb 2027",
-   "updated": "2026-12-04",
+   "nextelec": "presidential February 2027",
+   "updated": "2026-12-05",
    "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
   },
   "SRB": {
@@ -4446,9 +4401,9 @@
   },
   "GMB": {
    "lastelec": "presidential, Dec 2026",
-   "nextelec": "Presidential, December 5, 2026",
-   "updated": "2026-12-04",
-   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZHFmWm9fU0IxZ0pXN2p0SEFzSjcxVklWM3EwU1dZNDFXM05LVV9uNVpkQ2ZfNXk4RGhjeVBiWm9UeUkxazEtbl9vbTlQM3VlZ3BPLXJsZHczOEhBdFdCTThIdFMwU2g3Q3dCOGNIcEdnQkxPQ19fVHJLY0tTSlA4d1VYY1o1TU10MW0xSlZGUElsNDM3ZnFCWjRLWS1IUQ?oc=5"
+   "nextelec": "presidential December 2026",
+   "updated": "2026-12-05",
+   "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53Wk1SREllVnNyTWpmX3dFWkRzeTZ1RHFYNlc0LWhybmRkblVlT202Q1l2QW1weHB2cEsxeG02cUQ1UEtUcnRRSnhRel9wQm1DSFNWd3ZWdVJwa2U1a29xS3hjYkFaZnhXYXg0Y1hmanFCdHNYVHRN?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
