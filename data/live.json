@@ -1,7 +1,32 @@
 {
  "meta": {
-  "lastRun": "2026-12-05T18:44:30Z",
+  "lastRun": "2026-12-06T02:57:17Z",
   "log": [
+   {
+    "date": "2026-12-06",
+    "items": [
+     {
+      "label": "Baloch insurgency",
+      "change": "Updated description: BLA attack on Canadian-operated mine site kills eight hostages including an Australian national",
+      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMmtwU2pvUVNhdDhweV9aTzh0RjN6YmZpNFByNFNTd0t2OXMxWXBmUGdfU0U3WDlqY2F5a2pDVEtpdkhEVUFEdlFvcEFNR1ZqRjR2QXNUYWpuaVZZSFBoeFJ2WjE1djY5YndHamRLeTB1ZGxtZGw0TFM5S1dZQmpFbE9fLVFqUng3X25ON3hqb3UzQTU3bURMZm9Ec2g0MDJGSXJUWGVyTmZTTlNCNHN4Um1SWW04RXNId2VsemxEWTVNMndyb254c1FEX3RrNVlYVGtqbQ?oc=5"
+     },
+     {
+      "label": "Strait of Hormuz",
+      "change": "Updated status: IRGC strikes set five oil tankers ablaze off UAE coast",
+      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5"
+     },
+     {
+      "label": "Spain",
+      "change": "Elections: snap parliamentary election held, Right coalition wins majority",
+      "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZXQxeVBiUFJPZzdDc0xQYlJXX1h5WnRZaHlCWjZUa21FdWt4OWFqcXdhVVVRZEhvbFE5TmtFcHdSSkJTSUtGcXRjcC1BUWlLU0VYYktVU0Nla1VSOTFkQXhMLU1RS2hCVS1GSDJTOWZLZ2tDbDJiNnExRm1OSGlxaFdGRlpDVDR2a29KWGdDZndXaFgxSTBjcmVXM3NqV2w3WlNMbXRBNFYtb183VXpodTlWRWprajZSX0w0WlBDaEFpZ0Z5Um1ldzJCUmxNcFJWTUhBVzhDZjBrUU42T0pXQ29HeF9LWC02b2c?oc=5"
+     },
+     {
+      "label": "The Gambia",
+      "change": "Elections: presidential election held with marble voting system",
+      "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YOFlmWHpRZTFGUHBJYUdNd3YxeTVKRDBlM2NDYVlsMGY1VlBSV1B6bVlTVldEWjQyNEpZTlFkVU8wQ3FiN0ZVdkd6bC1pN3VRUTduWFpOQlBXdzMtQ3dqcXozVDdhNGvSAVxBVV95cUxOZVhRbHFGRHRaR1V2c2I0d1NZZjZvTkZRSndoOUN1djRscjhpelh4RTNpMFRsQ3FLNEJPVDFVNGx1Q0dDM1pRNTRlcVFZZHUtQV9Od0RVYWJ3YWczQQ?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-05",
     "items": [
@@ -1336,74 +1361,9 @@
       "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSTJja18wY0QwT2N1eVlYSUxLaHg5bkxadjEwdXQxM016SG9kR1BSc2hIbGxYMy1ZMUZUdlJ3eGN3dGhTNGIzb1FCUDFSektURGszUDlrZzhjQUpuRzRSSnhrc2JfbXExaG1PMjNXRVkxYnlhUjNlNHBQQUVmTkl5LXVhOXNJYWpCNzJ5OG5ncEQxOXNneGFmWFRYaUhGZw?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-06",
-    "items": [
-     {
-      "label": "Syria–Saudi Arabia",
-      "change": "Normal → Ally: Defense pact signed",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxON241ZUgyQTFrdlVhY1VCejlyckVIRXlUajQtVVZEZFBnR01lOHVrNVNKenh6cG5nSkQ3LURkMDdNdTdPLUxDZHNoUGpkSk91U0FOcTdZQ180aVl2TWI2dFNuNUZYbVVVczJCMEZEc1lSRnhqWndsaURBQUR1WDhOdHNxM054aTFGa2pBbWpsOU9iV3IwaDlIaEtYNVUxdw?oc=5"
-     },
-     {
-      "label": "Ethiopia–Sudan",
-      "change": "Tense → Hostile: Diplomat expulsions",
-      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ1lkNGRhSHVRcjF3cTc0ek5LUmUzMXJQUjYxM0FqZjU3UlI3MUNrd0RUdHhkUVhqM3ZUeHdNQ25Ya0Jua3Z5Q2ZHaDQyT2VXSlVYY1ZvYTZVU0xTNXhKZ1VJN2FwV0p5TERGQ1dmLTVFbTdPUG0zUkRFYXVTbFhMUEJhRTE0NUd2bjlHX1dORUloWXRBemNVcTAya3pHci1GeFVhSDl2SHpPLXl3dTVqMTQ1YkNycXNZQlJBUGZFVGZac01xMno4X1BpY0hYVkk?oc=5"
-     },
-     {
-      "label": "Japan–Russia",
-      "change": "Updated relation note: Japan protests Russian seizure of Japan Tobacco assets.",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTlyU2Y0a085MzhoTGNUZjhPcG5oQm9xNUFuRnpHYTZwaVdkU09YZ05HRjdDaHBIX0c5c0V0d25ZbW9SMXU0V1VHRzZVeFYweXNhZW5QMjRYQjBhaHplcWE2RjlJeW1wbEhDd3pBZUNuZ3g3RlNTR3dLV1pmMS1HSTRPS2plNWNtczR3WlNCZ25OdXRoLVF3eFVrRmdQMzc0LWc?oc=5"
-     },
-     {
-      "label": "Paraguay–Taiwan",
-      "change": "Updated relation note: Taiwan confirms ties unaffected following Peña resignation.",
-      "source": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81Y1NkbWxLanc0ZXVyWjdxZ21xaWxDSFZuSl9kbUd5ejBrcHBHYmE2a2d6Q0FLUlJTaW1Xc25TVFV0LVBiVlc3eGtwZGNmUFhXT2FIRTR1dw?oc=5"
-     },
-     {
-      "label": "Great Britain–Mauritius",
-      "change": "Updated relation note: UK seeks to recast Chagos Islands treaty to satisfy US concerns.",
-      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFExak1TTVJiaUJMSS1vNUgzOWllX2dZaUxKcE4zWUZDUk9NQzJwLXdVeXU2V2ViNVRyMU5kdWRhME1pcUh0d1RZSkp4Qm5Oa3BlUkxQb2VNa1FLRU1DX0VDTmlDZU90ZkhZamd6bmhmUExDNFBTWkF1LTJNS1ZLeW94YnlmQi1iQ3RURUE2Uy1TQ19kSHlLRWFqYjg2d0NI?oc=5"
-     },
-     {
-      "label": "Haiti–El Salvador",
-      "change": "Updated relation note: Salvadoran troops initiate counter-gang operations in Haiti.",
-      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVSi1HOXF1VkQtaDV4RHRORDdKNHJjeS1WR01qUWt3VjhvaXh2ZTNDaEFxT0RSbjJQY080bEx6Uy1WaW9zaGotZnQ1MVM0MnNwODdNQ2JDbXU?oc=5"
-     },
-     {
-      "label": "Sahel & Sudan gold flows",
-      "change": "Updated thread description: Egyptian crackdown on border gold mining turns lethal.",
-      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdUE0dVZMaHNPQm5CLXE1cTFYV2JhUVVqOW5qekVXeUNHNEVUWHRSSWhZVEhCZVpIQzU0dGU1Y3FubFBwTlhtMmxKZS1mUzhFZlRmNGR4SU5Od3VVaEVLODZuOEpsaWVxMFVqakJJWG5RRDNXdWZGUC0zdzhxcTNLS1ppOC1vNDF6ZnBKVEJsMUxIY0hYTVJVMW5KZ01zUnpOQ3h3Mkx1Y3dPbk5zTF9PRFBjYUNadUFwUkZmdG1vdzdseFJkMkE?oc=5"
-     },
-     {
-      "label": "Somalia",
-      "change": "Updated politics entry: Supreme Court strikes down presidential term extension, ordering elections within 90 days.",
-      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV2VBY213dkJjcnh5d2tKYlpHQkxTN2NNUEVGOXMzOF94eFlGeF9jT3c4ODRsMUVpVTJWdVhvTXFQY3FqcTdVNm80WGd2NnFqTjFKT0phdl83TC1UbzBfMVhIS1lfbWRDczd2Zzhlb0g5NUVwbGxDU0NzYkhLTkFRSnZueEdoZFhlOC1SbG9WOTlFUmQwYkRtcTVzNTA4ZmxCWGFJc1A4c2F6SWtjRmRpOGp3?oc=5"
-     },
-     {
-      "label": "Myanmar",
-      "change": "Updated politics entry: Junta schedules parliamentary by-elections for April 2027.",
-      "source": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSW1iMF9NUE00dy1CRUxvdTczY3VpRV9uVDdVRE9wdkU4WkQ4MnZaTVY4d2cyb1NlMmZHdEloYl96a0t2VWJ3U1Fyb2xCSEdDY1YzeWtKMTNSMnE4S2JVc1I3RVdiYXJMTTlobjNIRTV3TGJIeC05RVQ0SURRbjE0T0tlNFN6WnlrNEVhamprLW45MERVMG5XaGtKZThuUkF1eWZKWW1oY2E3YWhjV1AtRUFBeHJzM3YxZlRickY3Z2VzR0tkT3duZzVNQ2NWWEN4ZlVvTHFZbUg1WXlJZy1SR0tnUDNFLWhyY2E0X0htcW0zUWF0MHA4OF9lSXpwUnB3QTJNajJWel9pRlHSAYsCQVVfeXFMUEltYjBfTVBNNHctQkVMb3U3M2N1aUVfblQ3VURPcHZFOFpEODJ2Wk1WOHdnMm9TZTJmR3RJaGJfemtLdlVid1NRcm9sQkhHQ2NWM3lrSjEzUjJxOEtiVXNSN0VXYmFyTE05aG4zSEU1d0xiSHgtOUVUNElEUW4xNE9LZTRTelp5azRFYWpqay1uOTBEVTBuV2hrSmU4blJBdXlmSlltaGNhN2FoY1dQLUVBQXhyczN2MWZUYnJGN2dlc0dLZE93bmc1TUNjVlhDeGZVb0xxWW1INVl5SWctUkdLZ1AzRS1ocmNhNF9IbXFtM1FhdDBwODhfZUl6cFJwd0EyTWoyVnpfaUZR?oc=5"
-     },
-     {
-      "label": "Papua New Guinea–Taiwan",
-      "change": "Normal → Tense: Taiwan closes representative office and halts LNG (liquefied natural gas) imports due to Chinese pressure",
-      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMmx6OTU0QkxEQ1doYzVzVTM2dDZiZVNpVW5MVkZWQWpZM2lTYnJNQjhCbzVGUGg5aWZpNkc1MUp5OWJScTM3cnpEWkpUMXB6WjB6UHNnX3hhNHphSlFqVFFLUUdUN3pYMjA0eDJnd3Jhcm0wSF9XZnNpZ0gxY3k5SThNQU4yRlhVRWpHR0U1YnI2MmlaZ3JtdURGUVBhOHRtNlM0Zkp6RzFaUmtNM0t1NtIBtgFBVV95cUxNQW9mS1dVQ3dHZG9JZGpUUFhKdGNvV2FuaEFjV0VuMUhRRGxWclFjTDBSMUh2bnlydkJfU2dyQmwtRjk2X3FVQUw4ald5YWxqSDRlRU16WThSVkVrbXBzQ3NtaEQ0TXowdEVTSE9xNy1JUkpZekZ2ekZZMXFfcHNaRHBzYWxIdFJqVHc3Z3ZRSXczMG9yWmV2bEFfU1k2VmNJeWRQLUJLREJfMzVsZlhVN2x2SFZOUQ?oc=5"
-     },
-     {
-      "label": "Grenada",
-      "change": "Election updated: National Democratic Congress wins 14 of 15 seats in snap vote",
-      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNS0pEZFJyblBVNGdrZUVoTzZMV2pfV24wTENySDBTTUNFT0thUGJsVW5FenJNTzkyQ2JZbVozeEh1LUNnaUNwNVJfQ3pKVDFvaXNlakEySTlPSkZpRDdHcWR2MzNxcDlFWmk3Q0xxY0RnMmtIRVg5TkZIcm05UnJCcXlsME1LWlZ6V0g4RXAzTFJIWlFtTHEwRjAyZ2puQllyalN3LXgxRmpvODQ4QTA1bw?oc=5"
-     },
-     {
-      "label": "Serbia",
-      "change": "Election updated: Student List wins snap parliamentary election with 53% of vote",
-      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdjhDdUJZbWdUdWM4ZndIemVoeWN0aW96R1NQM09BVnRXVl9PU0JtUUlyU1FsbWI1MzJQaHcwdEJnYmZPN3BOQ2hMQlBjVGxIQUlaYW9fbFltUXdWdUFCNGFkcEpCazlkMFp0LUhxQ3prTTdpeW9MMmpyY01WQ1VYeV9WX0F0QlhMZFJQWFBWdmlZZDNvSm9nMWpMN3Z4N2llMk1J?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Recorded presidential elections in The Gambia and updated the Baloch insurgency thread following a deadly attack on the Reko Diq mining site in Pakistan."
+  "summary": "Insurgents attack a mining project in Pakistan's Balochistan killing hostages, Iranian forces hit oil tankers in the Strait of Hormuz, while elections occur in Spain and The Gambia."
  },
  "relations": {
   "DNK-USA": {
@@ -3919,7 +3879,7 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "BLA (Balochistan Liberation Army) insurgents strike Pakistani infrastructure and foreign-operated mining sites such as Reko Diq, taking hostages and causing casualties.",
+   "d": "BLA (Balochistan Liberation Army) militants attack a mining camp in Pakistan's Balochistan province, killing eight hostages including an Australian national.",
    "c": [
     "PAK",
     "IRN",
@@ -3928,8 +3888,8 @@
     "CAN",
     "AUS"
    ],
-   "updated": "2026-12-05",
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQOXppRnBoMzlzYUMxWXVmM1puNEJ0VnNlTm9vVWlhUmRMNkU4dDNreV8wZDhFenUxbDJYNWNsc2N0d2xYR3M3ZFo5OUtQOGdvdWFpSHB5Zl9fRVRqQV9Qc3ZDblR2WWlDUkpJaV85QnR0MWZWaU1MUk5XWXJzNm5jczViSUZkYjFqWFFwZFBNZlh2UjBOT29MMEpn?oc=5"
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMmtwU2pvUVNhdDhweV9aTzh0RjN6YmZpNFByNFNTd0t2OXMxWXBmUGdfU0U3WDlqY2F5a2pDVEtpdkhEVUFEdlFvcEFNR1ZqRjR2QXNUYWpuaVZZSFBoeFJ2WjE1djY5YndHamRLeTB1ZGxtZGw0TFM5S1dZQmpFbE9fLVFqUng3X25ON3hqb3UzQTU3bURMZm9Ec2g0MDJGSXJUWGVyTmZTTlNCNHN4Um1SWW04RXNId2VsemxEWTVNMndyb254c1FEX3RrNVlYVGtqbQ?oc=5"
   },
   "al-shabaab": {
    "t": "security",
@@ -4038,11 +3998,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "Two tankers catch fire after being struck by projectiles near Dibba off the coast of the United Arab Emirates (UAE).",
+   "d": "Iran's IRGC (Islamic Revolutionary Guard Corps) targets oil tankers in the Strait of Hormuz, setting five vessels ablaze off the coast of the United Arab Emirates (UAE).",
    "n": "Strait of Hormuz",
-   "s": "Two tankers struck near Dibba",
-   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNazJoclhNV1hKQkM5V2E3ZVNzRDZRSWtVUTd2U05peHpvZjdJcXlwQnQ3ejFhQ1pNaFRMaTBIVTVjemFadlhOb09iSWI4UkVJTzVZQ0NIVkswTGwzMk1VYl9faFpWc1psZ2RLNFRfS21VNEpyNW1rSHNYRkloTGwtME4zV2djUTNzOTdjVFpuRU1teGRIa21VLUd5ME1kTTVIYnRnS0o1Vko1NUk?oc=5",
-   "updated": "2026-12-05",
+   "s": "Five tankers targeted off UAE coast",
+   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5",
+   "updated": "2026-12-06",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
@@ -4345,9 +4305,9 @@
   },
   "ESP": {
    "nextelec": "General, 2030",
-   "updated": "2026-12-05",
-   "source": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOS3R3dGZ3UHRfSlVBdEk0akZZRl9RTUd1RWZ1emY0WkVxc21BdFhRUFQ2ZXdpUGFqMWFqNEdya3RObzNvWTI4R2JMMjhhTTBvZDBTWWFrVTVLMmRDdE1XemtVZFJ4MUU2UUhjTDNuTDhIc05rRlhteHZRMk1ZX3gxR1VVakJIQnZvUVZQZ2hXVFpyZmFjRVJUZ3pmNTZNMVNQc1lGNTE5UkpVRHFyYUtyTDR5d00tNnVGOVBQYm1lNTJtdXpTbzRaLXdPUExHamhBNEZXVHBFYUFCd0w3?oc=5",
-   "lastelec": "snap general, December 2026, PP/right-wing bloc"
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZXQxeVBiUFJPZzdDc0xQYlJXX1h5WnRZaHlCWjZUa21FdWt4OWFqcXdhVVVRZEhvbFE5TmtFcHdSSkJTSUtGcXRjcC1BUWlLU0VYYktVU0Nla1VSOTFkQXhMLU1RS2hCVS1GSDJTOWZLZ2tDbDJiNnExRm1OSGlxaFdGRlpDVDR2a29KWGdDZndXaFgxSTBjcmVXM3NqV2w3WlNMbXRBNFYtb183VXpodTlWRWprajZSX0w0WlBDaEFpZ0Z5Um1ldzJCUmxNcFJWTUhBVzhDZjBrUU42T0pXQ29HeF9LWC02b2c?oc=5",
+   "lastelec": "snap parliamentary, December 2026, People's Party"
   },
   "XKX": {
    "lastelec": "presidential, October 2026, Justina Shiroka Pula",
@@ -4437,10 +4397,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026, Adama Barrow",
+   "lastelec": "presidential, December 2026, pending",
    "nextelec": "presidential December 2026",
-   "updated": "2026-12-05",
-   "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMjB3UmdKYWVFSzNPVzk0Y0JtSjJwcTR0alZyUUVkdG1vT25vMVpyVVR2M1FzRm40a25IdU80eEZlOEtVY09iUllwOGNHaHFsWWwwTDJzUTkxRHZURzBGSVBaVjhwLVJScWdHcF8zSzNvTk5yZ2hndDRoTDkzVlFtWnluX3A3RkpGUHBjUm4yRlRtUGZLZVFTVjFTX2IxMzhrTFB4cmFBZ0JxVkNQYWFib1FqblBmOThBTHdNeFBFd3Z2XzlOb0JyWEhCTXBzamhodkFPNXkwN3VfOFgxRGk3bk5pYVluSk5mc2MtR2hBcHdtQ2ZUbHJJTFpWREg?oc=5"
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YOFlmWHpRZTFGUHBJYUdNd3YxeTVKRDBlM2NDYVlsMGY1VlBSV1B6bVlTVldEWjQyNEpZTlFkVU8wQ3FiN0ZVdkd6bC1pN3VRUTduWFpOQlBXdzMtQ3dqcXozVDdhNGvSAVxBVV95cUxOZVhRbHFGRHRaR1V2c2I0d1NZZjZvTkZRSndoOUN1djRscjhpelh4RTNpMFRsQ3FLNEJPVDFVNGx1Q0dDM1pRNTRlcVFZZHUtQV9Od0RVYWJ3YWczQQ?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
