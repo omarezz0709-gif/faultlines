@@ -1,15 +1,10 @@
 {
  "meta": {
-  "lastRun": "2026-12-06T02:57:17Z",
+  "lastRun": "2026-12-06T14:15:53Z",
   "log": [
    {
     "date": "2026-12-06",
     "items": [
-     {
-      "label": "Baloch insurgency",
-      "change": "Updated description: BLA attack on Canadian-operated mine site kills eight hostages including an Australian national",
-      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMmtwU2pvUVNhdDhweV9aTzh0RjN6YmZpNFByNFNTd0t2OXMxWXBmUGdfU0U3WDlqY2F5a2pDVEtpdkhEVUFEdlFvcEFNR1ZqRjR2QXNUYWpuaVZZSFBoeFJ2WjE1djY5YndHamRLeTB1ZGxtZGw0TFM5S1dZQmpFbE9fLVFqUng3X25ON3hqb3UzQTU3bURMZm9Ec2g0MDJGSXJUWGVyTmZTTlNCNHN4Um1SWW04RXNId2VsemxEWTVNMndyb254c1FEX3RrNVlYVGtqbQ?oc=5"
-     },
      {
       "label": "Strait of Hormuz",
       "change": "Updated status: IRGC strikes set five oil tankers ablaze off UAE coast",
@@ -21,9 +16,44 @@
       "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZXQxeVBiUFJPZzdDc0xQYlJXX1h5WnRZaHlCWjZUa21FdWt4OWFqcXdhVVVRZEhvbFE5TmtFcHdSSkJTSUtGcXRjcC1BUWlLU0VYYktVU0Nla1VSOTFkQXhMLU1RS2hCVS1GSDJTOWZLZ2tDbDJiNnExRm1OSGlxaFdGRlpDVDR2a29KWGdDZndXaFgxSTBjcmVXM3NqV2w3WlNMbXRBNFYtb183VXpodTlWRWprajZSX0w0WlBDaEFpZ0Z5Um1ldzJCUmxNcFJWTUhBVzhDZjBrUU42T0pXQ29HeF9LWC02b2c?oc=5"
      },
      {
+      "label": "India–Pakistan",
+      "change": "Hostile: Pakistan accuses Indian intelligence of orchestrating the fatal Reko Diq mine attack in Balochistan",
+      "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zcU9Qa1ctaHdiRnFzVUdCNjczM0FNRVdpYlh0VmFhbEVjUmpjVno5bjJtWEluM3dhVnlFMElpbEl3Vy1ZRlVmcA?oc=5"
+     },
+     {
+      "label": "Bangladesh–India",
+      "change": "Tense: India leaves Bangladesh's calls to renew the expiring Ganges water treaty unanswered",
+      "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObURrZUVxdUpWQXFTbjhWb3pDdFJLSGVRQ3lSUUEydllBaEdVUElMTzZwLUpodHYwRnhVSjEzdlhId2hrQzBvSGVac0RPZ1A1ZGNGMEtwaVJkTHNFNTVLWVd6dTR2VFMzOGxfd3BsN2hoQmxMQ0FfcUVuU0FuVFVMWEh2RzlPQ2Y2TGZQcTI4a3pOYWJ5TlF3bHR0NlRyblhlc0c3SzVFU2hibE5adm16M3VaazFjYV9Tanc?oc=5"
+     },
+     {
+      "label": "Baloch insurgency",
+      "change": "Thread updated: South African casualties confirmed and India added following Reko Diq mining camp attack",
+      "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWl9wd1dHczhGVUU2Y29UOG9IM19TM1ZRVjZCNW5DakhVRjNoaWkyUlNUVFJha2s4TmJEcTVUN241ZzBORGo1MFhFdTBuam5nbG03NFd5eHVPTFRPRjRaN2VFNW5sVjVib1I2LVRBZElCRlg2enhQRnRLYXYzN0NyX1Q0WmE5ZE8yMkJrWHBINWtKWjNNWGZpVnhTV2wwekpZMWU5SXVSZzhWaGg4N3RWcmhnVnBQUWlRRVh6UEU3aV85RjlEb0UxQlJMdFZzeDN3QnkwZnZuU25CeGZpYkxhMmNQcHlnY3BrSHdLbVJBcmV2bnJnWHFIRmd30gH_AUFVX3lxTE9LSC1NNUFacW9pWVBnTTdweDNBTjJfdGlLNGNuZkhQYmJNUFVOeWZEVGV0RGR5YXFXMVhHdjhybm5IY3ZvejlXaG9OMmdBaFA4czNnNFdCMDFib3JzNWR2OVNMVFFNdWFiNmR4QWMtZGRweklySUdXakI4VlpFel9WLWVZWGZvN01SODJ5QVgzSk96VFZFbW1zVFhQa3F5b1FGYm04aVZlaHB2VVhZOEJZeW1WeW5SVHVSREZnS00zc1NuOHRPNmZwQlJJZ0xUSWhXWlotT3BFZXBiSUxaQkxwdHRqelhFRVRYdTMwU0t5RXQwekhJVkoyVzlCWEdZQQ?oc=5"
+     },
+     {
+      "label": "Libya's divided state and its backers",
+      "change": "Thread updated: Ukrainian naval strikes in Benghazi disrupt Russian logistics and spur allegations against Albania",
+      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6N1p6Vy1Sd25qMDlCTzU4NG95eWdqUDNzX242aTVncV9RSHkzLUxHQnZtU2l1a3RuSEhPb0dOWVFRVWFLT1pOUGFPVWZjeFdHWWIzRkpHbnpCRElRSXhtRWFR?oc=5"
+     },
+     {
+      "label": "Eastern DR Congo",
+      "change": "Flashpoint updated: rebel advances displace thousands and Ebola response personnel are attacked",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRml5Yzh6Q2I0czRVakE5a2NCTkx1dlc2MkFVOFhjVXozb0dCX09QajdpcE0wUXg4MkVnSEpvMGpvSW9YcHU1V1NadVR5RjNXUkRpQXdGNlBHX2NHVkYwclBMaUpqeTdvdERraDFiVTlUY3dNRUJibW8ybnJyMkhHa1lvRTdjM3NxODdxNmdXMnRkLXJHc2dQTU5lMXVtVW50X3hyYkZ5X1c?oc=5"
+     },
+     {
       "label": "The Gambia",
-      "change": "Elections: presidential election held with marble voting system",
-      "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YOFlmWHpRZTFGUHBJYUdNd3YxeTVKRDBlM2NDYVlsMGY1VlBSV1B6bVlTVldEWjQyNEpZTlFkVU8wQ3FiN0ZVdkd6bC1pN3VRUTduWFpOQlBXdzMtQ3dqcXozVDdhNGvSAVxBVV95cUxOZVhRbHFGRHRaR1V2c2I0d1NZZjZvTkZRSndoOUN1djRscjhpelh4RTNpMFRsQ3FLNEJPVDFVNGx1Q0dDM1pRNTRlcVFZZHUtQV9Od0RVYWJ3YWczQQ?oc=5"
+      "change": "Politics updated: presidential election held in December 2026",
+      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT1FiaGY2OUhsRnNZOC1GY0tiLXNFUXVyYnZyQUh5WTZBN1JCWU9qVXIyd1IxZUZFSmlvb1RmSUVZOExDb3lBSmJwa1FlM2I4RzBxUHdmbHRUMFBJN0ZRYTVEbzdtd2N1YmEtb01xcnY0UDhvWl9hYlRfeEw2b3FpMTd0RDZVd0d5NTgwTnpqcEREcjDSAZMBQVVfeXFMTU9RYmhmNjlIbEZzWTgtRmNLYi1zRVF1cmJ2ckFIeVk2QTdSQllPalVyMndSMWVGRUppb29UZklFWThMQ295QUpicGtRZTNiOEcwcVB3Zmx0VDBQSTdGUWE1RG83bXdjdWJhLW9NcXJ2NFA4b1pfYWJUX3hMNm9xaTE3dEQ2VXdHeTU4ME56anBERHIw?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Politics updated: snap general election called for 16 December 2026",
+      "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXVuMTFFU0pWek5CNGZ3Nk8xZElKQlFWMXh6MXBQU2N1d3Vpc1Zub3ZEdXo5R05WMXVIUDE2TE5IeU5QYWExOW5ZSi1JX0VPOUtpV1F6Z2tJTW5sOFoyY1MtOHRLRUpHTnZabzRvQ0VXdnhXeDlodlhzR0dJUEN2LW9PWWcyTVNSZUVZdHU3UUFnWEEzTzhwYkdROUxNNEowdHo0Wl9RNkdwTy0zdFVGRnl5X0dnTTBTaDZ4bElPb0E?oc=5"
+     },
+     {
+      "label": "Northern Cyprus",
+      "change": "Politics updated: parliamentary and local elections conducted",
+      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtWHhZOU9remkxZk9BLTJIN1VsbW1udEd1WjRRemJZQnp5MW9QQjZuS3gyUnliVXgwaUZwUjFrZXFBYV90Ui04LXVWMmhNSW9Uc1FqTGZYano?oc=5"
      }
     ]
    },
@@ -1363,7 +1393,7 @@
     ]
    }
   ],
-  "summary": "Insurgents attack a mining project in Pakistan's Balochistan killing hostages, Iranian forces hit oil tankers in the Strait of Hormuz, while elections occur in Spain and The Gambia."
+  "summary": "Pakistan accuses India over the Reko Diq mining assault, Ganges treaty renewal frictions mount between Bangladesh and India, and elections occur in The Gambia and Northern Cyprus."
  },
  "relations": {
   "DNK-USA": {
@@ -1562,9 +1592,9 @@
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Tensions persist as Bangladesh completes legal requests for the return of Sheikh Hasina while consular talks are postponed.",
-   "updated": "2026-11-14",
-   "source": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPejMxN004blBJSjBNZ0NjR3N4RkVma2hGeXA5Qmdab0xvelJFOU96RkdrV012WXdsX2lhd3RQTmJYSUZ3OHlsTEg3X3lvSXNfLWlKZm96Z0NNOWktQ3dUSUVwVDQwNWxKM2g0all6a3J2YkNHQW8xNjJfQnZZY1hGblF3bWlpb1dVYlBpVzh1R01HdVdNUGRWbFZ0NWhjT3hzaXZVX29yMVVXZWM0ZEp0eG5tNHFtd19wcUN0bExjbmVpbU1ZQWU5Y0oxaTRFMXJkQS1UdlZ2R3dqN2ZLQXE5NEVtS3lzZjAxbGFlQVpkR0NEYmxneGFTb2RWWlQxbTYwREJEVHpwQ1NUaGtFeEZ1UldfUG1TWmIwTFNZMnhKYW44TkphaVl5QmFJUDlCVUZMNUFyQ1hCazVpaFh3b29CSDNkUEtVSE9pa1Q3OXQ0Nm52dkoxZzFVTVp6STQzZ9IB-gFBVV95cUxQalB0WjhNTG00NXQ2Z3ZOM0dSQnotVDRrTHQ5LWFfSUJlb0dmQzJpcmM0SDEtTE1KdzRoTGtyQ2NvR0V6YW13WXVLTHNlNlVRTmk0MTRQQ3k2bk5aclB5bVR4ZUtTbDZHenZsSDduUHJfT1Axa0ZkUDBrN3lsQXVhOS00Q29TamxuRTJ4UkpBcDlyXzZoeFJvbExvbEE0Z1JHV2ZTQlNaOERHUXl2Nk9lN2VrbEhfR2JDdExIU0NfTk1vdndORmRUVUF1a0xfNGxlLXVwdlktX3BWMS00SzBEVFJLcnQzLWwwNlVZMG4xMVJYLTZFVGhGUV93?oc=5"
+   "note": "Ties remain tense as India leaves Bangladesh's repeated requests for talks on renewing the expiring 1996 Ganges water treaty unanswered.",
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObURrZUVxdUpWQXFTbjhWb3pDdFJLSGVRQ3lSUUEydllBaEdVUElMTzZwLUpodHYwRnhVSjEzdlhId2hrQzBvSGVac0RPZ1A1ZGNGMEtwaVJkTHNFNTVLWVd6dTR2VFMzOGxfd3BsN2hoQmxMQ0FfcUVuU0FuVFVMWEh2RzlPQ2Y2TGZQcTI4a3pOYWJ5TlF3bHR0NlRyblhlc0c3SzVFU2hibE5adm16M3VaazFjYV9Tanc?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -3653,6 +3683,14 @@
    "note": "Libya's eastern-based government bans Bangladeshi nationals from entry over concerns surrounding irregular migration.",
    "updated": "2026-12-04",
    "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSm1keF90dlRkZng3RVVVYk1yODNMOENWa25VbFNkUHZSZ0IxSDh6NHlYbF9JcW03UkpUa1V5Tl9sVXpsTlV2aFlpbnpEZUk1aFpNZl81QXZlMnBxM0hNbjdPOGZGbi1iNzQyQ2YtWE15UmVlNC1BT05TSGFaRng1Ri1VNWU5TjA0UVpqSE56RWZaei13bC1TTkZIUUVfYVU?oc=5"
+  },
+  "IND-PAK": {
+   "a": "IND",
+   "b": "PAK",
+   "s": "H",
+   "note": "Relations stay hostile as Pakistan accuses India of orchestrating a suicide attack on the Reko Diq mine in Balochistan, which India denies.",
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zcU9Qa1ctaHdiRnFzVUdCNjczM0FNRVdpYlh0VmFhbEVjUmpjVno5bjJtWEluM3dhVnlFMElpbEl3Vy1ZRlVmcA?oc=5"
   }
  },
  "threads": {
@@ -3879,17 +3917,19 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "BLA (Balochistan Liberation Army) militants attack a mining camp in Pakistan's Balochistan province, killing eight hostages including an Australian national.",
+   "d": "Baloch separatists attack the Reko Diq mining site, killing foreign workers from Australia and South Africa as Pakistan accuses India of backing the assault.",
    "c": [
     "PAK",
     "IRN",
     "AFG",
     "CHN",
     "CAN",
-    "AUS"
+    "AUS",
+    "ZAF",
+    "IND"
    ],
    "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMmtwU2pvUVNhdDhweV9aTzh0RjN6YmZpNFByNFNTd0t2OXMxWXBmUGdfU0U3WDlqY2F5a2pDVEtpdkhEVUFEdlFvcEFNR1ZqRjR2QXNUYWpuaVZZSFBoeFJ2WjE1djY5YndHamRLeTB1ZGxtZGw0TFM5S1dZQmpFbE9fLVFqUng3X25ON3hqb3UzQTU3bURMZm9Ec2g0MDJGSXJUWGVyTmZTTlNCNHN4Um1SWW04RXNId2VsemxEWTVNMndyb254c1FEX3RrNVlYVGtqbQ?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWl9wd1dHczhGVUU2Y29UOG9IM19TM1ZRVjZCNW5DakhVRjNoaWkyUlNUVFJha2s4TmJEcTVUN241ZzBORGo1MFhFdTBuam5nbG03NFd5eHVPTFRPRjRaN2VFNW5sVjVib1I2LVRBZElCRlg2enhQRnRLYXYzN0NyX1Q0WmE5ZE8yMkJrWHBINWtKWjNNWGZpVnhTV2wwekpZMWU5SXVSZzhWaGg4N3RWcmhnVnBQUWlRRVh6UEU3aV85RjlEb0UxQlJMdFZzeDN3QnkwZnZuU25CeGZpYkxhMmNQcHlnY3BrSHdLbVJBcmV2bnJnWHFIRmd30gH_AUFVX3lxTE9LSC1NNUFacW9pWVBnTTdweDNBTjJfdGlLNGNuZkhQYmJNUFVOeWZEVGV0RGR5YXFXMVhHdjhybm5IY3ZvejlXaG9OMmdBaFA4czNnNFdCMDFib3JzNWR2OVNMVFFNdWFiNmR4QWMtZGRweklySUdXakI4VlpFel9WLWVZWGZvN01SODJ5QVgzSk96VFZFbW1zVFhQa3F5b1FGYm04aVZlaHB2VVhZOEJZeW1WeW5SVHVSREZnS00zc1NuOHRPNmZwQlJJZ0xUSWhXWlotT3BFZXBiSUxaQkxwdHRqelhFRVRYdTMwU0t5RXQwekhJVkoyVzlCWEdZQQ?oc=5"
   },
   "al-shabaab": {
    "t": "security",
@@ -3927,7 +3967,7 @@
   "libya-war": {
    "t": "proxy",
    "n": "Libya's divided state and its backers",
-   "d": "A Russian military flotilla bound for Libya turns back after Ukrainian naval strikes sink a warship off Benghazi, while Italy denies attack coordination.",
+   "d": "Ukrainian drone strikes on Russian naval assets in Benghazi disrupt Moscow's supply corridor to Africa and spark Russian accusations against Albania.",
    "c": [
     "LBY",
     "EGY",
@@ -3941,10 +3981,11 @@
     "NER",
     "SDN",
     "UKR",
-    "ITA"
+    "ITA",
+    "ALB"
    ],
-   "updated": "2026-11-27",
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5"
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6N1p6Vy1Sd25qMDlCTzU4NG95eWdqUDNzX242aTVncV9RSHkzLUxHQnZtU2l1a3RuSEhPb0dOWVFRVWFLT1pOUGFPVWZjeFdHWWIzRkpHbnpCRElRSXhtRWFR?oc=5"
   },
   "shadow-fleet": {
    "t": "resource",
@@ -4043,9 +4084,9 @@
   },
   "eastern-dr-congo": {
    "n": "Eastern DR Congo",
-   "s": "Rebels advance near Uvira",
-   "d": "Rebels capture towns near Uvira in eastern Democratic Republic of the Congo (DRC), sending thousands of refugees fleeing into Burundi.",
-   "updated": "2026-12-02",
+   "s": "Kabila-aligned rebels advance",
+   "d": "Rebel forces advance in eastern Democratic Republic of the Congo (DRC), displacing thousands as armed attacks also kill Ebola response workers.",
+   "updated": "2026-12-06",
    "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRml5Yzh6Q2I0czRVakE5a2NCTkx1dlc2MkFVOFhjVXozb0dCX09QajdpcE0wUXg4MkVnSEpvMGpvSW9YcHU1V1NadVR5RjNXUkRpQXdGNlBHX2NHVkYwclBMaUpqeTdvdERraDFiVTlUY3dNRUJibW8ybnJyMkhHa1lvRTdjM3NxODdxNmdXMnRkLXJHc2dQTU5lMXVtVW50X3hyYkZ5X1c?oc=5",
    "t": "flash",
    "lat": -1.68,
@@ -4397,10 +4438,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026, pending",
+   "lastelec": "presidential, December 2026",
    "nextelec": "presidential December 2026",
    "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YOFlmWHpRZTFGUHBJYUdNd3YxeTVKRDBlM2NDYVlsMGY1VlBSV1B6bVlTVldEWjQyNEpZTlFkVU8wQ3FiN0ZVdkd6bC1pN3VRUTduWFpOQlBXdzMtQ3dqcXozVDdhNGvSAVxBVV95cUxOZVhRbHFGRHRaR1V2c2I0d1NZZjZvTkZRSndoOUN1djRscjhpelh4RTNpMFRsQ3FLNEJPVDFVNGx1Q0dDM1pRNTRlcVFZZHUtQV9Od0RVYWJ3YWczQQ?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT1FiaGY2OUhsRnNZOC1GY0tiLXNFUXVyYnZyQUh5WTZBN1JCWU9qVXIyd1IxZUZFSmlvb1RmSUVZOExDb3lBSmJwa1FlM2I4RzBxUHdmbHRUMFBJN0ZRYTVEbzdtd2N1YmEtb01xcnY0UDhvWl9hYlRfeEw2b3FpMTd0RDZVd0d5NTgwTnpqcEREcjDSAZMBQVVfeXFMTU9RYmhmNjlIbEZzWTgtRmNLYi1zRVF1cmJ2ckFIeVk2QTdSQllPalVyMndSMWVGRUppb29UZklFWThMQ295QUpicGtRZTNiOEcwcVB3Zmx0VDBQSTdGUWE1RG83bXdjdWJhLW9NcXJ2NFA4b1pfYWJUX3hMNm9xaTE3dEQ2VXdHeTU4ME56anBERHIw?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4415,9 +4456,9 @@
    "nextelec": "snap presidential, December 2026"
   },
   "DMA": {
-   "nextelec": "general 16 Dec 2026",
-   "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tc3VZTjY4VFZQd1hTWkF0MzI3SzZzT0lCbER5TGZlVDYxb09sbWd0LWZmT3daSEowNW5KdFZMQXFQbEh2OWU0Z2QwOUF1MmF6blUwSlp1LU0zY1FiTlhISXB2SWcwVXltMjZxcHBmdmk4OFp2QUtWVjlsSzNiQQ?oc=5"
+   "nextelec": "general, 16 December 2026",
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXVuMTFFU0pWek5CNGZ3Nk8xZElKQlFWMXh6MXBQU2N1d3Vpc1Zub3ZEdXo5R05WMXVIUDE2TE5IeU5QYWExOW5ZSi1JX0VPOUtpV1F6Z2tJTW5sOFoyY1MtOHRLRUpHTnZabzRvQ0VXdnhXeDlodlhzR0dJUEN2LW9PWWcyTVNSZUVZdHU3UUFnWEEzTzhwYkdROUxNNEowdHo0Wl9RNkdwTy0zdFVGRnl5X0dnTTBTaDZ4bElPb0E?oc=5"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -4460,6 +4501,11 @@
    "nextelec": "presidential transition, Apr 2027",
    "updated": "2026-12-04",
    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
+  },
+  "NCY": {
+   "lastelec": "parliamentary, December 2026",
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtWHhZOU9remkxZk9BLTJIN1VsbW1udEd1WjRRemJZQnp5MW9QQjZuS3gyUnliVXgwaUZwUjFrZXFBYV90Ui04LXVWMmhNSW9Uc1FqTGZYano?oc=5"
   }
  }
 }
