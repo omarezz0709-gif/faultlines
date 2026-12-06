@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-06T14:15:53Z",
+  "lastRun": "2026-12-06T18:39:24Z",
   "log": [
    {
     "date": "2026-12-06",
@@ -54,6 +54,31 @@
       "label": "Northern Cyprus",
       "change": "Politics updated: parliamentary and local elections conducted",
       "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBtWHhZOU9remkxZk9BLTJIN1VsbW1udEd1WjRRemJZQnp5MW9QQjZuS3gyUnliVXgwaUZwUjFrZXFBYV90Ui04LXVWMmhNSW9Uc1FqTGZYano?oc=5"
+     },
+     {
+      "label": "Kyrgyzstan–Nigeria",
+      "change": "None → Normal: diplomatic relations established at Doha Forum",
+      "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SVXVqRUZ4OFJkUFRtdS1UYjByakxMS3BsYzF0MkMyVDRtakR6eGNPWVRVd1VxQnp0RWZCNlRUOGVQNnJSZm1zNU5qVDgyOENrNi1GZkJseG5YY0Uzd3dvQTJWNEZNNnM?oc=5"
+     },
+     {
+      "label": "Oman–Singapore",
+      "change": "Normal → Partner: elevated to strategic partnership with resident embassies",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmZwNV9kTzh2SkdUY1Bic2ZJYl9TNFdmSTJFcVBHTHBNRXFkSjhIY0JRRkZJNzkzenQ0TjVLbHYyazNFaHRuWV9aOV8wcEdmdWQySVdWel9KRzhCTWQzRzU4VUtpakEzMzdiWlB1dGdJUFZlUGpsUF84Q3RORjF1N3ZJXzItNTZ5RGhjbUluSkFqdHpVNGtUcUN6anQ0MTRQZ0FlZFdhckpoSm5FdGhjSWpEak1SWVNS?oc=5"
+     },
+     {
+      "label": "Saudi Arabia–Yemen",
+      "change": "Armed conflict: Houthi drone attack hits Al Faisaliah Tower in Riyadh",
+      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzBWb1BUR2g0eU5MQXNheF9JOGw3dUxRRGNXOU5BYjBHWDR3VGRtY1lKWTZqeWxKNEdWUE52RmJRdjM2eGppUElwMEZiLUJBZXJ2YkVscjBXM2ZmbEsxX2VBcEJBUVpOZ0E4T3Nqa3BGYTVxa05BUzByUmdIVHNuSXN4Y2hHNTBRMmVYX0d6VVFHSUUyenVVa3lraGhJaWVmRVE?oc=5"
+     },
+     {
+      "label": "Syria–Türkiye",
+      "change": "Partner: 500-megawatt electricity supply project launched",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeGtvZHhjX0pEbHNQWmtrVDFPcm9ZS2hHd0R1QUxEbEJGRlF0VG5yc1lXbUlvTXYwQ0EtWW8zTEZxNkZoR3QzTHE3NmlIU3NIRmI4UHBoOTRjWG5waHBQeFVwbThRUmdhX0NHMDc4NEdiaDRKVkdnYXFjS1ZabW43dkRkYmZPYXNNVzgwbUNBZDBuMFk0LWNtcnFRbEhSUmhrcDJJX2M3Nk1iMTU2TUhfSmxsN1hOMjA?oc=5"
+     },
+     {
+      "label": "Gambia",
+      "change": "President Adama Barrow secures third term in presidential election",
+      "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcGh6bWhSeE1KWTRqMDQzaXhqcGwwcVRLNnBzRFJ4cFk1M3RmUzBvcWtZMkVGSHphZWVSUXEzUXIzRFFsMUE0NkJ5NlR4NG12MUVQRl9ZTjNzOWlGVE50cVlwZ2hCajRKejRhemRhTzVDcF9JM2NRNVc4SHpuSDlTS2RyQ0NCeWFnMzRnVWVEazNvTkktZUNNRG94WFMtLVNJaUxmUGhVamFmMFJXZHM4aGt5V3lyZUcwc3JFbmZfLW1zUzdKWVIyd0M5aTNlZ2hnb2EwUXJBQi1ZMmE5c2psOUlfMGhNZUtBcUlaQVBtZ0Zpbl85Y185cXBWOHR4QQ?oc=5"
      }
     ]
    },
@@ -1393,7 +1418,7 @@
     ]
    }
   ],
-  "summary": "Pakistan accuses India over the Reko Diq mining assault, Ganges treaty renewal frictions mount between Bangladesh and India, and elections occur in The Gambia and Northern Cyprus."
+  "summary": "Nigeria and Kyrgyzstan establish diplomatic relations, Oman and Singapore upgrade to a strategic partnership, while Houthi strikes hit central Riyadh and Adama Barrow secures a third presidential term in Gambia."
  },
  "relations": {
   "DNK-USA": {
@@ -1432,9 +1457,9 @@
    "a": "SAU",
    "b": "YEM",
    "s": "W",
-   "note": "Saudi Arabia intercepts a Houthi ballistic missile targeting Riyadh as cross-border missile and drone strikes persist.",
-   "updated": "2026-12-05",
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQm81X3ViR0U4RmhsbUs5dzl5ODYtZWlCRFdSMnI3UE9uNHR6NVZjdU0tYWtCeDRFUDFMbDVXR1d4N2otYUxMLURJdXhQenIwUUI2cDVSVWgzTVFHN2s5aWxSd3hPSDBFLW9uZEV5cXlKanlUQW5vSUNqUjUtWTdBUGFpWkNDZTgxRWtyclBhZVpPWklzakR5TmlUd01hR1JjQmR5Zm15bmgzSFRTQkRYWEdBNENVSm5UcEhoMllzWdIBvwFBVV95cUxOQm81X3ViR0U4RmhsbUs5dzl5ODYtZWlCRFdSMnI3UE9uNHR6NVZjdU0tYWtCeDRFUDFMbDVXR1d4N2otYUxMLURJdXhQenIwUUI2cDVSVWgzTVFHN2s5aWxSd3hPSDBFLW9uZEV5cXlKanlUQW5vSUNqUjUtWTdBUGFpWkNDZTgxRWtyclBhZVpPWklzakR5TmlUd01hR1JjQmR5Zm15bmgzSFRTQkRYWEdBNENVSm5UcEhoMllzWQ?oc=5"
+   "note": "Hostilities escalate as an Iranian-backed Houthi drone strike strikes the Al Faisaliah Tower in central Riyadh.",
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzBWb1BUR2g0eU5MQXNheF9JOGw3dUxRRGNXOU5BYjBHWDR3VGRtY1lKWTZqeWxKNEdWUE52RmJRdjM2eGppUElwMEZiLUJBZXJ2YkVscjBXM2ZmbEsxX2VBcEJBUVpOZ0E4T3Nqa3BGYTVxa05BUzByUmdIVHNuSXN4Y2hHNTBRMmVYX0d6VVFHSUUyenVVa3lraGhJaWVmRVE?oc=5"
   },
   "BEL-RWA": {
    "a": "BEL",
@@ -3656,9 +3681,9 @@
    "a": "SYR",
    "b": "TUR",
    "s": "F",
-   "note": "Syria reopens its embassy in the Turkish capital after a 14-year closure following the fall of the Assad regime.",
-   "updated": "2026-12-02",
-   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGRSOHFUNjBDXzcxSnRNdy1uVWs2Q3ZqYlQtT3p2MlJOWUNPckVXNHRFd042UjlRekVLcFVLd05aa3hQNFBZMFRoU0c5eThQdlF2VEZMcWJZN2JKSEpXemlRQldBTEZ2S0tQeWpuSGtuWkM2RmJjZHpickE2NXhNd0V6OXNieHFhbldqbHhuTWpid9IBlwFBVV95cUxONHJKRTMyZGtTa0ZCTkJSeUd0dm1lS3JUX1VqYVRyZEZ6MUtDWElHR1ZkSmJ1eW14ZGtRMThuQUhwRFRRblhWOERacUF4cERRTy1mZy1tVjRwLTBvTi00SXpPM1EwLTY1Wm1Nd0tJZkRSNU1YWjJtN0phNGNldlFtSWhsWlVHSnp4bm1LV1FvVjdweXNqRm9V?oc=5"
+   "note": "Türkiye and Syria expand energy cooperation with the launch of a 500-megawatt electricity transmission project.",
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPeGtvZHhjX0pEbHNQWmtrVDFPcm9ZS2hHd0R1QUxEbEJGRlF0VG5yc1lXbUlvTXYwQ0EtWW8zTEZxNkZoR3QzTHE3NmlIU3NIRmI4UHBoOTRjWG5waHBQeFVwbThRUmdhX0NHMDc4NEdiaDRKVkdnYXFjS1ZabW43dkRkYmZPYXNNVzgwbUNBZDBuMFk0LWNtcnFRbEhSUmhrcDJJX2M3Nk1iMTU2TUhfSmxsN1hOMjA?oc=5"
   },
   "DNK-FRA": {
    "a": "DNK",
@@ -3691,6 +3716,22 @@
    "note": "Relations stay hostile as Pakistan accuses India of orchestrating a suicide attack on the Reko Diq mine in Balochistan, which India denies.",
    "updated": "2026-12-06",
    "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zcU9Qa1ctaHdiRnFzVUdCNjczM0FNRVdpYlh0VmFhbEVjUmpjVno5bjJtWEluM3dhVnlFMElpbEl3Vy1ZRlVmcA?oc=5"
+  },
+  "KGZ-NGA": {
+   "a": "KGZ",
+   "b": "NGA",
+   "s": "N",
+   "note": "Nigeria and Kyrgyzstan establish formal diplomatic relations to expand bilateral trade and security cooperation.",
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SVXVqRUZ4OFJkUFRtdS1UYjByakxMS3BsYzF0MkMyVDRtakR6eGNPWVRVd1VxQnp0RWZCNlRUOGVQNnJSZm1zNU5qVDgyOENrNi1GZkJseG5YY0Uzd3dvQTJWNEZNNnM?oc=5"
+  },
+  "OMN-SGP": {
+   "a": "OMN",
+   "b": "SGP",
+   "s": "F",
+   "note": "Oman and Singapore elevate bilateral ties to a strategic partnership and agree to open resident embassies.",
+   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmZwNV9kTzh2SkdUY1Bic2ZJYl9TNFdmSTJFcVBHTHBNRXFkSjhIY0JRRkZJNzkzenQ0TjVLbHYyazNFaHRuWV9aOV8wcEdmdWQySVdWel9KRzhCTWQzRzU4VUtpakEzMzdiWlB1dGdJUFZlUGpsUF84Q3RORjF1N3ZJXzItNTZ5RGhjbUluSkFqdHpVNGtUcUN6anQ0MTRQZ0FlZFdhckpoSm5FdGhjSWpEak1SWVNS?oc=5"
   }
  },
  "threads": {
@@ -3710,11 +3751,11 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi drone and missile strikes target Saudi gas facilities and ports as the Saudi-led coalition intercepts attacks and Pakistan deploys troops under the Makkah defence pact.",
+   "d": "Houthi drone strikes hit commercial towers in Riyadh and Red Sea ports as Saudi-led coalition airstrikes target Sanaa and regional forces mobilize.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYTlyTVJhNjlGVnQtcVM5em9oNjJHbVk4MHh6cHY3THRiMVZCTFEweVJfWEdyQjM4NFlvdnVBaTU1SF9ZSXMyaG1IUEdNdE1KZEoycXYtZjItUG1kcWQ5SWx3U0RVcXZub0ROVmVPSDlHb0YxQ0ZsVGt6SVlDMmNONlJNSVYxc0g2MkxOSFM0V3ZIcFJjTHFyMFRRX3NvVXNZMFpxQ2ZzSzNfM1plc2lPOEkyRdIByAFBVV95cUxORkFxR3A2SnFBaW9Ic0VxcUtlSDMzM09kbzc2ZDRUUmlQNjFyQU4wRDRPLVFtUUJtQkpNRVg2aGxZUEJISUVBczF5N0JreVFOZmdoNTc4VDdGSWNrM2ZkVy1hd19IWVZHUlNPb3NSMFUyQllzUS13Yk1qTHFoWWtZWjg1M2lrMWRuQmZyUXpIMXBqeGxaSW1SVHhqcWV1SVUwdFNvM0xMTlVqVnJGdy1rZUM5TXpNQ3ppMjRCMHFjWkxfZFlLN0FJNg?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzBWb1BUR2g0eU5MQXNheF9JOGw3dUxRRGNXOU5BYjBHWDR3VGRtY1lKWTZqeWxKNEdWUE52RmJRdjM2eGppUElwMEZiLUJBZXJ2YkVscjBXM2ZmbEsxX2VBcEJBUVpOZ0E4T3Nqa3BGYTVxa05BUzByUmdIVHNuSXN4Y2hHNTBRMmVYX0d6VVFHSUUyenVVa3lraGhJaWVmRVE?oc=5",
    "t": "security",
-   "updated": "2026-12-01"
+   "updated": "2026-12-06"
   },
   "afpak-jihad": {
    "t": "security",
@@ -4438,10 +4479,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026",
+   "lastelec": "presidential, December 2026, Adama Barrow",
    "nextelec": "presidential December 2026",
    "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT1FiaGY2OUhsRnNZOC1GY0tiLXNFUXVyYnZyQUh5WTZBN1JCWU9qVXIyd1IxZUZFSmlvb1RmSUVZOExDb3lBSmJwa1FlM2I4RzBxUHdmbHRUMFBJN0ZRYTVEbzdtd2N1YmEtb01xcnY0UDhvWl9hYlRfeEw2b3FpMTd0RDZVd0d5NTgwTnpqcEREcjDSAZMBQVVfeXFMTU9RYmhmNjlIbEZzWTgtRmNLYi1zRVF1cmJ2ckFIeVk2QTdSQllPalVyMndSMWVGRUppb29UZklFWThMQ295QUpicGtRZTNiOEcwcVB3Zmx0VDBQSTdGUWE1RG83bXdjdWJhLW9NcXJ2NFA4b1pfYWJUX3hMNm9xaTE3dEQ2VXdHeTU4ME56anBERHIw?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPcGh6bWhSeE1KWTRqMDQzaXhqcGwwcVRLNnBzRFJ4cFk1M3RmUzBvcWtZMkVGSHphZWVSUXEzUXIzRFFsMUE0NkJ5NlR4NG12MUVQRl9ZTjNzOWlGVE50cVlwZ2hCajRKejRhemRhTzVDcF9JM2NRNVc4SHpuSDlTS2RyQ0NCeWFnMzRnVWVEazNvTkktZUNNRG94WFMtLVNJaUxmUGhVamFmMFJXZHM4aGt5V3lyZUcwc3JFbmZfLW1zUzdKWVIyd0M5aTNlZ2hnb2EwUXJBQi1ZMmE5c2psOUlfMGhNZUtBcUlaQVBtZ0Zpbl85Y185cXBWOHR4QQ?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
