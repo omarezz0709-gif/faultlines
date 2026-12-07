@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-07T03:00:31Z",
+  "lastRun": "2026-12-07T16:45:58Z",
   "log": [
    {
     "date": "2026-12-07",
@@ -24,6 +24,16 @@
       "label": "Northern Cyprus",
       "change": "Elections: Republican Turkish Party wins parliamentary election",
       "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWkxFMHR5T01nOW1CQnlGdHVCTWJxTjdhUVQ3c0ZIYlN4ZThxTnBmdEV0bFZHMG9NY2Q0a21NWmd1eFNEWXJjU3I3VXZJa2hZZzhWb2loX2I0VU5GT1pQeGpmRkNybGNCaTBvLS00U2M0emF4dmoyVTlWS21oS1kxNWFKTlNBd2h2RXczUmlWN1prTzdDcmZVdnZsay1FOVM0Y3Z3dUxGSFZWOW0wempUTTRMNzdNUUhVSERFMkpFcldKZkU?oc=5"
+     },
+     {
+      "label": "Israel–Lebanon",
+      "change": "Hostile → Tense: Hezbollah withdraws from Beirut airport roads amid military warnings",
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeENoTFItdjljSnlOa3lCbHVDLVMzR2dXaTlVWkhuVlRFakhOR3ctcllIZHhnNklwTWhwQVc2dWZWdWhzWnV2akJHRnpjTFhkRUJndGhhY3lDUFNtS01XRkc3UzZuTVhPLWpDNUpTcFJuMnJVM3hZWXBzWXp6UWhITEpfbnVBU2pqaEtzUDE5ek9DYXZRbXJXNC1tZkZlM0w2SlIzQjlEMXpXS3VZNk1EakVBcXVvTk8tZGZwNQ?oc=5"
+     },
+     {
+      "label": "Gambia Politics",
+      "change": "Adama Barrow wins third presidential term",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU09XZ3BqVF9tY20zMEl4VFpEVnpzd1lkNWpxZ0dOS1NaQXBEeXdObHFNZmJ4MWZReXZTQXlRN05FLXpjWmlfUHF6NHNNWDc0OVAxRGR0c3BIRHJWZElWeU8xLUdWQzQyZWpUY3J2Z0R3QTNRWjY4ZlJRbDRJRk5zdkprOXFVNXVIWnZmcjZpbWw2OUkyeWFJeXVJekdUaHNCMWVrazYtaHkzbDNWQ0lPelhPZ19nQQ?oc=5"
      }
     ]
    },
@@ -1403,7 +1413,7 @@
     ]
    }
   ],
-  "summary": "This update logs presidential election results in The Gambia and parliamentary results in Northern Cyprus, alongside diplomatic protests and note refreshes for China–Philippines and India–Pakistan following South China Sea and Balochistan developments."
+  "summary": "Gadi Eisenkot announces the formation of a new Israeli government to replace Benjamin Netanyahu, while regional clashes persist in the Red Sea and Pakistan."
  },
  "relations": {
   "DNK-USA": {
@@ -2393,10 +2403,10 @@
   "ISR-LBN": {
    "a": "ISR",
    "b": "LBN",
-   "s": "H",
-   "note": "Tensions escalate as Israel warns Lebanon over Hezbollah-linked weapons and cross-border security threats.",
-   "updated": "2026-10-16",
-   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYW80NDlmTUYyWTNQY1M1N25GOTNFNjlZTi1EazN6emtOMjdvT0k5bFBMWFh4eWFnRVhoS3hUMi1EOE9pd2lFZVAxcGtVRUNob3hSd1k5ZFdFOFMyalljOC1OdHNRLXNWQWRuMllaX0ZGYVFqN1JmeGJtM3E0WEpLZl9mMm1lX2V3SDF5QjZCRG8?oc=5"
+   "s": "T",
+   "note": "Tensions remain elevated as Hezbollah withdraws from Beirut airport roads following a Lebanese military warning.",
+   "updated": "2026-12-07",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeENoTFItdjljSnlOa3lCbHVDLVMzR2dXaTlVWkhuVlRFakhOR3ctcllIZHhnNklwTWhwQVc2dWZWdWhzWnV2akJHRnpjTFhkRUJndGhhY3lDUFNtS01XRkc3UzZuTVhPLWpDNUpTcFJuMnJVM3hZWXBzWXp6UWhITEpfbnVBU2pqaEtzUDE5ek9DYXZRbXJXNC1tZkZlM0w2SlIzQjlEMXpXS3VZNk1EakVBcXVvTk8tZGZwNQ?oc=5"
   },
   "RUS-SYR": {
    "a": "RUS",
@@ -3717,6 +3727,14 @@
    "note": "Oman and Singapore elevate bilateral ties to a strategic partnership and agree to open resident embassies.",
    "updated": "2026-12-06",
    "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmZwNV9kTzh2SkdUY1Bic2ZJYl9TNFdmSTJFcVBHTHBNRXFkSjhIY0JRRkZJNzkzenQ0TjVLbHYyazNFaHRuWV9aOV8wcEdmdWQySVdWel9KRzhCTWQzRzU4VUtpakEzMzdiWlB1dGdJUFZlUGpsUF84Q3RORjF1N3ZJXzItNTZ5RGhjbUluSkFqdHpVNGtUcUN6anQ0MTRQZ0FlZFdhckpoSm5FdGhjSWpEak1SWVNS?oc=5"
+  },
+  "CYP-NCY": {
+   "a": "CYP",
+   "b": "NCY",
+   "s": "H",
+   "note": "Political tensions are reignited following opposition victories in the Turkish-Occupied Cyprus elections.",
+   "updated": "2026-12-07",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNmlzVFppVk1nSVc1QTBnTkxvOGZhcmhLcXBGb3hPNG1FNU1DaUVwaHpraEdTLVN5Vldmam02bFRDS3NsRzlYZDlqRmJ2SE5KUUhXekUxNkJiY3NDQnNKcEpuQnpSeXN4Wi15WHd3?oc=5"
   }
  },
  "threads": {
@@ -4464,10 +4482,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, Dec 2026, Adama Barrow",
+   "lastelec": "Presidential, December 2026, Adama Barrow",
    "nextelec": "presidential December 2026",
    "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM1ZXQ3FyVGVuY25QY090Vm1rS3VmRUotMXlJWmZZRHlHcTZVX1VSQk5ha0U3eEtiajQ2TndJYnNKMnNhWXhWbFFUR2VNNjlWLVNBY2U0OEtadmpSQXVmZ1VNUFphc0hVTHU4a2tvdWI0Q2M0NFZGMUJEM0dLWTZDaDloVzhJWUVwNzFXamxRWFBUN05QSmsxYkEtSlpFOENxelpJUjI3Q1RuTXl1aVBKY3FmNVY0czRobmJn?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU09XZ3BqVF9tY20zMEl4VFpEVnpzd1lkNWpxZ0dOS1NaQXBEeXdObHFNZmJ4MWZReXZTQXlRN05FLXpjWmlfUHF6NHNNWDc0OVAxRGR0c3BIRHJWZElWeU8xLUdWQzQyZWpUY3J2Z0R3QTNRWjY4ZlJRbDRJRk5zdkprOXFVNXVIWnZmcjZpbWw2OUkyeWFJeXVJekdUaHNCMWVrazYtaHkzbDNWQ0lPelhPZ19nQQ?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4531,7 +4549,8 @@
   "NCY": {
    "lastelec": "parliamentary, Dec 2026, Republican Turkish Party",
    "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWkxFMHR5T01nOW1CQnlGdHVCTWJxTjdhUVQ3c0ZIYlN4ZThxTnBmdEV0bFZHMG9NY2Q0a21NWmd1eFNEWXJjU3I3VXZJa2hZZzhWb2loX2I0VU5GT1pQeGpmRkNybGNCaTBvLS00U2M0emF4dmoyVTlWS21oS1kxNWFKTlNBd2h2RXczUmlWN1prTzdDcmZVdnZsay1FOVM0Y3Z3dUxGSFZWOW0wempUTTRMNzdNUUhVSERFMkpFcldKZkU?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNmlzVFppVk1nSVc1QTBnTkxvOGZhcmhLcXBGb3hPNG1FNU1DaUVwaHpraEdTLVN5Vldmam02bFRDS3NsRzlYZDlqRmJ2SE5KUUhXekUxNkJiY3NDQnNKcEpuQnpSeXN4Wi15WHd3?oc=5",
+   "nextelec": "Parliamentary, December 2026"
   }
  }
 }
