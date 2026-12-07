@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-07T16:45:58Z",
+  "lastRun": "2026-12-07T23:44:07Z",
   "log": [
    {
     "date": "2026-12-07",
@@ -16,16 +16,6 @@
       "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVExdENkNENYYmNWa1EzSGh2ZHdxNWNoaXViOFE0eWRISFVCa3M5cmlac3hjYTdMbG1iVUhLeTRVODZKMXNaNWx0QjlqOFZzb2pNVndkZWZnd2ZQTTRfcVFDYWR1QnAtWVZ2Z0xTLWVWZzMyR1Z6MnBsVXpzLXBWUjBzZk1LLURINFo2cE5BTEhoaDdpcjB3T3FYWW84N19VdzNCSg?oc=5"
      },
      {
-      "label": "Gambia",
-      "change": "Elections: Adama Barrow re-elected president",
-      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOM1ZXQ3FyVGVuY25QY090Vm1rS3VmRUotMXlJWmZZRHlHcTZVX1VSQk5ha0U3eEtiajQ2TndJYnNKMnNhWXhWbFFUR2VNNjlWLVNBY2U0OEtadmpSQXVmZ1VNUFphc0hVTHU4a2tvdWI0Q2M0NFZGMUJEM0dLWTZDaDloVzhJWUVwNzFXamxRWFBUN05QSmsxYkEtSlpFOENxelpJUjI3Q1RuTXl1aVBKY3FmNVY0czRobmJn?oc=5"
-     },
-     {
-      "label": "Northern Cyprus",
-      "change": "Elections: Republican Turkish Party wins parliamentary election",
-      "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWkxFMHR5T01nOW1CQnlGdHVCTWJxTjdhUVQ3c0ZIYlN4ZThxTnBmdEV0bFZHMG9NY2Q0a21NWmd1eFNEWXJjU3I3VXZJa2hZZzhWb2loX2I0VU5GT1pQeGpmRkNybGNCaTBvLS00U2M0emF4dmoyVTlWS21oS1kxNWFKTlNBd2h2RXczUmlWN1prTzdDcmZVdnZsay1FOVM0Y3Z3dUxGSFZWOW0wempUTTRMNzdNUUhVSERFMkpFcldKZkU?oc=5"
-     },
-     {
       "label": "Israel–Lebanon",
       "change": "Hostile → Tense: Hezbollah withdraws from Beirut airport roads amid military warnings",
       "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeENoTFItdjljSnlOa3lCbHVDLVMzR2dXaTlVWkhuVlRFakhOR3ctcllIZHhnNklwTWhwQVc2dWZWdWhzWnV2akJHRnpjTFhkRUJndGhhY3lDUFNtS01XRkc3UzZuTVhPLWpDNUpTcFJuMnJVM3hZWXBzWXp6UWhITEpfbnVBU2pqaEtzUDE5ek9DYXZRbXJXNC1tZkZlM0w2SlIzQjlEMXpXS3VZNk1EakVBcXVvTk8tZGZwNQ?oc=5"
@@ -34,6 +24,31 @@
       "label": "Gambia Politics",
       "change": "Adama Barrow wins third presidential term",
       "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU09XZ3BqVF9tY20zMEl4VFpEVnpzd1lkNWpxZ0dOS1NaQXBEeXdObHFNZmJ4MWZReXZTQXlRN05FLXpjWmlfUHF6NHNNWDc0OVAxRGR0c3BIRHJWZElWeU8xLUdWQzQyZWpUY3J2Z0R3QTNRWjY4ZlJRbDRJRk5zdkprOXFVNXVIWnZmcjZpbWw2OUkyeWFJeXVJekdUaHNCMWVrazYtaHkzbDNWQ0lPelhPZ19nQQ?oc=5"
+     },
+     {
+      "label": "Gambia",
+      "change": "Election result added: Adama Barrow wins third presidential term",
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaE45T2JIaE52TklKaGtBZzJfam1YZW83bXZYc01uNURvYmNEZTh2cnFVTmRrZVM3M1gyTFV1NXhWNWwxbXlSNktrSGRaaGtqR1EtbTk1d3lUQUFxb0ZfOGhIRTROUTFYYnFMZDJYeW9ySjd3b04wdmR1UE81YXE3WldkcXg1bjhORXdqMU9CNTFvOHhrSzhIU2NOeEhROE5BcnNRZ0swaU5EX2RaV29V?oc=5"
+     },
+     {
+      "label": "Northern Cyprus",
+      "change": "Election result added: Republican Turkish Party wins parliamentary election",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNmlzVFppVk1nSVc1QTBnTkxvOGZhcmhLcXBGb3hPNG1FNU1DaUVwaHpraEdTLVN5Vldmam02bFRDS3NsRzlYZDlqRmJ2SE5KUUhXekUxNkJiY3NDQnNKcEpuQnpSeXN4Wi15WHd3?oc=5"
+     },
+     {
+      "label": "Sudan's war and its outside backers",
+      "change": "Thread description updated: HRW reports UAE training of Colombian contractors for RSF",
+      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQjEwNm0td2ozMnJLUUJkY2l1SUdvclBVR3dpUXBiNG9tVzNCUnI3cXlta1U1MUNuTU1KZG9YbU53N2JmSUZoam1SNFNCcDR6Y2VqcnU4QUNWc2FuWk1pX0I3c0JrLUhaUHJuYkk0N1l0WlBoQXhidFRlLVA5b2d1bHhrVWNWN2VPLTJqWmJDMWxkb3BDNFZ6bURFVVlNb3BzaEdjRUpzbzh6eUFSNTFtTGNoeUtlYzVWakttUEJ3?oc=5"
+     },
+     {
+      "label": "Germany–Ukraine",
+      "change": "Note updated: German intelligence service plans target intelligence sharing for strikes in Russia",
+      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXJmN1V4a3VOSVk5V1dlQ0p2bHp3M3kxZXBqR3VRdHN6V1dGdjJlYlIzOUNtUm5ldm1CaGM4T3ZWVTA2UGtHUFhaamNSVUNKY3dwVHFHNDVuT2NJZWVySjJkSmlJZXI2a05jdTViSmxLV2dlNWFiVmFxMkw0Zzc5bGpMOWVQY0ZObnVkWlJudjFLTGQ0NWpLSmNpUTZNLXRRZmZXYzk0eDhEYXN0cVVJSWt6cXJmM2liN1VWbnlDbnBxQjZlY24zTWVJdWZrc2Z1QXBSbnN6S040UQ?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Note updated: CIA refocuses regional operational task force on Cuba",
+      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUhteFlGNHNEaDlVWklXS2wxbXZ4UHVuWGE0UnRoSGkwRHg2b0NoYXJORTctN3VpMTM2YTZLcGFVT2RZVEFCVWJURGN1c05vOTA2cXFpd2p1d1hHckNEd3BPczM1cV9ZR1NHRHd3YmZjelJGZF9YZEtkT2JabHdFczZVR2ZmUWl3dXdjSUFTQkTSAZABQVVfeXFMTm1iYW9BOWxwTWJ5ZU9pVnM5NVFHdWl6TEdVYk5RRjVreXJ3Q1BzLUN2QWYxSEtSaUpuOVFlMWJmcllFMTUzN3NUa0FBUnFhTEtaajZScEVLRUtnR1hJTGQ1TjJnVWlKN0l5N3FwUUg0QmJLOXlFOU5VUzJxdkF6UFNjbG5OOC05ajZxZVoyYkV2?oc=5"
      }
     ]
    },
@@ -1413,7 +1428,7 @@
     ]
    }
   ],
-  "summary": "Gadi Eisenkot announces the formation of a new Israeli government to replace Benjamin Netanyahu, while regional clashes persist in the Red Sea and Pakistan."
+  "summary": "Updated political entries for Gambian and Northern Cyprus elections, refreshed the Sudan proxy war thread, and updated notes for Germany–Ukraine, Cuba–US, and Israel–Lebanon."
  },
  "relations": {
   "DNK-USA": {
@@ -1796,9 +1811,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "Tensions escalate as President Trump weighs an airborne military operation against Cuba.",
-   "updated": "2026-12-02",
-   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1BWFFKcjh6S2VJUnhZMWdWX2drT1FZUVVPWk90clN0bVFNYmZGbUYxSVg3U3ZpR21nN1Bxdjdfd1VUSUlpbzhpSVBQaGFjTDFzYmhSVXpITHBmc2RVenN2NzdBbWx0S1ZoNDhhRnNR?oc=5"
+   "note": "Tensions mount as the United States (US) CIA redirects its regional operations team toward Cuba following events in Venezuela.",
+   "updated": "2026-12-07",
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUhteFlGNHNEaDlVWklXS2wxbXZ4UHVuWGE0UnRoSGkwRHg2b0NoYXJORTctN3VpMTM2YTZLcGFVT2RZVEFCVWJURGN1c05vOTA2cXFpd2p1d1hHckNEd3BPczM1cV9ZR1NHRHd3YmZjelJGZF9YZEtkT2JabHdFczZVR2ZmUWl3dXdjSUFTQkTSAZABQVVfeXFMTm1iYW9BOWxwTWJ5ZU9pVnM5NVFHdWl6TEdVYk5RRjVreXJ3Q1BzLUN2QWYxSEtSaUpuOVFlMWJmcllFMTUzN3NUa0FBUnFhTEtaajZScEVLRUtnR1hJTGQ1TjJnVWlKN0l5N3FwUUg0QmJLOXlFOU5VUzJxdkF6UFNjbG5OOC05ajZxZVoyYkV2?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -1892,9 +1907,9 @@
    "a": "DEU",
    "b": "UKR",
    "s": "F",
-   "note": "Germany supports Ukraine under Chancellor Friedrich Merz, pledging military aid and drone cooperation.",
-   "updated": "2026-10-07",
-   "source": "https://www.wikidata.org/wiki/Q183"
+   "note": "Germany expands defense cooperation with Ukraine as its intelligence service plans to share target coordinates inside Russia.",
+   "updated": "2026-12-07",
+   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXJmN1V4a3VOSVk5V1dlQ0p2bHp3M3kxZXBqR3VRdHN6V1dGdjJlYlIzOUNtUm5ldm1CaGM4T3ZWVTA2UGtHUFhaamNSVUNKY3dwVHFHNDVuT2NJZWVySjJkSmlJZXI2a05jdTViSmxLV2dlNWFiVmFxMkw0Zzc5bGpMOWVQY0ZObnVkWlJudjFLTGQ0NWpLSmNpUTZNLXRRZmZXYzk0eDhEYXN0cVVJSWt6cXJmM2liN1VWbnlDbnBxQjZlY24zTWVJdWZrc2Z1QXBSbnN6S040UQ?oc=5"
   },
   "FRA-TUR": {
    "a": "FRA",
@@ -2404,9 +2419,9 @@
    "a": "ISR",
    "b": "LBN",
    "s": "T",
-   "note": "Tensions remain elevated as Hezbollah withdraws from Beirut airport roads following a Lebanese military warning.",
+   "note": "Tensions remain high as violent Hezbollah protests in Beirut injure over 100 Lebanese military and security personnel.",
    "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPeENoTFItdjljSnlOa3lCbHVDLVMzR2dXaTlVWkhuVlRFakhOR3ctcllIZHhnNklwTWhwQVc2dWZWdWhzWnV2akJHRnpjTFhkRUJndGhhY3lDUFNtS01XRkc3UzZuTVhPLWpDNUpTcFJuMnJVM3hZWXBzWXp6UWhITEpfbnVBU2pqaEtzUDE5ek9DYXZRbXJXNC1tZkZlM0w2SlIzQjlEMXpXS3VZNk1EakVBcXVvTk8tZGZwNQ?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeU1TM2tmajdXaTZyZDEzWHBXazVXa2xJWUE2RFhiLXdGb1ZCaVItMnpWZHpEUGVYa0VyWktYX05Nd0dDVjBWTDEzb1BXRTBwUVItclJwck5vZ09McmYtVVpITkdxM1ZXN09Wdjk0eDhnOTVJV0YwaTlmdXZ4YmxsSVhrTVVjNUEyb0RpbVhHYzNkdXhWNGdwUS11akw0WFUyR0V2Y09xQ0RMZGRNb2fSAbMBQVVfeXFMTW9GazItQXVISXcydHZPc3pLNDV6ZEJ5aVFWN0puMTIyVlJJNEtHRkFqTm9WbW1ZaTBvcGdYTGwteGFFUGQ0dnNXU0dZVTd5NVp2eHRIZVFvazRBUW9XTzFGU0Q0aDNEbVNKMENQWkxFbm5hbnU3N0VHSF8wOU1lQWVBZmJZdDFuUGtrTTh5NzBNYXpCa1R2cUlYVDVzTm9WcTJMY20tejh0R0xvUjFxU20ySXM?oc=5"
   },
   "RUS-SYR": {
    "a": "RUS",
@@ -3793,7 +3808,7 @@
   "sudan-war": {
    "t": "proxy",
    "n": "Sudan's war and its outside backers",
-   "d": "Sudan's war intensifies as the UAE (United Arab Emirates) withdraws from the US-led Quad peace mechanism; Egypt and Saudi Arabia continue to support the army.",
+   "d": "Sudan's war intensifies as Human Rights Watch (HRW) reports the United Arab Emirates (UAE) trained Colombian mercenaries to fight alongside the Rapid Support Forces (RSF).",
    "c": [
     "SDN",
     "ARE",
@@ -3809,8 +3824,8 @@
     "SOM",
     "COL"
    ],
-   "updated": "2026-12-02",
-   "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TdXdScEFtNGw2T0lFbUxOYUdQNTAxVmNSdEJrcUFmMDBjVHR0TGZVU1pPSkxxamlkRURNZ2J3aXdnRTlLQmIwLTBwZ0RoclVhT0w3d09keWlWYnk0MWFoN2RkQ3U1QjlMV3pHb3A5ZWVZUGNaamc?oc=5"
+   "updated": "2026-12-07",
+   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQjEwNm0td2ozMnJLUUJkY2l1SUdvclBVR3dpUXBiNG9tVzNCUnI3cXlta1U1MUNuTU1KZG9YbU53N2JmSUZoam1SNFNCcDR6Y2VqcnU4QUNWc2FuWk1pX0I3c0JrLUhaUHJuYkk0N1l0WlBoQXhidFRlLVA5b2d1bHhrVWNWN2VPLTJqWmJDMWxkb3BDNFZ6bURFVVlNb3BzaEdjRUpzbzh6eUFSNTFtTGNoeUtlYzVWakttUEJ3?oc=5"
   },
   "cocaine-europe": {
    "t": "trafficking",
@@ -4482,10 +4497,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "Presidential, December 2026, Adama Barrow",
+   "lastelec": "presidential, December 2026, Adama Barrow",
    "nextelec": "presidential December 2026",
    "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU09XZ3BqVF9tY20zMEl4VFpEVnpzd1lkNWpxZ0dOS1NaQXBEeXdObHFNZmJ4MWZReXZTQXlRN05FLXpjWmlfUHF6NHNNWDc0OVAxRGR0c3BIRHJWZElWeU8xLUdWQzQyZWpUY3J2Z0R3QTNRWjY4ZlJRbDRJRk5zdkprOXFVNXVIWnZmcjZpbWw2OUkyeWFJeXVJekdUaHNCMWVrazYtaHkzbDNWQ0lPelhPZ19nQQ?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaE45T2JIaE52TklKaGtBZzJfam1YZW83bXZYc01uNURvYmNEZTh2cnFVTmRrZVM3M1gyTFV1NXhWNWwxbXlSNktrSGRaaGtqR1EtbTk1d3lUQUFxb0ZfOGhIRTROUTFYYnFMZDJYeW9ySjd3b04wdmR1UE81YXE3WldkcXg1bjhORXdqMU9CNTFvOHhrSzhIU2NOeEhROE5BcnNRZ0swaU5EX2RaV29V?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4547,7 +4562,7 @@
    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
   },
   "NCY": {
-   "lastelec": "parliamentary, Dec 2026, Republican Turkish Party",
+   "lastelec": "parliamentary, December 2026, Republican Turkish Party (CTP)",
    "updated": "2026-12-07",
    "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNmlzVFppVk1nSVc1QTBnTkxvOGZhcmhLcXBGb3hPNG1FNU1DaUVwaHpraEdTLVN5Vldmam02bFRDS3NsRzlYZDlqRmJ2SE5KUUhXekUxNkJiY3NDQnNKcEpuQnpSeXN4Wi15WHd3?oc=5",
    "nextelec": "Parliamentary, December 2026"
