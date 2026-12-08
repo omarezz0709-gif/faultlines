@@ -1,7 +1,47 @@
 {
  "meta": {
-  "lastRun": "2026-12-07T23:44:07Z",
+  "lastRun": "2026-12-08T07:24:53Z",
   "log": [
+   {
+    "date": "2026-12-08",
+    "items": [
+     {
+      "label": "Afghanistan–Pakistan",
+      "change": "Note updated: Pakistani airstrikes in Nimroz.",
+      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPME5TTDQxR3dtNEZiN3hZRkVFOUVGSzNPNXotVVNxZ3hOcDRTRTh2RzRhN25lbGx2ekYxMTdUTExUVUtXNllfRDFYWmx1VzVoRDBRUm5SZ3V4T1UtbzIzM3R3dXNObWpWRmtIMTk4bzVGbmFRYTMxVUFITFA5aWFjZkFOMmdGU3U1bG9NbFQtTGxhQVoxdUtjUnliRm92cHo1RTBYWWNyVjd2bnJkNDBtMmE3Y1BGQ0sweHFBUTlR?oc=5"
+     },
+     {
+      "label": "India–Pakistan",
+      "change": "Note updated: Reko Diq attack accusations.",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONUhaLW1JRV93MFl2Q1ZfY1RTbDUyMXlBYmItWVFHZXFoeDBmUFI2Mk1nTE5qVDFjcDR3ZEZmWkFrTGp4WVdFcWlyV3M0OEFpT3J5aGZUS3A2TFA1aU1XUDBsdXJFQzBweUw0cXlObXowa2FydjM5NVh6X2pfYW1hZnFyakxwUTFzakZUVmNqNVBERkNHTmFTc2ZMb0lUQ3Qxc3NRZGQ3dGdvbEh0VmxTRkF2TWJ0dlBOR09iSlpOSWdBYW45MVVIMGlZQzLSAdIBQVVfeXFMTi02YnAzTW5JM0RlR0Yxc0V3eC1UdWhISFQ4V2Jxc1JJbHVjZVp0WW9sVXZLRFVOTHF3dDhrRWpWcVFkNWZ2VkFUZEVSQVZxWDNvLVl4enZCdzVhU3Y5SGhhRnJRUEhnNGgzNXB6U2wwcTUzdHd4Zm5malZiYjdibGNnNjRkRkoyU3dDcm9KdXlVeXdxN280Yzg3Qk5rbndYbG1HbmRHMEs0aTBiSS04N18tNklqWnNCV2hXZWpTVjg3QlUxY1dXdlNBWHdWeEllRTlR?oc=5"
+     },
+     {
+      "label": "Saudi Arabia–Yemen",
+      "change": "Note updated: Riyadh skyscraper strike.",
+      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckxqclB6OXY0SHJCZ1hFWllwVnBOaGRVTzF6UXl6NTFILVM3dFhhdlo1RUxmamRXV2ZsTHJEeVZiUnpXUHJnWWVPM3F1QkxoUmJsd3BXYnRhWEduVE91Uk5HWEVHSk1NbHlDc1NJYldsSUtxTGU5OEp1SUFvSmdiMnhwSmhkMXBF?oc=5"
+     },
+     {
+      "label": "Lithuania–Russia",
+      "change": "Note updated: Kaliningrad transit restrictions.",
+      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdoQjFveWQwR05iLVNLaWFmV3JIdWdnVzdmT0d1elh2MnVGcFFKdHNzUUhFU096Q2ExSXpzWm5OQ29GTlI3QmRpOHd5NXNFMjNIYnRVYmZXVHJURENwUWlCVVZHY041TDg2aGRXVXRrd3RpX1BNU1BFWUN2WGx5a0JYVWF3VU5USzB2UDJMR0xYNU03OWU1N3NxajFBZzRyOU5YMjc2eU05Vk03?oc=5"
+     },
+     {
+      "label": "Bangladesh–India",
+      "change": "Note updated: Ganges treaty renewal friction.",
+      "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VdmNxelA1bEhrY2NvOWVsU1lUWTFwVDRrT2ZiUmRkTl9SZWcweXFCMVZZMUNaR1dUNFpzX2NxOTVmTlN3RFE0REMwbmpieXZmX09IYXA0UjNRd2PSAWhBVV95cUxPWjZFcGZWX2RqTHcyYV9GVnE5SlJvanJaWHVLYjlDSTZVTWxDdWg1REh3UDRpc1R1MGViY05Xd3o4dEhfeHZMRlFnRnBCZWdxQWRCX0lad3JDdG5aUkpyUElOQ1JUOThNeg?oc=5"
+     },
+     {
+      "label": "Germany–Ukraine",
+      "change": "Note updated: Intelligence sharing for strikes in Russia.",
+      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUzB1RFJGelgtUWswakVrV3FrMF9VaWNzamNuV215ZmFLNERkODdEWW1ZNlVydXN2cmc1UGdoVzJLcUNUSkcyMXh4N0pIc0pEYngxOVdCeDdmaWllVHp4YnZPa0N3cWxEekdkTWloNFVMb1hRSTdET3VFOTAxY1JaalktcjlwSzd6VnZpS2V6VG53blBYTzNlYV83OXY4czFudWc?oc=5"
+     },
+     {
+      "label": "Iran–United States",
+      "change": "Note updated: Tanker blockade enforcement.",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFhjRFNUZ0FBdlFaaGhSekc1dk8wOWJOdVVDYmlGSXF3eHJHZ0h6Y2NMT0pNc0JUTl9GbU5kUWhFazh1MWpVM0N1UFZLOFdWTTRuRmpzdDEyNjQyOG1QMG9wZFVVRzJ6bUVrcHNfZzY0QTRibllMNGhiSDJBekpjY1VxaFpMbktTc21veWk5Z0ozTmdxbDlGLUhJWFNXOE5ZaHJxdE5wekgwbklHczRyWGdQbk1LRk0?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-07",
     "items": [
@@ -1371,64 +1411,9 @@
       "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnRwa2cyejJFQVYxWTdPY18xTFVDajk2Z3paNXc5YmdYdnAtUWJhX1l4S00zTWRXTVU0NVV1TE5RazUwNzBKRk16MF85eGtrejVGcjNFR2ZsbkRucnRvN1Q2MVpKSFc0M19Ya2h2SC1JNEh1SEduSXJhdXoyV2I3TllBMjIwVnhDLU0tVTdnb1d3UG40MUFIM3p3?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-08",
-    "items": [
-     {
-      "label": "Iran–United States",
-      "change": "Note refreshed: US military disables cargo vessel in Gulf of Oman",
-      "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb1JYcVdzZ3hZXzAxOUkzRnVaZVZWXzVCTC1pa1g5c0JxRVJHckQ2aDBKOWtkbWt2WjBOa2tfbllGWVo5T2RXYmFubW9nOXotdWlKblplQjREdG5sa2VJanZxUDVUZ3VNLUNwUGxFMFotVl8xZ2R2ODBtS3hobHVMbFVmQnNYQUxIN2JvUDM5by1vQTU5YmlKVFZDamlyRUhKZFB2UEN2Y0hsYUpKQkxqTnZLbVE5eWxta0p0Rl9nYjg3Y0Y10gHEAUFVX3lxTE1vUlhxV3NneFlfMDE5STNGdVplVlZfNUJMLWlrWDlzQnFFUkdyRDZoMEo5a2Rta3ZaME5ra19uWUZZWjlPZFdiYW5tb2c5ei11aUpuWmVCNER0bmxrZUlqdnFQNVRndU0tQ3BQbEUwWi1WXzFnZHY4MG1LeGhsdUxsVWZCc1hBTEg3Ym9QMzlvLW9BNTliaUpUVkNqaXJFSEpkUHZQQ3ZjSGxhSkpCTGpOdkttUTl5bG1rSnRGX2diODdjRjU?oc=5"
-     },
-     {
-      "label": "Mexico–United States",
-      "change": "Note refreshed: US approves Black Hawk helicopter sale to Mexico",
-      "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfQnNJVENNajhzcVliVE1ud2dMSzI0a1NNT0I5R2t3T19YWTBGaU12TjFVTUFwUU11N2RmbnJZUHNGUWxEeGp3UFdxcGprTm10bVVJc2lfeUE0dlFjRVozZ3J3?oc=5"
-     },
-     {
-      "label": "Grenada",
-      "change": "Politics updated: general election result recorded",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBFLW1HaTNGbmVtdlFRMkNNOWx4dnl0a0lQOWp3emd0aTJPd2tYNmpWQk13UHhNS1hTQXlPVTRmWjR4U3RrQmVyTXhZN2hrUXlVNkttOWFVemc5YlFseUFuUjhVcGl4N1FaWjRlU0c1M3BoRkxVR0hZSzlCNA?oc=5"
-     },
-     {
-      "label": "Egypt–Libya",
-      "change": "Normal → Partner: Egypt reopens embassy in Tripoli after 12-year closure",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1B1TUI3TU16V3VxMjBKTTJEaE16WF9IQ0w3WlZ4OVlNdlJTbkI5UDZrcWpvME50aDgwSjdUQ2ZGcW40aUxneW1DdWdoZ1hVUExzZEVkbmFnTU1fcWZLbHdld0Q4TnRUNHRJbkVHa2E4blo5S1pxNnJ3VmJSUEwxcm1Ca28yVjZvODJBRVUtQVRMbGNDajFnWWhqREExeDRZMFE?oc=5"
-     },
-     {
-      "label": "Houthi Red Sea campaign",
-      "change": "Updated thread description following missile strikes targeting Riyadh financial district",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV1hQVkgzdVlhV1dZdnplV0FqMGY1TXQ0cmNDMWhpTHpqdTVQTklkOUlNWDduV3VWT3FsVkp5SjJ3d0VvVUhyN2xQMU10V1RBRS1GWFoxRmJPazRQOW1zOFM1XzZDZWgzdUdlSzVKeU8tbXJXUzRjSDRZb2hyWVJHRVlja0NGZklaaERrN1FYc2p3OUhJZENGMWVYdFU5ZW5id2x1RQ?oc=5"
-     },
-     {
-      "label": "Serbia",
-      "change": "Student-led movement wins parliamentary election",
-      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQY2tLc0Y0a3FFRnJhLVh5QnY4WW81SjgtU0dtYUcxeXFwSXlHZjVUWmhwRUJlcWVrNFBOdmQyMG5sZlB0aC14MmQyT2JxWXRhTU1LZmc1NUxiN3BldnR1dUlURENXR20tNzB5dG1IaHlTYTkzMmNGTE9JSUVpTUVPeUxIem02eXZGemZDdDQwRjNKaWt4QjYwU3B6b0RrOFVvcFNv?oc=5"
-     },
-     {
-      "label": "Bahrain–Iraq",
-      "change": "Normal: Bahrain returns ambassador to Iraq to restore full representation",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbVMtcmhHQ3IyVEJlUlh2VnFaZjVVUlUzY0VrbDBsbHJMSnYyYWNjTXZYLWIyWGhHZjFKTENQdWJGdVNtdjNWaGlKckM1a0V0S2dLVllvekwxWVBqbmhpVzY1SGZYVlN5akFXUU0wbGI0RmJjSHhwNDgyamdGYk8zSDloRWZHbHVTbklwQVdNbkxHczlNZmQ3MFRnbFE4UQ?oc=5"
-     },
-     {
-      "label": "Cyprus–Sweden",
-      "change": "Normal → Partner: Joint anti-tank missile procurement agreement signed",
-      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV05TRE4wa0Z1WFF3UnVtdm9zSGVXbUpHNTdrelozTzdEV3N0SG5oM3pYZExpRkM4M3c1dmk0dGY2SVlXRTFqZ2xTZ1NrN2VhOXI0dWRUdzI2czhUZnYtdXFtdTRJMXdYazV1VDVFT2VCUDVTYzQtT1hXRElEUDh2bmx4b3h6ZXVnQXByUk5QbTJ4cGZuNjZNUllHeGdwVlNmOV9TYVhJREVmdFl0M29fdmpBZURDc040b3pyNnZXZkg0Mkpla0JGNXgwbUh5LXIyVjhxc2hR?oc=5"
-     },
-     {
-      "label": "New Zealand",
-      "change": "General election held with tight result and coalition negotiations required",
-      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY3o2eFZkekpBRXNYdktqb2JoT2N5MklUYS1KakpENWdUWUxqaWpSMVRXM3NodXA1aG1JY3JTbDBfTHhleUd4aV9Rd1NiMTJFNmtnRjBYWkpJLUthMGN5aGk3Sk1lanNHY2Fwc2Q2THlvZ0hlbTBxdTVxTEVNa0NaLUEtTVR3cHNZQmhBS0hSTTNnaU1pUkE2QXU5dFUzbHB5bjZhZ1Jha0dXX0JPY3VQbTdTZEJVY3RwcExyczJ5NA?oc=5"
-     },
-     {
-      "label": "South Africa",
-      "change": "African National Congress (ANC) suffers historic defeat in local elections",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUU01MGtPM0MzMnRNSkVzSWRRYlRqcF9sMkpHSlZoOUxLTUtLY0hGLUp0RkR1a2xoT0NRb092cDZ3c2prM1I5NnNpZ1F5NG1fZUJXTF9xNjY3U08wdFIyTUVDRlpjMy1FakhnQXhyX0RWYmhOemtveHFsODRoOUhGeS1lSlBxdXVLUjB0LVNlTlJ3X0otSWfSAZsBQVVfeXFMTkx2MkRVWnR6VW43OEJMRmdYVmhqWk0ySlJrTmw0Y2FOTHpuQU0tcUFRMzdsS0dsQ3JYU3pIM1JKeGsxNUVjeXh4YzBzSzBIWmhCbllZejZtb3ZKZjdVR29tME9OLTZ1bloyZm5CVFNPZUJ6a2tmSjFOanRPV3NqdVdzYWlKcHJYakpUczdSQkczZVZXWWI2eWhhMTA?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Updated political entries for Gambian and Northern Cyprus elections, refreshed the Sudan proxy war thread, and updated notes for Germany–Ukraine, Cuba–US, and Israel–Lebanon."
+  "summary": "Pakistan conducts airstrikes in Afghanistan following a mine attack, while Houthi forces strike a Riyadh skyscraper and Israel's Gadi Eisenkot announces a new government."
  },
  "relations": {
   "DNK-USA": {
@@ -1459,17 +1444,17 @@
    "a": "IRN",
    "b": "USA",
    "s": "W",
-   "note": "The United States (US) military disables a vessel in the Gulf of Oman attempting to run the blockade against Iranian ports.",
-   "updated": "2026-11-27",
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDBSR3hPZmVmT3ZRdm1LVTR2YmV3X0h2X3hmZk80MVZ0bUhZaXNheU91WmZBcWNqN0J4NDVLVEg0QlR6Qm1QaGVveEtiYW0xT2VuSUpMdEp0Vm0xaFdJVUtjZG13VnpiQzRQeVcwNkRmWFlKWWU3dWM3dU9RNWkxREpwVk9mWUotUVl3c1BFVjJRNmUxR2J6aVpQNGlWbWs5?oc=5"
+   "note": "The United States (US) military disables tankers attempting to breach the blockade against Iran in the Gulf of Oman.",
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFhjRFNUZ0FBdlFaaGhSekc1dk8wOWJOdVVDYmlGSXF3eHJHZ0h6Y2NMT0pNc0JUTl9GbU5kUWhFazh1MWpVM0N1UFZLOFdWTTRuRmpzdDEyNjQyOG1QMG9wZFVVRzJ6bUVrcHNfZzY0QTRibllMNGhiSDJBekpjY1VxaFpMbktTc21veWk5Z0ozTmdxbDlGLUhJWFNXOE5ZaHJxdE5wekgwbklHczRyWGdQbk1LRk0?oc=5"
   },
   "SAU-YEM": {
    "a": "SAU",
    "b": "YEM",
    "s": "W",
-   "note": "Hostilities escalate as an Iranian-backed Houthi drone strike strikes the Al Faisaliah Tower in central Riyadh.",
-   "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzBWb1BUR2g0eU5MQXNheF9JOGw3dUxRRGNXOU5BYjBHWDR3VGRtY1lKWTZqeWxKNEdWUE52RmJRdjM2eGppUElwMEZiLUJBZXJ2YkVscjBXM2ZmbEsxX2VBcEJBUVpOZ0E4T3Nqa3BGYTVxa05BUzByUmdIVHNuSXN4Y2hHNTBRMmVYX0d6VVFHSUUyenVVa3lraGhJaWVmRVE?oc=5"
+   "note": "Hostilities escalate as Houthi drone strikes hit a Riyadh skyscraper and Saudi-led coalition strikes target Yemen.",
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckxqclB6OXY0SHJCZ1hFWllwVnBOaGRVTzF6UXl6NTFILVM3dFhhdlo1RUxmamRXV2ZsTHJEeVZiUnpXUHJnWWVPM3F1QkxoUmJsd3BXYnRhWEduVE91Uk5HWEVHSk1NbHlDc1NJYldsSUtxTGU5OEp1SUFvSmdiMnhwSmhkMXBF?oc=5"
   },
   "BEL-RWA": {
    "a": "BEL",
@@ -1619,17 +1604,17 @@
    "a": "AFG",
    "b": "PAK",
    "s": "W",
-   "note": "Pakistani forces exchange cross-border fire with Afghan Taliban posts along the Durand Line as the United States (US) offers mediation.",
-   "updated": "2026-11-01",
-   "source": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOdHBzalpKRmZpd0JzSkZma1BZT3BnNXJSNUh1MlZqRERJMjVFTnhDb0p1U3RIN0dyVGZob2QxdEk0YTdVWWtxOFBtOWx1ZXdpb3dLb3Rja05MZkJfckdvQ29qSVkxajJWVldRVFFBUW82MmtLUzdjSTM5YzVPTlp0aXl6NzdXU1hnTC1nY3RwSkl4N0sxQ0RZa3VuTlNkS0Z4U2tjeXFWeEhBUmpUak1UNmNxZEhSWHZSQzBoMjJyb1pFWnJhQTRCMXZLelFma1drSlVCdU02M0pXOU1KSnVuT1VUd0IxWms?oc=5"
+   "note": "Pakistani airstrikes in Nimroz province kill three Afghan soldiers following a deadly mine attack in Balochistan.",
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPME5TTDQxR3dtNEZiN3hZRkVFOUVGSzNPNXotVVNxZ3hOcDRTRTh2RzRhN25lbGx2ekYxMTdUTExUVUtXNllfRDFYWmx1VzVoRDBRUm5SZ3V4T1UtbzIzM3R3dXNObWpWRmtIMTk4bzVGbmFRYTMxVUFITFA5aWFjZkFOMmdGU3U1bG9NbFQtTGxhQVoxdUtjUnliRm92cHo1RTBYWWNyVjd2bnJkNDBtMmE3Y1BGQ0sweHFBUTlR?oc=5"
   },
   "BGD-IND": {
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Ties remain tense as India leaves Bangladesh's repeated requests for talks on renewing the expiring 1996 Ganges water treaty unanswered.",
-   "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObURrZUVxdUpWQXFTbjhWb3pDdFJLSGVRQ3lSUUEydllBaEdVUElMTzZwLUpodHYwRnhVSjEzdlhId2hrQzBvSGVac0RPZ1A1ZGNGMEtwaVJkTHNFNTVLWVd6dTR2VFMzOGxfd3BsN2hoQmxMQ0FfcUVuU0FuVFVMWEh2RzlPQ2Y2TGZQcTI4a3pOYWJ5TlF3bHR0NlRyblhlc0c3SzVFU2hibE5adm16M3VaazFjYV9Tanc?oc=5"
+   "note": "Relations remain strained as India provides a vague response to Bangladesh's request to renew the Ganges water treaty.",
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VdmNxelA1bEhrY2NvOWVsU1lUWTFwVDRrT2ZiUmRkTl9SZWcweXFCMVZZMUNaR1dUNFpzX2NxOTVmTlN3RFE0REMwbmpieXZmX09IYXA0UjNRd2PSAWhBVV95cUxPWjZFcGZWX2RqTHcyYV9GVnE5SlJvanJaWHVLYjlDSTZVTWxDdWg1REh3UDRpc1R1MGViY05Xd3o4dEhfeHZMRlFnRnBCZWdxQWRCX0lad3JDdG5aUkpyUElOQ1JUOThNeg?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -1907,9 +1892,9 @@
    "a": "DEU",
    "b": "UKR",
    "s": "F",
-   "note": "Germany expands defense cooperation with Ukraine as its intelligence service plans to share target coordinates inside Russia.",
-   "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPaXJmN1V4a3VOSVk5V1dlQ0p2bHp3M3kxZXBqR3VRdHN6V1dGdjJlYlIzOUNtUm5ldm1CaGM4T3ZWVTA2UGtHUFhaamNSVUNKY3dwVHFHNDVuT2NJZWVySjJkSmlJZXI2a05jdTViSmxLV2dlNWFiVmFxMkw0Zzc5bGpMOWVQY0ZObnVkWlJudjFLTGQ0NWpLSmNpUTZNLXRRZmZXYzk0eDhEYXN0cVVJSWt6cXJmM2liN1VWbnlDbnBxQjZlY24zTWVJdWZrc2Z1QXBSbnN6S040UQ?oc=5"
+   "note": "Germany expands defense cooperation, planning to share intelligence on military targets inside Russia with Ukraine.",
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUzB1RFJGelgtUWswakVrV3FrMF9VaWNzamNuV215ZmFLNERkODdEWW1ZNlVydXN2cmc1UGdoVzJLcUNUSkcyMXh4N0pIc0pEYngxOVdCeDdmaWllVHp4YnZPa0N3cWxEekdkTWloNFVMb1hRSTdET3VFOTAxY1JaalktcjlwSzd6VnZpS2V6VG53blBYTzNlYV83OXY4czFudWc?oc=5"
   },
   "FRA-TUR": {
    "a": "FRA",
@@ -2011,9 +1996,9 @@
    "a": "LTU",
    "b": "RUS",
    "s": "H",
-   "note": "Lithuania suspends additional troop deployments along its border with Kaliningrad following threats from Moscow.",
-   "updated": "2026-12-04",
-   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeTlhS2ltNDJMNGFsVVo3TFkya2F0aTJjZDFaMGU2amRmbFRmT0h2SURGYmZTeHhKVnA1dUE2T3FEa0xhaXBjS20wUkRJTFFFOFVPZ2NZdFVVZnJ0cm5pSXFnbzNodnBmZjVJOWFtNzk5T0NIYjk4bkRFN3U2UnJPVzlqUzFXcW4ySFRRcmN5QS1rdw?oc=5"
+   "note": "Lithuania restricts Russian transit to Kaliningrad to fixed road routes as tensions over the exclave mount.",
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMXdoQjFveWQwR05iLVNLaWFmV3JIdWdnVzdmT0d1elh2MnVGcFFKdHNzUUhFU096Q2ExSXpzWm5OQ29GTlI3QmRpOHd5NXNFMjNIYnRVYmZXVHJURENwUWlCVVZHY041TDg2aGRXVXRrd3RpX1BNU1BFWUN2WGx5a0JYVWF3VU5USzB2UDJMR0xYNU03OWU1N3NxajFBZzRyOU5YMjc2eU05Vk03?oc=5"
   },
   "BTN-IND": {
    "a": "BTN",
@@ -3723,9 +3708,9 @@
    "a": "IND",
    "b": "PAK",
    "s": "H",
-   "note": "Pakistan accuses India of masterminding the Reko Diq mine attack in Balochistan, an allegation New Delhi categorically rejects.",
-   "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOVExdENkNENYYmNWa1EzSGh2ZHdxNWNoaXViOFE0eWRISFVCa3M5cmlac3hjYTdMbG1iVUhLeTRVODZKMXNaNWx0QjlqOFZzb2pNVndkZWZnd2ZQTTRfcVFDYWR1QnAtWVZ2Z0xTLWVWZzMyR1Z6MnBsVXpzLXBWUjBzZk1LLURINFo2cE5BTEhoaDdpcjB3T3FYWW84N19VdzNCSg?oc=5"
+   "note": "Pakistan accuses India of orchestrating the Reko Diq mine attack in Balochistan, a charge New Delhi rejects.",
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONUhaLW1JRV93MFl2Q1ZfY1RTbDUyMXlBYmItWVFHZXFoeDBmUFI2Mk1nTE5qVDFjcDR3ZEZmWkFrTGp4WVdFcWlyV3M0OEFpT3J5aGZUS3A2TFA1aU1XUDBsdXJFQzBweUw0cXlObXowa2FydjM5NVh6X2pfYW1hZnFyakxwUTFzakZUVmNqNVBERkNHTmFTc2ZMb0lUQ3Qxc3NRZGQ3dGdvbEh0VmxTRkF2TWJ0dlBOR09iSlpOSWdBYW45MVVIMGlZQzLSAdIBQVVfeXFMTi02YnAzTW5JM0RlR0Yxc0V3eC1UdWhISFQ4V2Jxc1JJbHVjZVp0WW9sVXZLRFVOTHF3dDhrRWpWcVFkNWZ2VkFUZEVSQVZxWDNvLVl4enZCdzVhU3Y5SGhhRnJRUEhnNGgzNXB6U2wwcTUzdHd4Zm5malZiYjdibGNnNjRkRkoyU3dDcm9KdXlVeXdxN280Yzg3Qk5rbndYbG1HbmRHMEs0aTBiSS04N18tNklqWnNCV2hXZWpTVjg3QlUxY1dXdlNBWHdWeEllRTlR?oc=5"
   },
   "KGZ-NGA": {
    "a": "KGZ",
@@ -3808,7 +3793,7 @@
   "sudan-war": {
    "t": "proxy",
    "n": "Sudan's war and its outside backers",
-   "d": "Sudan's war intensifies as Human Rights Watch (HRW) reports the United Arab Emirates (UAE) trained Colombian mercenaries to fight alongside the Rapid Support Forces (RSF).",
+   "d": "Sudan's war intensifies as the UAE (United Arab Emirates) reportedly trains Colombian mercenaries to support the RSF (Rapid Support Forces).",
    "c": [
     "SDN",
     "ARE",
@@ -3824,8 +3809,8 @@
     "SOM",
     "COL"
    ],
-   "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQjEwNm0td2ozMnJLUUJkY2l1SUdvclBVR3dpUXBiNG9tVzNCUnI3cXlta1U1MUNuTU1KZG9YbU53N2JmSUZoam1SNFNCcDR6Y2VqcnU4QUNWc2FuWk1pX0I3c0JrLUhaUHJuYkk0N1l0WlBoQXhidFRlLVA5b2d1bHhrVWNWN2VPLTJqWmJDMWxkb3BDNFZ6bURFVVlNb3BzaEdjRUpzbzh6eUFSNTFtTGNoeUtlYzVWakttUEJ3?oc=5"
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xSVlGRTVRdnFYenkzclp4T3l3T3k2SlFzQkZwWDBwcUF0S0pwS2V6ZjBubEJNUjdQaFRNMWZkdTVNMWJXaXltYmpiQk5fdHJyYnB0NzN6eHZPaHBxTEpERlQwNVlqeS1uWXhQaVQzM0dXdw?oc=5"
   },
   "cocaine-europe": {
    "t": "trafficking",
@@ -3976,7 +3961,7 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "Baloch separatists attack the Reko Diq mining site, killing foreign workers from Australia and South Africa as Pakistan accuses India of backing the assault.",
+   "d": "Baloch separatists attack the Reko Diq mine, killing foreign workers; Pakistan accuses India of facilitating the assault from Afghanistan.",
    "c": [
     "PAK",
     "IRN",
@@ -3987,13 +3972,13 @@
     "ZAF",
     "IND"
    ],
-   "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNWl9wd1dHczhGVUU2Y29UOG9IM19TM1ZRVjZCNW5DakhVRjNoaWkyUlNUVFJha2s4TmJEcTVUN241ZzBORGo1MFhFdTBuam5nbG03NFd5eHVPTFRPRjRaN2VFNW5sVjVib1I2LVRBZElCRlg2enhQRnRLYXYzN0NyX1Q0WmE5ZE8yMkJrWHBINWtKWjNNWGZpVnhTV2wwekpZMWU5SXVSZzhWaGg4N3RWcmhnVnBQUWlRRVh6UEU3aV85RjlEb0UxQlJMdFZzeDN3QnkwZnZuU25CeGZpYkxhMmNQcHlnY3BrSHdLbVJBcmV2bnJnWHFIRmd30gH_AUFVX3lxTE9LSC1NNUFacW9pWVBnTTdweDNBTjJfdGlLNGNuZkhQYmJNUFVOeWZEVGV0RGR5YXFXMVhHdjhybm5IY3ZvejlXaG9OMmdBaFA4czNnNFdCMDFib3JzNWR2OVNMVFFNdWFiNmR4QWMtZGRweklySUdXakI4VlpFel9WLWVZWGZvN01SODJ5QVgzSk96VFZFbW1zVFhQa3F5b1FGYm04aVZlaHB2VVhZOEJZeW1WeW5SVHVSREZnS00zc1NuOHRPNmZwQlJJZ0xUSWhXWlotT3BFZXBiSUxaQkxwdHRqelhFRVRYdTMwU0t5RXQwekhJVkoyVzlCWEdZQQ?oc=5"
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONUhaLW1JRV93MFl2Q1ZfY1RTbDUyMXlBYmItWVFHZXFoeDBmUFI2Mk1nTE5qVDFjcDR3ZEZmWkFrTGp4WVdFcWlyV3M0OEFpT3J5aGZUS3A2TFA1aU1XUDBsdXJFQzBweUw0cXlObXowa2FydjM5NVh6X2pfYW1hZnFyakxwUTFzakZUVmNqNVBERkNHTmFTc2ZMb0lUQ3Qxc3NRZGQ3dGdvbEh0VmxTRkF2TWJ0dlBOR09iSlpOSWdBYW45MVVIMGlZQzLSAdIBQVVfeXFMTi02YnAzTW5JM0RlR0Yxc0V3eC1UdWhISFQ4V2Jxc1JJbHVjZVp0WW9sVXZLRFVOTHF3dDhrRWpWcVFkNWZ2VkFUZEVSQVZxWDNvLVl4enZCdzVhU3Y5SGhhRnJRUEhnNGgzNXB6U2wwcTUzdHd4Zm5malZiYjdibGNnNjRkRkoyU3dDcm9KdXlVeXdxN280Yzg3Qk5rbndYbG1HbmRHMEs0aTBiSS04N18tNklqWnNCV2hXZWpTVjg3QlUxY1dXdlNBWHdWeEllRTlR?oc=5"
   },
   "al-shabaab": {
    "t": "security",
    "n": "Al-Shabaab and the Horn of Africa",
-   "d": "Al-Shabaab militants stage deadly ambushes in Kenya and Somalia as African Union (AU) forces begin base handovers and troop withdrawals.",
+   "d": "Al-Shabaab militants stage deadly ambushes as fierce fighting breaks out in Baidoa between government and opposition forces.",
    "c": [
     "SOM",
     "KEN",
@@ -4005,8 +3990,8 @@
     "TUR",
     "ARE"
    ],
-   "updated": "2026-11-10",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0d4VXlUZ1Z3ZElnSXVhSkNqc0t2Y3AxU0NyaGhMM2EtS2JmTFRLODJ4aEVmS0VSemVSMXdQMDd0Vzk2NExEZHpHNXdWVWZVRmQyTlFqS0thQ1BaYnRQUk5jTXItRFQxV1loZ3J3MUFRemJ5RXhrNUxoRjFEdy1HWWhaUmN0MDU3akVReXNxVUw3V3Y1djZBRFlxd3M4OV9IVFVwaGFNYnJ2NWFXRHFsMGx5cHc?oc=5"
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLXNNeTl0TUZ6eEo0X3BQRUwtNXFmeTlwcU5fVF9YQVlqWEo2MGpjd3lvRldQTFVuUjI4ZlJTd0JsOG1vU21ldGJJMWM5ZFlGU2kwUkIwRW9kT01UeEdxSUVTbEY0Q3dPUmYwY3hUVFh5OHFoRmx0RGhVRlRRcktkNW5TQ1ExN2ZnQW5naERLaUQ0elZpTlJHZkdCclh0eFdR?oc=5"
   },
   "atlantic-route": {
    "t": "migration",
@@ -4098,11 +4083,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "Iran's IRGC (Islamic Revolutionary Guard Corps) targets oil tankers in the Strait of Hormuz, setting five vessels ablaze off the coast of the United Arab Emirates (UAE).",
+   "d": "LNG (Liquefied Natural Gas) tankers are targeted by projectiles and US forces disable vessels attempting to breach the Iranian blockade.",
    "n": "Strait of Hormuz",
    "s": "Five tankers targeted off UAE coast",
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSlo1VExZNUpOVHNYWjVWeV80WmpBWXNWdC14NFZ3cUhHRWljWktja05lMEJRMXNkSFNKOHRfVnc3THlMcUJHV21Bd1JKSm9QSzc1dEJuSW1sVS1NRGZiOTM1bjdKV3FhVF9ScVNqa0E2d0dlZFNOLVZsVWFpblZzaHdPV2tNTWxISWpBN3pLeW1NY082RXZUUNIBmAFBVV95cUxOQUI0QXlnQU5zbTBLWDZoeGdPVElwWE5sS2J2bzdDb0Z4YWFGYjhVUVhEOVpsaHp0ZVJhSEROM0RZNWVKTkEyYng3RmU3T2d6VWhhaUk4V2hqX25iYW1hbUszNVVzdjZRaE1uMzRSeDllSlFHRVFRTDFUT0IyUGtONWNPdjk2MW1sNFVBVUxoVGlTNUJodGlYQg?oc=5",
-   "updated": "2026-12-06",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFhjRFNUZ0FBdlFaaGhSekc1dk8wOWJOdVVDYmlGSXF3eHJHZ0h6Y2NMT0pNc0JUTl9GbU5kUWhFazh1MWpVM0N1UFZLOFdWTTRuRmpzdDEyNjQyOG1QMG9wZFVVRzJ6bUVrcHNfZzY0QTRibllMNGhiSDJBekpjY1VxaFpMbktTc21veWk5Z0ozTmdxbDlGLUhJWFNXOE5ZaHJxdE5wekgwbklHczRyWGdQbk1LRk0?oc=5",
+   "updated": "2026-12-08",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
@@ -4233,12 +4218,12 @@
   "BRA": {
    "hog": "Luiz Inácio Lula da Silva, President",
    "hos": "Luiz Inácio Lula da Silva, President",
-   "lastelec": "presidential October 2026, Luiz Inácio Lula da Silva",
+   "lastelec": "presidential, Dec 2026, Luiz Inácio Lula da Silva",
    "nextelec": "presidential runoff Oct 2026",
    "ruling": "Workers' Party (PT)-led broad coalition",
-   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUjR4UnJoOWdCTjdzWVNxdTFnTE1JY1FaRWk1ZWExc053Y1lFNFJYZTFXYUFmSHVvYWlmdUJJTmlZYzVfejlhOU9EQU9aeEVNTUJoV1VobVpOcExWY2hXYXZUdi1LN0FmbkRQbENGRmhMVXVYSzl6Rmk3QU5HSTBGQmhIM0FyLWF2ZHdwd01jMlg?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93TVNtRWNPQ0tkSzk3VkUzVlU0ejE2RUxTM1IzVHd6eWJDUDk1dlZlWnlicmtLNWFPS3F2RmwzMGNlVkxfWkcxQ2NVb0dqejhzR3lTRzVQNHNzaEtCenpZM0UzcF9Xd1BpTS1uUVRtRWlhSEVp?oc=5",
    "system": "Federal presidential republic",
-   "updated": "2026-10-30"
+   "updated": "2026-12-08"
   },
   "CAN": {
    "hog": "Mark Carney, Prime Minister",
@@ -4448,9 +4433,9 @@
   },
   "ISR": {
    "nextelec": "General, 2026 (forming government)",
-   "updated": "2026-12-02",
-   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5vR3A1WUpuWUV1SUt0cUN2dDRtU1hNNXBIUXZodXVSbmVPUm4wUjZOX0w1QzdaSUpWdF96Rmgta2JpSzREVU5tX0lJb2xBNzQ3YXlOYnhxMFBkQkFYMk1ScnR4QWZQYXVqazhDdm82d1F5dm9LejY4enNHYTlzdw?oc=5",
-   "lastelec": "legislative, Oct 2026, deadlock"
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNR1k1Y0E0VWk5dHNMWlc0RlhwSF9DMEY2MWx4a1R4Nk5LWTFjOGNXV2g2ZGhFd0VDSDJVLXY4R3ZjUWRyUkE3S0dhQWJpN05LcVdHdzJmcFY2dUlxbUowU1ludmZfTTVfOHpqU0lDc2R6TU5NZEJBREp1ZGpSVy1LcVpIVEdwZFpoZE5zT3lCX0tMY3J5OFVSWTZzczFEaWlpSU9OTmxLRHRpVU9iRXFxajJIdWY3ZVNzTGtpVDc1VThUQ1h2LUx4ZUFCV1VPWmtTbXk5ZEJ4TEhxMGxubXByZjRId1hQYzFuZVRHcXFHc1ZHZWEtdkE?oc=5",
+   "lastelec": "legislative, Dec 2026, Gadi Eisenkot (coalition formation)"
   },
   "OMN": {
    "nextelec": "municipal, December 2026",
@@ -4497,10 +4482,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026, Adama Barrow",
+   "lastelec": "presidential, Dec 2026, Adama Barrow",
    "nextelec": "presidential December 2026",
-   "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaE45T2JIaE52TklKaGtBZzJfam1YZW83bXZYc01uNURvYmNEZTh2cnFVTmRrZVM3M1gyTFV1NXhWNWwxbXlSNktrSGRaaGtqR1EtbTk1d3lUQUFxb0ZfOGhIRTROUTFYYnFMZDJYeW9ySjd3b04wdmR1UE81YXE3WldkcXg1bjhORXdqMU9CNTFvOHhrSzhIU2NOeEhROE5BcnNRZ0swaU5EX2RaV29V?oc=5"
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSzJzbUpJR1hEbGtnaVo2SnpELThGX0laVU9RQS15aTBQOGprLXRQWFRVN2wtb1ZCdTdsdnpTUGZycllRZU4wX3ZjcHhrTjBzUWVvVzB0Qy1uZl9xckFGVEE1ZFNKMGFwejFWeFIybEtSOUNWZXRmQUVUcTNXbE1sNGVSaTEwQzhWV24xbUxmejI2VGNnZzJET2dMYW9wZ1RfaWJV?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4515,9 +4500,9 @@
    "nextelec": "snap presidential, December 2026"
   },
   "DMA": {
-   "nextelec": "general, 16 December 2026",
-   "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXVuMTFFU0pWek5CNGZ3Nk8xZElKQlFWMXh6MXBQU2N1d3Vpc1Zub3ZEdXo5R05WMXVIUDE2TE5IeU5QYWExOW5ZSi1JX0VPOUtpV1F6Z2tJTW5sOFoyY1MtOHRLRUpHTnZabzRvQ0VXdnhXeDlodlhzR0dJUEN2LW9PWWcyTVNSZUVZdHU3UUFnWEEzTzhwYkdROUxNNEowdHo0Wl9RNkdwTy0zdFVGRnl5X0dnTTBTaDZ4bElPb0E?oc=5"
+   "nextelec": "general, Dec 16, 2026",
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -4562,9 +4547,9 @@
    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
   },
   "NCY": {
-   "lastelec": "parliamentary, December 2026, Republican Turkish Party (CTP)",
-   "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HNmlzVFppVk1nSVc1QTBnTkxvOGZhcmhLcXBGb3hPNG1FNU1DaUVwaHpraEdTLVN5Vldmam02bFRDS3NsRzlYZDlqRmJ2SE5KUUhXekUxNkJiY3NDQnNKcEpuQnpSeXN4Wi15WHd3?oc=5",
+   "lastelec": "legislative, Dec 2026, Republican Turkish Party (CTP)",
+   "updated": "2026-12-08",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdEFvZ09sTkJiQ21mSWE1anhQOWZlcXpfZDNxSDZXazZ3RXZDVGRocXlJUTlwM3Z3cUZKOW9fVlczbFNOdmszLTNDNC1lcy1MWFpOb08xTUFZOW82YkFINEgxUzkzTTVMN2ZoZXhYRlZFUkRFb2J1YmR1QVU1c2V1V2p1eXE0MExVSDk3dTRLTzNBRHJzY0JPUkxxMHVfV1h3SVE?oc=5",
    "nextelec": "Parliamentary, December 2026"
   }
  }
