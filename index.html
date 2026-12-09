@@ -7,7 +7,9 @@
 <meta name="description" content="Interactive globe of international relations, chokepoints and flashpoints, refreshed from the news four times a day.">
 <title>Faultlines Globe</title>
 <!-- light or dark before anything is drawn: the saved choice, otherwise the device setting -->
-<script>try { var th = localStorage.getItem('fl-theme'); document.documentElement.dataset.theme = th === 'light' || th === 'dark' ? th : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'); } catch(e) { document.documentElement.dataset.theme = 'dark'; }</script>
+<meta name="theme-color" content="#070707">
+<script>try { var th = localStorage.getItem('fl-theme'); document.documentElement.dataset.theme = th === 'light' || th === 'dark' ? th : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'); } catch(e) { document.documentElement.dataset.theme = 'dark'; }
+document.querySelector('meta[name=theme-color]').content = document.documentElement.dataset.theme === 'light' ? '#ece5d6' : '#070707';</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
@@ -547,12 +549,20 @@ sup.ind{font:600 9px var(--mono);color:var(--gold-hi);margin-left:2px;vertical-a
   .panel.min{top:auto}
   .top{max-width:calc(54vw - 24px)}
 }
+/* loading indicator over the globe until it has started */
+#loader{position:fixed;inset:0;display:grid;place-items:center;z-index:1;pointer-events:none;transition:opacity .5s;animation:loaderGone .3s 20s forwards}
+#loader.done{opacity:0}
+#loader div{display:flex;flex-direction:column;align-items:center;gap:14px;font:600 11px var(--mono);letter-spacing:.32em;color:var(--muted)}
+#loader i{width:30px;height:30px;border-radius:50%;border:2px solid var(--line2);border-top-color:var(--gold);animation:loaderSpin .9s linear infinite}
+@keyframes loaderSpin{to{transform:rotate(360deg)}}
+@keyframes loaderGone{to{opacity:0;visibility:hidden}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 
 </head>
 <body>
 <div id="globe" aria-label="Interactive globe"></div>
+<div id="loader" role="status" aria-label="Loading"><div><i></i>FAULTLINES</div></div>
 
 <header class="top">
   <div class="brand"><h1>Faultlines</h1><span>relations · chokepoints · flashpoints</span><button class="badge" id="upd-badge" hidden>Updated</button></div>
@@ -1558,8 +1568,15 @@ mat.color.set(GT.sea); if (mat.emissive) mat.emissive.set(GT.glow); mat.shinines
 globe.renderer().setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));   // phones report up to 3: 9 times the pixels of 1, for nothing you can see
 const ctr = globe.controls();
 ctr.autoRotate = !reduceMotion; ctr.autoRotateSpeed = 0.35;
+// the loading indicator goes once the globe is there (or after 12 seconds whatever happens)
+const loaderEl = document.getElementById('loader');
+const globeLoaded = () => { if (!loaderEl || loaderEl.classList.contains('done')) return; loaderEl.classList.add('done'); setTimeout(() => loaderEl.remove(), 600); };
+if (typeof globe.onGlobeReady === 'function') globe.onGlobeReady(globeLoaded); else setTimeout(globeLoaded, 1500);
+setTimeout(globeLoaded, 12000);
 globeEl.addEventListener('pointerdown', ()=>{ ctr.autoRotate = false; });
-window.addEventListener('resize', ()=> { globe.width(globeW()).height(window.innerHeight); if (typeof fitView === 'function') fitView(); });
+window.addEventListener('resize', ()=> { globe.width(globeW()).height(window.innerHeight); if (typeof fitView === 'function') fitView(); if (typeof placeGlobe === 'function') placeGlobe(); });
+// the panel opens and folds in many places, the news too: follow their classes rather than every call
+['.panel', '.top'].forEach(q => { const el = document.querySelector(q); if (el) new MutationObserver(() => requestAnimationFrame(placeGlobe)).observe(el, {attributes: true, attributeFilter: ['class']}); });
 // after the globe slides beside/behind the panel, let globe.gl re-measure where it is, or clicks miss
 globeEl.addEventListener('transitionend', e => { if (e.target === globeEl) window.dispatchEvent(new Event('resize')); });
 // same once the page has settled (fonts, layout), so the very first clicks land on the right country
@@ -1616,7 +1633,7 @@ function hostOf(lat, lng){   // the country a point lies in (Gaza checked before
 const FEAT_BY_ID = new Map(features.map(f => [f.id, f]));
 async function loadGeo(){
   try {
-    const [c, g] = await Promise.all([fetch('data/cities.json').then(r => r.json()), fetch('data/geo.json').then(r => r.json())]);
+    const [c, g] = await Promise.all([fetch('data/cities.json', {priority:'low'}).then(r => r.json()), fetch('data/geo.json', {priority:'low'}).then(r => r.json())]);
     geoCities = c.cities.map(([name, local, lat, lng, pop, cap, iso]) => {
       iso = iso === 'KOS' ? 'XKX' : iso;
       return {city: true, name, local: local || '', lat, lng, pop, cap: !!cap, iso, host: hostOf(lat, lng) || FEAT_BY_ID.get(iso) || null};
@@ -1782,6 +1799,24 @@ function setMin(on){
   panel.classList.toggle('min', on); document.body.classList.toggle('pmin', on);
   if (!on && mob()) setNews(false);   // phones: an open panel and the news would overlap
   const m = document.getElementById('collapse'); if (m){ m.textContent = on ? '▴' : '▾'; m.title = on ? 'Open panel' : 'Push panel down'; }
+  requestAnimationFrame(placeGlobe);
+}
+// phones held upright: with the panel folded, the globe sits in the middle of the free space between the header and the
+// panel's title bar (in the middle of the whole screen it was too high, with an empty band under it). With the panel
+// open or the news showing it stays where it was, so a selected country isn't pushed behind the panel.
+let globeOffY = 0, globeOffJob = 0;
+function placeGlobe(){
+  if (typeof globe === 'undefined' || typeof globe.globeOffset !== 'function') return;
+  let target = 0;
+  if (mob() && innerHeight > innerWidth && panel.classList.contains('min') && !document.querySelector('.top').classList.contains('news-on')){
+    const top = document.querySelector('.top').getBoundingClientRect().bottom, bottom = panel.getBoundingClientRect().top;
+    if (bottom > top) target = Math.max(0, Math.min(90, Math.round((top + bottom) / 2 - innerHeight / 2)));
+  }
+  if (target === Math.round(globeOffY)) return;
+  const from = globeOffY, t0 = performance.now(), job = ++globeOffJob;
+  const step = t => { if (job !== globeOffJob) return; const k = Math.min(1, (t - t0) / 350); globeOffY = from + (target - from) * (1 - Math.pow(1 - k, 3));
+    globe.globeOffset([0, Math.round(globeOffY)]); if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
 }
 function toggleMin(){ setMin(!panel.classList.contains('min')); }
 // phones: the top story and video, shown with the News button; the panel folds down to its title bar meanwhile,
@@ -1790,6 +1825,7 @@ function setNews(on){
   document.querySelector('.top').classList.toggle('news-on', on);
   document.getElementById('news-btn').setAttribute('aria-pressed', on);
   if (on && mob()) setMin(true);
+  requestAnimationFrame(placeGlobe);
 }
 function wirePanel(){
   if (typeof PRIV !== 'undefined' && PRIV && !privDrawing) PRIV = null;   // anything else opened in the panel deletes the private chat
@@ -2889,7 +2925,7 @@ async function loadPolitics(){
 let NEWS = null;
 async function loadNews(){
   try {
-    const r = await fetch('data/news.json', {cache:'no-cache'});
+    const r = await fetch('data/news.json', {cache:'no-cache', priority:'low'});
     if (!r.ok) return;
     const d = await r.json();
     if (NEWS && d.generated === NEWS.generated) return;
@@ -4655,6 +4691,7 @@ setInterval(() => { if (document.hidden) return; vidCache.clear(); if (!vid.enga
 function applyTheme(t, save){
   t = t === 'light' ? 'light' : 'dark';
   document.documentElement.dataset.theme = t;
+  document.querySelector('meta[name=theme-color]').content = t === 'light' ? '#ece5d6' : '#070707';   // the phone browser's top bar
   if (save) try { localStorage.setItem('fl-theme', t); } catch(e){}
   GT = GLOBE_THEME[t]; GOLD = GT.gold; setLandColours();
   if (!reliefOn){ mat.color.set(GT.sea); if (mat.emissive) mat.emissive.set(GT.glow); }
@@ -4668,16 +4705,16 @@ function applyTheme(t, save){
 }
 /* TERRAIN RELIEF: an elevation map turned into atlas-style hill shading in the theme's colours, drawn on the globe
    and shown through slightly see-through countries. If the maps can't load, the globe simply stays plain. */
-const RELIEF_SRC = 'https://cdn.jsdelivr.net/npm/three-globe@2.45.6/example/img/';
+const RELIEF = mob() ? {elev: 'img/relief-s.jpg', water: 'img/water-s.png', W: 1024, H: 512} : {elev: 'img/relief.jpg', water: 'img/water.png', W: 2048, H: 1024};
 let reliefImgs = null, reliefOn = false, reliefJob = 0;
-const loadImg = u => new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.onload = () => res(i); i.onerror = rej; i.src = u; });
+const loadImg = u => new Promise((res, rej) => { const i = new Image(); i.crossOrigin = 'anonymous'; i.fetchPriority = 'low'; i.onload = () => res(i); i.onerror = rej; i.src = u; });
 const rgbOf = c => { const m = String(c).match(/\d+(\.\d+)?/g); if (m && !c.startsWith('#')) return m.slice(0, 3).map(Number); const n = parseInt(c.slice(1), 16); return [n >> 16 & 255, n >> 8 & 255, n & 255]; };
 async function buildRelief(){
   const job = ++reliefJob;
   try {
-    if (!reliefImgs) reliefImgs = await Promise.all([loadImg(RELIEF_SRC + 'earth-topology.png'), loadImg(RELIEF_SRC + 'earth-water.png')]);
+    if (!reliefImgs) reliefImgs = await Promise.all([loadImg(RELIEF.elev), loadImg(RELIEF.water)]);
     if (job !== reliefJob) return;   // the theme changed meanwhile; the newer run takes over
-    const W = 2048, H = 1024, px = img => { const c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.drawImage(img, 0, 0, W, H); return x.getImageData(0, 0, W, H).data; };
+    const W = RELIEF.W, H = RELIEF.H, px = img => { const c = document.createElement('canvas'); c.width = W; c.height = H; const x = c.getContext('2d'); x.drawImage(img, 0, 0, W, H); return x.getImageData(0, 0, W, H).data; };
     const elev = px(reliefImgs[0]), water = px(reliefImgs[1]);
     const out = document.createElement('canvas'); out.width = W; out.height = H;
     const ctx2 = out.getContext('2d'), img = ctx2.createImageData(W, H), d = img.data;

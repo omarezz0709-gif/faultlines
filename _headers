@@ -6,3 +6,7 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=()
   Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+# the relief pictures rarely change: phones keep them for a week instead of asking again
+/img/*
+  Cache-Control: public, max-age=604800
