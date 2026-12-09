@@ -1,14 +1,34 @@
 {
  "meta": {
-  "lastRun": "2026-12-09T01:33:28Z",
+  "lastRun": "2026-12-09T06:21:31Z",
   "log": [
    {
     "date": "2026-12-09",
     "items": [
      {
+      "label": "Azerbaijan–Kyrgyzstan",
+      "change": "Normal → Ally: Kyrgyzstan ratifies treaty on allied relations",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTNsdmhlVGt5SEtER052YnlUWGYwT0p5UVQzNXotcUZfVHdvZXJLM3o5S3RncFRCeGp3ZXhidkw1SVN1SkxtQVVncUtiLWVmV3pRQ1VkQjR5VnQ0NW9ZNzZIMF93aTNqN2EyQnFTbGd4REM0TXJlVEZvMlpzUDVCbEhwZXlZMUdRdi0yUU5XY09FSDdvVkdmUlBjVDByejlyLU5nNkRBZHZuV2NFLVhjc2pOanR5Zw?oc=5"
+     },
+     {
+      "label": "Afghanistan–Pakistan",
+      "change": "Armed conflict: cross-border airstrikes exchanged following mine attack",
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODFyb0lpc1ctV1BXSkpsZWtFVGZvZ0xjUXg2bmhsR1lyX25QWXMxNXBxZmp4eFcya3pVaUNuR1ZJLTZwaHB0cHAwNGxrMzdKMnVDNlpQeV90U2x2SjJuNTB0dFI0azc3WUVjSUQydHo5WUlhMWlnWnZkTkhMeDVKUEg2aGphMFhZZlVNSVhVOEpTWUU0Y0lfQlVXUUtQWWY5N2JGYm9MWXVZZGRNU29B?oc=5"
+     },
+     {
+      "label": "Ethiopia–Mozambique",
+      "change": "Normal → Partner: defense cooperation MoU signed",
+      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RNkhPNHl2SkxEbzJ4RUdPUUpSVGFlUktlSGNFeU5QWXk4NXF3UFkwTnBCV3Z5ZlpNZWstcXF0SmhQa1BIekc4VEhBTzdIUHBfaU1N?oc=5"
+     },
+     {
+      "label": "Philippines–Vietnam",
+      "change": "Partner: defense logistics support pact signed",
+      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWVSMVRTUWNxR2VnQWtFdWRmMDZ3Qks5Z2YtYm5KMENlTjRGdUNfeExoUm5Ra01rTFN5enE2VVEzdG9ETGduMmoyMHlFV1pKeE1pYWUyWjZES1ZMcTFkaWd1NlFtenRtVUdlUWYweExoeWdLbFN1NjNVSEg1WU5HbXJDaG9zUXc5cnc?oc=5"
+     },
+     {
       "label": "Gambia",
-      "change": "Presidential election: incumbent Adama Barrow secured a third term",
-      "source": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SR2x3TjNNamhtbkFOX0JLY2pady1CMDZ0UzFiUE4zeDZfQ1I5clpvT1c3TmFjNmZrOVNrOUdsa1psUnFCeFJudGdyYTY?oc=5"
+      "change": "Election updated: Adama Barrow wins re-election for third presidential term",
+      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMWtwLVZGZmJUb3hnR2N5TVVYdXFYaGliU3hSTktLWmRYUGNNb3RxMGd0U3hkQWRYb18yUFEtN1pfZXJFbHZyM2ZZRWpvVDFseFBuemlpYUVMUjZQWUFTRXVqSDNQbWc2alF3TzhrQmM1eGk1X2tqeHg2ZFZEakpvNjBqN3lXdmFSUGxidDBKQXk0YXhEZjBNdXMwRGNlTV8zSFdxako1NWJ4X2ZQcHRieGViaDN2UUVQQ2VVbXN3QllkVEJxNW81ekRzdw?oc=5"
      }
     ]
    },
@@ -1388,7 +1408,7 @@
     ]
    }
   ],
-  "summary": "Gambia confirms the re-election of President Adama Barrow for a third term while cross-border hostilities between Afghanistan and Pakistan persist following retaliatory strikes."
+  "summary": "Kyrgyzstan ratifies an alliance treaty with Azerbaijan, Afghanistan and Pakistan exchange cross-border airstrikes following a mine attack, Ethiopia and Mozambique sign a defense pact, and Adama Barrow secures re-election in Gambia."
  },
  "relations": {
   "DNK-USA": {
@@ -1579,9 +1599,9 @@
    "a": "AFG",
    "b": "PAK",
    "s": "W",
-   "note": "Armed conflict escalates as Afghanistan launches retaliatory airstrikes on Pakistan following deadly Pakistani raids in Nimroz.",
-   "updated": "2026-12-08",
-   "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUWdwenhabWFLeHU1cThTSl9qaGZQVzYxUnpSSzlrZVJHX2V6T1RpdXVYVy1LdjVPbE1xdTZReFBrV2pxSHFod3F1Vmd2RlhiTWtxLTd2RDJfOWdRbG5FRE1lOTRCWlVqOGdDWGtZVXdweGpsWVBVd3djQ2VrNnZTeFJWcjlseS15YnJETVI0RXNnZWU3VXNpTlFDU1g4aTV1NHVvdzc4Tm5WN3l2UGlDOXJJX21WdmJQeUQ1d2NsWEQ2UG1fQ3BnSXlTQ1JMb0RWTnJIZmY3LUw1cmNJclp3RHFQVEJVTGp40gHuAUFVX3lxTE9FT2JzMnJRZVZfeXlsR1E2SUNzNjRCMXJUdWJUT3hGakhwUlREMmNEMXdEYTlYbXRnaXEyc0dOdi0wY3FnYlVJRDdYMnZBN1Nhd3Z6VjhUNkEyeXJFN2JFZ3hzWllVOUV6d3hpRjU2eS1Xc0hzZm9NdVdpY3VDWnp3TG42eDNCQzJ2SkVCUHlqNS11SHZBSng1YjVYdWlpb1FjRjBoT3pRWEt2SDhtaHpwRjFmcjdaY0NUbGFKV056QzZBQ0VEcjliaHVuV09LRWlKZGRRMjNfbWZmWUROSWw1RjVHVV9mMmNpcDVuamc?oc=5"
+   "note": "Armed conflict escalates as Afghanistan and Pakistan trade deadly airstrikes and shelling following a militant attack on a mining site.",
+   "updated": "2026-12-09",
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODFyb0lpc1ctV1BXSkpsZWtFVGZvZ0xjUXg2bmhsR1lyX25QWXMxNXBxZmp4eFcya3pVaUNuR1ZJLTZwaHB0cHAwNGxrMzdKMnVDNlpQeV90U2x2SjJuNTB0dFI0azc3WUVjSUQydHo5WUlhMWlnWnZkTkhMeDVKUEg2aGphMFhZZlVNSVhVOEpTWUU0Y0lfQlVXUUtQWWY5N2JGYm9MWXVZZGRNU29B?oc=5"
   },
   "BGD-IND": {
    "a": "BGD",
@@ -3718,6 +3738,30 @@
    "note": "Relations sour after Qatar accuses Iran of a hostile attack on the Qatari LNG (Liquefied Natural Gas) tanker Umm Slal in the Strait of Hormuz.",
    "updated": "2026-12-08",
    "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFc4NUREZFhocE5XamtTR2JCVE9HS210NGZIc2h1Wlh4ZTJNeHY5UTlUMHA5QzVrS1J0N1Q5dExwaU41ZXNpZU5Md0tTc2ZQdEZkc3JHVEhPZEl2akNZNFN3WDJNLTlkN0VHU2N2Mk4xVVJFQlVRb3llU1VpVk5CTGVmNlowSERES0FobDVROVFBcUhrYUR0aGxFcUs1bzkxNjR0YjloemFndw?oc=5"
+  },
+  "AZE-KGZ": {
+   "a": "AZE",
+   "b": "KGZ",
+   "s": "A",
+   "note": "Azerbaijan and Kyrgyzstan solidify an alliance as the Kyrgyz parliament approves a treaty on allied relations.",
+   "updated": "2026-12-09",
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTNsdmhlVGt5SEtER052YnlUWGYwT0p5UVQzNXotcUZfVHdvZXJLM3o5S3RncFRCeGp3ZXhidkw1SVN1SkxtQVVncUtiLWVmV3pRQ1VkQjR5VnQ0NW9ZNzZIMF93aTNqN2EyQnFTbGd4REM0TXJlVEZvMlpzUDVCbEhwZXlZMUdRdi0yUU5XY09FSDdvVkdmUlBjVDByejlyLU5nNkRBZHZuV2NFLVhjc2pOanR5Zw?oc=5"
+  },
+  "ETH-MOZ": {
+   "a": "ETH",
+   "b": "MOZ",
+   "s": "F",
+   "note": "Ethiopia and Mozambique sign a Memorandum of Understanding (MoU) on defense cooperation and deepen aviation ties.",
+   "updated": "2026-12-09",
+   "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5RNkhPNHl2SkxEbzJ4RUdPUUpSVGFlUktlSGNFeU5QWXk4NXF3UFkwTnBCV3Z5ZlpNZWstcXF0SmhQa1BIekc4VEhBTzdIUHBfaU1N?oc=5"
+  },
+  "PHL-VNM": {
+   "a": "PHL",
+   "b": "VNM",
+   "s": "F",
+   "note": "The Philippines and Vietnam strengthen defense ties by signing a bilateral military logistics support agreement in Hanoi.",
+   "updated": "2026-12-09",
+   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQWVSMVRTUWNxR2VnQWtFdWRmMDZ3Qks5Z2YtYm5KMENlTjRGdUNfeExoUm5Ra01rTFN5enE2VVEzdG9ETGduMmoyMHlFV1pKeE1pYWUyWjZES1ZMcTFkaWd1NlFtenRtVUdlUWYweExoeWdLbFN1NjNVSEg1WU5HbXJDaG9zUXc5cnc?oc=5"
   }
  },
  "threads": {
@@ -3737,11 +3781,11 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi drone strikes hit commercial towers in Riyadh and Red Sea ports as Saudi-led coalition airstrikes target Sanaa and regional forces mobilize.",
+   "d": "Houthi forces launch missile strikes damaging Riyadh's Kingdom Tower while Saudi-led coalition airstrikes target Yemen amid regional conflict.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONzBWb1BUR2g0eU5MQXNheF9JOGw3dUxRRGNXOU5BYjBHWDR3VGRtY1lKWTZqeWxKNEdWUE52RmJRdjM2eGppUElwMEZiLUJBZXJ2YkVscjBXM2ZmbEsxX2VBcEJBUVpOZ0E4T3Nqa3BGYTVxa05BUzByUmdIVHNuSXN4Y2hHNTBRMmVYX0d6VVFHSUUyenVVa3lraGhJaWVmRVE?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTjBCZ2dfTldDbzlCN3E0RjhlemlFeHpQN1ZLbmo5UUZiZFd2VUx1TXdxQWM3SUdaOUhiLUdsNWhrN2xJME82c3hyQ3U1VGVqTlV3djBZMVB1WDFwalM5OXhsUS01Y2t4eEtRSzg4NW8zdXdiOU1QbDh6X3ZGb1JMcTdpMmRId9IBmgFBVV95cUxOVUUxUzJ4ek9aaWlabm9fX2JWekFwLTZyaVFhemU5a3pBVHkzOVZUUlZFclNmSW9iUUhfSzFhemtRRHRCM29qTDJna2V3dkJnd2gwaHp5WExhQmxBaktQTnJDbzByTGU4c3cxaUpoT3F0dUtMNGc0eUI3VS1DME9wRXBtS2NsQW9aNGVTNmlyQUt5dkZPRlc5Vm53?oc=5",
    "t": "security",
-   "updated": "2026-12-06"
+   "updated": "2026-12-09"
   },
   "afpak-jihad": {
    "t": "security",
@@ -3955,8 +3999,8 @@
     "ZAF",
     "IND"
    ],
-   "updated": "2026-12-08",
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMWJGS1Y2Y1N1cWVZY3pEbmZudHlfYzgwaEpVY3k1XzR6WlZ4N2tGQUdGRGd1Rjl3MXNlY1RzZFFWYTFNWDdJekJaQkNfTVRld2oydVJNOTBiYlNUT1FWcTYyLVFWREpDd0Vmb3lzOW5uR1l5ck84ZEJDbVJjNXJTVlJfZ1V1aGZwS1hldHJ2azVuODRpYTdEcTBxOEJ1VkY0Snp0RFRxN3UxQmhuclVoVkxpMNIBtgFBVV95cUxOMFFmbjQ4S1Q5dGt2RjBQZXRpWkVjM1cwVFZxcGctaC16S2xwUU1ydmlmT29aWHU1Z1ppV2lLNVU5WGc3bm40U0VNOXhrTjFhSFpEU2VnWUt5VTgzU1A4ZmhTQmpNUFpsQkVtaUJBTXBDcHRmRlVybGFPOTIyTzg1Rl9RNl82MGVORVFha01HMFBPLXlzd2hGOHY4eWotV3IwUjBLS01PNzJHNXJpQkc3Z0dvN2ZlZw?oc=5"
+   "updated": "2026-12-09",
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODFyb0lpc1ctV1BXSkpsZWtFVGZvZ0xjUXg2bmhsR1lyX25QWXMxNXBxZmp4eFcya3pVaUNuR1ZJLTZwaHB0cHAwNGxrMzdKMnVDNlpQeV90U2x2SjJuNTB0dFI0azc3WUVjSUQydHo5WUlhMWlnWnZkTkhMeDVKUEg2aGphMFhZZlVNSVhVOEpTWUU0Y0lfQlVXUUtQWWY5N2JGYm9MWXVZZGRNU29B?oc=5"
   },
   "al-shabaab": {
    "t": "security",
@@ -4465,10 +4509,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026, Adama Barrow",
+   "lastelec": "Presidential, December 2026, Adama Barrow",
    "nextelec": "presidential, December 2031",
    "updated": "2026-12-09",
-   "source": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SR2x3TjNNamhtbkFOX0JLY2pady1CMDZ0UzFiUE4zeDZfQ1I5clpvT1c3TmFjNmZrOVNrOUdsa1psUnFCeFJudGdyYTY?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMWtwLVZGZmJUb3hnR2N5TVVYdXFYaGliU3hSTktLWmRYUGNNb3RxMGd0U3hkQWRYb18yUFEtN1pfZXJFbHZyM2ZZRWpvVDFseFBuemlpYUVMUjZQWUFTRXVqSDNQbWc2alF3TzhrQmM1eGk1X2tqeHg2ZFZEakpvNjBqN3lXdmFSUGxidDBKQXk0YXhEZjBNdXMwRGNlTV8zSFdxako1NWJ4X2ZQcHRieGViaDN2UUVQQ2VVbXN3QllkVEJxNW81ekRzdw?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
