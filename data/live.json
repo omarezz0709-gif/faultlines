@@ -1,7 +1,17 @@
 {
  "meta": {
-  "lastRun": "2026-12-08T21:53:06Z",
+  "lastRun": "2026-12-09T01:33:28Z",
   "log": [
+   {
+    "date": "2026-12-09",
+    "items": [
+     {
+      "label": "Gambia",
+      "change": "Presidential election: incumbent Adama Barrow secured a third term",
+      "source": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SR2x3TjNNamhtbkFOX0JLY2pady1CMDZ0UzFiUE4zeDZfQ1I5clpvT1c3TmFjNmZrOVNrOUdsa1psUnFCeFJudGdyYTY?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-08",
     "items": [
@@ -1376,64 +1386,9 @@
       "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WbUl6VWVBdklmOEpRdkJkNzJVWFhSMWhmcmFaNWxRRkUxVVF3ejdVOGtDU2k1VFRaa2E0R0lOXzZRa2JFaklDdExUaDdLb1VNTGFsWVJiYk1mVnI5TEM3WEZJQ0NiUQ?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-09",
-    "items": [
-     {
-      "label": "Paraguay–United States",
-      "change": "Note updated: Senate removes President Santiago Peña over bank collapse",
-      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOanJFYlhkcm1XSjlGT1hVZ28zMGx4UGFNa1BkYS0wNm1UdDh4WDN3U2Z4MEhNWlpUdjFIaVo4dU5KOGNMbnFqQlBuRFFLT2M0RS1ES3lVZnpCSXFKSExhOGdIY2Z3YWVyd2VxWk82WE4xSmg1dl9fWC1KTklzdlpPdHpIUERxSUJuVnNqb192d2FaRjFXSXM2b1NYQTl4TFl2alZGRFZR?oc=5"
-     },
-     {
-      "label": "Saudi Arabia–Yemen",
-      "change": "Note updated: Houthi strikes hit Riyadh financial district and Aramco tower",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMEtlVXdnWC14Y0FkMjlRS3JfeFVyQ0tnZGFYVXZERE5zRHVpQThKd291TlRzUWxpZjdpdjdPcjNjY09zakNObTcwbV9nOXhzLVNDbFUtaXlyNmpTZ1NNelZjWFEtVHp4Um8tOTRDSXFOS2J4bmNoa3hELVhRWGZDSkd6bklyQmZJaGo5VUdpWVhjMFZHNzViczVfT3VWenlISS1EZ2pLcDM?oc=5"
-     },
-     {
-      "label": "Moldova–Russia",
-      "change": "Hostile: note updated to reflect total end of Russian gas imports and new power link with Romania",
-      "source": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOaUVVUjZTQVpZeldSOEx6bmFQcEg2ZGdzNVloXy05YmpweF9QdWQwWEtqUDFKY0VhNmZmOVdhcm5ueVdxMmtWZDdjQnNuY19RTmd0azVCLUNUczg5OXBvUHFwZTI5bHZuVGZ6aS1RZ24yQjl4RjBKM2ViTW8xUFRDbXRmNWVCR3Yta0JzT1Mtb3QzekFSZHFCVmQ1VDlaT0tlbGtLam9JZEJiMDdQUlVJSXhFZHhUTFYtSU1jOGZNS1NDZXY2dm9DQjlqaTJJZFN2Q1BKZFFzSV9MMWdBWGcxdUtfVlJhWHFiOWZUMlpZblc?oc=5"
-     },
-     {
-      "label": "Atlantic route to the Canary Islands",
-      "change": "Updated description following deadly migrant vessel capsizing off Senegal",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUldvM0VyYWhjUkwzUUZvdVh0TGdmNGVERHNlMUVKQ19DVTdXZkJjLW1EVmZFM3dMbnRYMm5WbjdlZkNmbmFXd0N0QnVNeEozUHoxNXZCcjVsOTV5R0FGTFNRTG1ta2J3SnB4Wk5PWXVMdlMxYmdFTnE0QjU5N0g5SUhmTnVJWnVxUWdmSVZ4aEc0Vms4S1lGc3BqUQ?oc=5"
-     },
-     {
-      "label": "New Zealand",
-      "change": "Recorded November 2026 general election result with Prime Minister Luxon securing second term",
-      "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fN1JONFRXLV85ZzF5U1M1Q0s2MnA0Tlc3U3Zqay02T0Nfem44TE50eG1hRmo5TjNWVUtmbkRXMklQTUlGazBualRQSWhJelotb3ZPZDJWdGNSQXdHNnkzRzV0cnJfUHM?oc=5"
-     },
-     {
-      "label": "Spain",
-      "change": "Added upcoming November 2026 general election schedule",
-      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWExNMHQzTjJNZWN1dmtSYjlkTDl0dUNJdWlwbmhQQkFNX3BKRTdtWEMwWmdJcVQyN0tYZ0Fpb05lWHRnS3NLOGpnSkZVSmRtRUNWbXM3ME9BRmFCWUVhM2hjUHRGc1gxa1lpZ19vaFBiN2doQ1BQUk1TU2JNOGFIRVRQUjhFN2lSeElPaGVSREliV0tST09j?oc=5"
-     },
-     {
-      "label": "South Africa",
-      "change": "Recorded November 2026 municipal election results",
-      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObUdvTzhWT240bTRoaTNsdFB3MlFhMTlPUHV3cmVsdmJsUDFDdjN3eUZnbGhvczFPS0piLTNUYUtsSEJkQ1FJc3BXamtyMmQtYzBBM3ZyZVVGZjI2X2ZrLW9ESkNJRTF4eVlrQ1VHMDF4NFRUVm5ZbXhhYWljeE55bXBDZ2xQcHM1MHhERmtaaHFlX2MxRGlpSmt6Yi1zTC12d0l1ZmhsUGxPdw?oc=5"
-     },
-     {
-      "label": "Jordan–Syria",
-      "change": "Tense → Normal: signed 11 cooperation pacts in Damascus to restore ties after border strikes",
-      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdkdRX3ZKb0hFX0EtM25yamlZYWJ3dVh4UlZJelZWMmpSOVlSR3dzdVg1TEFoNmJoZFM4Q2dDeUtkQ1RCYWs1cFNsRlctRl9XeEF2VzM0N29BRzBMMlVhUVBEQmdHV0hwand0N0xGQ2JKZE0tR0NYaS1yRzBqN1JxcDg1ckxhRm96SThIeGVYcUlOY1ZLWVl3UG9senBxOGtOdk11TlMwT2haVEdoa1hvYXIwZjhZZXJCZkVmYUtfay1oS3lnOFJR?oc=5"
-     },
-     {
-      "label": "France–Iran",
-      "change": "Normal → Tense: France blames Iran for supermarket cyberattack and seeks EU sanctions",
-      "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPU1VQX0phYUZkeTBfX3FnaDN5d29ha2tvSTlYeGZCUG52ZVFrNGNDTGdMMHpqSmU2a3FYZ1BIa1dXN0Q2c1pJVmlyUUh6UVN4aEdQNzJRMEtGd0NwLU1qcDdYcmdmOFplbXFhUFAzZkQzbmVCN3FObmt6NW9NZldHdFdnc1UtS2lobHAtMVpuTjdlWUJ2cDA4dENlRTZLYVJUU0FONmRERE1EY3NpUVhKblNXcUxJZVF5ODhmWVN5WDV6SHZjWHNremtlRmQ1TXRRdjg0eXRiQU4zUzN2Y1F4VEUxMjliSXZXRFE?oc=5"
-     },
-     {
-      "label": "Japan–Vietnam",
-      "change": "Normal → Partner: Bilateral agreement signed to expand critical minerals cooperation",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnRwa2cyejJFQVYxWTdPY18xTFVDajk2Z3paNXc5YmdYdnAtUWJhX1l4S00zTWRXTVU0NVV1TE5RazUwNzBKRk16MF85eGtrejVGcjNFR2ZsbkRucnRvN1Q2MVpKSFc0M19Ya2h2SC1JNEh1SEduSXJhdXoyV2I3TllBMjIwVnhDLU0tVTdnb1d3UG40MUFIM3p3?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Relations between Qatar and Iran deteriorate after an Iranian drone strike on a Qatari LNG tanker, while Afghan-Pakistani border clashes escalate with retaliatory airstrikes."
+  "summary": "Gambia confirms the re-election of President Adama Barrow for a third term while cross-border hostilities between Afghanistan and Pakistan persist following retaliatory strikes."
  },
  "relations": {
   "DNK-USA": {
@@ -4512,7 +4467,7 @@
   "GMB": {
    "lastelec": "presidential, December 2026, Adama Barrow",
    "nextelec": "presidential, December 2031",
-   "updated": "2026-12-08",
+   "updated": "2026-12-09",
    "source": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9SR2x3TjNNamhtbkFOX0JLY2pady1CMDZ0UzFiUE4zeDZfQ1I5clpvT1c3TmFjNmZrOVNrOUdsa1psUnFCeFJudGdyYTY?oc=5"
   },
   "COD": {
