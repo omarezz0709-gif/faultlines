@@ -19,14 +19,23 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    continue-on-error: true     # a backup copy: a GitHub hiccup here is caught by the daily check, not by an email
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: .
+      # GitHub sometimes can't find the files it uploaded seconds earlier ("No artifacts named github-pages were found";
+      # 7 times in early December): wait and try once more
+      - id: first
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.first.outcome == 'failure'
+        run: sleep 45
       - id: deployment
-        uses: actions/deploy-pages@v4
+        if: steps.first.outcome == 'failure'
+        uses: actions/deploy-pages@v5

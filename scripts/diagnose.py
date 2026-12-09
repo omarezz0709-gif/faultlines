@@ -33,8 +33,10 @@ checks: list[dict] = []
 heal: list[str] = []
 
 
-def add(group: str, name: str, status: str, detail: str = "", ms: int | None = None) -> None:
-    checks.append({"g": group, "name": name, "status": status, "detail": detail[:300], **({"ms": ms} if ms is not None else {})})
+def add(group: str, name: str, status: str, detail: str = "", ms: int | None = None, quiet: bool = False) -> None:
+    """quiet: a warning shown in the admin panel but never emailed, because nothing can be done about it."""
+    checks.append({"g": group, "name": name, "status": status, "detail": detail[:300], **({"ms": ms} if ms is not None else {}),
+                   **({"quiet": True} if quiet else {})})
     mark = {"ok": "✓", "warn": "!", "fail": "✗"}[status]
     print(f"{mark} [{group}] {name}: {detail}" + (f" ({ms} ms)" if ms is not None else ""), flush=True)
 
@@ -188,13 +190,13 @@ def check_worker() -> bool:
         s, b, text, provider, ms = ask(2)
     if s == 200 and "OK" in text.upper():
         if first_failed:
-            add("ai", "AI answers", "warn", f"the first try failed, the second worked ({provider})", ms)
+            add("ai", "AI answers", "warn", f"the first try failed, the second worked ({provider})", ms, quiet=True)
         elif ms > 45_000:
-            add("ai", "AI answers", "warn", f"answered by {provider}, but slowly ({ms // 1000} s): the fast models' free quota is probably used up for today", ms)
+            add("ai", "AI answers", "warn", f"answered by {provider}, but slowly ({ms // 1000} s): the fast models' free quota is probably used up for today", ms, quiet=True)
         else:
             add("ai", "AI answers", "ok", f"answered by {provider}", ms)
     elif s == 429:
-        add("ai", "AI answers", "warn", "the free AI quota is used up right now (it refills during the day)", ms)
+        add("ai", "AI answers", "warn", "the free AI quota is used up right now (it refills during the day)", ms, quiet=True)
     else:
         add("ai", "AI answers", "fail", f"no answer twice in a row: HTTP {s}: {text[:80] or b[:120].decode('utf-8', 'replace')}", ms)
         broken += 1
@@ -496,6 +498,7 @@ def write_email(t0, status: str, fails: list, warns: list, prev: dict) -> tuple[
       later, it counts from the start.
     Anything repaired, or that fixes itself, sends nothing; it's listed in the admin panel.
     Returns the warnings reported so far and when each was first seen (saved in health.json for the next check)."""
+    warns_all, warns = warns, [c for c in warns if not c.get("quiet")]   # quiet ones are listed, never emailed
     now_keys = {k for c in warns for k in warn_keys(c)}
     seen = prev.get("warn_since") or {}
     since = {k: seen.get(k) or iso_z(t0) for k in sorted(now_keys)}
@@ -509,11 +512,12 @@ def write_email(t0, status: str, fails: list, warns: list, prev: dict) -> tuple[
                f"Faultlines needs you: a warning has lasted a day ({when})" if lasting else f"Faultlines: all good ({when})")
     icon = {"ok": "OK  ", "warn": "WARN", "fail": "FAIL"}
     lines = [f"Faultlines system check, {when} Berlin time", "",
-             "Everything works." if status == "ok" else f"{len(fails)} problem(s), {len(warns)} warning(s):", ""]
-    for c in fails + warns:
-        keys = set(warn_keys(c)) if c["status"] == "warn" else set()
+             "Everything works." if status == "ok" else f"{len(fails)} problem(s), {len(warns_all)} warning(s):", ""]
+    for c in fails + warns_all:
+        keys = set(warn_keys(c)) if c["status"] == "warn" and not c.get("quiet") else set()
         name = lambda ks: ", ".join(sorted(k.split(": ", 1)[-1] for k in ks)) if c.get("items") else ""
-        note = (f"   (for about a day now{': ' + name(keys & lasting) if name(keys & lasting) else ''})" if keys & lasting
+        note = ("   (nothing to do: Google's free AI quota)" if c.get("quiet")
+                else f"   (for about a day now{': ' + name(keys & lasting) if name(keys & lasting) else ''})" if keys & lasting
                 else "   (already reported)" if keys and keys <= reported
                 else "   (only reported if it lasts a day)" if keys else "")
         lines.append(f"  {icon[c['status']]}  {c['name']}: {c['detail']}" + note)

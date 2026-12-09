@@ -88,19 +88,30 @@ jobs:
     if: needs.refresh.outputs.changed == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    # the copy on GitHub Pages is a backup (the site itself is on Cloudflare Pages, updated by the data commit): a failed
+    # copy doesn't fail the run or send an email; the daily check warns if the copy falls behind
+    continue-on-error: true
     concurrency:
       group: pages
       cancel-in-progress: true
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.first.outputs.page_url }}
     steps:
       - uses: actions/checkout@v5
         with:
           ref: ${{ github.ref }}
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v4
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: .
+      # GitHub sometimes can't find the files it uploaded seconds earlier ("No artifacts named github-pages were found";
+      # 7 times in early December): wait and try once more
+      - id: first
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.first.outcome == 'failure'
+        run: sleep 45
       - id: deployment
-        uses: actions/deploy-pages@v4
+        if: steps.first.outcome == 'failure'
+        uses: actions/deploy-pages@v5
