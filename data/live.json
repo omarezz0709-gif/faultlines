@@ -1,7 +1,22 @@
 {
  "meta": {
-  "lastRun": "2026-12-09T18:46:52Z",
+  "lastRun": "2026-12-10T00:44:39Z",
   "log": [
+   {
+    "date": "2026-12-10",
+    "items": [
+     {
+      "label": "The Gambia",
+      "change": "Elections: Adama Barrow secures re-election in December 2026 presidential vote",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVGYxV1VFM2pCX1UzUkxsWTNDdmpHZ05NcGdMMHdGc050RXRfNnFLdnphS0ZDNXVCNGMzNTVHcnRGRWhWMzNuNGRFMWx4SEx1LW9janh5bng2U1FCTE9YMmlrQTM2eE1oTThfWDRCMmtFYkpUR2N2U2MtaUowS2VGWVRFcTdwQUNtWVNxTHdFZEtDWHhHakRjMXMxdw?oc=5"
+     },
+     {
+      "label": "Northern Cyprus",
+      "change": "Elections: Opposition Republican Turkish Party (CTP) wins parliamentary election",
+      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRi1iOGEzOHk0cDkteFZDby1aZUF6aGx0MjNKdjk2dGxYTF9POFQyTEpXa2wyU012OENJUUFGaEZKTjMwa04zQkdGNVE5MXJPNUtQSUVIVmNDVWdNcTVQV1U1WFJNVENCaUFHS2FlUFROVHlHc2g0YVZrd2FCaG1rcUtmc3pxNXBqYmNldUVya0dyZGloWk55ckl2OWdpV25FRUktbGI2OFpNd19pZnfSAbMBQVVfeXFMTlZ2bGgxcnBhUjNZOTliS0lzZkhqMnFmWHRPQUlEendyYkpoN000YzM2NVVPXzJWZW9QaWVhanNSVy1fQ0hQTUZ1bVZDcHBvMERjSEZKV2FMOG05Rmk2SFNjZ2dReVRHM0o3Y1FkeFYwTkVMLTNFVGZUdnE3T1pMY0ZVSk9iRmxXRlpQXy1jNjF0OGNiMGI0ZWkyUmUtaV9aelpFRVp0TVo1UmJXbmlQSFdkZFk?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-09",
     "items": [
@@ -1401,44 +1416,9 @@
       "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5heGp2azhQX1ZmYzNGeV9HbU1oQzIwaFN5ZUxrd3VDMXJXNHdHQTQ5My1laTFwcXNTLVFHX296cko2azAxUzkybFB6a1p5MUVpVWd4ejcwTU11X0dDM0xHZ3E0RHJRelU5UDdOM3kzWHYtcXY4Ync?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-10",
-    "items": [
-     {
-      "label": "Canada–Iran",
-      "change": "Normal → Tense: Canada reimposes sanctions on Iranian state energy and banking entities",
-      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS0luay16UWNheHZPMTBhd2t3dElEdmRTMFBKYU9ZZVpkOWRKX2M2SXFJWkJ1NjQ5aDNwRjFtMFJ5MWV0S1UwY085Zkk0S1NhN2FoUjJiQzN4ZzVHRU1zQ3R0RmFYYzZrMW05ZGZvT1BmTnlzLXF2TE1qenV3OEp0WEFITTF4UF9FcGFLSDZUSDRVdjRTdlBRWjVQclBPUGNhOGdLeDNPUmtpUlF3bWFkUVVSU3B6bGJXR3pJcGVoN1hKdldodUHSAcsBQVVfeXFMTXA1UG5RS0JHNmtRUTZiamk5WkRJYnRqVV9GM3NTbVJkWGVBNi1aeTdkaUl0SjFadkV1OEc4OWN0dmxUc1V4TFMzM252aVotSHBZcWhmaUtrUkkwUmw3czcydzZjbldTMEdZSU9RTG9EZFJRbzl5cmJpeXJnX1liU0xnZV9tNUU2aDZ5LW9HTU40NkFvb0F4LW9SYWVjVUVZTW5yaVhuWWJ1Rkw0YjNYcmxzTHE0bzFPaVVyZ1lHVjJ2VjloSzZyYklKN3c?oc=5"
-     },
-     {
-      "label": "Denmark–Ukraine",
-      "change": "Normal → Partner: Denmark announces $718M military aid package for air defense",
-      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdW91QVd2enhlcEJGWHlhajFDY3RRYm8xbTdQSkpFRmVaWlNHS3M1dGtlaGI0ZWFzU3V3N0lKRVVLZVhtcTlmSzE1RW01M2VzQzI2aUlxaHBndlJmUC1ueEtxSm9aQ3lrSXJDNU5iTEZacmZjdktEc0NmUWtPcmIxSWZmSEFaSF8tQVAyTEdoVnVReXBseUEwRWsxZXNoVVFtVlRFcVhPNEJuQzA?oc=5"
-     },
-     {
-      "label": "United States–Venezuela",
-      "change": "Hostile note updated: ExxonMobil signs preliminary deal with state oil firm PDVSA",
-      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVVBxNnRQNzFQWDFsaFJIMTAxV184OV9FdFY0TmlETVFoT3FHZ3oxcmtVNXl5Zm92ZDVROFNzN09kME5nRGlXSzFJQzVQaTFBWXd1RFB1NDlubGM0alNnQklRdFdBXzhGLUkxOUJQcmhWTjRSOFFnNHRUTHRLWTd3eUpmVGpESERWZFlVWklVZXlzbmgwdlRuYmJCVWswZ21tZUstQV9qNmEzWFk5RlE?oc=5"
-     },
-     {
-      "label": "Al-Shabaab and the Horn of Africa",
-      "change": "Thread updated: Al-Shabaab kills at least eight in northeast Kenya ambush",
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS0d4VXlUZ1Z3ZElnSXVhSkNqc0t2Y3AxU0NyaGhMM2EtS2JmTFRLODJ4aEVmS0VSemVSMXdQMDd0Vzk2NExEZHpHNXdWVWZVRmQyTlFqS0thQ1BaYnRQUk5jTXItRFQxV1loZ3J3MUFRemJ5RXhrNUxoRjFEdy1HWWhaUmN0MDU3akVReXNxVUw3V3Y1djZBRFlxd3M4OV9IVFVwaGFNYnJ2NWFXRHFsMGx5cHc?oc=5"
-     },
-     {
-      "label": "Israel–Morocco",
-      "change": "Partner → Ally: Permanent military attaché office inaugurated in Rabat",
-      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPX1FjdmpvcEdCdTJoc09sVjJmRXFfQXdTSy1CYjRDUW5DRFlXR1ZVUHBXTkxyMWRqWk5lYUNPRTZhVTdHMElIaGhaMWZFcXpiUlBNd3JhMnluVEVNZVFpVEVlWWV4NUVfaXZOSFdqWHhaVEl6THBQa1B4b1JkTU5FalJ6VnBURU55SFpTeEFBSTZvN2VwOUExdGpaOXRFRmdXb2VyRDZ6QUhCMlRYTEw5eHJ0TVkxdVU?oc=5"
-     },
-     {
-      "label": "Paraguay–United States",
-      "change": "Partner → Tense: Presidential transition following bank collapse and ouster",
-      "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9WbUl6VWVBdklmOEpRdkJkNzJVWFhSMWhmcmFaNWxRRkUxVVF3ejdVOGtDU2k1VFRaa2E0R0lOXzZRa2JFaklDdExUaDdLb1VNTGFsWVJiYk1mVnI5TEM3WEZJQ0NiUQ?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Updated Kenya's diplomatic ties with India and Somalia following bilateral accords, added Germany to the Russian shadow fleet thread, and recorded election outcomes and schedules for The Gambia, Northern Cyprus, and Dominica."
+  "summary": "Updated electoral entries for The Gambia and Northern Cyprus following recent national election results."
  },
  "relations": {
   "DNK-USA": {
@@ -4558,8 +4538,8 @@
   "GMB": {
    "lastelec": "presidential, December 2026, Adama Barrow",
    "nextelec": "presidential, December 2031",
-   "updated": "2026-12-09",
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU1hPeVVRTUcyLUJBUVhXVDVKMi1XNkVRQ3ZpQVNJQmtxa0ZPNHY4dGVUdWxWTUtudDYyb3Ytc1h2ZFpEVTYyZ29ZZlVZSTVxbXo5WjVsZlFvZGl6MDFCNFFubWtoZ1Q0YlVTVGlabDlNd2FuUzgwNkl3N0JlZVcwREhXdkJKa2JNcXJFYTF5Q01pUGdHWkVLdXB3WGVDNUhfMUQtUktWaVRYU0Mtd0lF?oc=5"
+   "updated": "2026-12-10",
+   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVGYxV1VFM2pCX1UzUkxsWTNDdmpHZ05NcGdMMHdGc050RXRfNnFLdnphS0ZDNXVCNGMzNTVHcnRGRWhWMzNuNGRFMWx4SEx1LW9janh5bng2U1FCTE9YMmlrQTM2eE1oTThfWDRCMmtFYkpUR2N2U2MtaUowS2VGWVRFcTdwQUNtWVNxTHdFZEtDWHhHakRjMXMxdw?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4621,9 +4601,9 @@
    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
   },
   "NCY": {
-   "lastelec": "parliamentary, December 2026, CTP (Republican Turkish Party)",
-   "updated": "2026-12-09",
-   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdEFvZ09sTkJiQ21mSWE1anhQOWZlcXpfZDNxSDZXazZ3RXZDVGRocXlJUTlwM3Z3cUZKOW9fVlczbFNOdmszLTNDNC1lcy1MWFpOb08xTUFZOW82YkFINEgxUzkzTTVMN2ZoZXhYRlZFUkRFb2J1YmR1QVU1c2V1V2p1eXE0MExVSDk3dTRLTzNBRHJzY0JPUkxxMHVfV1h3SVE?oc=5",
+   "lastelec": "parliamentary, December 2026, Republican Turkish Party (CTP)",
+   "updated": "2026-12-10",
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRi1iOGEzOHk0cDkteFZDby1aZUF6aGx0MjNKdjk2dGxYTF9POFQyTEpXa2wyU012OENJUUFGaEZKTjMwa04zQkdGNVE5MXJPNUtQSUVIVmNDVWdNcTVQV1U1WFJNVENCaUFHS2FlUFROVHlHc2g0YVZrd2FCaG1rcUtmc3pxNXBqYmNldUVya0dyZGloWk55ckl2OWdpV25FRUktbGI2OFpNd19pZnfSAbMBQVVfeXFMTlZ2bGgxcnBhUjNZOTliS0lzZkhqMnFmWHRPQUlEendyYkpoN000YzM2NVVPXzJWZW9QaWVhanNSVy1fQ0hQTUZ1bVZDcHBvMERjSEZKV2FMOG05Rmk2SFNjZ2dReVRHM0o3Y1FkeFYwTkVMLTNFVGZUdnE3T1pMY0ZVSk9iRmxXRlpQXy1jNjF0OGNiMGI0ZWkyUmUtaV9aelpFRVp0TVo1UmJXbmlQSFdkZFk?oc=5",
    "nextelec": "presidential, October 2030"
   }
  }
