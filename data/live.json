@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-10T00:44:39Z",
+  "lastRun": "2026-12-10T10:09:24Z",
   "log": [
    {
     "date": "2026-12-10",
@@ -14,6 +14,11 @@
       "label": "Northern Cyprus",
       "change": "Elections: Opposition Republican Turkish Party (CTP) wins parliamentary election",
       "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRi1iOGEzOHk0cDkteFZDby1aZUF6aGx0MjNKdjk2dGxYTF9POFQyTEpXa2wyU012OENJUUFGaEZKTjMwa04zQkdGNVE5MXJPNUtQSUVIVmNDVWdNcTVQV1U1WFJNVENCaUFHS2FlUFROVHlHc2g0YVZrd2FCaG1rcUtmc3pxNXBqYmNldUVya0dyZGloWk55ckl2OWdpV25FRUktbGI2OFpNd19pZnfSAbMBQVVfeXFMTlZ2bGgxcnBhUjNZOTliS0lzZkhqMnFmWHRPQUlEendyYkpoN000YzM2NVVPXzJWZW9QaWVhanNSVy1fQ0hQTUZ1bVZDcHBvMERjSEZKV2FMOG05Rmk2SFNjZ2dReVRHM0o3Y1FkeFYwTkVMLTNFVGZUdnE3T1pMY0ZVSk9iRmxXRlpQXy1jNjF0OGNiMGI0ZWkyUmUtaV9aelpFRVp0TVo1UmJXbmlQSFdkZFk?oc=5"
+     },
+     {
+      "label": "Israel–United States",
+      "change": "Refreshed note on transition to Eisenkot government",
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU09qRFhBQ3V3UU1pbmxqTFJWMVpoenFIY3lRWFVsbHRTQ0JjNW5mVWVtWTFqNkFMZm9PNVRJb1BBcWlGQnk3bFhqS0RZOURWR2VCMnktWGxrOTAzNU9LY1YwdmlzZW4zS2llV1Z5SkR1UUhXQk5iQnB2RDBWS0xnakxhUC1MR3pReXE4SFhRTnhySDAtMHdnVHlXdXExaTloT3ViS0dycnE3M1k?oc=5"
      }
     ]
    },
@@ -1418,7 +1423,7 @@
     ]
    }
   ],
-  "summary": "Updated electoral entries for The Gambia and Northern Cyprus following recent national election results."
+  "summary": "Uganda inks a tungsten supply deal with US firm Kennametal, while Israel prepares to vote on a new minority government under Gadi Eisenkot."
  },
  "relations": {
   "DNK-USA": {
@@ -2921,9 +2926,9 @@
    "a": "ISR",
    "b": "USA",
    "s": "A",
-   "note": "Strategic allies; President Trump announces plans to end $4 billion in annual United States (US) military aid to Israel.",
-   "updated": "2026-11-03",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSm9Na1Vzb1FkYzlmX1RnMkdfVUswaENBUHlwOUdQMzZhenFtWjNLQklad1BNOHFUSXQtU0tsMkZJZHVaeU1KQmdtWVJkY19xQ3ZBQXdmcEdPZktFV0JZamdVMWNnRWt2YTdOX2hCWGthbjV5WWI1bkxhWjRoTUYwN0RjYUdxQ2hvbFQ3dlVuOXN1Rlk5RGQ0VHl4NnRveV9jWko3bnEtdm5rR0Y3MFhsS2tyNm0?oc=5"
+   "note": "Strategic allies as Israel's parliament prepares to vote on Gadi Eisenkot's new government.",
+   "updated": "2026-12-10",
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU09qRFhBQ3V3UU1pbmxqTFJWMVpoenFIY3lRWFVsbHRTQ0JjNW5mVWVtWTFqNkFMZm9PNVRJb1BBcWlGQnk3bFhqS0RZOURWR2VCMnktWGxrOTAzNU9LY1YwdmlzZW4zS2llV1Z5SkR1UUhXQk5iQnB2RDBWS0xnakxhUC1MR3pReXE4SFhRTnhySDAtMHdnVHlXdXExaTloT3ViS0dycnE3M1k?oc=5"
   },
   "BRN-OMN": {
    "a": "BRN",
@@ -4536,10 +4541,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026, Adama Barrow",
+   "lastelec": "Presidential, December 2026, Adama Barrow",
    "nextelec": "presidential, December 2031",
    "updated": "2026-12-10",
-   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVGYxV1VFM2pCX1UzUkxsWTNDdmpHZ05NcGdMMHdGc050RXRfNnFLdnphS0ZDNXVCNGMzNTVHcnRGRWhWMzNuNGRFMWx4SEx1LW9janh5bng2U1FCTE9YMmlrQTM2eE1oTThfWDRCMmtFYkpUR2N2U2MtaUowS2VGWVRFcTdwQUNtWVNxTHdFZEtDWHhHakRjMXMxdw?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNTVhaEpmS1NkRWhOTnE1R0FBZUlBSkd5dkVQR3Jhd1U0alJpWmFmSUZHMjFDRDA2VWY3VXg2ZlZQRTY5X1ZWT2cxbjRmWkZwOXZsbHppSWpXUzJON0lQN2RLRnNTNzRzWE9kSmsxUDlXRTh4a2VRWS0zMjNPLUtkWl9TOG0wWWdwZ1lWV25mM0hpaHNMS0JPeTNjMkhnOHloRXVBQzR6dHFsdEtaR1dTck0xNF93MHNsd2xPejRIWEs4NzEwTEdob1h1WmZ5WEduMUM5cWhzckItNmthd3Iyc3ZVSzNkRHNJcTEwYWNqR1RzOWE3SzFtN1pleFBjdjQ?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
