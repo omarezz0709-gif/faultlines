@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-11T07:53:42Z",
+  "lastRun": "2026-12-11T11:20:53Z",
   "log": [
    {
     "date": "2026-12-11",
@@ -29,6 +29,41 @@
       "label": "Burkina Faso–Ghana",
       "change": "Normal → Partner: Deepened security and trade ties during high-level presidential visit",
       "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmU3VkRQYl9wR2VBNEF2dXptTHlkNkduanFKYnJKcGJVU2g1dXZNU0dMc192NGhlMXlwSHZ2VVZoNHFvWG1pcFd5cU1PSGc3eWRKeXQtcnF3R0YtRTVOMVBKbmVDNDU0S0YteGI1c0ZEVUpxTUFQdnFrdTFpcFVISjczZGNfQmVFamlkT2N2NXF0X2V5enFINTEwMWVPemdibzZLYldDX3AxcHRGY2sw?oc=5"
+     },
+     {
+      "label": "Bangladesh–India",
+      "change": "Note updated: 30-year Ganges Water Treaty lapses without a renewal agreement amid deadlocked talks",
+      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLTlkTDg1VTZjZXVkMEpfeHNtdmd6NjVYMFM0Mmc4UEg5STkzNTdqN1NGcUhUaFV5aHdZTVd3Wlc4Zm9HVGFnX19pNGVOSlRrYVJZbnlIcU9LQUYwTWc3amtvWDg1WkhOcGYxSlFUT1BYVWxiMDJUWlZzMldKWEZlS05rUktXM3o2RjRWM1lPS3FRSUtnT3RIcGN5VURrRnAzQUktbDFJcWhMSWY4Ym9QNHQ5dHdScUh0X1l3TEJHbk55eUIwS05QQUY2Y9IB0AFBVV95cUxNZ08tZXMxa3kxclo0YkFLMDAwVklkMjMxdjNabmpkdkt1ellsejBnTk42SXFKRXRYaEVpSUxaZ3JZQUxEcUFROC1JUzlVcEpybkpmU19ZMHlHS2JlQzNlMGNFakJTM3dJTVhBX3FNeF9STy1oa0dpV2NKZVpfdmg5VlZHcDZUQU00NlRvUWljRFZJeW9Ib0NuUE9fcU9JeTZGeGJSUjZQTzRFSlMtaUp2M3hyYWdsa045MV81bTA1MEhJUURKRVpaV250c1c1WXhK?oc=5"
+     },
+     {
+      "label": "Japan–Russia",
+      "change": "Note updated: Japan deploys long-range missiles near the Russian border, drawing protests from Moscow",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHlNWFBWbXJyMnFGUjMxMzB1eEFSVmdINXdIekZuLVdobnlqU3JiUFpVc1RIc0hmRDdYcHZ3N0ZmcFFxUnNkN3dYcVFYZ3JWSnZIU3pqSUV1dXlvOXZZNVdtSFlzeVZ5UmFaSWkyajhmY29BYVRVRjViMGdGTGhGSFVyXzdBWmxaSFJXVklPOWdkUHRXRlFQZFFvN1BpZk1NYnJfLUItWjR6VWF4cWloWWJXRWVvRzA?oc=5"
+     },
+     {
+      "label": "Somalia–United Arab Emirates",
+      "change": "Note updated: Mogadishu accuses UAE of backing attacks and financing destabilisation campaigns",
+      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZWkd2RFc0d21YRjA3dkdGMmM1ZTNNWnd3T3VVU2dxdDZPVy1fakw4Znk4Q3hVaXNBZEZQNDU2SDNfM2FJOFAtTGdPNTQ5ZWZfQ2c?oc=5"
+     },
+     {
+      "label": "The Gambia",
+      "change": "Election recorded: Adama Barrow re-elected president in December 2026 vote",
+      "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNnZsSHB5S3YybG9qSWNVWl9xaFVNMHJJQ1loM0Z6bkZfMDVEdGd3WnR3bEJBOE1UVEJ2U2N6QUZLUXd3VllIUlVqOWM3ZW1zNVhqM0p5SWoteDBBWTlKRHFLSWo0b1FndUs4QnNRcDlLWmRpaHVzYTFJaTByOUlfMHlla04zX0pUMWdrcXpFTHFEakJFeGdmS09JTjFuc3p6TlJ2NHdFQnFzdjMzaElreGNYYjZ4LWNEdEF5bnVUVkQ1NDlDZ2hHNndSMHJ1VGJvalY2Y0lxaEM3aENpSURpbUE0bXpuWFU4b2Q4RWR5OUp5bnN3TGRIazdPVlA?oc=5"
+     },
+     {
+      "label": "Northern Cyprus",
+      "change": "Election recorded: Pro-reunification CTP wins December 2026 parliamentary election",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkRoTTRoUndqNDZDMWJ0WHRlWktaa2FySE5uaFdDVF8talZDRndmaVVaMWRReWxROXpyNW0tM29ZR3dDT1BxdDhrSmlwYWpWaW1iclg4Ri1nbVFIaTJSQTdsX0lGaHkwYmV2bnlmSG5yOTRxeHowZWtuQlpKZVhna0ZLbDlobTJ4d3liX1NnMjRmajlaS3FyVEpmc2E2RkU0bVpnX0RzMFTSAa4BQVVfeXFMTW56cy1xdFZhTDk4T0xBampCM3hwbGZpekIxckp0WGlWSnZucy0zNzJJaFVPVEFQN3FaVFRlcV9hRjh0LUhpRUFURmVDcGk2ckZ1TXdadFRJTjlfUFRwYlY3Z1dSQ3lJaXZzVDVaaFEtclVVUWlFZ1F5LWVZeEVaaFBfajhKYVowdGN2Z1h5c1VNRkNNQVdqTURWeHlZWmsxNVE1SGlvM05USGZWLXRR?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Election scheduled: Snap general election set for 16 December 2026",
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
+     },
+     {
+      "label": "Serbia",
+      "change": "Election scheduled: Presidential election set for 27 December 2026",
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnpLaW40OV9la1BUZG5EQ2tELW00dGVlU1Z2VkczaWg1TVRIZVdSYW90UkItWjdINmRXdjBQMUltQ1ZCa2pQMnNlWUlKcXZ3dlBmOVJ2LUZFZEU0cWxlZFRCbFhNS2xTY2tUUThGZWljTUhyWlc0Nll4OEhvMDZJSXVzRlJPRzQxSG9Db3FFZ19oRVZTM3N3SHdXTXgxYi1KMkxwSjln?oc=5"
      }
     ]
    },
@@ -1388,7 +1423,7 @@
     ]
    }
   ],
-  "summary": "Zambia and Malawi sign military defense agreements, while Ghana and Burkina Faso deepen security cooperation during a presidential visit to Ouagadougou."
+  "summary": "Updated notes on the lapsing Ganges Water Treaty for Bangladesh–India, Japanese missile deployments near Russia, and Somalia–UAE tensions, alongside election updates for The Gambia, Northern Cyprus, Dominica, and Serbia."
  },
  "relations": {
   "DNK-USA": {
@@ -1587,9 +1622,9 @@
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Tensions rise as Dhaka summons the Indian envoy over alleged drone airspace incursions, which New Delhi denies.",
-   "updated": "2026-12-08",
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOFcxN3pGdERUWlVMYUJ1QTFLQ3FXa29aSm5RTmlRWHV4OGxxMnFwbVF2TVlhVEd3cWQxNFFnZkxDeUdpbG8yNkV1ZVJOWmJLNHZnZy0zSWpVX2RWekpPX3hBd192Z1RuOG0tbUNDSjk1REZickw1WkFUdThQTWd2djVZV25XYkhTcnJackx3NlRmbkFyeXpkemc4YVVJaEtyNDVv?oc=5"
+   "note": "Tensions persist as the 30-year Ganges Water Treaty lapses without a renewal agreement amid stalled bilateral negotiations.",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLTlkTDg1VTZjZXVkMEpfeHNtdmd6NjVYMFM0Mmc4UEg5STkzNTdqN1NGcUhUaFV5aHdZTVd3Wlc4Zm9HVGFnX19pNGVOSlRrYVJZbnlIcU9LQUYwTWc3amtvWDg1WkhOcGYxSlFUT1BYVWxiMDJUWlZzMldKWEZlS05rUktXM3o2RjRWM1lPS3FRSUtnT3RIcGN5VURrRnAzQUktbDFJcWhMSWY4Ym9QNHQ5dHdScUh0X1l3TEJHbk55eUIwS05QQUY2Y9IB0AFBVV95cUxNZ08tZXMxa3kxclo0YkFLMDAwVklkMjMxdjNabmpkdkt1ellsejBnTk42SXFKRXRYaEVpSUxaZ3JZQUxEcUFROC1JUzlVcEpybkpmU19ZMHlHS2JlQzNlMGNFakJTM3dJTVhBX3FNeF9STy1oa0dpV2NKZVpfdmg5VlZHcDZUQU00NlRvUWljRFZJeW9Ib0NuUE9fcU9JeTZGeGJSUjZQTzRFSlMtaUp2M3hyYWdsa045MV81bTA1MEhJUURKRVpaV250c1c1WXhK?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -1947,9 +1982,9 @@
    "a": "ARE",
    "b": "SOM",
    "s": "H",
-   "note": "Somalia expels the United Arab Emirates ambassador, accusing the UAE of funding armed groups and undermining national unity.",
-   "updated": "2026-11-25",
-   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSVJ4Ul9nWXc2WnBkTE1GanUtT0Nqd2ktdGxNY2w0NVF0VmFVRnF6RHZOUFg0dmIxLTBZZzh0R0RQTm4xOVd0QWptWDRreC1wOFFNZEVlZmdBQ25VMkN4Zk9XMlFWZHplMlQtUmhCMWVYRjVOX1ZGN19NbVBFZGZGdTZDbU52TUhyX2RhZTV1X2p0WmY0OEljV1BjNko0REhsbmxEZ1pVRnBmU3NiQ3JzUTBrWmxxNWthWmdFaWktTzVGU05SMlY4aFZNRzI1QQ?oc=5"
+   "note": "Hostilities deepen as Somalia accuses the UAE (United Arab Emirates) of financing armed groups to destabilise the federal government.",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZWkd2RFc0d21YRjA3dkdGMmM1ZTNNWnd3T3VVU2dxdDZPVy1fakw4Znk4Q3hVaXNBZEZQNDU2SDNfM2FJOFAtTGdPNTQ5ZWZfQ2c?oc=5"
   },
   "PAK-TUR": {
    "a": "PAK",
@@ -2139,9 +2174,9 @@
    "a": "JPN",
    "b": "RUS",
    "s": "T",
-   "note": "Tensions heighten as Japan protests Russia's presidential decree placing Japan Tobacco subsidiaries under local Russian management.",
-   "updated": "2026-11-06",
-   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTlyU2Y0a085MzhoTGNUZjhPcG5oQm9xNUFuRnpHYTZwaVdkU09YZ05HRjdDaHBIX0c5c0V0d25ZbW9SMXU0V1VHRzZVeFYweXNhZW5QMjRYQjBhaHplcWE2RjlJeW1wbEhDd3pBZUNuZ3g3RlNTR3dLV1pmMS1HSTRPS2plNWNtczR3WlNCZ25OdXRoLVF3eFVrRmdQMzc0LWc?oc=5"
+   "note": "Tensions escalate as Japan deploys long-range missiles near Russia, prompting formal diplomatic protests from Moscow.",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRHlNWFBWbXJyMnFGUjMxMzB1eEFSVmdINXdIekZuLVdobnlqU3JiUFpVc1RIc0hmRDdYcHZ3N0ZmcFFxUnNkN3dYcVFYZ3JWSnZIU3pqSUV1dXlvOXZZNVdtSFlzeVZ5UmFaSWkyajhmY29BYVRVRjViMGdGTGhGSFVyXzdBWmxaSFJXVklPOWdkUHRXRlFQZFFvN1BpZk1NYnJfLUItWjR6VWF4cWloWWJXRWVvRzA?oc=5"
   },
   "TKM-UZB": {
    "a": "TKM",
@@ -3801,11 +3836,11 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi forces launch missile strikes damaging Riyadh's Kingdom Tower while Saudi-led coalition airstrikes target Yemen amid regional conflict.",
+   "d": "Houthi forces launch escalating missile and drone strikes on Riyadh skyscrapers and military targets, prompting heavy coalition airstrikes across Yemen.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTjBCZ2dfTldDbzlCN3E0RjhlemlFeHpQN1ZLbmo5UUZiZFd2VUx1TXdxQWM3SUdaOUhiLUdsNWhrN2xJME82c3hyQ3U1VGVqTlV3djBZMVB1WDFwalM5OXhsUS01Y2t4eEtRSzg4NW8zdXdiOU1QbDh6X3ZGb1JMcTdpMmRId9IBmgFBVV95cUxOVUUxUzJ4ek9aaWlabm9fX2JWekFwLTZyaVFhemU5a3pBVHkzOVZUUlZFclNmSW9iUUhfSzFhemtRRHRCM29qTDJna2V3dkJnd2gwaHp5WExhQmxBaktQTnJDbzByTGU4c3cxaUpoT3F0dUtMNGc0eUI3VS1DME9wRXBtS2NsQW9aNGVTNmlyQUt5dkZPRlc5Vm53?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEJCM3VtdnFOQ0w4a1JreTRjNFFVUGFUZ3dmRE96RVJzNnltUHg4OUZZa000WE1MOFRtZ1djMWlJTDdtMW9peHhqRmdxVFVlc1hqN1VYSUtBUGN4R0M5bXQ3MFBPNGNaS1Zxek8tUTFYbGZ3V3V1T0dqeTZPQ21UU1JFTUYxb2hVZGx1NkFCdDhYNTZUcmZmS29JRXRpY3BhNzBBd2Frbk11dDlQRWw0Y2plbmNVT2Z6OWlIRWR3WUwxY2R5dUJDcHhQUdIB3gFBVV95cUxPX1Zza1k0OVBTZGoyUTZPTUFUWFN4czJaZmkwcWw1Sk5BRkRybm9SV0VjZVViRUhqZlNjRi1VMWRNLXJhOVdNbVktaUtoelVScVJ2TDM5clNOdU9qSXQybTF3ZlVTS2QtLVktb3ZveTEwbDFIbF92N0tDUS1VMU40Z2ZjVk1ZaUhCMWJBSW1LYzhiTEN4XzVERXpIOHp3NGU0d3I4RjVPeVQycllENHppd1FPTkNRU1Y5eW9DV3dCRGh2b3hYNnBmUWRMaU1lWDlrZm5wVjQ2OTl3RXd4a1E?oc=5",
    "t": "security",
-   "updated": "2026-12-09"
+   "updated": "2026-12-11"
   },
   "afpak-jihad": {
    "t": "security",
@@ -4381,9 +4416,9 @@
    "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
   },
   "SRB": {
-   "nextelec": "presidential election, December 2026",
-   "updated": "2026-11-27",
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmlhZE1sSEJnd1o0VjczcmctOXZkVnpOemVIRTEtWTJ5cy1mdlpPYlFlMFVpRHNTMWJnN0pMZ0ZRMUtvamlVcFBnVTFDN29rblN6T3FIcUN2UlVQU1FHcHJaMzQxSVdpTmZrMXRfQVRLUDI2MG9vOU9ERVFfcTFpQXgxS3ZkY2QxS29Odm50ZlJxRnNBXzdfY1R5NVNTSGhENnJJSVhUUVo1TE93VEln?oc=5",
+   "nextelec": "presidential, 27 December 2026",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnpLaW40OV9la1BUZG5EQ2tELW00dGVlU1Z2VkczaWg1TVRIZVdSYW90UkItWjdINmRXdjBQMUltQ1ZCa2pQMnNlWUlKcXZ3dlBmOVJ2LUZFZEU0cWxlZFRCbFhNS2xTY2tUUThGZWljTUhyWlc0Nll4OEhvMDZJSXVzRlJPRzQxSG9Db3FFZ19oRVZTM3N3SHdXTXgxYi1KMkxwSjln?oc=5",
    "lastelec": "parliamentary, Nov 2026, Student List movement"
   },
   "CHE": {
@@ -4530,10 +4565,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "Presidential, December 2026, Adama Barrow",
+   "lastelec": "presidential, December 2026, Adama Barrow",
    "nextelec": "presidential, December 2031",
-   "updated": "2026-12-10",
-   "source": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNNTVhaEpmS1NkRWhOTnE1R0FBZUlBSkd5dkVQR3Jhd1U0alJpWmFmSUZHMjFDRDA2VWY3VXg2ZlZQRTY5X1ZWT2cxbjRmWkZwOXZsbHppSWpXUzJON0lQN2RLRnNTNzRzWE9kSmsxUDlXRTh4a2VRWS0zMjNPLUtkWl9TOG0wWWdwZ1lWV25mM0hpaHNMS0JPeTNjMkhnOHloRXVBQzR6dHFsdEtaR1dTck0xNF93MHNsd2xPejRIWEs4NzEwTEdob1h1WmZ5WEduMUM5cWhzckItNmthd3Iyc3ZVSzNkRHNJcTEwYWNqR1RzOWE3SzFtN1pleFBjdjQ?oc=5"
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNnZsSHB5S3YybG9qSWNVWl9xaFVNMHJJQ1loM0Z6bkZfMDVEdGd3WnR3bEJBOE1UVEJ2U2N6QUZLUXd3VllIUlVqOWM3ZW1zNVhqM0p5SWoteDBBWTlKRHFLSWo0b1FndUs4QnNRcDlLWmRpaHVzYTFJaTByOUlfMHlla04zX0pUMWdrcXpFTHFEakJFeGdmS09JTjFuc3p6TlJ2NHdFQnFzdjMzaElreGNYYjZ4LWNEdEF5bnVUVkQ1NDlDZ2hHNndSMHJ1VGJvalY2Y0lxaEM3aENpSURpbUE0bXpuWFU4b2Q4RWR5OUp5bnN3TGRIazdPVlA?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4548,9 +4583,9 @@
    "nextelec": "snap presidential, December 2026"
   },
   "DMA": {
-   "nextelec": "general election, 16 December 2026",
-   "updated": "2026-12-09",
-   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOeXVuMTFFU0pWek5CNGZ3Nk8xZElKQlFWMXh6MXBQU2N1d3Vpc1Zub3ZEdXo5R05WMXVIUDE2TE5IeU5QYWExOW5ZSi1JX0VPOUtpV1F6Z2tJTW5sOFoyY1MtOHRLRUpHTnZabzRvQ0VXdnhXeDlodlhzR0dJUEN2LW9PWWcyTVNSZUVZdHU3UUFnWEEzTzhwYkdROUxNNEowdHo0Wl9RNkdwTy0zdFVGRnl5X0dnTTBTaDZ4bElPb0E?oc=5"
+   "nextelec": "general, 16 December 2026",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -4596,8 +4631,8 @@
   },
   "NCY": {
    "lastelec": "parliamentary, December 2026, Republican Turkish Party (CTP)",
-   "updated": "2026-12-10",
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRi1iOGEzOHk0cDkteFZDby1aZUF6aGx0MjNKdjk2dGxYTF9POFQyTEpXa2wyU012OENJUUFGaEZKTjMwa04zQkdGNVE5MXJPNUtQSUVIVmNDVWdNcTVQV1U1WFJNVENCaUFHS2FlUFROVHlHc2g0YVZrd2FCaG1rcUtmc3pxNXBqYmNldUVya0dyZGloWk55ckl2OWdpV25FRUktbGI2OFpNd19pZnfSAbMBQVVfeXFMTlZ2bGgxcnBhUjNZOTliS0lzZkhqMnFmWHRPQUlEendyYkpoN000YzM2NVVPXzJWZW9QaWVhanNSVy1fQ0hQTUZ1bVZDcHBvMERjSEZKV2FMOG05Rmk2SFNjZ2dReVRHM0o3Y1FkeFYwTkVMLTNFVGZUdnE3T1pMY0ZVSk9iRmxXRlpQXy1jNjF0OGNiMGI0ZWkyUmUtaV9aelpFRVp0TVo1UmJXbmlQSFdkZFk?oc=5",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkRoTTRoUndqNDZDMWJ0WHRlWktaa2FySE5uaFdDVF8talZDRndmaVVaMWRReWxROXpyNW0tM29ZR3dDT1BxdDhrSmlwYWpWaW1iclg4Ri1nbVFIaTJSQTdsX0lGaHkwYmV2bnlmSG5yOTRxeHowZWtuQlpKZVhna0ZLbDlobTJ4d3liX1NnMjRmajlaS3FyVEpmc2E2RkU0bVpnX0RzMFTSAa4BQVVfeXFMTW56cy1xdFZhTDk4T0xBampCM3hwbGZpekIxckp0WGlWSnZucy0zNzJJaFVPVEFQN3FaVFRlcV9hRjh0LUhpRUFURmVDcGk2ckZ1TXdadFRJTjlfUFRwYlY3Z1dSQ3lJaXZzVDVaaFEtclVVUWlFZ1F5LWVZeEVaaFBfajhKYVowdGN2Z1h5c1VNRkNNQVdqTURWeHlZWmsxNVE1SGlvM05USGZWLXRR?oc=5",
    "nextelec": "presidential, October 2030"
   },
   "AGO": {
