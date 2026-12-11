@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-11T03:11:35Z",
+  "lastRun": "2026-12-11T07:53:42Z",
   "log": [
    {
     "date": "2026-12-11",
@@ -19,6 +19,16 @@
       "label": "Israel–United States",
       "change": "Ally: Updated note following Gadi Eisenkot being sworn in as prime minister",
       "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQjM5MjZOeDI3c194RXVTQXJRYWUxak5sQ3Z4dXlYZDd3cWhYbktzSFlYc1dTNjcxTFFhTmVtTUd3WE5JSk92aGpQalRITGV0UFhlNU52STRpOGhvOExvd3pUT0hUQURwMWtjQ0l1SXZKa2IxWFprekhHNjZJakNxZFNnX1RSbHp4dGtXNFBpRzJ2a1Jpa2tVd1RtVUVlTFhh0gGgAUFVX3lxTE1XamlPQzRHclhoMzFMMXdrcjZkdGFfSzBaYzQ3MXBMOFQzMElkNjdPN3BmMU1nOUJ2dDhFWEtiejlPSXppNTJwbmdZbnZyaFZ1OWFRZ3c1QXdiYmNJQThxU1F5aHdCdE93Q0tiRHFDVEdhOEFNVHN4b0VwMGxRQ2JpcWZyYjQtMUVaZXMzQkl2QnVwY0ptaXFnRVo3ck83VXY?oc=5"
+     },
+     {
+      "label": "Malawi–Zambia",
+      "change": "Normal → Ally: Signed formal defence agreements to expand military cooperation",
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM19iVmJQeWVLT1pFVlc5cV9QSGR5SW5PQjAxQmNnd0taQ1hDM3FvOTF2VUdiRndMNjFnUHBWZldPN0pLYzY2VURSTHdnbDZJd2s1QWpCakhKVGN4a0RXbURhNzRDYnExeGFOOTExbGZwdVJhdU5iZ0x1OFVqTTlJUllUNDNTcTFUUE8xc29SMU04d1JZczVZdzZDaFNqQnJVNGVLRmR3?oc=5"
+     },
+     {
+      "label": "Burkina Faso–Ghana",
+      "change": "Normal → Partner: Deepened security and trade ties during high-level presidential visit",
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmU3VkRQYl9wR2VBNEF2dXptTHlkNkduanFKYnJKcGJVU2g1dXZNU0dMc192NGhlMXlwSHZ2VVZoNHFvWG1pcFd5cU1PSGc3eWRKeXQtcnF3R0YtRTVOMVBKbmVDNDU0S0YteGI1c0ZEVUpxTUFQdnFrdTFpcFVISjczZGNfQmVFamlkT2N2NXF0X2V5enFINTEwMWVPemdibzZLYldDX3AxcHRGY2sw?oc=5"
      }
     ]
    },
@@ -1378,7 +1388,7 @@
     ]
    }
   ],
-  "summary": "Updated relations following Israel's leadership transition, the India–Czech strategic partnership agreement, and the UK visa ban on Eritrean nationals."
+  "summary": "Zambia and Malawi sign military defense agreements, while Ghana and Burkina Faso deepen security cooperation during a presidential visit to Ouagadougou."
  },
  "relations": {
   "DNK-USA": {
@@ -3756,6 +3766,22 @@
    "note": "Czechia and India establish a strategic partnership to double trade and boost industrial and defence cooperation.",
    "updated": "2026-12-11",
    "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX1pLdlowMnh4WlpVWnFGOGV6dUF5c2w0ZlJkcW04dnkwcDN6em5EX0VYOW0zTE9VSjJFUkYyeXRRNEtpclNoSjh2WEYwY2huWHJkS0xaODFFUHl1OWdqMEpRaTl6R3JjY2VuMFNUM0pSRk1qYm1UOGZEeE9xbWJRNlByMzFQQ3ZGTHpTUFljUTBEMlFxdGRrTGIxbnJZMFRGaE8tZXBBN1JhelZGcGNnMERnZE1DVGpSRWQ4dzF5UQ?oc=5"
+  },
+  "MWI-ZMB": {
+   "a": "MWI",
+   "b": "ZMB",
+   "s": "A",
+   "note": "Zambia and Malawi sign defense agreements to strengthen bilateral military cooperation.",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM19iVmJQeWVLT1pFVlc5cV9QSGR5SW5PQjAxQmNnd0taQ1hDM3FvOTF2VUdiRndMNjFnUHBWZldPN0pLYzY2VURSTHdnbDZJd2s1QWpCakhKVGN4a0RXbURhNzRDYnExeGFOOTExbGZwdVJhdU5iZ0x1OFVqTTlJUllUNDNTcTFUUE8xc29SMU04d1JZczVZdzZDaFNqQnJVNGVLRmR3?oc=5"
+  },
+  "BFA-GHA": {
+   "a": "BFA",
+   "b": "GHA",
+   "s": "F",
+   "note": "Ghana and Burkina Faso deepen security and economic ties during President John Mahama's visit to Ouagadougou.",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmU3VkRQYl9wR2VBNEF2dXptTHlkNkduanFKYnJKcGJVU2g1dXZNU0dMc192NGhlMXlwSHZ2VVZoNHFvWG1pcFd5cU1PSGc3eWRKeXQtcnF3R0YtRTVOMVBKbmVDNDU0S0YteGI1c0ZEVUpxTUFQdnFrdTFpcFVISjczZGNfQmVFamlkT2N2NXF0X2V5enFINTEwMWVPemdibzZLYldDX3AxcHRGY2sw?oc=5"
   }
  },
  "threads": {
@@ -4573,6 +4599,11 @@
    "updated": "2026-12-10",
    "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRi1iOGEzOHk0cDkteFZDby1aZUF6aGx0MjNKdjk2dGxYTF9POFQyTEpXa2wyU012OENJUUFGaEZKTjMwa04zQkdGNVE5MXJPNUtQSUVIVmNDVWdNcTVQV1U1WFJNVENCaUFHS2FlUFROVHlHc2g0YVZrd2FCaG1rcUtmc3pxNXBqYmNldUVya0dyZGloWk55ckl2OWdpV25FRUktbGI2OFpNd19pZnfSAbMBQVVfeXFMTlZ2bGgxcnBhUjNZOTliS0lzZkhqMnFmWHRPQUlEendyYkpoN000YzM2NVVPXzJWZW9QaWVhanNSVy1fQ0hQTUZ1bVZDcHBvMERjSEZKV2FMOG05Rmk2SFNjZ2dReVRHM0o3Y1FkeFYwTkVMLTNFVGZUdnE3T1pMY0ZVSk9iRmxXRlpQXy1jNjF0OGNiMGI0ZWkyUmUtaV9aelpFRVp0TVo1UmJXbmlQSFdkZFk?oc=5",
    "nextelec": "presidential, October 2030"
+  },
+  "AGO": {
+   "nextelec": "presidential August 2027",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zQ2pRNWQ3aW9lOS1hclBCU044cUFoY2I1ZnU2TldvSjVvVHlFOXF0RlcyTEQteHFHRG5xa3JIVVpSMi0tTHpPcDM1LVNsSDVudFp6ZEVpWHVhTWM?oc=5"
   }
  }
 }
