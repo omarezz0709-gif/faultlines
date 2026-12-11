@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-11T11:20:53Z",
+  "lastRun": "2026-12-11T21:47:32Z",
   "log": [
    {
     "date": "2026-12-11",
@@ -64,6 +64,31 @@
       "label": "Serbia",
       "change": "Election scheduled: Presidential election set for 27 December 2026",
       "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnpLaW40OV9la1BUZG5EQ2tELW00dGVlU1Z2VkczaWg1TVRIZVdSYW90UkItWjdINmRXdjBQMUltQ1ZCa2pQMnNlWUlKcXZ3dlBmOVJ2LUZFZEU0cWxlZFRCbFhNS2xTY2tUUThGZWljTUhyWlc0Nll4OEhvMDZJSXVzRlJPRzQxSG9Db3FFZ19oRVZTM3N3SHdXTXgxYi1KMkxwSjln?oc=5"
+     },
+     {
+      "label": "Israel–Netherlands",
+      "change": "Tense → Normal: Israel reinstates ambassador to the Netherlands under new foreign minister",
+      "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLREpZcHhGOVBTTXNaVUVHRVdmUURXc19hdkdKR1dKTks2VlowekhaUGxEOXFTNzl4MTlPQlJvaFZuWHRoalRBbC1tcV9uNWRXUC01MnVtSDhVQQ?oc=5"
+     },
+     {
+      "label": "Canada–India",
+      "change": "Normal: Modi visits Canada to negotiate free trade pact following diplomatic freeze",
+      "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPN2JpVWdaclZ0eGdVS3VJS2FQUHVvT3pfYURaTjA5SHFPZ0pHWG9EVGM1Zm43S252QzNyUGxsZzlfTWluZV83UFVUeXh3LVpGTmJiaWtsVUJac3NqYm94dTZXWk5UOVYzMFlFUVdwSnM2WEpOczVQdXp5c1NGeUtmbGpFVXhRY2tYVmU1UHFqTWF6WXNoQnViRF9OTUpyZ0xYbi1BWWdqMl9CWWtEdENpSHBNd2l0XzhrQ0J3cm5FZVMtNGVsUjBydUVyR3l6cVczQ1BOaUlTSHZXUTluNjRRd0lBdXRKUk9RU2lEcHNLdw?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Hostile: US demands Cuban leadership accept foreign exile under threat of military action",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUNlNnZwS05SRlB0MEd0c3NxVjFORGUwQ0V3SVd0NGhCWURaQTRIYjYyeXUzM01KVl9XbzdzNVRHZVlfd2RVVGllM1Q4OEhOTjhEZC1QaURVZDBUNktsVGI4dFVPdENQZWtBeTJ5MkxGdlVBWFMwR1BIRzFGbW1jbXhaVllBc3JudDNNdWlfcVRnOEFKQWM3Z01Qd0UtWWlSLXg1YnR0TXV2dl9rcnhBNA?oc=5"
+     },
+     {
+      "label": "Libya's divided state and its backers",
+      "change": "Updated thread to reflect Italian red line warnings over Ukrainian strikes in Libya",
+      "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDlXQ2tOUDJRbHE2ZHIwLW5UY2s5U2dZNkpWekp2MjMyTlJ5Z3dqNUVnSDB4alpKNTJZQnNJODA3VWlpXzdDeGFjUmQtMEJ0bG82eUdOVkdXa3ZjLW9vbnhGOWhfZ1BRajgycS1tMEVpMHc1Q05OcGdsdjBWMU5CTkdDXzhIY0VBYWkxSFZYQUJiNkt5Q1pPOTFMNFFwM3VGZzhuMUVzVkZzU3B1Z2lWUFFyd051ODBhMUJYX2hQbWs?oc=5"
+     },
+     {
+      "label": "Gambia",
+      "change": "Recorded December 2026 presidential election re-electing Adama Barrow",
+      "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNnZsSHB5S3YybG9qSWNVWl9xaFVNMHJJQ1loM0Z6bkZfMDVEdGd3WnR3bEJBOE1UVEJ2U2N6QUZLUXd3VllIUlVqOWM3ZW1zNVhqM0p5SWoteDBBWTlKRHFLSWo0b1FndUs4QnNRcDlLWmRpaHVzYTFJaTByOUlfMHlla04zX0pUMWdrcXpFTHFEakJFeGdmS09JTjFuc3p6TlJ2NHdFQnFzdjMzaElreGNYYjZ4LWNEdEF5bnVUVkQ1NDlDZ2hHNndSMHJ1VGJvalY2Y0lxaEM3aENpSURpbUE0bXpuWFU4b2Q4RWR5OUp5bnN3TGRIazdPVlA?oc=5"
      }
     ]
    },
@@ -1423,7 +1448,7 @@
     ]
    }
   ],
-  "summary": "Updated notes on the lapsing Ganges Water Treaty for Bangladesh–India, Japanese missile deployments near Russia, and Somalia–UAE tensions, alongside election updates for The Gambia, Northern Cyprus, Dominica, and Serbia."
+  "summary": "Relations thaw between Israel and the Netherlands with an ambassadorial reinstatement, and between India and Canada during Modi's trade visit, while the US threatens Cuba with intervention."
  },
  "relations": {
   "DNK-USA": {
@@ -1661,10 +1686,10 @@
   "ISR-NLD": {
    "a": "ISR",
    "b": "NLD",
-   "s": "T",
-   "note": "Israel strips diplomatic credentials of Dutch envoys to Ramallah following a Dutch ban on trade in Israeli settlement products.",
-   "updated": "2026-09-27",
-   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQlZLYTRKbVlIZ1I1WmFPUGdDNkFLQkVQdDhaNVl3bkFJSnd6elNSa2VsM0VLempQWk52emdDQUZHS2J5eHZBRHZHa3YtSXE3WmR6SWUzRUN1MWxFbTMzeEY2YUd6TjdjaENuWVROMy03R0xBUFpkYnNZeXR2ZEdjN2Y0TDJCVk9LWlI3ZG5kZzJVQi1xcGVFUEk4M0x1TGsxY1dvYUZ0MTRzQUdLSHlKbGl3?oc=5"
+   "s": "N",
+   "note": "Relations normalize as Israel reinstates its ambassador to the Netherlands, reversing previous diplomatic restrictions.",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLREpZcHhGOVBTTXNaVUVHRVdmUURXc19hdkdKR1dKTks2VlowekhaUGxEOXFTNzl4MTlPQlJvaFZuWHRoalRBbC1tcV9uNWRXUC01MnVtSDhVQQ?oc=5"
   },
   "EGY-ETH": {
    "a": "EGY",
@@ -1806,9 +1831,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "Tensions mount as the United States (US) CIA redirects its regional operations team toward Cuba following events in Venezuela.",
-   "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNeUhteFlGNHNEaDlVWklXS2wxbXZ4UHVuWGE0UnRoSGkwRHg2b0NoYXJORTctN3VpMTM2YTZLcGFVT2RZVEFCVWJURGN1c05vOTA2cXFpd2p1d1hHckNEd3BPczM1cV9ZR1NHRHd3YmZjelJGZF9YZEtkT2JabHdFczZVR2ZmUWl3dXdjSUFTQkTSAZABQVVfeXFMTm1iYW9BOWxwTWJ5ZU9pVnM5NVFHdWl6TEdVYk5RRjVreXJ3Q1BzLUN2QWYxSEtSaUpuOVFlMWJmcllFMTUzN3NUa0FBUnFhTEtaajZScEVLRUtnR1hJTGQ1TjJnVWlKN0l5N3FwUUg0QmJLOXlFOU5VUzJxdkF6UFNjbG5OOC05ajZxZVoyYkV2?oc=5"
+   "note": "Tensions mount as the United States (US) threatens Cuba with military action unless top leadership steps down into foreign exile.",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUNlNnZwS05SRlB0MEd0c3NxVjFORGUwQ0V3SVd0NGhCWURaQTRIYjYyeXUzM01KVl9XbzdzNVRHZVlfd2RVVGllM1Q4OEhOTjhEZC1QaURVZDBUNktsVGI4dFVPdENQZWtBeTJ5MkxGdlVBWFMwR1BIRzFGbW1jbXhaVllBc3JudDNNdWlfcVRnOEFKQWM3Z01Qd0UtWWlSLXg1YnR0TXV2dl9rcnhBNA?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -3817,6 +3842,14 @@
    "note": "Ghana and Burkina Faso deepen security and economic ties during President John Mahama's visit to Ouagadougou.",
    "updated": "2026-12-11",
    "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmU3VkRQYl9wR2VBNEF2dXptTHlkNkduanFKYnJKcGJVU2g1dXZNU0dMc192NGhlMXlwSHZ2VVZoNHFvWG1pcFd5cU1PSGc3eWRKeXQtcnF3R0YtRTVOMVBKbmVDNDU0S0YteGI1c0ZEVUpxTUFQdnFrdTFpcFVISjczZGNfQmVFamlkT2N2NXF0X2V5enFINTEwMWVPemdibzZLYldDX3AxcHRGY2sw?oc=5"
+  },
+  "CAN-IND": {
+   "a": "CAN",
+   "b": "IND",
+   "s": "N",
+   "note": "Ties thaw as Prime Minister Narendra Modi visits Canada to negotiate a free trade pact, easing two years of diplomatic rift.",
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPN2JpVWdaclZ0eGdVS3VJS2FQUHVvT3pfYURaTjA5SHFPZ0pHWG9EVGM1Zm43S252QzNyUGxsZzlfTWluZV83UFVUeXh3LVpGTmJiaWtsVUJac3NqYm94dTZXWk5UOVYzMFlFUVdwSnM2WEpOczVQdXp5c1NGeUtmbGpFVXhRY2tYVmU1UHFqTWF6WXNoQnViRF9OTUpyZ0xYbi1BWWdqMl9CWWtEdENpSHBNd2l0XzhrQ0J3cm5FZVMtNGVsUjBydUVyR3l6cVczQ1BOaUlTSHZXUTluNjRRd0lBdXRKUk9RU2lEcHNLdw?oc=5"
   }
  },
  "threads": {
@@ -4093,7 +4126,7 @@
   "libya-war": {
    "t": "proxy",
    "n": "Libya's divided state and its backers",
-   "d": "Ukrainian drone strikes on Russian naval assets in Benghazi disrupt Moscow's supply corridor to Africa and spark Russian accusations against Albania.",
+   "d": "Ukrainian strikes on Russian ships in Benghazi disrupt Moscow's logistical corridor to Africa, prompting Italy to warn Kyiv against involving Libya.",
    "c": [
     "LBY",
     "EGY",
@@ -4110,8 +4143,8 @@
     "ITA",
     "ALB"
    ],
-   "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6N1p6Vy1Sd25qMDlCTzU4NG95eWdqUDNzX242aTVncV9RSHkzLUxHQnZtU2l1a3RuSEhPb0dOWVFRVWFLT1pOUGFPVWZjeFdHWWIzRkpHbnpCRElRSXhtRWFR?oc=5"
+   "updated": "2026-12-11",
+   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPdDlXQ2tOUDJRbHE2ZHIwLW5UY2s5U2dZNkpWekp2MjMyTlJ5Z3dqNUVnSDB4alpKNTJZQnNJODA3VWlpXzdDeGFjUmQtMEJ0bG82eUdOVkdXa3ZjLW9vbnhGOWhfZ1BRajgycS1tMEVpMHc1Q05OcGdsdjBWMU5CTkdDXzhIY0VBYWkxSFZYQUJiNkt5Q1pPOTFMNFFwM3VGZzhuMUVzVkZzU3B1Z2lWUFFyd051ODBhMUJYX2hQbWs?oc=5"
   },
   "shadow-fleet": {
    "t": "resource",
