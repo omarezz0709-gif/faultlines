@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-12T03:09:32Z",
+  "lastRun": "2026-12-12T07:57:46Z",
   "log": [
    {
     "date": "2026-12-12",
@@ -19,6 +19,26 @@
       "label": "Argentina–United Kingdom",
       "change": "Updated relation note: UK prepares retaliatory options in Falklands oil row",
       "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNElCcDhLYWM2MjdiMmhRN2c4ZHU2YnNZM045NmFOUExYWWg3VnlhanlnaldQWFNkNEVMelUxNDl3cWQyVlo1cjMzYlVESnNlSl9wckl5ZjEzMnpCVUd5VkwtSzNaWUgtTkVqdTBEaU9xQ0paX096V0k1Rk85aVRUWVBjMEg1d0QxVEVLNnhiUQ?oc=5"
+     },
+     {
+      "label": "Ethiopia–Somalia",
+      "change": "Note updated: Somalia expels Ethiopian military commander amid ongoing rift",
+      "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc1hzaTRadmoySnhUTlR2SFY4alBONno0ZzZ0MkdaQVZMeGJLakw0b2VZb0JXRnUySU1Dc0FxT1lTOHJybmZPRi1kQTFZMlJDSkVwaW5JdGF5d1owTncybnJpNDJoamhMTzBGbWh3ay1MWXJ3VkRrYnE4aHBVbm1xMHdjQnJ6LXBIV2tIYjZXR2szY0Vtcl9fY0Y1TFN5RE92amtIVGN1NXlzZ1FOSkhHNHVqTXdRQWw2Wmo1dFpka2lNQTlZMWpOcDdmVGJ4Z0h2WjFtelhxSjk3WEU5aklR?oc=5"
+     },
+     {
+      "label": "Malaysia–Tajikistan",
+      "change": "Normal → Partner: Sign 23 cooperation pacts worth over $1.5 billion",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWZZVnZ1NlIteTdBbm9iVG1lbEdrdUY0ZWxfUXNSdGRrcVcyU3JMWUhqeE01OHFqbnJlRFdhenJNYmRxOEg4SGF2TXVQY25RUUhmRU0zbDlIcUd0aDgxUWF4YmtpbC1RVmdwdDl3ZnRqZ01fdVJUejd3ZjhERnlxZ1BLc0ZpUzhhOEtSWEctNzRhaHkyamY4QVFDQWJtTjA1eUN0VGF3Z0FVd9IBqgFBVV95cUxQQ3dRZ1BSbkpCUGFQek5LS1E0cjJzcjFjSE1hT0thZGcyVDVqd1UtQ0ZJdk9rT2FUVWQ4d0JfOTdpbHVkaUJ5RlhEOXRacF8wYkxSRTN0cFpsWDZSZWt0RFhuelcxcGl3UnJnYnI0SF9uUjR2MzlfNHpkTWdYRVB6LVJ2YVpLeW83Qld1VHFGWm4yMnIzNG9lT3pNT1ZsZmZwUk1QTTNzVzM3UQ?oc=5"
+     },
+     {
+      "label": "Armenia–Vietnam",
+      "change": "Normal → Partner: Sign defence industry cooperation memorandum",
+      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNVlUVWo1Q2JCbHJMQ0ZUSzkwdUpVdHVnSkhXZmhmWjllZ19qSXk5a2FIdnRJM3ZmdDJJcGtzaG51NkQ2aG5XMFhiWUNfNXB2QVHSAVdBVV95cUxNX3NBdjkzZXJJMFNnd1JJcDF0aWVJbzU3RmhmeGJtUmxHTUlCZTM3VG5pbWJEb1FWeFRLNjdibEdvdUZfVWxLekdnb003ZExROWl2UEROUU0?oc=5"
+     },
+     {
+      "label": "Serbia",
+      "change": "Snap presidential election scheduled for December 2026",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWER3a2k4eTBNV0lkUHlYcnp0MkpMbmdDVVR6XzdWdURzT2Q2dll4c3prd2dMc0NjQTQ3NmxpRlZBOVVLZkdXcEFGbWVoWWcyOHpLT0ZiMFlIS05aTEF1Zi15ZDdNa0JHYzhCbFBmeU5yS0RIemNEWXlEdno5N2hQcUxGMEgxSURmNXVGV0tWZXF4Q2hJNkRlMGxaTVBRRHJKMlRN0gGjAUFVX3lxTFBYRHdraTh5ME1XSWRQeVhyenQySkxuZ0NVVHpfN1Z1RHNPZDZ2WXhzemt3Z0xzQ2NBNDc2bGlGVkE5VUtmR1dwQUZtZWhZZzI4ektPRmIwWUhLTlpMQXVmLXlkN01rQkdjOEJsUGZ5TnJLREh6Y0RZeUR2ejk3aFBxTEYwSDFJRGY1dUZXS1ZlcXhDaEk2RGUwbFpNUFFEckoyVE0?oc=5"
      }
     ]
    },
@@ -1423,7 +1443,7 @@
     ]
    }
   ],
-  "summary": "Russia and Ukraine signal support for a holiday ceasefire brokered by the US, while Canada and India restore partner ties amid trade negotiations."
+  "summary": "Updated bilateral relations for Malaysia–Tajikistan, Armenia–Vietnam, and Ethiopia–Somalia alongside Serbia's upcoming election."
  },
  "relations": {
   "DNK-USA": {
@@ -1958,9 +1978,9 @@
    "a": "ETH",
    "b": "SOM",
    "s": "T",
-   "note": "Relations deteriorate as Somalia aligns with Egypt and Eritrea under the El Alamein Declaration, opposing Ethiopian regional ambitions.",
-   "updated": "2026-10-05",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZ3d3Q1ZtbjZMVVdRZ2NuZnZCZ0NTZzlWOVhSN09feDF3cFN0blFsUm40Rk5vaGx6aWYwUnlHaEpIRHhTY0NDNGFydzRXbVRRVTRPWThiWGRNVG55WGJxdGVMXzFxSWRiYVVlRGp1dnRIZjE4ZjljTGNUdXR3NjV4TlR4RDA1VHUwdFg3Z01IR2tlLV9BSFZtV2tEc0ZuMWNnUTBmTVJpV05ncThjZzhKVNIBtgFBVV95cUxQaVNpZ1pMT3NTWGQtRDhtZE1GUHZBSlRMeXVDanlLNktCU2ZWUWtlQ3A3V1E5VVJOdVJZR0E0YUZjemQwVnBFNFJ5dDhFaDVpZGNBd182Vmw2NHc2OG9NSzk0WXlicEc1M1JwUWVSWEFjaDNENmEzYUhVdGdFZk85dVdjQi0zY1p1emhZVXZrUkpJUHpmVEJRNVhRZG50bWdMLUItUnVnbzFqMzVSRTUtTGlXN0x2dw?oc=5"
+   "note": "Tensions escalate as Somalia declares an Ethiopian military commander persona non grata and orders his expulsion within 48 hours.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPc1hzaTRadmoySnhUTlR2SFY4alBONno0ZzZ0MkdaQVZMeGJLakw0b2VZb0JXRnUySU1Dc0FxT1lTOHJybmZPRi1kQTFZMlJDSkVwaW5JdGF5d1owTncybnJpNDJoamhMTzBGbWh3ay1MWXJ3VkRrYnE4aHBVbm1xMHdjQnJ6LXBIV2tIYjZXR2szY0Vtcl9fY0Y1TFN5RE92amtIVGN1NXlzZ1FOSkhHNHVqTXdRQWw2Wmo1dFpka2lNQTlZMWpOcDdmVGJ4Z0h2WjFtelhxSjk3WEU5aklR?oc=5"
   },
   "MEX-USA": {
    "a": "MEX",
@@ -3825,6 +3845,22 @@
    "note": "Canada and India restore partner ties as Prime Minister Narendra Modi visits Canada to finalize a major trade agreement.",
    "updated": "2026-12-12",
    "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLTh0TzQtSjhUODQ4TWgyaTJFU2dYaFhYZ0NhV2steHFKZ2lKZDZhaHpaWXJPNUY2WUphd0ZSalRMY0ZjRl8xeDZtRjhWVXFVclB1VEJOaXhKR0gtbU9KT2RBX0lwU1hucWc1Q0UzT0VzWS1aUmEtdU1LWVUwa1NRUTVqNjU3dS00T182eWZncjRZbHZNb0J5ekVITXBxRlAzWmh1dWVXSXEwa29NdS1LRGY4V0I4WVlncWdVVnRialcwZm1KcWVxQmIzbDgwbW_SAdQBQVVfeXFMT1YtWElkVTdrOHVSMVVxR183Ri1VR1JIUEoxcVl6TDljdHVxaEJJZFZZbTFiNFRhMk9MbFVvZ1Y0Qnh2ZGNJd0tuczducGo2eXZLNEJkNF9xQ21aeTBOQ2VsQXRwOEpLVlhGQ1h1TlY1b3hVQWFoQUJ0MGREc1NCZGNZcU1UM1FJc2plMzNKRlZkWkxrN1BDRXVpLXBOSTBuQnRUbUxubDFHbzZ6Q2FEaGMtNG5hNFBNYjM1QWxJRm5qaHF2QlBWODBSV19QU2QxVFdjNHc?oc=5"
+  },
+  "MYS-TJK": {
+   "a": "MYS",
+   "b": "TJK",
+   "s": "F",
+   "note": "Malaysia and Tajikistan strengthen bilateral economic ties, signing 23 cooperation agreements worth over $1.5 billion.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOWZZVnZ1NlIteTdBbm9iVG1lbEdrdUY0ZWxfUXNSdGRrcVcyU3JMWUhqeE01OHFqbnJlRFdhenJNYmRxOEg4SGF2TXVQY25RUUhmRU0zbDlIcUd0aDgxUWF4YmtpbC1RVmdwdDl3ZnRqZ01fdVJUejd3ZjhERnlxZ1BLc0ZpUzhhOEtSWEctNzRhaHkyamY4QVFDQWJtTjA1eUN0VGF3Z0FVd9IBqgFBVV95cUxQQ3dRZ1BSbkpCUGFQek5LS1E0cjJzcjFjSE1hT0thZGcyVDVqd1UtQ0ZJdk9rT2FUVWQ4d0JfOTdpbHVkaUJ5RlhEOXRacF8wYkxSRTN0cFpsWDZSZWt0RFhuelcxcGl3UnJnYnI0SF9uUjR2MzlfNHpkTWdYRVB6LVJ2YVpLeW83Qld1VHFGWm4yMnIzNG9lT3pNT1ZsZmZwUk1QTTNzVzM3UQ?oc=5"
+  },
+  "ARM-VNM": {
+   "a": "ARM",
+   "b": "VNM",
+   "s": "F",
+   "note": "Armenia and Vietnam enhance security relations after signing a bilateral defence industry cooperation memorandum.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNVlUVWo1Q2JCbHJMQ0ZUSzkwdUpVdHVnSkhXZmhmWjllZ19qSXk5a2FIdnRJM3ZmdDJJcGtzaG51NkQ2aG5XMFhiWUNfNXB2QVHSAVdBVV95cUxNX3NBdjkzZXJJMFNnd1JJcDF0aWVJbzU3RmhmeGJtUmxHTUlCZTM3VG5pbWJEb1FWeFRLNjdibEdvdUZfVWxLekdnb003ZExROWl2UEROUU0?oc=5"
   }
  },
  "threads": {
@@ -4424,9 +4460,9 @@
    "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
   },
   "SRB": {
-   "nextelec": "presidential, 27 December 2026",
-   "updated": "2026-12-11",
-   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdnpLaW40OV9la1BUZG5EQ2tELW00dGVlU1Z2VkczaWg1TVRIZVdSYW90UkItWjdINmRXdjBQMUltQ1ZCa2pQMnNlWUlKcXZ3dlBmOVJ2LUZFZEU0cWxlZFRCbFhNS2xTY2tUUThGZWljTUhyWlc0Nll4OEhvMDZJSXVzRlJPRzQxSG9Db3FFZ19oRVZTM3N3SHdXTXgxYi1KMkxwSjln?oc=5",
+   "nextelec": "presidential, December 2026",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWER3a2k4eTBNV0lkUHlYcnp0MkpMbmdDVVR6XzdWdURzT2Q2dll4c3prd2dMc0NjQTQ3NmxpRlZBOVVLZkdXcEFGbWVoWWcyOHpLT0ZiMFlIS05aTEF1Zi15ZDdNa0JHYzhCbFBmeU5yS0RIemNEWXlEdno5N2hQcUxGMEgxSURmNXVGV0tWZXF4Q2hJNkRlMGxaTVBRRHJKMlRN0gGjAUFVX3lxTFBYRHdraTh5ME1XSWRQeVhyenQySkxuZ0NVVHpfN1Z1RHNPZDZ2WXhzemt3Z0xzQ2NBNDc2bGlGVkE5VUtmR1dwQUZtZWhZZzI4ektPRmIwWUhLTlpMQXVmLXlkN01rQkdjOEJsUGZ5TnJLREh6Y0RZeUR2ejk3aFBxTEYwSDFJRGY1dUZXS1ZlcXhDaEk2RGUwbFpNUFFEckoyVE0?oc=5",
    "lastelec": "parliamentary, Nov 2026, Student List movement"
   },
   "CHE": {
