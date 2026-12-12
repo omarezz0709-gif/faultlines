@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-12T11:42:13Z",
+  "lastRun": "2026-12-12T20:31:09Z",
   "log": [
    {
     "date": "2026-12-12",
@@ -49,6 +49,51 @@
       "label": "Egypt–Israel",
       "change": "Note updated: President el-Sisi reaffirms commitment to 1979 peace treaty under PM Eisenkot",
       "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMkNPSDRNWDQwZFh3Ul92ZXh2QzBqZnN5NUVHUGs2REpOTkkzakZDQVd2LWVYOGpNQXRiX2VuLUdtdDhYeG1DN01SZVN0Vzg3eklxYWVPMGQwUnJWNjluM2phb0hSMWNYbHRHSTRick1mVmRZbUwxSU5IYTBNYWN5NzB1Q2JLVzQ3VWpDbjhmdlF5WG5YM3dpZUtxbUl2dUI2RnZMTFdOdWd3Z0t4UjdocDVsSjk4WGl6aWZ4ZndrOWtYYlVqbkpMaUVOSmNHdTlfVG1aS0xCNDY?oc=5"
+     },
+     {
+      "label": "Argentina–Chile",
+      "change": "Partner → Tense: Argentina recalls ambassador over Falklands shipping dispute",
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVA1cktwemZzVmpDckVTWjRNLS1CRHBacnl3S2NyelVTbTlUZ2pOM3BiQmFCZ1Zjd1Y5c0IwcjJzNDcycGxmbGRreXpVeHFJLUdsR1JqV2M4QzBLX2RvVGlVTFBmakFCTFZGUTQ1SG4wZDNZQnl5REUycmJ4TkVsY2JyZk8xal9mRE1F?oc=5"
+     },
+     {
+      "label": "Bangladesh–India",
+      "change": "Tense: Bangladesh downs unidentified object amid airspace and water disputes",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRmk4enRCTFV4Z3dkVnFFbzZsa3JvbzJSUURQelJ0UTNYOE5POFY5bXBROE5mOHJuaUFPcl92anBQdzlCNEwwcXVyWmswUjk2UEFFaHZYZFZqR1N1YkpGMzVyaDB2Mzl0VnFISU14eHlWdGxtZ25RSy1ibUhWMWdiREd2WDhGNFo3YW5wRWpTdTVSWVFsZ1MwVWtVa0JmRDdSZDFvb21EU3ktblh3eWphOHhpVUlIbHVjc1pScks4Z05wMHZqdm12NnFiOXLSAdIBQVVfeXFMT1VmSUFDQ3c1azJDSml1alpNWXRWbTNZemM5U2VkaENOREJjV1djc2VIUWF4MjZuU1A2ekZmYUtpdFpjOWlLUFF1VTNKcjZZRFhNT1hUN2pKRGVtcGlCZFl1Y1gwaF9FbE9sUFJPMm13dHgtV1R3MnptQmdub0N1SUcza0tFejUxY2JPc2VTcWJ0R1pjQUVhMWd4S1dlU0pQRTR0ZS1lcmxqaU5ZMkhGUjdoS1FycFdGMDZydk9FZjJyMkVwRkh2N21BaElxZEhDdjVB?oc=5"
+     },
+     {
+      "label": "Finland–Russia",
+      "change": "Hostile: Finland adds border defenses as Russia expands border garrisons",
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUpjaThIQl9paEVaQkZNMVNLOG5MdUpnOTNRUmtLVjRwWERmYVR4a1lldm1BT09nVkQyRmp0eGloTm44RUlyS2tYc2pkUFVVZnMwa3J4Zk1uX1d2NVpvYzNMem1ZLWM0TTRmRE5IVXFQTGhqdXdyZFRJQkpvTnpuOUFXdVlmTVV0bHVqVjlkb0NqYXZWaThtU1BUcldRdDVfLS1HTDNoQnRRcnh5NmlBSDU0R1RyTHFieHJNQXBwQ1hFS3RxZWJyQmdHVTRlZw?oc=5"
+     },
+     {
+      "label": "Burkina Faso–Ghana",
+      "change": "Partner: Ghana and Burkina Faso sign rail, port, and power agreements",
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ2ZfQlA5RnNRNDlBS1BoQzRsZ1JGOXJ2azhEREpuNVV3eXdOY2N4MEU0OWNzTEhsYlVITkcyNjFpajVQakNQNDZraHd6V2hpanBpM281QWMybVFUdV9keUNHWWxpZ1JPOEtNOW1oakZlcy1nVlBLbmk4NW9KVkp6MWJMYkI0RTVHcEdB?oc=5"
+     },
+     {
+      "label": "Baloch insurgency",
+      "change": "Updated: militant convoy ambush kills eight soldiers in Balochistan",
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLXpHSVQ2TzY2R21zM3NtSG5ldGNubmltc1BOdlAxOHBYanJjTmxYZWU5amhkYm84NVU5dE1fLWp5Q05GcFV5dmFHaGE4MGdCa2JvWVEzMFlmaWJrdklwMTBCS2hxZU5qdDFtblJFS0YwbUJHeW56NzZGSDhhSm5yN2M2ZW52cWl3a0xETW1ueXNRRk81TGx6SFNnMTd1MnQwVXJEdU42S2ZVdjNUc21ucHFsekFJWHUtU2dKbEVLdVVCaWYybVYxRDE5cWJqei1oVWt6QUN1c3dRZVZ6WkpzZ3NEY3JaMTNQRjBV0gHwAUFVX3lxTE1jTXZ5U0NsNFhHZ3Iwb0QySnBmS2d0NEV2OWlleF9lUkdhbnVtSWJZaHB3NnhaVVZOLThRTDRNN01rcmNWRjZxN3lNd2hUNzdoOVlYckxzRFV6Q2FuYjVoOWFFaEhyTWxnTk1EZzRRMVd5ajduWUdiRE5IdFJGOFZqWmthZ1BJTWZmc1NXamRWQ19fclE5dUtmcC1HV2RWVFM5cW96N2NsUWtyeHc1ZGtOdlNRakxjWHVkdHQ3QUszakhOQ25iZXBNc1FkUVVoVlVOcVU5b1hwT1dXbjZjSFJkRS1vZElQLXVpQ2txbElacw?oc=5"
+     },
+     {
+      "label": "Taliban-era jihadist networks (TTP, IS-Khorasan)",
+      "change": "Updated: Pakistan warns US of 25 militant groups operating in Afghanistan",
+      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjhlZy1Jd0xZRVBWZkI1TTdZRXZhbXFCVFM1dmYydnN6Y19EMTlpSldSQ0VKQ1JtLVBvTTRBQUtNRmx2b2pURUxRQ1ljTnJRRUlPUTNSWG9icTNnRFZVRWF1X2FyUW5UYi1ZNGFXOGcteTUweVk1OWVYRWFKeHc3VVo1b2Rtc1VuRmN3OWlzb2xPbWJvVnlMbTNFaw?oc=5"
+     },
+     {
+      "label": "Falkland Islands",
+      "change": "Updated: shipping and oil drilling disputes spill over into regional diplomacy",
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVA1cktwemZzVmpDckVTWjRNLS1CRHBacnl3S2NyelVTbTlUZ2pOM3BiQmFCZ1Zjd1Y5c0IwcjJzNDcycGxmbGRreXpVeHFJLUdsR1JqV2M4QzBLX2RvVGlVTFBmakFCTFZGUTQ1SG4wZDNZQnl5REUycmJ4TkVsY2JyZk8xal9mRE1F?oc=5"
+     },
+     {
+      "label": "Syunik / TRIPP route",
+      "change": "Updated: Central Asian and Caucasian leaders prepare TRIPP signing at G20",
+      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMU42V19USUE5RVFxZDZpb285b0d2UW1rb0VqSTFxT2NYZjJ6SWZyc2ZFWTBMYjlZZDlFVW45bGw5Q0hQOXlMcmNQay1LUmVNT1VJamRFWVRpVUFYWXVLQVVCVTk0X2pPRk5kWEhtd2dvcnJ5NE1UX1RkYnFFWFJYdGlJTU0tMG5vRk1jNEF3eEl2bFFVTnFUejRjRzMzZ0xWU29jREFrd3dzRk1UZ29sellEaDh5aGFEOHVzUlJoTTdnN29ocDdveTFING1UWDNaUWRhaA?oc=5"
+     },
+     {
+      "label": "Bab-el-Mandeb",
+      "change": "Updated: Houthi forces attack Aden coast guard headquarters",
+      "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjRoYzQwa3FXMlRkVG1vLVJSaWhwY2NrSkNJSnNOSGxWb1VRTVY5amRoZGtzVlFIRThhT2xldWJQelJhbE85YWt6eS1lV2JrcjNfcTZFd1hDaGh5aG1wWURMcThIWC04UjV5ZDZ2Q0FKVmlMU1hZQ0xfMFVpMUZJRTdlOEs4Zw?oc=5"
      }
     ]
    },
@@ -1453,7 +1498,7 @@
     ]
    }
   ],
-  "summary": "Recorded Belize-Mexico security cooperation pact, refreshed Egypt-Israel ties under new Israeli leadership, and logged Dominica's upcoming general election."
+  "summary": "Argentina downgrades relations with Chile over a Falklands shipping row, while Finland reinforces its eastern border and regional transit pacts advance in West Africa and the Caucasus."
  },
  "relations": {
   "DNK-USA": {
@@ -1652,9 +1697,9 @@
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Tensions persist as the 30-year Ganges Water Treaty lapses without a renewal agreement amid stalled bilateral negotiations.",
-   "updated": "2026-12-11",
-   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLTlkTDg1VTZjZXVkMEpfeHNtdmd6NjVYMFM0Mmc4UEg5STkzNTdqN1NGcUhUaFV5aHdZTVd3Wlc4Zm9HVGFnX19pNGVOSlRrYVJZbnlIcU9LQUYwTWc3amtvWDg1WkhOcGYxSlFUT1BYVWxiMDJUWlZzMldKWEZlS05rUktXM3o2RjRWM1lPS3FRSUtnT3RIcGN5VURrRnAzQUktbDFJcWhMSWY4Ym9QNHQ5dHdScUh0X1l3TEJHbk55eUIwS05QQUY2Y9IB0AFBVV95cUxNZ08tZXMxa3kxclo0YkFLMDAwVklkMjMxdjNabmpkdkt1ellsejBnTk42SXFKRXRYaEVpSUxaZ3JZQUxEcUFROC1JUzlVcEpybkpmU19ZMHlHS2JlQzNlMGNFakJTM3dJTVhBX3FNeF9STy1oa0dpV2NKZVpfdmg5VlZHcDZUQU00NlRvUWljRFZJeW9Ib0NuUE9fcU9JeTZGeGJSUjZQTzRFSlMtaUp2M3hyYWdsa045MV81bTA1MEhJUURKRVpaV250c1c1WXhK?oc=5"
+   "note": "Tensions escalate as Bangladesh downs an unidentified object amid airspace disputes and the lapse of the Ganges Water Treaty.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRmk4enRCTFV4Z3dkVnFFbzZsa3JvbzJSUURQelJ0UTNYOE5POFY5bXBROE5mOHJuaUFPcl92anBQdzlCNEwwcXVyWmswUjk2UEFFaHZYZFZqR1N1YkpGMzVyaDB2Mzl0VnFISU14eHlWdGxtZ25RSy1ibUhWMWdiREd2WDhGNFo3YW5wRWpTdTVSWVFsZ1MwVWtVa0JmRDdSZDFvb21EU3ktblh3eWphOHhpVUlIbHVjc1pScks4Z05wMHZqdm12NnFiOXLSAdIBQVVfeXFMT1VmSUFDQ3c1azJDSml1alpNWXRWbTNZemM5U2VkaENOREJjV1djc2VIUWF4MjZuU1A2ekZmYUtpdFpjOWlLUFF1VTNKcjZZRFhNT1hUN2pKRGVtcGlCZFl1Y1gwaF9FbE9sUFJPMm13dHgtV1R3MnptQmdub0N1SUcza0tFejUxY2JPc2VTcWJ0R1pjQUVhMWd4S1dlU0pQRTR0ZS1lcmxqaU5ZMkhGUjdoS1FycFdGMDZydk9FZjJyMkVwRkh2N21BaElxZEhDdjVB?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -3332,9 +3377,9 @@
    "a": "FIN",
    "b": "RUS",
    "s": "H",
-   "note": "Finland restricts maritime traffic in the Gulf of Finland after a Russian cargo ship catches fire following a drone strike.",
-   "updated": "2026-11-21",
-   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckdVWS12SlNybjQyM09OeDRpY1pUN042NHpYMWNtS1BFNjRGM21ZRGVrdkRuZl9lNHlPZi01Um1ZS0xHZ1dwcUNGQ09mOUs5elIwaXpVZnFqWUc0RUNBcG0wRlE2bWVfcXUyQm0xVlRTaEVEVmJUU05RSmgwMkYwSGM2aDI5ekE3dktId0N4UHpjYjR6?oc=5"
+   "note": "Finland fortifies its eastern border with new defenses and drone systems as Russia builds military garrisons near the frontier.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUpjaThIQl9paEVaQkZNMVNLOG5MdUpnOTNRUmtLVjRwWERmYVR4a1lldm1BT09nVkQyRmp0eGloTm44RUlyS2tYc2pkUFVVZnMwa3J4Zk1uX1d2NVpvYzNMem1ZLWM0TTRmRE5IVXFQTGhqdXdyZFRJQkpvTnpuOUFXdVlmTVV0bHVqVjlkb0NqYXZWaThtU1BUcldRdDVfLS1HTDNoQnRRcnh5NmlBSDU0R1RyTHFieHJNQXBwQ1hFS3RxZWJyQmdHVTRlZw?oc=5"
   },
   "JPN-SAU": {
    "a": "JPN",
@@ -3844,9 +3889,9 @@
    "a": "BFA",
    "b": "GHA",
    "s": "F",
-   "note": "Ghana and Burkina Faso deepen security and economic ties during President John Mahama's visit to Ouagadougou.",
-   "updated": "2026-12-11",
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbmU3VkRQYl9wR2VBNEF2dXptTHlkNkduanFKYnJKcGJVU2g1dXZNU0dMc192NGhlMXlwSHZ2VVZoNHFvWG1pcFd5cU1PSGc3eWRKeXQtcnF3R0YtRTVOMVBKbmVDNDU0S0YteGI1c0ZEVUpxTUFQdnFrdTFpcFVISjczZGNfQmVFamlkT2N2NXF0X2V5enFINTEwMWVPemdibzZLYldDX3AxcHRGY2sw?oc=5"
+   "note": "Ghana and Burkina Faso sign agreements for a railway link, an inland port, and a 200-megawatt power interconnection.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ2ZfQlA5RnNRNDlBS1BoQzRsZ1JGOXJ2azhEREpuNVV3eXdOY2N4MEU0OWNzTEhsYlVITkcyNjFpajVQakNQNDZraHd6V2hpanBpM281QWMybVFUdV9keUNHWWxpZ1JPOEtNOW1oakZlcy1nVlBLbmk4NW9KVkp6MWJMYkI0RTVHcEdB?oc=5"
   },
   "CAN-IND": {
    "a": "CAN",
@@ -3879,6 +3924,14 @@
    "note": "Belize and Mexico sign bilateral agreements to strengthen military and security cooperation.",
    "updated": "2026-12-12",
    "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZFZMZG1Nd3E2Y0tXeGlZTVBTbm1zNUE4NlF2VHB1bXhmTXJRTHRJY3JxclpaTDBNekxYdGRyNnZOOWo5YlNnejlpQ0k5QUtzM3FudVpqVThJNi1zT1hyU2tYNnRjQ3otZkt3a2RoUDlrSWtrNDVqaVVPdXVlaEdIMy1teTNZYjZGU05DbmRKUnoycUlBRk1KWmVZS2NCNlZaZF9z?oc=5"
+  },
+  "ARG-CHL": {
+   "a": "ARG",
+   "b": "CHL",
+   "s": "T",
+   "note": "Argentina recalls its ambassador to Chile amid a dispute over shipping and port access linked to the Falkland Islands (Islas Malvinas).",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVA1cktwemZzVmpDckVTWjRNLS1CRHBacnl3S2NyelVTbTlUZ2pOM3BiQmFCZ1Zjd1Y5c0IwcjJzNDcycGxmbGRreXpVeHFJLUdsR1JqV2M4QzBLX2RvVGlVTFBmakFCTFZGUTQ1SG4wZDNZQnl5REUycmJ4TkVsY2JyZk8xal9mRE1F?oc=5"
   }
  },
  "threads": {
@@ -3907,7 +3960,7 @@
   "afpak-jihad": {
    "t": "security",
    "n": "Taliban-era jihadist networks (TTP, IS-Khorasan)",
-   "d": "Tehrik-i-Taliban Pakistan (TTP) and Islamic State Khorasan Province (ISKP) operate from Afghan sanctuaries, triggering cross-border Pakistani counter-strikes and fatal military clashes along the Durand Line.",
+   "d": "Pakistan warns of 25 terrorist groups operating from Afghan sanctuaries as TTP (Tehrik-i-Taliban Pakistan) and border clashes persist.",
    "c": [
     "AFG",
     "PAK",
@@ -3918,8 +3971,8 @@
     "TUR",
     "CHN"
    ],
-   "updated": "2026-09-26",
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOelJVNmlqOW9mY09xVmRGRUVVNDZmVkxkT0JNSlVzbVhjQmFKd3Y0NGlQWXRhVnRQME5zWi1yX3cwckVLdGtJQVE1SkZMcVhqZ1Rzb3pHMWRvYXNnN2h2VDNTS3g2c1JUS0Fva2R0Q252bVVKRGtlQnFXOWdZLXNrRzBXZVdwZXhsYUczSUswNlZlMVpiQWc?oc=5"
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjhlZy1Jd0xZRVBWZkI1TTdZRXZhbXFCVFM1dmYydnN6Y19EMTlpSldSQ0VKQ1JtLVBvTTRBQUtNRmx2b2pURUxRQ1ljTnJRRUlPUTNSWG9icTNnRFZVRWF1X2FyUW5UYi1ZNGFXOGcteTUweVk1OWVYRWFKeHc3VVo1b2Rtc1VuRmN3OWlzb2xPbWJvVnlMbTNFaw?oc=5"
   },
   "indus": {
    "t": "resource",
@@ -4105,7 +4158,7 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "Baloch separatists attack the Reko Diq mine; Pakistan strikes Afghan militant sites, prompting Afghan retaliatory airstrikes on Balochistan.",
+   "d": "Baloch militants ambush a military convoy killing eight soldiers, following the Reko Diq mine attack and cross-border Afghan strikes.",
    "c": [
     "PAK",
     "IRN",
@@ -4116,8 +4169,8 @@
     "ZAF",
     "IND"
    ],
-   "updated": "2026-12-09",
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODFyb0lpc1ctV1BXSkpsZWtFVGZvZ0xjUXg2bmhsR1lyX25QWXMxNXBxZmp4eFcya3pVaUNuR1ZJLTZwaHB0cHAwNGxrMzdKMnVDNlpQeV90U2x2SjJuNTB0dFI0azc3WUVjSUQydHo5WUlhMWlnWnZkTkhMeDVKUEg2aGphMFhZZlVNSVhVOEpTWUU0Y0lfQlVXUUtQWWY5N2JGYm9MWXVZZGRNU29B?oc=5"
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLXpHSVQ2TzY2R21zM3NtSG5ldGNubmltc1BOdlAxOHBYanJjTmxYZWU5amhkYm84NVU5dE1fLWp5Q05GcFV5dmFHaGE4MGdCa2JvWVEzMFlmaWJrdklwMTBCS2hxZU5qdDFtblJFS0YwbUJHeW56NzZGSDhhSm5yN2M2ZW52cWl3a0xETW1ueXNRRk81TGx6SFNnMTd1MnQwVXJEdU42S2ZVdjNUc21ucHFsekFJWHUtU2dKbEVLdVVCaWYybVYxRDE5cWJqei1oVWt6QUN1c3dRZVZ6WkpzZ3NEY3JaMTNQRjBV0gHwAUFVX3lxTE1jTXZ5U0NsNFhHZ3Iwb0QySnBmS2d0NEV2OWlleF9lUkdhbnVtSWJZaHB3NnhaVVZOLThRTDRNN01rcmNWRjZxN3lNd2hUNzdoOVlYckxzRFV6Q2FuYjVoOWFFaEhyTWxnTk1EZzRRMVd5ajduWUdiRE5IdFJGOFZqWmthZ1BJTWZmc1NXamRWQ19fclE5dUtmcC1HV2RWVFM5cW96N2NsUWtyeHc1ZGtOdlNRakxjWHVkdHQ3QUszakhOQ25iZXBNc1FkUVVoVlVOcVU5b1hwT1dXbjZjSFJkRS1vZElQLXVpQ2txbElacw?oc=5"
   },
   "al-shabaab": {
    "t": "security",
@@ -4199,11 +4252,11 @@
  },
  "pois": {
   "bab-el-mandeb": {
-   "d": "Houthi forces advance to within 60km of Aden following the retreat of Yemeni government troops around the strategic waterway.",
+   "d": "Houthi forces strike the coast guard headquarters in Aden as fighting and projectile attacks escalate around the strategic strait.",
    "n": "Bab-el-Mandeb",
-   "s": "Houthi forces advance near Aden",
-   "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wRUVhLVE0UzYxZkF5LV85UTFkcXowWUZheU01aGVqRjVpMEYzeGU0dVhKSE81bS0wYm4wdnRBdmg4eXpNUE9uZDFCZHBaV09hUU5DZHVDbHNSOWZt?oc=5",
-   "updated": "2026-11-16",
+   "s": "Aden coast guard base attacked",
+   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjRoYzQwa3FXMlRkVG1vLVJSaWhwY2NrSkNJSnNOSGxWb1VRTVY5amRoZGtzVlFIRThhT2xldWJQelJhbE85YWt6eS1lV2JrcjNfcTZFd1hDaGh5aG1wWURMcThIWC04UjV5ZDZ2Q0FKVmlMU1hZQ0xfMFVpMUZJRTdlOEs4Zw?oc=5",
+   "updated": "2026-12-12",
    "t": "strait",
    "lat": 12.6,
    "lng": 43.3,
@@ -4289,10 +4342,18 @@
   },
   "falkland-islands": {
    "n": "Falkland Islands",
-   "s": "Court rejects Argentina bid to stop UK oil drilling",
-   "d": "An international tribunal rejects Argentina's bid to halt United Kingdom (UK) backed oil drilling near the Falkland Islands (Islas Malvinas).",
-   "updated": "2026-11-28",
-   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbi1xTUo4Z25ucE90eEFjWmxUNXBfTklud2g0ZzdlZmN4QlBHTHl3ZlZPRFNrazBHUmhMQlRKNU9oRUg4NndtQ05UNjUzZVJweDljYmU5eUFXWU44VHZMZ3A1SHpZNTIxVWEyNGx5SU9wY3hRZWNkVWl1aFU3UWM3bnZXdE9ncUNGZlRNNGFubjVFbDNhOUZKYm96VUJoeTZkTHRDdmpYUVVWTVd2V0hJRzhoWWdLN2RfaGFlTEVBakc5Z2FsLUgxcFlnaUdweFlNNVY3dlZxVi14bms?oc=5"
+   "s": "Diplomatic row over shipping and oil",
+   "d": "Britain prepares retaliation while Argentina recalls its envoy to Chile over shipping and port access linked to Falklands oil exploration.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVA1cktwemZzVmpDckVTWjRNLS1CRHBacnl3S2NyelVTbTlUZ2pOM3BiQmFCZ1Zjd1Y5c0IwcjJzNDcycGxmbGRreXpVeHFJLUdsR1JqV2M4QzBLX2RvVGlVTFBmakFCTFZGUTQ1SG4wZDNZQnl5REUycmJ4TkVsY2JyZk8xal9mRE1F?oc=5",
+   "t": "flash",
+   "lat": -51.7,
+   "lng": -59.0,
+   "p": [
+    "GBR",
+    "ARG",
+    "CHL"
+   ]
   },
   "abyei": {
    "n": "Abyei",
@@ -4325,10 +4386,19 @@
   },
   "syunik-tripp-route": {
    "n": "Syunik / TRIPP route",
-   "s": "Ratified framework agreement",
-   "d": "Transit corridor connecting Azerbaijan to Nakhchivan; Armenia's parliament ratified the TRIPP (Transit Route) framework agreement.",
-   "updated": "2026-10-28",
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPby1rcHhhYkVLam5hcGVSVUFtOUc4S1NnaEtPWTFLM2g5Q2t3Smg4Qjl6Zy1SX1RsQ1dTR3MzWDYtcy1JWEhDSnlBck5jd3NzWllyQjNuaUhDQ05jNXVTcW1LZjBjbkVZNDl4RDJvSWE0TlZkYm1zOTU4VVRNb2tYbDItWi1FVFZCNV81ZTlsckU5SGkyTkpuUEFKLWpMN0ZD?oc=5"
+   "s": "G20 multilateral signing planned",
+   "d": "Leaders of Armenia, Azerbaijan, Kazakhstan, and Uzbekistan prepare to sign a multilateral TRIPP (Transit Route) declaration at the G20.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMU42V19USUE5RVFxZDZpb285b0d2UW1rb0VqSTFxT2NYZjJ6SWZyc2ZFWTBMYjlZZDlFVW45bGw5Q0hQOXlMcmNQay1LUmVNT1VJamRFWVRpVUFYWXVLQVVCVTk0X2pPRk5kWEhtd2dvcnJ5NE1UX1RkYnFFWFJYdGlJTU0tMG5vRk1jNEF3eEl2bFFVTnFUejRjRzMzZ0xWU29jREFrd3dzRk1UZ29sellEaDh5aGFEOHVzUlJoTTdnN29ocDdveTFING1UWDNaUWRhaA?oc=5",
+   "t": "land",
+   "lat": 39.2,
+   "lng": 46.0,
+   "p": [
+    "ARM",
+    "AZE",
+    "TUR",
+    "IRN"
+   ]
   },
   "cyprus-green-line": {
    "n": "Cyprus Green Line",
