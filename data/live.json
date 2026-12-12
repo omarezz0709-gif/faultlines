@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-12T07:57:46Z",
+  "lastRun": "2026-12-12T11:42:13Z",
   "log": [
    {
     "date": "2026-12-12",
@@ -39,6 +39,16 @@
       "label": "Serbia",
       "change": "Snap presidential election scheduled for December 2026",
       "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWER3a2k4eTBNV0lkUHlYcnp0MkpMbmdDVVR6XzdWdURzT2Q2dll4c3prd2dMc0NjQTQ3NmxpRlZBOVVLZkdXcEFGbWVoWWcyOHpLT0ZiMFlIS05aTEF1Zi15ZDdNa0JHYzhCbFBmeU5yS0RIemNEWXlEdno5N2hQcUxGMEgxSURmNXVGV0tWZXF4Q2hJNkRlMGxaTVBRRHJKMlRN0gGjAUFVX3lxTFBYRHdraTh5ME1XSWRQeVhyenQySkxuZ0NVVHpfN1Z1RHNPZDZ2WXhzemt3Z0xzQ2NBNDc2bGlGVkE5VUtmR1dwQUZtZWhZZzI4ektPRmIwWUhLTlpMQXVmLXlkN01rQkdjOEJsUGZ5TnJLREh6Y0RZeUR2ejk3aFBxTEYwSDFJRGY1dUZXS1ZlcXhDaEk2RGUwbFpNUFFEckoyVE0?oc=5"
+     },
+     {
+      "label": "Belize–Mexico",
+      "change": "None → Partner: bilateral pacts signed to strengthen military and security cooperation",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZFZMZG1Nd3E2Y0tXeGlZTVBTbm1zNUE4NlF2VHB1bXhmTXJRTHRJY3JxclpaTDBNekxYdGRyNnZOOWo5YlNnejlpQ0k5QUtzM3FudVpqVThJNi1zT1hyU2tYNnRjQ3otZkt3a2RoUDlrSWtrNDVqaVVPdXVlaEdIMy1teTNZYjZGU05DbmRKUnoycUlBRk1KWmVZS2NCNlZaZF9z?oc=5"
+     },
+     {
+      "label": "Egypt–Israel",
+      "change": "Note updated: President el-Sisi reaffirms commitment to 1979 peace treaty under PM Eisenkot",
+      "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMkNPSDRNWDQwZFh3Ul92ZXh2QzBqZnN5NUVHUGs2REpOTkkzakZDQVd2LWVYOGpNQXRiX2VuLUdtdDhYeG1DN01SZVN0Vzg3eklxYWVPMGQwUnJWNjluM2phb0hSMWNYbHRHSTRick1mVmRZbUwxSU5IYTBNYWN5NzB1Q2JLVzQ3VWpDbjhmdlF5WG5YM3dpZUtxbUl2dUI2RnZMTFdOdWd3Z0t4UjdocDVsSjk4WGl6aWZ4ZndrOWtYYlVqbkpMaUVOSmNHdTlfVG1aS0xCNDY?oc=5"
      }
     ]
    },
@@ -1443,7 +1453,7 @@
     ]
    }
   ],
-  "summary": "Updated bilateral relations for Malaysia–Tajikistan, Armenia–Vietnam, and Ethiopia–Somalia alongside Serbia's upcoming election."
+  "summary": "Recorded Belize-Mexico security cooperation pact, refreshed Egypt-Israel ties under new Israeli leadership, and logged Dominica's upcoming general election."
  },
  "relations": {
   "DNK-USA": {
@@ -1994,9 +2004,9 @@
    "a": "EGY",
    "b": "ISR",
    "s": "T",
-   "note": "Relations strain as Egypt condemns Israeli military construction in Syria and an Israeli minister warns Egypt could lose the Sinai Peninsula.",
-   "updated": "2026-10-06",
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVJReFFVS1hBUlVOWks5d21EMU5rTFNEZUtXTHVYLWY3SW9LQVFVaHFPYXJ6eENPYV84WHJhdFVMTGJMRHB3SEVweWZvZGhXbnR4YjBHb1RRSzZwN0VZbzU0SlYza3NTY0c5WjhzUjNkd0l5YVJUaEZBN0xqSGVEUVBpVllKWmZxNHQzb21ONEZEWFloclpoS2JlVVVsQ1N5Smg5dWoybFVzYXhqTFE?oc=5"
+   "note": "President Abdel Fattah el-Sisi reaffirms commitment to the 1979 peace treaty after Gadi Eisenkot assumes office as Israeli Prime Minister.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOMkNPSDRNWDQwZFh3Ul92ZXh2QzBqZnN5NUVHUGs2REpOTkkzakZDQVd2LWVYOGpNQXRiX2VuLUdtdDhYeG1DN01SZVN0Vzg3eklxYWVPMGQwUnJWNjluM2phb0hSMWNYbHRHSTRick1mVmRZbUwxSU5IYTBNYWN5NzB1Q2JLVzQ3VWpDbjhmdlF5WG5YM3dpZUtxbUl2dUI2RnZMTFdOdWd3Z0t4UjdocDVsSjk4WGl6aWZ4ZndrOWtYYlVqbkpMaUVOSmNHdTlfVG1aS0xCNDY?oc=5"
   },
   "ARE-SOM": {
    "a": "ARE",
@@ -3861,6 +3871,14 @@
    "note": "Armenia and Vietnam enhance security relations after signing a bilateral defence industry cooperation memorandum.",
    "updated": "2026-12-12",
    "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aNVlUVWo1Q2JCbHJMQ0ZUSzkwdUpVdHVnSkhXZmhmWjllZ19qSXk5a2FIdnRJM3ZmdDJJcGtzaG51NkQ2aG5XMFhiWUNfNXB2QVHSAVdBVV95cUxNX3NBdjkzZXJJMFNnd1JJcDF0aWVJbzU3RmhmeGJtUmxHTUlCZTM3VG5pbWJEb1FWeFRLNjdibEdvdUZfVWxLekdnb003ZExROWl2UEROUU0?oc=5"
+  },
+  "BLZ-MEX": {
+   "a": "BLZ",
+   "b": "MEX",
+   "s": "F",
+   "note": "Belize and Mexico sign bilateral agreements to strengthen military and security cooperation.",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZFZMZG1Nd3E2Y0tXeGlZTVBTbm1zNUE4NlF2VHB1bXhmTXJRTHRJY3JxclpaTDBNekxYdGRyNnZOOWo5YlNnejlpQ0k5QUtzM3FudVpqVThJNi1zT1hyU2tYNnRjQ3otZkt3a2RoUDlrSWtrNDVqaVVPdXVlaEdIMy1teTNZYjZGU05DbmRKUnoycUlBRk1KWmVZS2NCNlZaZF9z?oc=5"
   }
  },
  "threads": {
@@ -4627,9 +4645,9 @@
    "nextelec": "snap presidential, December 2026"
   },
   "DMA": {
-   "nextelec": "general, 16 December 2026",
-   "updated": "2026-12-11",
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
+   "nextelec": "general election, 16 December 2026",
+   "updated": "2026-12-12",
+   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc3JJa1p1ZnE1c1RDc05TTDZEeEhfdzFYTnBoSlZNbUdCM0xKUmJ6ZUVjMHhEcE9IbU12S3dFQ2ZubTVteWo4eDJnSWljV2JHbWZteUNhM3RweDh5Rnk5WlJlcnNrb3BIa1h1V0kxMlY4NE1JcHpNZjFIeVhmcHV1RVNkY3UzVVJLNURMZklzZm02TDVSOTREVmpvNGxISlM4bmF0RUJMbzJIX0NSWnQxWS01WERtcTFYc2VVQURzMWRIM3RW?oc=5"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
