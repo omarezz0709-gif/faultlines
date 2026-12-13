@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-13T06:10:56Z",
+  "lastRun": "2026-12-13T19:48:08Z",
   "log": [
    {
     "date": "2026-12-13",
@@ -29,6 +29,16 @@
       "label": "India–Nepal",
       "change": "Updated note: Corrected leader name to Prime Minister Balendra Shah",
       "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmlRTTJCRVRSTWdWR0dycjhKaHFrUlBrM21ZSXJ6Z2hJemhPazBoWS1WeEJJNEpOT0NpLTVOaUoySmhGLVMwV0t5cGlDeGR2anNLbmlqdEhydWFRQjBtYU55Q2VxM0trOGp2Um1zWXhxejRyRzJTNmVDcnZPMzRHR1VfRzlmVnpIRXpvUmhTdTQxSUJqQjdzWG9uMnVVUHNtdVNMbVRMcG1Nc0duaWRPYmNn?oc=5"
+     },
+     {
+      "label": "Spain–Israel",
+      "change": "Tense → Normal: Israel restores full diplomatic ties and returns its ambassador to Madrid.",
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVXNkczJ0M3JtZm8xTm5udU42Zmg5OFVuTW9wbHRodGgwQTdKb2JGRVBJb1o3U0x6WTVyLUZDekJxWER6UTFNc3BVUWZSRFdWbE9xVkFXSlREWW1lbl93OHVmb3RtcWpkZTNrREw5ZkNLdlRWczFFZFBSc0UtOUswcThGVkZnQlhKMEs3bGdhZEF6cEJpVWpOUEdGVjdaQVl6V1N6bG8wWFFxT2pibzMtaTEyVmxfMS1ZelpsVWhmWl9HSzh6Z1E?oc=5"
+     },
+     {
+      "label": "United States–Vietnam",
+      "change": "Partner: Vietnam agrees to eliminate tariffs on US industrial goods ahead of trade deal.",
+      "source": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRTYtcGlJWl95U2hPN0d2eEVldzNmcEdOZ3lvS3Btc0FxdWZieGxxT3p2dU9rWkctVFVrb2V0SExycHN0MzRoQ2huTFlycUxEVGhObXNwclBTUkhuRjNVdWlmTWJHdm8tMlNjUHlMZVdSdDUweTJkWkxuU0ZpLU9nNnlCMGJGN2FlVUxQLXVYVDVGTkE2eUtqbDlUd3phMVVWRlljbnBxY3k0dThFb2xyZnMtTkRLQ253SGtiak1IaWNFTzdJOU9fbV93Q2tUcHpaYmpLZWtUZUZmaTExcmxqcTZrYlhLODlrd2U5bWhKbkZRY2Q0NzhtVTF0UQ?oc=5"
      }
     ]
    },
@@ -1463,7 +1473,7 @@
     ]
    }
   ],
-  "summary": "Updated relationship notes and security threads following North Korean targeting threats against Japanese military sites, Houthi strikes on Saudi energy infrastructure, and diplomatic posture shifts."
+  "summary": "Israel restores full diplomatic ties with Spain, while the United States and Vietnam advance a bilateral trade deal eliminating tariffs on industrial goods."
  },
  "relations": {
   "DNK-USA": {
@@ -1805,10 +1815,10 @@
   "ESP-ISR": {
    "a": "ESP",
    "b": "ISR",
-   "s": "T",
-   "note": "Israel reprimands the Spanish envoy after a Spanish minister made controversial 'river to sea' remarks.",
-   "updated": "2026-09-29",
-   "source": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91TVBmU1IyOFBWNGx0cThZV1NROUtpeG9XMVNlMEhHQ0NkWmhLdXFjTHpIOHpQd1cxbTlTbm5Ydm9ncUViLWRHWA?oc=5"
+   "s": "N",
+   "note": "Israel restores full diplomatic ties with Spain, announcing the return of its ambassador to Madrid.",
+   "updated": "2026-12-13",
+   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVXNkczJ0M3JtZm8xTm5udU42Zmg5OFVuTW9wbHRodGgwQTdKb2JGRVBJb1o3U0x6WTVyLUZDekJxWER6UTFNc3BVUWZSRFdWbE9xVkFXSlREWW1lbl93OHVmb3RtcWpkZTNrREw5ZkNLdlRWczFFZFBSc0UtOUswcThGVkZnQlhKMEs3bGdhZEF6cEJpVWpOUEdGVjdaQVl6V1N6bG8wWFFxT2pibzMtaTEyVmxfMS1ZelpsVWhmWl9HSzh6Z1E?oc=5"
   },
   "CAN-USA": {
    "a": "CAN",
@@ -3905,6 +3915,14 @@
    "note": "Hostilities persist as North Korea threatens to target long-range missile deployment sites in Hokkaido, Japan.",
    "updated": "2026-12-13",
    "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVgyMXBERTZkRFMtVUZqemZ0VGp1M2dxejY0ejg2WVd1cXZlRXJMUWdGcEVZREktQWxEUVNsWFV0VzQ4MTNmU3dReHVWVWFaVHNmNUUtbGJJZ3pTT2ktOVU0ZFlmTjFPR3UyVGY1bmdia01ZODlYbWJ6WDduOVV4ZHdKYkdiQ1psaWUtaFhhYWVWbzg?oc=5"
+  },
+  "USA-VNM": {
+   "a": "USA",
+   "b": "VNM",
+   "s": "F",
+   "note": "The United States (US) and Vietnam expand economic ties as Hanoi agrees to eliminate tariffs on US industrial goods.",
+   "updated": "2026-12-13",
+   "source": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRTYtcGlJWl95U2hPN0d2eEVldzNmcEdOZ3lvS3Btc0FxdWZieGxxT3p2dU9rWkctVFVrb2V0SExycHN0MzRoQ2huTFlycUxEVGhObXNwclBTUkhuRjNVdWlmTWJHdm8tMlNjUHlMZVdSdDUweTJkWkxuU0ZpLU9nNnlCMGJGN2FlVUxQLXVYVDVGTkE2eUtqbDlUd3phMVVWRlljbnBxY3k0dThFb2xyZnMtTkRLQ253SGtiak1IaWNFTzdJOU9fbV93Q2tUcHpaYmpLZWtUZUZmaTExcmxqcTZrYlhLODlrd2U5bWhKbkZRY2Q0NzhtVTF0UQ?oc=5"
   }
  },
  "threads": {
