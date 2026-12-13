@@ -1,7 +1,22 @@
 {
  "meta": {
-  "lastRun": "2026-12-12T20:31:09Z",
+  "lastRun": "2026-12-13T01:56:53Z",
   "log": [
+   {
+    "date": "2026-12-13",
+    "items": [
+     {
+      "label": "Canada–India",
+      "change": "Partner: Canada and India seal a bilateral trade deal during leadership summit in Ottawa",
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTGZhYUNvUHI2R2RKRTRLR04tRWF5MzVDd0hYVFNnUWl1UWFvSEVrS0xXY21tSWcxUmw1NjZ0R18yblRDa3Itc1N0bDc1SzZ3YmVodURZdmVFOFZYVUZta3NKNlBjaTZkVDdvbUlQaWZwZm9SRWxpbWljRTY3MDdUT1VGTnhfdkZ4WWkw0gGTAUFVX3lxTFBuNUJ1djRPR0Q2Ny02Qk1KZFQ4ZTYzYTd5YVR0dmhkV0dpUGZRWU52TWwzaWduRWczTWVPd2hnS20zNG1OTFhadlJXVUxaSHN0NGtva2Z4eXBoa2VudkZDSE9VWkRiMmx1Q1Z5R3lpS0ZBS3BLal9hVEFNVFJXVWRadXhFeS1Nb2V0XzJZY2xfN1FQYw?oc=5"
+     },
+     {
+      "label": "Brazil",
+      "change": "Election: President Luiz Inácio Lula da Silva secures re-election",
+      "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93TVNtRWNPQ0tkSzk3VkUzVlU0ejE2RUxTM1IzVHd6eWJDUDk1dlZlWnlicmtLNWFPS3F2RmwzMGNlVkxfWkcxQ2NVb0dqejhzR3lTRzVQNHNzaEtCenpZM0UzcF9Xd1BpTS1uUVRtRWlhSEVp?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-12",
     "items": [
@@ -1431,74 +1446,9 @@
       "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HM3RuaTNMTEdwMjliSzZBOWRQZ0NhT3pNWWpLT1pGMm04OHNiR2dicDN3RGw0eWsxVUtocVN4WVdtYzZrNHBjZHVVa3VIeWQyMzNFZlhEY2g?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-13",
-    "items": [
-     {
-      "label": "Azerbaijan–United Kingdom",
-      "change": "Normal → Partner: strategic partnership declaration signed",
-      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYTdrYm5SaVdTTG9NeUpmdm5XQWdGZ0pQT3F5SzRIUmQ3VjFOYnNyY3h0UUh3T3g4M3RybjFsQ3Fra1hpOF9pbFB1dUpuOVhub2VNcS1PYkRnRXRFT0Z2QVVWTmN1M3YxdjJnTEplcDdPckZEcVgzcDhPS0VGaXB1Z3FSemk0NVkyRzBSZnZTNWxLLXR6Q2JPRl8wVXJLNl9od191b1JJZm04ekMwamMzLVpCd2k3cWhqWnNBZUdkUDdaS1hRdXJtUXRkX0o?oc=5"
-     },
-     {
-      "label": "Cuba–United States",
-      "change": "Note updated: US hints at potential military action against Cuba",
-      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRjY5aWtvSUEwTFQ3b1pKaVdOYWk2UEozaV9LVkd1eTJpQlloTWdwQVBHYWNnbzZKeXJpTUZtUmJkb0ZVUHkzU0xkZWFRdzVFZjdySHlNdUxvRkVFcmt6c18tVVVxWDAzaG5PRnVUQTM3UFc2NUdJNGFZbFk5NExUQTJtaXJ2R3F5SlRENlN3S0E2bkFrek1tbnhlclVTcjNmSWhYWUZiYmVXX2w2ZWtwdTduaFBub2Vlc3Z5YVZMMzFYUW1TdTgwT3JlNm1hRGZuMGN0NXdvMGFtd9IB3wFBVV95cUxNdHppcExHOFVZOUozczZ6V2htQm9ONXBrcGdBV1RCeFUtMXllUHptZjJ5M2oxRy1jQjVuVXB3eXRUTEk4VTd4VU51NTlLanVrQTNkQl96TVhuTVM3OHBoUkx3eTdPZVpoV0pNTGphdFB1d2tnWHpiN09RTUFHS0dxaVZ0TTBoV25lZ29LeVl2M2xXTTN6Tkpsek9ERnc4Y0FYVE4yV2RhdkFYREp2c3FhaGFQNFVrcjdTQmcxdFdNX3NyM1ZrNnNXQ1ZCNWswVnk1WGY5QkZiSUtJb1U2eERR?oc=5"
-     },
-     {
-      "label": "Russia–Ukraine",
-      "change": "Note updated: European envoys join peace talks while major prisoner exchange advances",
-      "source": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNckJ0VkZIYWVHdUY4Sm5CbmdXaG1GS2cxQjA3R1ZBNEpIdzZiWnJVdnhmRy1CaHBDTW16dGk4S2t3LTJwZm52TDg3RGZwU2tLVTVMTG16ektDTHNnN3VnWkF0a1JtaWpqYTlxM2hQbTVDVFc3NlFidGV2QjJlMU52SERSZTl6VTgydzNvN3d0WEJjcjZlZFN0RWRqUGdiS2tNU09QM09UVnZMa0RKNFU4NDF5TXB2cnpmRzNjdkpkeTdOSy01ZHJZYlJrclVpRGFjbk84NXpOZDFLeEYyMExldzVWUUZKLWhFbUVIQTlLcFpVclpJ0gH4AUFVX3lxTE5mMDc5TWt2M3J5aWFTZDdKcDZDYndjUmFOREZLNm4wbTZGQjhmd0RZenVsYVl2VDhUSkUwM0dIdjlkcVZqOGd6LTRQcE9tWTB0UV92a2F4MVVpWkJMZ0VUMHNMN3pqUFVSTEJncmdIRDQ1VmlXYlZWbTBnZU5KMzNoV0tUbXlRWWo3dWhLcDBSUkszU0ZuYjY5RUhMT2xmX1pOdEdPNWJpUzNROHE1c3hWNEgyTjVhTVdVYlp0YzZINjFNOEc4Z19HNjdVeEVXdTJTWWgtWEhUaVdsa0xTaE5uNG82ODREWlVJZV9td1FnTUdwRVNYU1NR?oc=5"
-     },
-     {
-      "label": "Cameroon",
-      "change": "Next election set for February 2027",
-      "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOMzFiZjk2VWd1eFdEako0amJEcTdvWnhyXzUwZ1RNdVpkYWhSSmxfN3lYOXF1Z3VlaHZJMUpUMnVrUjdET29ESl9IOEFEbkZPNDNWazdYRmZ6ZlNCSnI2T1Q1U3RpMHFNSkxPdzhGM3BKQmQ1YkUwemtLd3FYWEVaeUdQcmxpZjE2OFVyNHpZN19DN1Y5TXZ4WHY3THRDY0I3MXhqeEZ2b3k3Mjl3LVVSNWdKaDFjT1g2azhQRDlOSS0yRlk2NEN0ZEVDcjZQM3Z1NEE5UWZQZWgxZkVwd0hv?oc=5"
-     },
-     {
-      "label": "Bahrain–Iran",
-      "change": "Tense → Hostile: Iranian strike on US radar in Bahrain",
-      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOejhqODA1c1hwY0NTYTVMYzJleE56MnNCSlkyb09lcDRkcUZEXzRRbmtReWJjLWlrUDlNak94OXZIUjYwZ21YMS1OZlJ2ZzFIeUNYRWJLMk93RUVYV3ltMnBGcVFlNzJGRDhOMHZ5cnZ0eTV1VUlFdHlBMnUwN0FwX2FFdkpCVFE?oc=5"
-     },
-     {
-      "label": "Armenia–Iran",
-      "change": "Partner → Tense: Iranian threats over the 'Trump Route' transit corridor",
-      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MWUdLWFd2VVgwNVZTZS1Sd3JseUN1ZDFqakxEZzN5Mkp6SVE1TWRmUEI0NHgyZ3h0SUg2ZFd3eXEwV0FxVW42WmluS0V6d21yWFE?oc=5"
-     },
-     {
-      "label": "El Salvador–Haiti",
-      "change": "none → Partner: Salvadoran military intervention against Haitian gangs",
-      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRkNkbFZTcGdZRUpaVy1qSXljLXFoZWVvNnV5UWRmeHVqWWFYVlYxdTJSSXpJMkVsYWNjVUlBSnVOVXFSenR6bEYzdmxENnMyTzFMMWEtcUhYbU9abDhEOXctMnotQkJlRTJ5OGhmbUhEamF0a0xUSndUSklTcE13N2RQVG9IcEQ0cnI5MGp1QW5FNXdXa2Ytbl9vcU4ycWw5?oc=5"
-     },
-     {
-      "label": "USA–Somalia",
-      "change": "Note refresh: US withdraws troops from Baledogle Airfield",
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUxYNHl3RC0wMzlFNjBPcHZ2NWttUFF4T0ZNeHdRYi1ZTHBjOXc3bXlmYkJvcEM0bmdjMzRnb2FrbGp4amdIMEZ5Zmx3d19pb2pYRXRtY1VhVDRLU2l3RTBiSlJabkt2OU9hbld1d3kyS1d0cHVVQVpsTmJ1RnZyUUNzTDVCdGhkT21GTkhTNVpuTE9BODJ2XzFtckw0Z3R5dnVGSkxOM2tMN0tsTTVPRzZZOXo?oc=5"
-     },
-     {
-      "label": "USA–Poland",
-      "change": "Note refresh: Pentagon approves permanent US base",
-      "source": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPSUVhTm5hRGJQQ25ra0JFWjMwcmxhNV9WOEZvNUQ3ZWQweFJuVER4R00xc0FXQlJZdmMtVDNJNnZBSlJMQ2xEVzlZWV8zVlF4ZVA1X1V4V2JfQ2haWnViM3k3OTZoWC04aHFPTnpNSmJqRi1BZDRlR0o3dVh4S0RYYUtuSG1JR3JrcUtQdDZuTEdvTUVaQVpUVC1TYnRkdHc1LTNuRzhub0RTeEVhMzdBRTRzQklXbUVfOEJ4OG8wTnZoQlJpVW44a0lFbFZaaFRXZzVRemZ0ME1wUTV3enBoYjVCUEFmQm5XV0p0VXFVcFAtSXPSAfgBQVVfeXFMUDNsOE5sM1V2SEhDVDc3Y0FldnhSMURZQThQOFZVMDFOcTJLSVFjMks3alJ5TnBuX2p1R2pTLTBGYmRZd3RLWU54bDVQYnFNTnpfNzJibjUteEJtS3prRExuOUNvWXVxTUxxTWRzTUJRTkloTmdlbEFjMWRJWm1HV3kweFl6VnpOZHdZNXV3N2lHWkJWdmM3YV95d3QwTVpPc3RYTjV1dnBmaEp2T1lOT0I2ZUw2LUkySjhZWWlSbFMwMXNQTk1WQ18yYjFyU0JSQXpUd0k5ZWVTSkdsdGhDdEdQLVpuTmNWMG9jNHVocF9ndW5NaTdYYXc?oc=5"
-     },
-     {
-      "label": "Qatar–Türkiye",
-      "change": "Alliance strengthened: Mutual defense agreement signed",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbkdDRWlnRlh2YkV3TE5aWVJsZzRBVUlHNzh0dDNvNjhwMWJKcmVOZDE4Sloxa3NIckZlOEpMcW1UdzA1cktrMDAyMG94SWN6SzRCdEszYWhwRjVEZVVyN3lyNHpsZ0t6cE1FSzRSYVZ4eUhDZmt5amU0VU5Tc1ZuN2NMUFo3MV9TYVpCWmJkRk1WdzBIRW9aaGIxcGptUQ?oc=5"
-     },
-     {
-      "label": "Gambia",
-      "change": "Election scheduled: Presidential vote set for December 2026",
-      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBBNjZMSVNIMmp1U2loRm9hRXNEY1QwWjlpMy1hYkZoNGMwaUdBaVpWTG1DR1VVSHRWWWNIemo2ZGRQaFVmQXkzYUFDZmNNM2kzdEpkRUZ0QnA?oc=5"
-     },
-     {
-      "label": "Kyrgyzstan",
-      "change": "Election scheduled: Candidate nomination period concludes for presidential vote",
-      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaWczcm1fREJIdHRYVTFMN3VWUkZLZElIblgwTnZQT2p2X1FuZGxJbmNtblpBZlRUbDItekxsMEpuMF9ZU244d3VsOGk5UnlUSzlGY0hjUGxBakdmVEdaRmVaRTV0cmtPYU1MaVNxVFBBZ2pvQjByWlNnaTNXQTBRclZ6RU4yUzUzUE1ONnE5Sll3cFotWVZVS1FsOVU5MWdjUmNZ?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Argentina downgrades relations with Chile over a Falklands shipping row, while Finland reinforces its eastern border and regional transit pacts advance in West Africa and the Caucasus."
+  "summary": "Canada and India finalize a bilateral trade agreement during Prime Minister Modi's visit to Ottawa, while Houthi strikes on Saudi oil infrastructure prompt retaliatory coalition airstrikes."
  },
  "relations": {
   "DNK-USA": {
@@ -3897,9 +3847,9 @@
    "a": "CAN",
    "b": "IND",
    "s": "F",
-   "note": "Canada and India restore partner ties as Prime Minister Narendra Modi visits Canada to finalize a major trade agreement.",
-   "updated": "2026-12-12",
-   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQLTh0TzQtSjhUODQ4TWgyaTJFU2dYaFhYZ0NhV2steHFKZ2lKZDZhaHpaWXJPNUY2WUphd0ZSalRMY0ZjRl8xeDZtRjhWVXFVclB1VEJOaXhKR0gtbU9KT2RBX0lwU1hucWc1Q0UzT0VzWS1aUmEtdU1LWVUwa1NRUTVqNjU3dS00T182eWZncjRZbHZNb0J5ekVITXBxRlAzWmh1dWVXSXEwa29NdS1LRGY4V0I4WVlncWdVVnRialcwZm1KcWVxQmIzbDgwbW_SAdQBQVVfeXFMT1YtWElkVTdrOHVSMVVxR183Ri1VR1JIUEoxcVl6TDljdHVxaEJJZFZZbTFiNFRhMk9MbFVvZ1Y0Qnh2ZGNJd0tuczducGo2eXZLNEJkNF9xQ21aeTBOQ2VsQXRwOEpLVlhGQ1h1TlY1b3hVQWFoQUJ0MGREc1NCZGNZcU1UM1FJc2plMzNKRlZkWkxrN1BDRXVpLXBOSTBuQnRUbUxubDFHbzZ6Q2FEaGMtNG5hNFBNYjM1QWxJRm5qaHF2QlBWODBSV19QU2QxVFdjNHc?oc=5"
+   "note": "Canada and India solidify partner ties as Prime Minister Mark Carney and Prime Minister Narendra Modi seal a bilateral trade deal.",
+   "updated": "2026-12-13",
+   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTGZhYUNvUHI2R2RKRTRLR04tRWF5MzVDd0hYVFNnUWl1UWFvSEVrS0xXY21tSWcxUmw1NjZ0R18yblRDa3Itc1N0bDc1SzZ3YmVodURZdmVFOFZYVUZta3NKNlBjaTZkVDdvbUlQaWZwZm9SRWxpbWljRTY3MDdUT1VGTnhfdkZ4WWkw0gGTAUFVX3lxTFBuNUJ1djRPR0Q2Ny02Qk1KZFQ4ZTYzYTd5YVR0dmhkV0dpUGZRWU52TWwzaWduRWczTWVPd2hnS20zNG1OTFhadlJXVUxaSHN0NGtva2Z4eXBoa2VudkZDSE9VWkRiMmx1Q1Z5R3lpS0ZBS3BLal9hVEFNVFJXVWRadXhFeS1Nb2V0XzJZY2xfN1FQYw?oc=5"
   },
   "MYS-TJK": {
    "a": "MYS",
@@ -3951,11 +3901,11 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi forces launch escalating missile and drone strikes on Riyadh skyscrapers and military targets, prompting heavy coalition airstrikes across Yemen.",
+   "d": "Houthi forces target Saudi infrastructure including oil pipelines and Riyadh's financial district, drawing retaliatory coalition airstrikes across Yemen.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZEJCM3VtdnFOQ0w4a1JreTRjNFFVUGFUZ3dmRE96RVJzNnltUHg4OUZZa000WE1MOFRtZ1djMWlJTDdtMW9peHhqRmdxVFVlc1hqN1VYSUtBUGN4R0M5bXQ3MFBPNGNaS1Zxek8tUTFYbGZ3V3V1T0dqeTZPQ21UU1JFTUYxb2hVZGx1NkFCdDhYNTZUcmZmS29JRXRpY3BhNzBBd2Frbk11dDlQRWw0Y2plbmNVT2Z6OWlIRWR3WUwxY2R5dUJDcHhQUdIB3gFBVV95cUxPX1Zza1k0OVBTZGoyUTZPTUFUWFN4czJaZmkwcWw1Sk5BRkRybm9SV0VjZVViRUhqZlNjRi1VMWRNLXJhOVdNbVktaUtoelVScVJ2TDM5clNOdU9qSXQybTF3ZlVTS2QtLVktb3ZveTEwbDFIbF92N0tDUS1VMU40Z2ZjVk1ZaUhCMWJBSW1LYzhiTEN4XzVERXpIOHp3NGU0d3I4RjVPeVQycllENHppd1FPTkNRU1Y5eW9DV3dCRGh2b3hYNnBmUWRMaU1lWDlrZm5wVjQ2OTl3RXd4a1E?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmFCVkc4NXNFSzZXcjdpYjR1T0xJNG5IS1dxYjB2aHM1TDZFcHFLaGhoY1BteFpkTG43dE1yZV85ajFRWkZGWlRjcWRzYlYxMTk0SW1vcVZOTlhoWGJlUEZuRjJNX056em40TEpzOW5RdkxwcE5qeEo3TWFKdFFSUV83MnF0SEkwd05SSHkxaFplQmRyeDRXandwSDFnb2wyWVFnRmZXSFFLR19ycHBCSXYydENqbVZSOHlDUjQ2WQ?oc=5",
    "t": "security",
-   "updated": "2026-12-11"
+   "updated": "2026-12-13"
   },
   "afpak-jihad": {
    "t": "security",
@@ -4433,12 +4383,12 @@
   "BRA": {
    "hog": "Luiz Inácio Lula da Silva, President",
    "hos": "Luiz Inácio Lula da Silva, President",
-   "lastelec": "presidential, Dec 2026, Luiz Inácio Lula da Silva",
+   "lastelec": "presidential, December 2026, Luiz Inácio Lula da Silva",
    "nextelec": "presidential runoff Oct 2026",
    "ruling": "Workers' Party (PT)-led broad coalition",
    "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93TVNtRWNPQ0tkSzk3VkUzVlU0ejE2RUxTM1IzVHd6eWJDUDk1dlZlWnlicmtLNWFPS3F2RmwzMGNlVkxfWkcxQ2NVb0dqejhzR3lTRzVQNHNzaEtCenpZM0UzcF9Xd1BpTS1uUVRtRWlhSEVp?oc=5",
    "system": "Federal presidential republic",
-   "updated": "2026-12-08"
+   "updated": "2026-12-13"
   },
   "CAN": {
    "hog": "Mark Carney, Prime Minister",
