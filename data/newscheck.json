@@ -1,5 +1,13 @@
 {
- "generated": "2026-12-10T20:47:04Z",
- "checked": 138,
- "items": []
+ "generated": "2026-12-13T09:23:21Z",
+ "checked": 122,
+ "items": [
+  {
+   "where": "ticker",
+   "lang": "fr",
+   "k": "https://www.lemonde.fr/international/article/2026/12/13/la-justice-interdit-la-fermeture-d-un-parc-de-washington-dont-donald-trump-souhaite-faire-un-golf-haut-de-gamme_6821366_3210.html",
+   "t": "La justice interdit la fermeture d’un parc de Washington dont Donald Trump souhaite faire un golf haut de gamme",
+   "why": "off-topic word: golf"
+  }
+ ]
 }
