@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-13T01:56:53Z",
+  "lastRun": "2026-12-13T06:10:56Z",
   "log": [
    {
     "date": "2026-12-13",
@@ -14,6 +14,21 @@
       "label": "Brazil",
       "change": "Election: President Luiz Inácio Lula da Silva secures re-election",
       "source": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93TVNtRWNPQ0tkSzk3VkUzVlU0ejE2RUxTM1IzVHd6eWJDUDk1dlZlWnlicmtLNWFPS3F2RmwzMGNlVkxfWkcxQ2NVb0dqejhzR3lTRzVQNHNzaEtCenpZM0UzcF9Xd1BpTS1uUVRtRWlhSEVp?oc=5"
+     },
+     {
+      "label": "Japan–North Korea",
+      "change": "Refreshed note: North Korea threatens to target Japanese missile sites in Hokkaido",
+      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVgyMXBERTZkRFMtVUZqemZ0VGp1M2dxejY0ejg2WVd1cXZlRXJMUWdGcEVZREktQWxEUVNsWFV0VzQ4MTNmU3dReHVWVWFaVHNmNUUtbGJJZ3pTT2ktOVU0ZFlmTjFPR3UyVGY1bmdia01ZODlYbWJ6WDduOVV4ZHdKYkdiQ1psaWUtaFhhYWVWbzg?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Refreshed note: Cuba mobilizes national defenses amid invasion warnings",
+      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbU1xTTdzVVRWNi1hY01Rbm1zYVVka1hoVmR6bThYMEFjdmhSMzJCc1BaZ01tNG8tdU5xbm0wSlRqdENKNWV2T0oxOWEyYk8wYkhKekZNRnZGa0ZzYjhpRHJVQVdLNE5kV2VDenFyak94ZGN1M0YyS2dfeDFZNWlZNk16XzFjZlZNYlU5VWRTaVZFSEk1V1B3OV83ZnNEUGpKTWFPQmREdzJ2MkFvYUlicUR0d1RqaG5aNkY3MFFFYXpSTjFlbWx6cTlkbU5mN3l2?oc=5"
+     },
+     {
+      "label": "India–Nepal",
+      "change": "Updated note: Corrected leader name to Prime Minister Balendra Shah",
+      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmlRTTJCRVRSTWdWR0dycjhKaHFrUlBrM21ZSXJ6Z2hJemhPazBoWS1WeEJJNEpOT0NpLTVOaUoySmhGLVMwV0t5cGlDeGR2anNLbmlqdEhydWFRQjBtYU55Q2VxM0trOGp2Um1zWXhxejRyRzJTNmVDcnZPMzRHR1VfRzlmVnpIRXpvUmhTdTQxSUJqQjdzWG9uMnVVUHNtdVNMbVRMcG1Nc0duaWRPYmNn?oc=5"
      }
     ]
    },
@@ -1448,7 +1463,7 @@
     ]
    }
   ],
-  "summary": "Canada and India finalize a bilateral trade agreement during Prime Minister Modi's visit to Ottawa, while Houthi strikes on Saudi oil infrastructure prompt retaliatory coalition airstrikes."
+  "summary": "Updated relationship notes and security threads following North Korean targeting threats against Japanese military sites, Houthi strikes on Saudi energy infrastructure, and diplomatic posture shifts."
  },
  "relations": {
   "DNK-USA": {
@@ -1831,9 +1846,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "Tensions mount as the United States (US) threatens Cuba with military action unless top leadership steps down into foreign exile.",
-   "updated": "2026-12-11",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLUNlNnZwS05SRlB0MEd0c3NxVjFORGUwQ0V3SVd0NGhCWURaQTRIYjYyeXUzM01KVl9XbzdzNVRHZVlfd2RVVGllM1Q4OEhOTjhEZC1QaURVZDBUNktsVGI4dFVPdENQZWtBeTJ5MkxGdlVBWFMwR1BIRzFGbW1jbXhaVllBc3JudDNNdWlfcVRnOEFKQWM3Z01Qd0UtWWlSLXg1YnR0TXV2dl9rcnhBNA?oc=5"
+   "note": "Tensions remain high as Cuba mobilizes national defenses following United States (US) military invasion warnings and exile demands.",
+   "updated": "2026-12-13",
+   "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbU1xTTdzVVRWNi1hY01Rbm1zYVVka1hoVmR6bThYMEFjdmhSMzJCc1BaZ01tNG8tdU5xbm0wSlRqdENKNWV2T0oxOWEyYk8wYkhKekZNRnZGa0ZzYjhpRHJVQVdLNE5kV2VDenFyak94ZGN1M0YyS2dfeDFZNWlZNk16XzFjZlZNYlU5VWRTaVZFSEk1V1B3OV83ZnNEUGpKTWFPQmREdzJ2MkFvYUlicUR0d1RqaG5aNkY3MFFFYXpSTjFlbWx6cTlkbU5mN3l2?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -3199,9 +3214,9 @@
    "a": "IND",
    "b": "NPL",
    "s": "N",
-   "note": "India and Nepal maintain diplomatic and trade cooperation under Prime Minister Pushpa Kamal Dahal.",
-   "updated": "2026-12-01",
-   "source": "https://www.wikidata.org/wiki/Q837"
+   "note": "India and Nepal maintain diplomatic and trade cooperation under Prime Minister Balendra Shah.",
+   "updated": "2026-12-13",
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbmlRTTJCRVRSTWdWR0dycjhKaHFrUlBrM21ZSXJ6Z2hJemhPazBoWS1WeEJJNEpOT0NpLTVOaUoySmhGLVMwV0t5cGlDeGR2anNLbmlqdEhydWFRQjBtYU55Q2VxM0trOGp2Um1zWXhxejRyRzJTNmVDcnZPMzRHR1VfRzlmVnpIRXpvUmhTdTQxSUJqQjdzWG9uMnVVUHNtdVNMbVRMcG1Nc0duaWRPYmNn?oc=5"
   },
   "BGR-UKR": {
    "a": "BGR",
@@ -3882,6 +3897,14 @@
    "note": "Argentina recalls its ambassador to Chile amid a dispute over shipping and port access linked to the Falkland Islands (Islas Malvinas).",
    "updated": "2026-12-12",
    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOLVA1cktwemZzVmpDckVTWjRNLS1CRHBacnl3S2NyelVTbTlUZ2pOM3BiQmFCZ1Zjd1Y5c0IwcjJzNDcycGxmbGRreXpVeHFJLUdsR1JqV2M4QzBLX2RvVGlVTFBmakFCTFZGUTQ1SG4wZDNZQnl5REUycmJ4TkVsY2JyZk8xal9mRE1F?oc=5"
+  },
+  "JPN-PRK": {
+   "a": "JPN",
+   "b": "PRK",
+   "s": "H",
+   "note": "Hostilities persist as North Korea threatens to target long-range missile deployment sites in Hokkaido, Japan.",
+   "updated": "2026-12-13",
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRVgyMXBERTZkRFMtVUZqemZ0VGp1M2dxejY0ejg2WVd1cXZlRXJMUWdGcEVZREktQWxEUVNsWFV0VzQ4MTNmU3dReHVWVWFaVHNmNUUtbGJJZ3pTT2ktOVU0ZFlmTjFPR3UyVGY1bmdia01ZODlYbWJ6WDduOVV4ZHdKYkdiQ1psaWUtaFhhYWVWbzg?oc=5"
   }
  },
  "threads": {
@@ -3901,9 +3924,9 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi forces target Saudi infrastructure including oil pipelines and Riyadh's financial district, drawing retaliatory coalition airstrikes across Yemen.",
+   "d": "Houthi forces launch missile and drone strikes targeting Jeddah port, Saudi oil pipelines, and Riyadh, triggering deadly Saudi-led coalition airstrikes in Yemen.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNmFCVkc4NXNFSzZXcjdpYjR1T0xJNG5IS1dxYjB2aHM1TDZFcHFLaGhoY1BteFpkTG43dE1yZV85ajFRWkZGWlRjcWRzYlYxMTk0SW1vcVZOTlhoWGJlUEZuRjJNX056em40TEpzOW5RdkxwcE5qeEo3TWFKdFFSUV83MnF0SEkwd05SSHkxaFplQmRyeDRXandwSDFnb2wyWVFnRmZXSFFLR19ycHBCSXYydENqbVZSOHlDUjQ2WQ?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BTVNfVVFESncxMkpOeDBPR1FBdUF6TE5YMEhBaDhlSWxwajh0eklJWXk5aUh2RWQ5VS1NYUUwMDhJalYwSmxwNmM2dWRhSmNZdkE?oc=5",
    "t": "security",
    "updated": "2026-12-13"
   },
