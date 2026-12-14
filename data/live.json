@@ -1,7 +1,27 @@
 {
  "meta": {
-  "lastRun": "2026-12-13T19:48:08Z",
+  "lastRun": "2026-12-14T01:42:25Z",
   "log": [
+   {
+    "date": "2026-12-14",
+    "items": [
+     {
+      "label": "Ireland–Israel",
+      "change": "Tense → Normal: Israel announces reopening of its Dublin embassy and restoration of full diplomatic ties.",
+      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWMxRkZZcUZMS2tSU1YzdG1SMHF2bmpKLWhPX2RleEdNanJWTkxIMXlfdTI5OXljRnpVUFNPeEtPVTNXUTczZU45OExFQTRJUkZCTUxLekdtVTF6bWdXMlo1a0dJUGkxZU45QmhMdnFqME4xLWMzTWU5T0VyUzBGVjdzMFRlZ1EtNXJpVW9mZ0xLNzl4Y3Nmb1MyMHJYQk9vR09tcNIBpAFBVV95cUxNQWMxRkZZcUZMS2tSU1YzdG1SMHF2bmpKLWhPX2RleEdNanJWTkxIMXlfdTI5OXljRnpVUFNPeEtPVTNXUTczZU45OExFQTRJUkZCTUxLekdtVTF6bWdXMlo1a0dJUGkxZU45QmhMdnFqME4xLWMzTWU5T0VyUzBGVjdzMFRlZ1EtNXJpVW9mZ0xLNzl4Y3Nmb1MyMHJYQk9vR09tcA?oc=5"
+     },
+     {
+      "label": "Canada–India",
+      "change": "Partner: Note updated following agreement to eliminate tariffs under bilateral trade deal.",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSy0xUkY1dVVUVkNPNW9BR1JJSzBjWXhmUjBXUWZzMElQYldDQ1JDUHkzck9oOENrcjA4X3l5LU1Cd2xUdzZ4NkVra09pZWRFTjRMVFpWbWtRMFhLcWs1aVF4WXRsdDczUUoyOUtCYlB4S0dSTE5LUVFJNU9lTV9yN3lPaDUxaXdQTmFxTGpyX21oWmtadlI2TlVwYXktVVVsc3NqeExsbFg?oc=5"
+     },
+     {
+      "label": "Strait of Hormuz",
+      "change": "Location updated: Iran claims five tankers hit mines in the strait amid US denials.",
+      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDU5ZDhPWHJKMFdyRmp6djZKLUY1cHNxc0Ztc09yT1lIcWNTQWR1dHNxU3BqcU5tZWVjQjB3Vy1QcHVCVlBCRmdCRm5OSnp2VWJoQlpwaWpSNUIxVGhXeGlSem9EOFAyT3owZ09EeDNKd1dUOHdTMDZjcFlISkdUYUdla1JfNEd3Mm5xbHB6amtkOGI0Um91dXlxeU1mRUZBMkdLbHlMeVdwVUhfa0pIdm40UVY?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-13",
     "items": [
@@ -1436,44 +1456,9 @@
       "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tcFNDQUlVU1B3Ry1ETV85UW9XMEEyWVZMNjFYWUt0dnhVQmZPbnAyUnlnLU9QcXV5OWtzeV9XWXBqNWctRkFpcXFGenVkTXlqeEctdFJJc2xmck9VRHlTWjBPQ2g?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-14",
-    "items": [
-     {
-      "label": "China–Lithuania",
-      "change": "Note updated: Chinese diplomats visit Lithuania in initial step toward restoring ties",
-      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORkJBZkE2UDNfQ3RoWWhHT0JMSWp4MGM2dEo0SXhZZjNMcGM5bWM2Uzh5SGtoOHJyTkNZUEp4ZVhSNGFlLXdna3NrZ0dUVEZ5UjlHQVFsVUdtbk92YURLRzFLM2ZnTmk4cTVpZ3ljUzNRRDFnTGU4NGpHWTRYVTBaTWhnQlFYTTludGdCamQ0UmpCcU0tUDdjZXN5QWRwLVpWazJPbjNhRTlBNDVFTkI0WEV2aHJkdTA?oc=5"
-     },
-     {
-      "label": "Canada–Philippines",
-      "change": "None → Partner: Concluded negotiations for a bilateral free trade agreement",
-      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcFFpaU9MdGJDMlFkSGV3ZXpHUDhrSVcxSkRyS2lNRlBEa0JlZkFhSGEtd2FCenNvTGxJTXB2MjQ1V1FWbHpkZUJ4Y29jU1ZNWGpaN256SjRtM1RUempnbC1aemlsZUlmdmFKb2QtcDBrMXVmQzl0bTVVQmg0VGRSTTJaTzRPdHVTNjVJU0s2dG44RlZROWI1WDZ3YmlNRmdjd01DU1Jlc3NpWTA4RUJyeUpMZTJ4TExD?oc=5"
-     },
-     {
-      "label": "Bangladesh–India",
-      "change": "Tense: Note refreshed on Sheikh Hasina extradition request and postponed consular dialogue",
-      "source": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPejMxN004blBJSjBNZ0NjR3N4RkVma2hGeXA5Qmdab0xvelJFOU96RkdrV012WXdsX2lhd3RQTmJYSUZ3OHlsTEg3X3lvSXNfLWlKZm96Z0NNOWktQ3dUSUVwVDQwNWxKM2g0all6a3J2YkNHQW8xNjJfQnZZY1hGblF3bWlpb1dVYlBpVzh1R01HdVdNUGRWbFZ0NWhjT3hzaXZVX29yMVVXZWM0ZEp0eG5tNHFtd19wcUN0bExjbmVpbU1ZQWU5Y0oxaTRFMXJkQS1UdlZ2R3dqN2ZLQXE5NEVtS3lzZjAxbGFlQVpkR0NEYmxneGFTb2RWWlQxbTYwREJEVHpwQ1NUaGtFeEZ1UldfUG1TWmIwTFNZMnhKYW44TkphaVl5QmFJUDlCVUZMNUFyQ1hCazVpaFh3b29CSDNkUEtVSE9pa1Q3OXQ0Nm52dkoxZzFVTVp6STQzZ9IB-gFBVV95cUxQalB0WjhNTG00NXQ2Z3ZOM0dSQnotVDRrTHQ5LWFfSUJlb0dmQzJpcmM0SDEtTE1KdzRoTGtyQ2NvR0V6YW13WXVLTHNlNlVRTmk0MTRQQ3k2bk5aclB5bVR4ZUtTbDZHenZsSDduUHJfT1Axa0ZkUDBrN3lsQXVhOS00Q29TamxuRTJ4UkpBcDlyXzZoeFJvbExvbEE0Z1JHV2ZTQlNaOERHUXl2Nk9lN2VrbEhfR2JDdExIU0NfTk1vdndORmRUVUF1a0xfNGxlLXVwdlktX3BWMS00SzBEVFJLcnQzLWwwNlVZMG4xMVJYLTZFVGhGUV93?oc=5"
-     },
-     {
-      "label": "India–Nepal",
-      "change": "Normal: Note refreshed on approval of Janakpur-Ayodhya cross-border passenger train service",
-      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZUdIbEs4U1hJX2lqVUM5ZGJGRUpRUzNxZ1B5WXI1THFJZFljR3NGRWlsZHMxbm1KOHBvdV9oNXM3ZnNhSDlyN0hBOEdLWUtleVdRVGhkNW4tUlcyZTRNMjFmeDJxbDVVaFNfcWtVcDN4akJLekZMR0RnZEdmOFNUOGJLTkJLMERKeWFINDdZR0Zsb1JnR0x6MDBrc1Z2S1JCWFViN3o3cFVRbVk2cE1zZmNiaUxBNnlHS1lPMA?oc=5"
-     },
-     {
-      "label": "Sahel & Sudan gold flows",
-      "change": "Updated thread routing to reflect Ethiopian transit corridor for smuggled Sudanese gold to the UAE",
-      "source": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcFBGYjNlak1yVHRDRzl5WW1MZVdmWE1rR0plMXFmQ3RuakxYSGdsNFZxRTV3aWZOQThRUVgzMlE1cV9NMWdOMDI2VG9fWWdrWHdCOHpEeWZwb2tSYnA3QTFnMzRRNmRfZnR6NlhNc0pjZEI0YlgyV2RFVmNrQlkyMXVqOTRjb1VjNXlVUDd6Wm0wUUxXS210aE5YTDBEWDJBOTYtY1Uwc2MzTGJRVUxmaU1yZEhTWE9yOEtKYk1RSGdmT00wQzk2QlhscUJEenNVdUpQNHZXTzZvOUdHd2NB?oc=5"
-     },
-     {
-      "label": "South Sudan",
-      "change": "Elections postponed to February 2027",
-      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HM3RuaTNMTEdwMjliSzZBOWRQZ0NhT3pNWWpLT1pGMm04OHNiR2dicDN3RGw0eWsxVUtocVN4WVdtYzZrNHBjZHVVa3VIeWQyMzNFZlhEY2g?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Israel restores full diplomatic ties with Spain, while the United States and Vietnam advance a bilateral trade deal eliminating tariffs on industrial goods."
+  "summary": "Israel announces the restoration of full diplomatic relations with Ireland, while Canada and India conclude a major tariff-cutting trade agreement."
  },
  "relations": {
   "DNK-USA": {
@@ -3872,9 +3857,9 @@
    "a": "CAN",
    "b": "IND",
    "s": "F",
-   "note": "Canada and India solidify partner ties as Prime Minister Mark Carney and Prime Minister Narendra Modi seal a bilateral trade deal.",
-   "updated": "2026-12-13",
-   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTGZhYUNvUHI2R2RKRTRLR04tRWF5MzVDd0hYVFNnUWl1UWFvSEVrS0xXY21tSWcxUmw1NjZ0R18yblRDa3Itc1N0bDc1SzZ3YmVodURZdmVFOFZYVUZta3NKNlBjaTZkVDdvbUlQaWZwZm9SRWxpbWljRTY3MDdUT1VGTnhfdkZ4WWkw0gGTAUFVX3lxTFBuNUJ1djRPR0Q2Ny02Qk1KZFQ4ZTYzYTd5YVR0dmhkV0dpUGZRWU52TWwzaWduRWczTWVPd2hnS20zNG1OTFhadlJXVUxaSHN0NGtva2Z4eXBoa2VudkZDSE9VWkRiMmx1Q1Z5R3lpS0ZBS3BLal9hVEFNVFJXVWRadXhFeS1Nb2V0XzJZY2xfN1FQYw?oc=5"
+   "note": "Canada and India seal a trade deal eliminating or reducing tariffs on nearly all goods.",
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSy0xUkY1dVVUVkNPNW9BR1JJSzBjWXhmUjBXUWZzMElQYldDQ1JDUHkzck9oOENrcjA4X3l5LU1Cd2xUdzZ4NkVra09pZWRFTjRMVFpWbWtRMFhLcWs1aVF4WXRsdDczUUoyOUtCYlB4S0dSTE5LUVFJNU9lTV9yN3lPaDUxaXdQTmFxTGpyX21oWmtadlI2TlVwYXktVVVsc3NqeExsbFg?oc=5"
   },
   "MYS-TJK": {
    "a": "MYS",
@@ -3923,6 +3908,14 @@
    "note": "The United States (US) and Vietnam expand economic ties as Hanoi agrees to eliminate tariffs on US industrial goods.",
    "updated": "2026-12-13",
    "source": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQRTYtcGlJWl95U2hPN0d2eEVldzNmcEdOZ3lvS3Btc0FxdWZieGxxT3p2dU9rWkctVFVrb2V0SExycHN0MzRoQ2huTFlycUxEVGhObXNwclBTUkhuRjNVdWlmTWJHdm8tMlNjUHlMZVdSdDUweTJkWkxuU0ZpLU9nNnlCMGJGN2FlVUxQLXVYVDVGTkE2eUtqbDlUd3phMVVWRlljbnBxY3k0dThFb2xyZnMtTkRLQ253SGtiak1IaWNFTzdJOU9fbV93Q2tUcHpaYmpLZWtUZUZmaTExcmxqcTZrYlhLODlrd2U5bWhKbkZRY2Q0NzhtVTF0UQ?oc=5"
+  },
+  "IRL-ISR": {
+   "a": "IRL",
+   "b": "ISR",
+   "s": "N",
+   "note": "Israel announces plans to restore full diplomatic relations with Ireland and reopen its embassy in Dublin.",
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWMxRkZZcUZMS2tSU1YzdG1SMHF2bmpKLWhPX2RleEdNanJWTkxIMXlfdTI5OXljRnpVUFNPeEtPVTNXUTczZU45OExFQTRJUkZCTUxLekdtVTF6bWdXMlo1a0dJUGkxZU45QmhMdnFqME4xLWMzTWU5T0VyUzBGVjdzMFRlZ1EtNXJpVW9mZ0xLNzl4Y3Nmb1MyMHJYQk9vR09tcNIBpAFBVV95cUxNQWMxRkZZcUZMS2tSU1YzdG1SMHF2bmpKLWhPX2RleEdNanJWTkxIMXlfdTI5OXljRnpVUFNPeEtPVTNXUTczZU45OExFQTRJUkZCTUxLekdtVTF6bWdXMlo1a0dJUGkxZU45QmhMdnFqME4xLWMzTWU5T0VyUzBGVjdzMFRlZ1EtNXJpVW9mZ0xLNzl4Y3Nmb1MyMHJYQk9vR09tcA?oc=5"
   }
  },
  "threads": {
@@ -4272,11 +4265,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "LNG (Liquefied Natural Gas) tankers are targeted by projectiles and US forces disable vessels attempting to breach the Iranian blockade.",
+   "d": "Iran claims five oil tankers struck mines in the Strait of Hormuz (SOH), though the United States (US) military denies the report.",
    "n": "Strait of Hormuz",
-   "s": "Five tankers targeted off UAE coast",
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPVFhjRFNUZ0FBdlFaaGhSekc1dk8wOWJOdVVDYmlGSXF3eHJHZ0h6Y2NMT0pNc0JUTl9GbU5kUWhFazh1MWpVM0N1UFZLOFdWTTRuRmpzdDEyNjQyOG1QMG9wZFVVRzJ6bUVrcHNfZzY0QTRibllMNGhiSDJBekpjY1VxaFpMbktTc21veWk5Z0ozTmdxbDlGLUhJWFNXOE5ZaHJxdE5wekgwbklHczRyWGdQbk1LRk0?oc=5",
-   "updated": "2026-12-08",
+   "s": "Iran claims five tankers struck by mines",
+   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDU5ZDhPWHJKMFdyRmp6djZKLUY1cHNxc0Ztc09yT1lIcWNTQWR1dHNxU3BqcU5tZWVjQjB3Vy1QcHVCVlBCRmdCRm5OSnp2VWJoQlpwaWpSNUIxVGhXeGlSem9EOFAyT3owZ09EeDNKd1dUOHdTMDZjcFlISkdUYUdla1JfNEd3Mm5xbHB6amtkOGI0Um91dXlxeU1mRUZBMkdLbHlMeVdwVUhfa0pIdm40UVY?oc=5",
+   "updated": "2026-12-14",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
