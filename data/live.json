@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-14T09:50:17Z",
+  "lastRun": "2026-12-14T22:05:18Z",
   "log": [
    {
     "date": "2026-12-14",
@@ -34,6 +34,21 @@
       "label": "Strait of Hormuz",
       "change": "Refreshed POI after projectile strikes commercial tanker off Oman",
       "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGFVd1BTNzUwbFdEVG85SFFPdnpWeHloNTEzZFYyanZVeDl0amRHb0xWNXZ1Uk1URF8waHlBRU5tV3BGYWFDdUFIWWEzQV93d1BLU09PTnhIX0ZEM2VTdUdxdmZNM0NiVDdQZ0pXRXRlVWI0cllIUUxtLXhabm1CZTM0NDd0TTNTTm1LS0p2MlBvbWhVa1FFQV9STDVWU20tZGZzMHJUSzNMeHBUcllCWF83aE9JZ1hPTXYyWEdMZ3JvZElvWXMzTUN3?oc=5"
+     },
+     {
+      "label": "Armenia–Greece",
+      "change": "Normal → Partner: Signed 2027 military cooperation agreement",
+      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEJxZ243UWNzWTM5eE1maU5QV0YzWXFacHIzOWZFVlNEWkFqX0tMVTNkMXVvbWozdFQ4WGQ0VjlMYjNZbmhYcWRjQUVacDNoT2I3cHM5UzZ0WDJNX0hncmZ4NUZhSzZmYzh3WGwzU1Ixdk5IbDFjZzdnTmhybEM5bTZMVE1nM2Iz?oc=5"
+     },
+     {
+      "label": "Bangladesh–Maldives",
+      "change": "Normal → Partner: Exchanged 11 MoUs to expand bilateral ties",
+      "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tQWxXeENYT00zZXpkSFV0bTc1RzNHcUx6aFVzLVd4Rl9Zcm1hNXlvbEU3Q29WX250TjltUGR2QVFNMUpJTHNuV3VhcHRYdzFqY1RTa09BYnozTzFTQ2dLaS1GeHRiZw?oc=5"
+     },
+     {
+      "label": "Russia–South Sudan",
+      "change": "Normal → Partner: Signed military training agreement",
+      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1YNjg2amRsNnBNMFFPOExScnFoeGpVNXRGUEdsNk5naTlBTEFOcmd2YmVRYmdpNFFSZmVjRTRYMmhYQWtTYUZJQUk2X1l1cDQ3WHRsQWg0UU5TZ3oydHNORS1BblA0bmlWSDcwdWU0TzlUMTJmazdTcTNOOVFnVGdsN0UwYU1YTTdpUkJnTGo?oc=5"
      }
     ]
    },
@@ -1473,7 +1488,7 @@
     ]
    }
   ],
-  "summary": "Updated UK-Russia relations following sanctions on cyber units, Kuwait-Iran tensions after a drone attack on Ali Al Salem base, Sudan-Ethiopia frictions over drone launches, and the Strait of Hormuz POI following a tanker strike."
+  "summary": "The US advances major trade deals with India and Vietnam at the G20, Greece and Armenia sign a military cooperation deal, and South Sudan expands defense ties with Russia."
  },
  "relations": {
   "DNK-USA": {
@@ -3931,6 +3946,30 @@
    "note": "Israel announces plans to restore full diplomatic relations with Ireland and reopen its embassy in Dublin.",
    "updated": "2026-12-14",
    "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQWMxRkZZcUZMS2tSU1YzdG1SMHF2bmpKLWhPX2RleEdNanJWTkxIMXlfdTI5OXljRnpVUFNPeEtPVTNXUTczZU45OExFQTRJUkZCTUxLekdtVTF6bWdXMlo1a0dJUGkxZU45QmhMdnFqME4xLWMzTWU5T0VyUzBGVjdzMFRlZ1EtNXJpVW9mZ0xLNzl4Y3Nmb1MyMHJYQk9vR09tcNIBpAFBVV95cUxNQWMxRkZZcUZMS2tSU1YzdG1SMHF2bmpKLWhPX2RleEdNanJWTkxIMXlfdTI5OXljRnpVUFNPeEtPVTNXUTczZU45OExFQTRJUkZCTUxLekdtVTF6bWdXMlo1a0dJUGkxZU45QmhMdnFqME4xLWMzTWU5T0VyUzBGVjdzMFRlZ1EtNXJpVW9mZ0xLNzl4Y3Nmb1MyMHJYQk9vR09tcA?oc=5"
+  },
+  "ARM-GRC": {
+   "a": "ARM",
+   "b": "GRC",
+   "s": "F",
+   "note": "Armenia and Greece sign a military cooperation program for 2027 to deepen bilateral defense ties.",
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbEJxZ243UWNzWTM5eE1maU5QV0YzWXFacHIzOWZFVlNEWkFqX0tMVTNkMXVvbWozdFQ4WGQ0VjlMYjNZbmhYcWRjQUVacDNoT2I3cHM5UzZ0WDJNX0hncmZ4NUZhSzZmYzh3WGwzU1Ixdk5IbDFjZzdnTmhybEM5bTZMVE1nM2Iz?oc=5"
+  },
+  "BGD-MDV": {
+   "a": "BGD",
+   "b": "MDV",
+   "s": "F",
+   "note": "Bangladesh and the Maldives sign 11 Memorandums of Understanding (MoU) to boost economic, trade, and diplomatic cooperation.",
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9tQWxXeENYT00zZXpkSFV0bTc1RzNHcUx6aFVzLVd4Rl9Zcm1hNXlvbEU3Q29WX250TjltUGR2QVFNMUpJTHNuV3VhcHRYdzFqY1RTa09BYnozTzFTQ2dLaS1GeHRiZw?oc=5"
+  },
+  "RUS-SSD": {
+   "a": "RUS",
+   "b": "SSD",
+   "s": "F",
+   "note": "South Sudan signs a defense agreement with Russia to train military officers in Russian academies.",
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRm1YNjg2amRsNnBNMFFPOExScnFoeGpVNXRGUEdsNk5naTlBTEFOcmd2YmVRYmdpNFFSZmVjRTRYMmhYQWtTYUZJQUk2X1l1cDQ3WHRsQWg0UU5TZ3oydHNORS1BblA0bmlWSDcwdWU0TzlUMTJmazdTcTNOOVFnVGdsN0UwYU1YTTdpUkJnTGo?oc=5"
   }
  },
  "threads": {
@@ -4280,10 +4319,10 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "A commercial tanker is struck by a projectile off Oman near the Strait of Hormuz (SOH), injuring Indian crew members amid regional tensions.",
+   "d": "Multiple commercial tankers catch fire in the Strait of Hormuz (SOH) following Iranian missile strikes and naval blockade actions.",
    "n": "Strait of Hormuz",
-   "s": "Tanker struck by projectile off Oman",
-   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGFVd1BTNzUwbFdEVG85SFFPdnpWeHloNTEzZFYyanZVeDl0amRHb0xWNXZ1Uk1URF8waHlBRU5tV3BGYWFDdUFIWWEzQV93d1BLU09PTnhIX0ZEM2VTdUdxdmZNM0NiVDdQZ0pXRXRlVWI0cllIUUxtLXhabm1CZTM0NDd0TTNTTm1LS0p2MlBvbWhVa1FFQV9STDVWU20tZGZzMHJUSzNMeHBUcllCWF83aE9JZ1hPTXYyWEdMZ3JvZElvWXMzTUN3?oc=5",
+   "s": "Multiple tankers ablaze in Hormuz",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDdDRWgtZWlRTmJiQ1ljc0s1eU10M3hmNnJmYzZHbnJ6bzdWcjg5aTNpZVE3Q21Xc0tZU29VXzVWQkV5WUxQcnlOTnpsa3FIU0E1cjFkQUNfV3JiN2QweW83ZEtQRTZFT0pSUlNLMWFCcTJQY25DVDhadlFPRXEwa0VyY1RlWjNLanZ0bDVSczF0UE8wcDE2UlluYVJnZ1d1ZnJYRzB0NlNqLXRrSDgyaHV5emVkTXl1QXU4eUJQaw?oc=5",
    "updated": "2026-12-14",
    "t": "strait",
    "lat": 26.57,
@@ -4709,9 +4748,9 @@
   },
   "MNG": {
    "lastelec": "Presidential, June 2021, Khurelsukh Ukhnaa",
-   "updated": "2026-11-23",
-   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUXVyUGZpelg3ZTAySGNNRmhERGpFM2c5Q0JGaWo2MzR1aHhwTGFlZV9JVHV2UkZBZUQzcWw2TDFYUmxJVG1mR3FmSkRQQjVHakZzN3Nva3hPVXFwZ2dVeDRycDk3Njc1US05Q2lOWHpTTFE0bzNVbmxleFVEZVVJSWJLeUp4eGdhUEVNaDdLYmZNSFZyVklVQ2JUUzVvaGptVy1SZWZBREV4ZDgxWnk1em83Zjd1YXEtQjNOc2JRQS1sZFJiWEVlTWk0Zw?oc=5",
-   "nextelec": "snap presidential, December 2026"
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVlpaRWZlV1JkVXNLUHdDbjBWWUFmOFU1OGxrTlNoR1dBbXY0Y1NCVm1XQU5nQUcwZS1EWWo1azFjS0k1SFJwTXc4d0Y2WlFkRWp1X3ZzX2l0X0VjV3R4ZGM2UUlCaVc1R1NVZVF0NTBNUktGVzFaZlVHU3l4bEVlMFVsclpPei1KZ0RVcEVjbnNZTU41LVc3VmZSNHlaWXpHWXFMcUxod0VUUHZ1NTctcTR2VVU?oc=5",
+   "nextelec": "presidential, February 2027"
   },
   "DMA": {
    "nextelec": "general election, 16 December 2026",
@@ -4770,6 +4809,11 @@
    "nextelec": "presidential August 2027",
    "updated": "2026-12-11",
    "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zQ2pRNWQ3aW9lOS1hclBCU044cUFoY2I1ZnU2TldvSjVvVHlFOXF0RlcyTEQteHFHRG5xa3JIVVpSMi0tTHpPcDM1LVNsSDVudFp6ZEVpWHVhTWM?oc=5"
+  },
+  "EST": {
+   "nextelec": "parliamentary, March 2027",
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzBYaGFYOFJEMXIxTXJWVlpsSUp0RGVMUXZQOC1mOGEtbjlSR0FYelNjVW9UNk5WdTBtai1Qb2pzcmZNUnAzQ0h1TmNZV1J6M3pTLVdfSERxS280OHp3ajkwckhOX2JHdkMwZ1FDRkhlOXltYlNmNW5yTnhXRFJnQUh5NDg5blZYNUFoTkRJV3d0SHc4bUdIb2ozMG9hcUViSDQta0lNN1dIYmhrdWVTNE1QLXJudVU?oc=5"
   }
  }
 }
