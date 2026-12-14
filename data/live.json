@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-14T01:42:25Z",
+  "lastRun": "2026-12-14T09:50:17Z",
   "log": [
    {
     "date": "2026-12-14",
@@ -16,9 +16,24 @@
       "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSy0xUkY1dVVUVkNPNW9BR1JJSzBjWXhmUjBXUWZzMElQYldDQ1JDUHkzck9oOENrcjA4X3l5LU1Cd2xUdzZ4NkVra09pZWRFTjRMVFpWbWtRMFhLcWs1aVF4WXRsdDczUUoyOUtCYlB4S0dSTE5LUVFJNU9lTV9yN3lPaDUxaXdQTmFxTGpyX21oWmtadlI2TlVwYXktVVVsc3NqeExsbFg?oc=5"
      },
      {
+      "label": "United Kingdom–Russia",
+      "change": "Hostile: refreshed note on UK sanctions over FSB energy cyberattack",
+      "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlREJuZmtsT2FmODdQcW1RRDVFSlV4bGJENVY3bDAzaUl2d0JvVkQ4d1FvT1otdFdoWHk3T2lMZWlTYVRSeDZ5ZXp0cHlabXA3Z2JvcHFoY2pWZ29vbnA1NmZXQjh3RVhndWQycg?oc=5"
+     },
+     {
+      "label": "Iran–Kuwait",
+      "change": "Hostile: refreshed note as Kuwait condemns drone strike on Ali Al Salem air base",
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2JkdkFyaWx1bF95ZWh3bnBudUNEUlJwM1o2elVtVVNKemNucDMwWHFHTEtKUENNdllUdkp2YlY1RVlXVHNFcVZUR0VmMUtCYjZ5eU56YXZZV3ltd1FFUXhDVm81V3luaXA5VG5Nc1hST0pyZ0FNS1lrM2w2VkZta2NTaUpRTjdETHlLRmlDelZ1QU0yMi1WRk1nYlZEaDBPbllKYmVsNkU4eHM?oc=5"
+     },
+     {
+      "label": "Ethiopia–Sudan",
+      "change": "Hostile: refreshed note as Sudan accuses Ethiopia of hosting RSF drone strikes",
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVJaQVloaU8tNElWSFZfTUJkQmE2Wm1zYVVwN1J1RjR5Sy1sdTZlM3NaYUppRzIwbDVXd1FUSFdETzU4dFlnMEhlejdldmlUc0pqdV9FWWF5N0VoY0wtWWtnUTJ3Q0dha2dncHZhaFhVTDZjNFRobVpZUDdfUUt4cVpBVmJ2UFFjRlZHeUZQUE5pcUtKbER1OEpjQld1UXYzQkdlVktRbkJsNG8xeEhr?oc=5"
+     },
+     {
       "label": "Strait of Hormuz",
-      "change": "Location updated: Iran claims five tankers hit mines in the strait amid US denials.",
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDU5ZDhPWHJKMFdyRmp6djZKLUY1cHNxc0Ztc09yT1lIcWNTQWR1dHNxU3BqcU5tZWVjQjB3Vy1QcHVCVlBCRmdCRm5OSnp2VWJoQlpwaWpSNUIxVGhXeGlSem9EOFAyT3owZ09EeDNKd1dUOHdTMDZjcFlISkdUYUdla1JfNEd3Mm5xbHB6amtkOGI0Um91dXlxeU1mRUZBMkdLbHlMeVdwVUhfa0pIdm40UVY?oc=5"
+      "change": "Refreshed POI after projectile strikes commercial tanker off Oman",
+      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGFVd1BTNzUwbFdEVG85SFFPdnpWeHloNTEzZFYyanZVeDl0amRHb0xWNXZ1Uk1URF8waHlBRU5tV3BGYWFDdUFIWWEzQV93d1BLU09PTnhIX0ZEM2VTdUdxdmZNM0NiVDdQZ0pXRXRlVWI0cllIUUxtLXhabm1CZTM0NDd0TTNTTm1LS0p2MlBvbWhVa1FFQV9STDVWU20tZGZzMHJUSzNMeHBUcllCWF83aE9JZ1hPTXYyWEdMZ3JvZElvWXMzTUN3?oc=5"
      }
     ]
    },
@@ -1458,7 +1473,7 @@
     ]
    }
   ],
-  "summary": "Israel announces the restoration of full diplomatic relations with Ireland, while Canada and India conclude a major tariff-cutting trade agreement."
+  "summary": "Updated UK-Russia relations following sanctions on cyber units, Kuwait-Iran tensions after a drone attack on Ali Al Salem base, Sudan-Ethiopia frictions over drone launches, and the Strait of Hormuz POI following a tanker strike."
  },
  "relations": {
   "DNK-USA": {
@@ -1713,9 +1728,9 @@
    "a": "ETH",
    "b": "SDN",
    "s": "H",
-   "note": "Relations collapse as Ethiopia accuses Sudan and Egypt of providing military and logistical support to TPLF (Tigray People's Liberation Front).",
-   "updated": "2026-11-16",
-   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTHlpR3QyZmZiSDlNM3NXLTF1TE9qMkVycE1BVWVBX2pIQ1hpX1dfZnJORW9Nbi1Gb2VmWi1nam8xOU5zZHZuN0tPUldJb201clhBc3l3TGlqTEFia0Z2aU93bjlGMlAxZDE0MzUtUzAzanN4ajJFUHdkbDhucXBFY0hLMWhUUUZjUVVjaTZWai1OdjZGT09sT3NXMmo5NHd0aUE?oc=5"
+   "note": "Sudan accuses Ethiopia of permitting RSF (Rapid Support Forces) drones to launch strikes on Khartoum from Ethiopian territory.",
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVJaQVloaU8tNElWSFZfTUJkQmE2Wm1zYVVwN1J1RjR5Sy1sdTZlM3NaYUppRzIwbDVXd1FUSFdETzU4dFlnMEhlejdldmlUc0pqdV9FWWF5N0VoY0wtWWtnUTJ3Q0dha2dncHZhaFhVTDZjNFRobVpZUDdfUUt4cVpBVmJ2UFFjRlZHeUZQUE5pcUtKbER1OEpjQld1UXYzQkdlVktRbkJsNG8xeEhr?oc=5"
   },
   "ARE-ISR": {
    "a": "ARE",
@@ -2289,9 +2304,9 @@
    "a": "GBR",
    "b": "RUS",
    "s": "H",
-   "note": "Britain imposes sanctions on Russia's ten largest oil producers and shadow fleet vessels amid active wartime hostility.",
-   "updated": "2026-11-12",
-   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ25NN0h0bl9mOVg4WVg0U2lraXA1RS1zM2xkR0s4bFotMmhpVUEyX3d5UmUwVXhIb3BSNmRleTB0b1U4dmRaYUdCWDQ5QjRMQzZWdFR0LXgtWk9YTS1SZkdORFpraDdLX0EwV1dZNXdjTHFDRG1Ma1d3cGUxVm9lVW9Bc21wTUR3MDVfU1JyWkRuSnBTT2FBMERIZ0pUQ1kwZFkwNw?oc=5"
+   "note": "The United Kingdom (UK) sanctions Russia's FSB (Federal Security Service) over cyberattacks on British and European energy infrastructure.",
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBlREJuZmtsT2FmODdQcW1RRDVFSlV4bGJENVY3bDAzaUl2d0JvVkQ4d1FvT1otdFdoWHk3T2lMZWlTYVRSeDZ5ZXp0cHlabXA3Z2JvcHFoY2pWZ29vbnA1NmZXQjh3RVhndWQycg?oc=5"
   },
   "GBR-MUS": {
    "a": "GBR",
@@ -3289,9 +3304,9 @@
    "a": "IRN",
    "b": "KWT",
    "s": "H",
-   "note": "Kuwait and Iran trade blame after an alleged Iranian drone attack on Kuwait kills two Italian technicians.",
-   "updated": "2026-11-29",
-   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZF9sNllaUU9IUlRESWJTYVE1dnNpLWQ4ZWZVanBUbTYyVDhCR2RGSnFjaGVmRnRTLURPYTVDRURpUk9jMTVFMWRCT09qWUQtZVpxLTQ4bWhzMHlNVTU5UWdBTzFQc3gzbVBOb1FkMm9RVElrRDU5Y3BBb3lvSVc0YURTSGpuVUhWLUZGb3pCQmlKN0wzUG14ZjREdUkzZVF6bnBzag?oc=5"
+   "note": "Kuwait condemns an Iranian drone strike on the Ali Al Salem air base housing United States (US) forces as a dangerous escalation.",
+   "updated": "2026-12-14",
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV2JkdkFyaWx1bF95ZWh3bnBudUNEUlJwM1o2elVtVVNKemNucDMwWHFHTEtKUENNdllUdkp2YlY1RVlXVHNFcVZUR0VmMUtCYjZ5eU56YXZZV3ltd1FFUXhDVm81V3luaXA5VG5Nc1hST0pyZ0FNS1lrM2w2VkZta2NTaUpRTjdETHlLRmlDelZ1QU0yMi1WRk1nYlZEaDBPbllKYmVsNkU4eHM?oc=5"
   },
   "CHL-PHL": {
    "a": "CHL",
@@ -4265,10 +4280,10 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "Iran claims five oil tankers struck mines in the Strait of Hormuz (SOH), though the United States (US) military denies the report.",
+   "d": "A commercial tanker is struck by a projectile off Oman near the Strait of Hormuz (SOH), injuring Indian crew members amid regional tensions.",
    "n": "Strait of Hormuz",
-   "s": "Iran claims five tankers struck by mines",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcDU5ZDhPWHJKMFdyRmp6djZKLUY1cHNxc0Ztc09yT1lIcWNTQWR1dHNxU3BqcU5tZWVjQjB3Vy1QcHVCVlBCRmdCRm5OSnp2VWJoQlpwaWpSNUIxVGhXeGlSem9EOFAyT3owZ09EeDNKd1dUOHdTMDZjcFlISkdUYUdla1JfNEd3Mm5xbHB6amtkOGI0Um91dXlxeU1mRUZBMkdLbHlMeVdwVUhfa0pIdm40UVY?oc=5",
+   "s": "Tanker struck by projectile off Oman",
+   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOVGFVd1BTNzUwbFdEVG85SFFPdnpWeHloNTEzZFYyanZVeDl0amRHb0xWNXZ1Uk1URF8waHlBRU5tV3BGYWFDdUFIWWEzQV93d1BLU09PTnhIX0ZEM2VTdUdxdmZNM0NiVDdQZ0pXRXRlVWI0cllIUUxtLXhabm1CZTM0NDd0TTNTTm1LS0p2MlBvbWhVa1FFQV9STDVWU20tZGZzMHJUSzNMeHBUcllCWF83aE9JZ1hPTXYyWEdMZ3JvZElvWXMzTUN3?oc=5",
    "updated": "2026-12-14",
    "t": "strait",
    "lat": 26.57,
