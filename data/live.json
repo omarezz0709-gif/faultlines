@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-15T07:29:51Z",
+  "lastRun": "2026-12-15T15:52:51Z",
   "log": [
    {
     "date": "2026-12-15",
@@ -29,6 +29,31 @@
       "label": "India–Nepal",
       "change": "Note updated to reflect current Prime Minister Pushpa Kamal Dahal",
       "source": "https://www.wikidata.org/wiki/Q837"
+     },
+     {
+      "label": "Russia–Ukraine",
+      "change": "Note refreshed: Russia and Ukraine exchange 3,404 prisoners of war in Belarus",
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTm1penYtaGJSRERyQmZhcjJnN19QQXFoeDBCbEdEQ05iOWRwalBKOGQ1UDZUVjBCUWJZdVJRNk95MXpZWnVvYWtubGJEdGM1aWZSSjFqMUROdWJSZUd5Qjc1bF9fV1AwTkdHUFBRVFhzaktPM2NpRV9BWWZLdXFzWThheXA4Sl8xQ0s4NUtZR1VjTmh2Q1hyS2dyRS1nd2Z5NGRac3c2S19lWktHLVF5VkVmZ2F4elJYRW5GeE15TWNsZFpLaDlGdGxwQmJQQU1XUVE?oc=5"
+     },
+     {
+      "label": "Somalia–Somaliland",
+      "change": "Note refreshed: Somaliland bans Somali Airlines from its airspace and airports",
+      "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWGxVY0NINnNjajVlQTUzWTM3V2lRUlN5enB4bDhETlQwdDlTdjZ4dXF5NzZrQ2dfMkJIWVZ1NTVERE1scHc1ZjdXbVhqRHpPVHRiaW1jUEVQck1hVzVIR0pfYlFyTnhzYjlkaVdTdHVMenVuSlczOE5aWVlkUDRXeEk2SXBTTnFZYk83WGIzRDFCajlpbFY4VW51YzEwdUxDY1g2Z2hDemxoWE8zTVFRbUw4ZUNTQzJ2aWk1OW1LSGZSeGs4MkRyTEU2c3VsTEE1RGY2TDhOXzg?oc=5"
+     },
+     {
+      "label": "Israel–Palestine",
+      "change": "Note refreshed: Foreign minister acknowledges human tragedy in Gaza",
+      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBULXV2QjdiNE5kcUpiQ2J3by1iU1JraTFWWi00M3pja0tVV21BNXFxRzVIRXc2Y2xleUZZcUhWaEhsU1psei1lS0lfRmU1ODVoWTg1enhfQ3Q?oc=5"
+     },
+     {
+      "label": "Strait of Hormuz",
+      "change": "Location refreshed: Qatari LNG tanker damaged amid Hormuz maritime strikes",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakpsUU5ESlZMWmlUa2tqSTR2dEViLWROWHZEbU8ydjZDcmJ2eENZWU5yWVJITjY5d0VDOXpVd3l1Rm45SS1penpRZ3c2VDMtY1d4Tm9GYm1JaFNiQ0I3dWI4bFNHNHQxVUZ0S0xhaFBHYnk3UVlwNjhGdzJRRW5LdE5jN3EwSXRtdEtLcHdaTnF4R0c2NXJkYXNwWUNMWXNqVS02QWFDRE5GUQ?oc=5"
+     },
+     {
+      "label": "Northern Cyprus",
+      "change": "Politics updated: Parliamentary elections held in December 2026",
+      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0pYc2hTNDVWTlJmS2lSN0VialhhQ2syRHRrWDlMUlNXcUhMeUoyenMzTjA0czhhdHN5VnFzRjZyTEpPWVhHUzhKNG9fNkg2ZkF6a25mWHZFcGwwdkNtY1pXZnBrOUtMalRaZ2VTXzRqR2t0eklyTXI5NlVKaXg2cEZITzFjZmR6S0liQmx6UFhCSzN1TU5IaDdJUWNTbHRH?oc=5"
      }
     ]
    },
@@ -1478,7 +1503,7 @@
     ]
    }
   ],
-  "summary": "Colombia severs diplomatic ties with Cuba and Nicaragua following domestic security clashes, while India and the United States sign a major interim trade deal."
+  "summary": "Updated key relationship notes, regional politics, and maritime location details following a major Russia-Ukraine prisoner exchange, Somaliland's airspace restrictions, and Northern Cyprus parliamentary elections."
  },
  "relations": {
   "DNK-USA": {
@@ -2789,9 +2814,9 @@
    "a": "RUS",
    "b": "UKR",
    "s": "W",
-   "note": "Russia and Ukraine signal support for a holiday ceasefire and prisoner exchange following US-mediated talks.",
-   "updated": "2026-12-12",
-   "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdUpoeV9CaHFMbV9TUFJCM0V6T0c1QnJNUXZTSDA0elpJWUVqbFNINXk4czB4dDZLcmVBZ0NpYmdMc2t6U2l2bFRWYm1PSVgzaG5lSWVWMlZ6bEcteFhCOVh3bXphdnpPaS1LSHluMTV4QTB6MmFYdzZxNUEzbmNPY2tkRHY0Wk1SLU14bWtxMkJiN2paVjhYV3U3MzJ2bjVGUGlNN1RSSnluUTk4OFR0TkNZUXQ4Mi00SC1jR1piVkQtTUtzQmxEc2dmQWllZWp0LWVrMEtHS0NSZnVBbXc?oc=5"
+   "note": "Russia and Ukraine begin exchanging 3,404 prisoners of war in Belarus under a temporary Christmas ceasefire agreement.",
+   "updated": "2026-12-15",
+   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTm1penYtaGJSRERyQmZhcjJnN19QQXFoeDBCbEdEQ05iOWRwalBKOGQ1UDZUVjBCUWJZdVJRNk95MXpZWnVvYWtubGJEdGM1aWZSSjFqMUROdWJSZUd5Qjc1bF9fV1AwTkdHUFBRVFhzaktPM2NpRV9BWWZLdXFzWThheXA4Sl8xQ0s4NUtZR1VjTmh2Q1hyS2dyRS1nd2Z5NGRac3c2S19lWktHLVF5VkVmZ2F4elJYRW5GeE15TWNsZFpLaDlGdGxwQmJQQU1XUVE?oc=5"
   },
   "CAN-TUR": {
    "a": "CAN",
@@ -3976,6 +4001,22 @@
    "note": "Colombia severs diplomatic relations with Nicaragua, ordering diplomats to leave within 24 hours.",
    "updated": "2026-12-15",
    "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPM1hyY1MwTFFiSDBoZVVPRmNxSlAtTklzWFFhRkdlLUJKSTB4TmltWDVJZ2JWZnluLVNSX2loRm90NVRKTWNmWlJQcU4tR1pzOHRCLXlyY05IUFh5ZVhHb2w1REw1Y2p1Y1dkOUhpcTBuT20tSHFVQTUwRDJFTV8xM2s3TTU3MFNpMXhXME1WdENVVS1GMHExUkN0N3FITnU0ODI2c0NQMU1PY1hDTVZRVVpPaXkzb2Z0T1AyWlMwWUZlUHdpbjB4N25Rb3NaSU1FZC03YkxaQjZlX2ZPeFNyRUJERTBMZjF5V3c?oc=5"
+  },
+  "SOL-SOM": {
+   "a": "SOL",
+   "b": "SOM",
+   "s": "H",
+   "note": "Somaliland bans Somali Airlines from its airspace and airports following Mogadishu's revival of the national carrier.",
+   "updated": "2026-12-15",
+   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOWGxVY0NINnNjajVlQTUzWTM3V2lRUlN5enB4bDhETlQwdDlTdjZ4dXF5NzZrQ2dfMkJIWVZ1NTVERE1scHc1ZjdXbVhqRHpPVHRiaW1jUEVQck1hVzVIR0pfYlFyTnhzYjlkaVdTdHVMenVuSlczOE5aWVlkUDRXeEk2SXBTTnFZYk83WGIzRDFCajlpbFY4VW51YzEwdUxDY1g2Z2hDemxoWE8zTVFRbUw4ZUNTQzJ2aWk1OW1LSGZSeGs4MkRyTEU2c3VsTEE1RGY2TDhOXzg?oc=5"
+  },
+  "ISR-PSE": {
+   "a": "ISR",
+   "b": "PSE",
+   "s": "W",
+   "note": "Israel's foreign minister acknowledges a human tragedy in Gaza as regional diplomatic pressure for humanitarian access grows.",
+   "updated": "2026-12-15",
+   "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBULXV2QjdiNE5kcUpiQ2J3by1iU1JraTFWWi00M3pja0tVV21BNXFxRzVIRXc2Y2xleUZZcUhWaEhsU1psei1lS0lfRmU1ODVoWTg1enhfQ3Q?oc=5"
   }
  },
  "threads": {
@@ -4325,11 +4366,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "Multiple commercial tankers catch fire in the Strait of Hormuz (SOH) following Iranian missile strikes and naval blockade actions.",
+   "d": "Commercial vessels, including a Qatari LNG (Liquefied Natural Gas) tanker, sustain damage amid Iranian blockade actions and Hormuz strikes.",
    "n": "Strait of Hormuz",
-   "s": "Multiple tankers ablaze in Hormuz",
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMDdDRWgtZWlRTmJiQ1ljc0s1eU10M3hmNnJmYzZHbnJ6bzdWcjg5aTNpZVE3Q21Xc0tZU29VXzVWQkV5WUxQcnlOTnpsa3FIU0E1cjFkQUNfV3JiN2QweW83ZEtQRTZFT0pSUlNLMWFCcTJQY25DVDhadlFPRXEwa0VyY1RlWjNLanZ0bDVSczF0UE8wcDE2UlluYVJnZ1d1ZnJYRzB0NlNqLXRrSDgyaHV5emVkTXl1QXU4eUJQaw?oc=5",
-   "updated": "2026-12-14",
+   "s": "Ships damaged in attacks",
+   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakpsUU5ESlZMWmlUa2tqSTR2dEViLWROWHZEbU8ydjZDcmJ2eENZWU5yWVJITjY5d0VDOXpVd3l1Rm45SS1penpRZ3c2VDMtY1d4Tm9GYm1JaFNiQ0I3dWI4bFNHNHQxVUZ0S0xhaFBHYnk3UVlwNjhGdzJRRW5LdE5jN3EwSXRtdEtLcHdaTnF4R0c2NXJkYXNwWUNMWXNqVS02QWFDRE5GUQ?oc=5",
+   "updated": "2026-12-15",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
@@ -4742,9 +4783,9 @@
   },
   "GMB": {
    "lastelec": "presidential, December 2026, Adama Barrow",
-   "nextelec": "presidential, December 2031",
-   "updated": "2026-12-11",
-   "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQNnZsSHB5S3YybG9qSWNVWl9xaFVNMHJJQ1loM0Z6bkZfMDVEdGd3WnR3bEJBOE1UVEJ2U2N6QUZLUXd3VllIUlVqOWM3ZW1zNVhqM0p5SWoteDBBWTlKRHFLSWo0b1FndUs4QnNRcDlLWmRpaHVzYTFJaTByOUlfMHlla04zX0pUMWdrcXpFTHFEakJFeGdmS09JTjFuc3p6TlJ2NHdFQnFzdjMzaElreGNYYjZ4LWNEdEF5bnVUVkQ1NDlDZ2hHNndSMHJ1VGJvalY2Y0lxaEM3aENpSURpbUE0bXpuWFU4b2Q4RWR5OUp5bnN3TGRIazdPVlA?oc=5"
+   "nextelec": "presidential, December 2026",
+   "updated": "2026-12-15",
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUFFoMWQtX01DWWtTQ3A3YUNrOUJmc3JGVDQ3bU9LSl9lbkVwc1BWbnpRV3VFNmIzVW9JQmtnb0dLMU11blBHLThlVWc1YmlLU3NCWFpMQzdUMnBwOTJHOGFxSnVUY1ZiWWZOcG8xcmt5Q1k5OG1Cd29ra3Bva0NpUGdTa0tfZGo4eXI4X3VIYXk4THBFQ3RyNXJ4cUlOcEdzWWFlZFpqM2FSU0dTcU5sdEJOMy1nTnJWV18yOFJ5dWJOYmZLWnF5Q1Roaw?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4759,9 +4800,9 @@
    "nextelec": "presidential, February 2027"
   },
   "DMA": {
-   "nextelec": "general election, 16 December 2026",
-   "updated": "2026-12-12",
-   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPc3JJa1p1ZnE1c1RDc05TTDZEeEhfdzFYTnBoSlZNbUdCM0xKUmJ6ZUVjMHhEcE9IbU12S3dFQ2ZubTVteWo4eDJnSWljV2JHbWZteUNhM3RweDh5Rnk5WlJlcnNrb3BIa1h1V0kxMlY4NE1JcHpNZjFIeVhmcHV1RVNkY3UzVVJLNURMZklzZm02TDVSOTREVmpvNGxISlM4bmF0RUJMbzJIX0NSWnQxWS01WERtcTFYc2VVQURzMWRIM3RW?oc=5"
+   "nextelec": "general, December 2026",
+   "updated": "2026-12-15",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -4806,9 +4847,9 @@
    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
   },
   "NCY": {
-   "lastelec": "parliamentary, December 2026, Republican Turkish Party (CTP)",
-   "updated": "2026-12-11",
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVkRoTTRoUndqNDZDMWJ0WHRlWktaa2FySE5uaFdDVF8talZDRndmaVVaMWRReWxROXpyNW0tM29ZR3dDT1BxdDhrSmlwYWpWaW1iclg4Ri1nbVFIaTJSQTdsX0lGaHkwYmV2bnlmSG5yOTRxeHowZWtuQlpKZVhna0ZLbDlobTJ4d3liX1NnMjRmajlaS3FyVEpmc2E2RkU0bVpnX0RzMFTSAa4BQVVfeXFMTW56cy1xdFZhTDk4T0xBampCM3hwbGZpekIxckp0WGlWSnZucy0zNzJJaFVPVEFQN3FaVFRlcV9hRjh0LUhpRUFURmVDcGk2ckZ1TXdadFRJTjlfUFRwYlY3Z1dSQ3lJaXZzVDVaaFEtclVVUWlFZ1F5LWVZeEVaaFBfajhKYVowdGN2Z1h5c1VNRkNNQVdqTURWeHlZWmsxNVE1SGlvM05USGZWLXRR?oc=5",
+   "lastelec": "parliamentary, December 2026",
+   "updated": "2026-12-15",
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0pYc2hTNDVWTlJmS2lSN0VialhhQ2syRHRrWDlMUlNXcUhMeUoyenMzTjA0czhhdHN5VnFzRjZyTEpPWVhHUzhKNG9fNkg2ZkF6a25mWHZFcGwwdkNtY1pXZnBrOUtMalRaZ2VTXzRqR2t0eklyTXI5NlVKaXg2cEZITzFjZmR6S0liQmx6UFhCSzN1TU5IaDdJUWNTbHRH?oc=5",
    "nextelec": "presidential, October 2030"
   },
   "AGO": {
