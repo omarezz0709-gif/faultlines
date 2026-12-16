@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-16T07:35:17Z",
+  "lastRun": "2026-12-16T19:53:10Z",
   "log": [
    {
     "date": "2026-12-16",
@@ -44,6 +44,16 @@
       "label": "France–Chad",
       "change": "Note updated: Chad welcomes French troops back after two-year rupture",
       "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkpESi1JOHV0Ylp0WUR6cXJOWXNBYmtnallzaS1Dc3F1VjkwR01PSWgzV29faDh2OUd2ODA3NU9MUS11ZERNdXNpbVg1N0RqZHRjQ293TjM0cFZBcl9qWjR2ZmJDdGtzaGZxUkVtVWpUSWEyYkpXWFpjeEJ0UmRTMHR0WkJoV3loaW0zdUE3QQ?oc=5"
+     },
+     {
+      "label": "Belgium–India",
+      "change": "Normal → Partner: strategic partnership agreement signed covering trade, defence, and counter-terrorism",
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWWJBa0VqQkNXYzlzejhDQ2U0SUFaTUxvMEl6V3hJN0pGekxVR0xySzNaZk9ueGRtQXlsY3BuaUZZWUxwQ3ROcDN4NXBYTmtGcDJ0Ym9HRFVrRHRjWHl5c1RUSlpqQ0FCSEl3eC03WlNIOUZ4S2pGUzg3cHdLZmZuTXkzbmt1dmstOXlxVEtRaVRNNmZ4Ylhta09xTG53c0h2Q0hXQjNMTGZUZTNQSkd3bGZDeVlOYXZxdDNfQWtoYUNwRWw1NE9IUHVJS2RUekI1Rmc?oc=5"
+     },
+     {
+      "label": "Bab-el-Mandeb",
+      "change": "Updated key stat and description to reflect commercial tanker sunk off Djibouti",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVVtWTVsQmxZWlpTeWliVUlDNFZEYUV4amhSX3kxZnFTUmdjRGZYYkpiLVhxR0c1Wm9yVThycElUNFhGeEhBQkdwVkhDdnMxb1U3Z2EwYlRkal9hTWRYUlJPbTk4eFFpTXBSMjZCTGsyelNoSVZQbGVjSUhocXJVOHF1WnNIcWhQWXZtRlkzdkpVNVctZ0ZaTEN5TUxqejVrN0Zn?oc=5"
      }
     ]
    },
@@ -1483,7 +1493,7 @@
     ]
    }
   ],
-  "summary": "South Korea and the United States schedule a bilateral summit on nuclear submarines and trade, while France redeploys troops to Chad and Greece announces spring 2027 parliamentary elections."
+  "summary": "India and Belgium elevate relations to a Strategic Partnership, while maritime security in the Bab-el-Mandeb worsens after a commercial tanker is sunk off Djibouti."
  },
  "relations": {
   "DNK-USA": {
@@ -4005,6 +4015,14 @@
    "note": "Egypt and Türkiye sign a defence cooperation roadmap in Cairo to strengthen bilateral military ties.",
    "updated": "2026-12-16",
    "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONkxfQXBxbGlNbXF4TU1RUjA5ejYwajVkQzhSZGY1Y2VWXy1melJMakJnNV84UU9RT0huVUhXaF9kVnVscUZvenlBc2VkTVl6N1kzT2NXY0JiSXlaLUlmR2VxRUdOcnhiaFU0bEt5ZU4wc0JkMUo2QUc5WjNwaDJ4cHlaek9hT2hzNFhXcFhIeDJBUDJnNkxiSXEzMmw?oc=5"
+  },
+  "BEL-IND": {
+   "a": "BEL",
+   "b": "IND",
+   "s": "F",
+   "note": "Belgium and India elevate bilateral ties to a Strategic Partnership, expanding cooperation in trade, defence, and counter-terrorism.",
+   "updated": "2026-12-16",
+   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWWJBa0VqQkNXYzlzejhDQ2U0SUFaTUxvMEl6V3hJN0pGekxVR0xySzNaZk9ueGRtQXlsY3BuaUZZWUxwQ3ROcDN4NXBYTmtGcDJ0Ym9HRFVrRHRjWHl5c1RUSlpqQ0FCSEl3eC03WlNIOUZ4S2pGUzg3cHdLZmZuTXkzbmt1dmstOXlxVEtRaVRNNmZ4Ylhta09xTG53c0h2Q0hXQjNMTGZUZTNQSkd3bGZDeVlOYXZxdDNfQWtoYUNwRWw1NE9IUHVJS2RUekI1Rmc?oc=5"
   }
  },
  "threads": {
@@ -4325,11 +4343,11 @@
  },
  "pois": {
   "bab-el-mandeb": {
-   "d": "Houthi forces strike the coast guard headquarters in Aden as fighting and projectile attacks escalate around the strategic strait.",
+   "d": "A commercial tanker sinks off the coast of Djibouti following a missile attack, leaving multiple casualties amid Red Sea shipping risks.",
    "n": "Bab-el-Mandeb",
-   "s": "Aden coast guard base attacked",
-   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTjRoYzQwa3FXMlRkVG1vLVJSaWhwY2NrSkNJSnNOSGxWb1VRTVY5amRoZGtzVlFIRThhT2xldWJQelJhbE85YWt6eS1lV2JrcjNfcTZFd1hDaGh5aG1wWURMcThIWC04UjV5ZDZ2Q0FKVmlMU1hZQ0xfMFVpMUZJRTdlOEs4Zw?oc=5",
-   "updated": "2026-12-12",
+   "s": "Tanker sunk in projectile strike",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVVtWTVsQmxZWlpTeWliVUlDNFZEYUV4amhSX3kxZnFTUmdjRGZYYkpiLVhxR0c1Wm9yVThycElUNFhGeEhBQkdwVkhDdnMxb1U3Z2EwYlRkal9hTWRYUlJPbTk4eFFpTXBSMjZCTGsyelNoSVZQbGVjSUhocXJVOHF1WnNIcWhQWXZtRlkzdkpVNVctZ0ZaTEN5TUxqejVrN0Zn?oc=5",
+   "updated": "2026-12-16",
    "t": "strait",
    "lat": 12.6,
    "lng": 43.3,
