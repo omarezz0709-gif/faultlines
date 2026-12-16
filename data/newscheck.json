@@ -1,13 +1,5 @@
 {
- "generated": "2026-12-16T01:00:25Z",
- "checked": 142,
- "items": [
-  {
-   "where": "ticker",
-   "lang": "fr",
-   "k": "https://www.franceinfo.fr/environnement/en-images-concert-avec-sting-rencontre-avec-le-pape-francois-festival-de-cannes-quinze-moments-marquants-de-la-vie-de-combats-du-cacique-raoni_8330103.html#xtor=RSS-3-%5Bmonde%5D",
-   "t": "EN IMAGES. Concert avec Sting, rencontre avec le pape François, Festival de Cannes… Quinze moments marquants de la vie de combats du cacique Raoni",
-   "why": "off-topic word: Concert"
-  }
- ]
+ "generated": "2026-12-16T07:35:43Z",
+ "checked": 145,
+ "items": []
 }

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-16T00:59:55Z",
+  "lastRun": "2026-12-16T07:35:17Z",
   "log": [
    {
     "date": "2026-12-16",
@@ -29,6 +29,21 @@
       "label": "Greece",
       "change": "Added election: Parliamentary election scheduled for spring 2027",
       "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Q0g1OFkteG9JSEM3NlpFYXNxRzBPNkp4VnpTTExFX256enJIRDFONXdBWGFYUWVXbDRDckR2T3Rmbnl4cS1zNG9HZEFOcDVQR2JCWjBCakQ4RVpGOWE3SXJ3ZmFfRzBCSlo5WFczTE84ZHc3NjEtY0JqbTc?oc=5"
+     },
+     {
+      "label": "South Korea–United States",
+      "change": "Note updated: summit scheduled on nuclear submarines and trade",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFZrSU01aThZcUNoWU1YX3NYckJWRkRlZmpzU0l5QkFVakNsNnUtLUpNMDZNdlctaEhKVm9pLUdGYlUxbUdIVmJyQWh6UjEzVFEyMUhhX1hfWDhZblVvbURpMGJRcTY0VVdQQzlzcjdkRWw2NlU1VEJETzJXS2JlbDVCS2dyV0FwcUhMbW9lanJLbVRqS2pOTE5oVmhjU2tuY3dfT0R6cV9fMmVkQTJSaFFvTVRfZUlf?oc=5"
+     },
+     {
+      "label": "China–United States",
+      "change": "Note updated: leaders agree on semiconductor cooperation at G20 dinner",
+      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnMwNFpqUXo5NXZYVDk1aDloOFdQSmlUM2MzNl9ickUtaFB0VURELTc4OVpzOHFBYzZBNGR0S0l1OUYxTFJHQzZkQTdLREpMM09XZ083Q25GWk9OOUU4amdmSlcwcjlPOF9hNkRRWHAzczhwTGZ5SEZ0Y3FHa2JGWlltcHg1OGhvODNaSlJRRE1yWjZOanFQRFhhUEUwUFRsWTZha1ZUeVFJVnJyaFZXVUtTd08?oc=5"
+     },
+     {
+      "label": "France–Chad",
+      "change": "Note updated: Chad welcomes French troops back after two-year rupture",
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkpESi1JOHV0Ylp0WUR6cXJOWXNBYmtnallzaS1Dc3F1VjkwR01PSWgzV29faDh2OUd2ODA3NU9MUS11ZERNdXNpbVg1N0RqZHRjQ293TjM0cFZBcl9qWjR2ZmJDdGtzaGZxUkVtVWpUSWEyYkpXWFpjeEJ0UmRTMHR0WkJoV3loaW0zdUE3QQ?oc=5"
      }
     ]
    },
@@ -1468,7 +1483,7 @@
     ]
    }
   ],
-  "summary": "Egypt and Türkiye sign a defence roadmap, while Brazil and Canada agree to deepen trade ties following G20 talks."
+  "summary": "South Korea and the United States schedule a bilateral summit on nuclear submarines and trade, while France redeploys troops to Chad and Greece announces spring 2027 parliamentary elections."
  },
  "relations": {
   "DNK-USA": {
@@ -1587,9 +1602,9 @@
    "a": "CHN",
    "b": "USA",
    "s": "T",
-   "note": "Following the Trump-Xi summit, both nations agree to a $30 billion tariff cut and establish an AI safety dialogue channel.",
-   "updated": "2026-09-26",
-   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSTl6VHRQNEFzdFYtMVFpejQzc0MzYlUwbUpVODBScGNpT1VYTnVPd2V5QkpYTnVzYUZNaW5Jckdhb1ozSzdPTXlNSzctOFYyVmw2Szg2UXlnakdTaTdHQzZyRUZmWUdGR1ZHMFh2WU9ZOW1yT3lDMGQzZDE2N1dncktQaVVPQkg2UVVFLVhwSThzYVMxbm04MjVaOUgtSzZDREl1RzdLYXlOU0tmM1F1YlB5dnRIUHFOMjBMMG5JaGFYVDdMSUpPUmtpOENadw?oc=5"
+   "note": "President Xi Jinping and US (United States) President Donald Trump meet at the G20 dinner, agreeing on semiconductor cooperation.",
+   "updated": "2026-12-16",
+   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnMwNFpqUXo5NXZYVDk1aDloOFdQSmlUM2MzNl9ickUtaFB0VURELTc4OVpzOHFBYzZBNGR0S0l1OUYxTFJHQzZkQTdLREpMM09XZ083Q25GWk9OOUU4amdmSlcwcjlPOF9hNkRRWHAzczhwTGZ5SEZ0Y3FHa2JGWlltcHg1OGhvODNaSlJRRE1yWjZOanFQRFhhUEUwUFRsWTZha1ZUeVFJVnJyaFZXVUtTd08?oc=5"
   },
   "BLZ-GTM": {
    "a": "BLZ",
@@ -1891,9 +1906,9 @@
    "a": "KOR",
    "b": "USA",
    "s": "A",
-   "note": "Allies coordinate on AI and cultural initiatives under President Lee Jae Myung despite friction over USFK (US Forces Korea) sovereignty.",
-   "updated": "2026-11-16",
-   "source": "https://www.wikidata.org/wiki/Q884"
+   "note": "President Lee Jae Myung and US (United States) President Donald Trump schedule a summit at Mar-a-Lago on nuclear submarines and trade.",
+   "updated": "2026-12-16",
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFZrSU01aThZcUNoWU1YX3NYckJWRkRlZmpzU0l5QkFVakNsNnUtLUpNMDZNdlctaEhKVm9pLUdGYlUxbUdIVmJyQWh6UjEzVFEyMUhhX1hfWDhZblVvbURpMGJRcTY0VVdQQzlzcjdkRWw2NlU1VEJETzJXS2JlbDVCS2dyV0FwcUhMbW9lanJLbVRqS2pOTE5oVmhjU2tuY3dfT0R6cV9fMmVkQTJSaFFvTVRfZUlf?oc=5"
   },
   "GBR-ISR": {
    "a": "GBR",
@@ -2411,9 +2426,9 @@
    "a": "FRA",
    "b": "TCD",
    "s": "F",
-   "note": "France and Chad rebuild military ties as French fighter jets arrive in Chad for joint training exercises.",
-   "updated": "2026-10-29",
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPMXBFRHdVLWppRmI1ZTJqbjJHRVJBQkRfZEd4UXMxYjlSYU9VS0FIVnRBYzd3NTc1NE0yUDBCYVAxZDM2X0VIbWMzaTNzQ3VzSzlGMXhyc1c1MVh2dEU2RG1MZzd0ZmozYWNtM0U3a1YyRUVyTDdaNGFOQkp0Sl9VbjZNZDJnQl9rRS1BWU1XSDVxdmJpaFpnMA?oc=5"
+   "note": "Chad welcomes French troops back two years after military ties with France were severed.",
+   "updated": "2026-12-16",
+   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVkpESi1JOHV0Ylp0WUR6cXJOWXNBYmtnallzaS1Dc3F1VjkwR01PSWgzV29faDh2OUd2ODA3NU9MUS11ZERNdXNpbVg1N0RqZHRjQ293TjM0cFZBcl9qWjR2ZmJDdGtzaGZxUkVtVWpUSWEyYkpXWFpjeEJ0UmRTMHR0WkJoV3loaW0zdUE3QQ?oc=5"
   },
   "COL-ISR": {
    "a": "COL",
@@ -4339,11 +4354,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "Commercial vessels, including a Qatari LNG (Liquefied Natural Gas) tanker, sustain damage amid Iranian blockade actions and Hormuz strikes.",
+   "d": "An oil tanker catches fire east of the Strait of Hormuz after an attack, as maritime security tensions escalate.",
    "n": "Strait of Hormuz",
-   "s": "Ships damaged in attacks",
-   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPakpsUU5ESlZMWmlUa2tqSTR2dEViLWROWHZEbU8ydjZDcmJ2eENZWU5yWVJITjY5d0VDOXpVd3l1Rm45SS1penpRZ3c2VDMtY1d4Tm9GYm1JaFNiQ0I3dWI4bFNHNHQxVUZ0S0xhaFBHYnk3UVlwNjhGdzJRRW5LdE5jN3EwSXRtdEtLcHdaTnF4R0c2NXJkYXNwWUNMWXNqVS02QWFDRE5GUQ?oc=5",
-   "updated": "2026-12-15",
+   "s": "Oil tanker attacked east of strait",
+   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjQ5cnZkMGItZWgwbW1OVDQ0a2pBNWY4Z3BadEswMVo3ZUlXOGRZTGpETFpyRV9sMXFsczhnZm9iNk1hZl9qSXJSN3QzbjhiOVFVOE1ic29lU0Z0WUVLR3RLYjhReUxzc2U3T1FCSGNTLWU0dWdRWUY1MzBmQlc5azdUMF94Zw?oc=5",
+   "updated": "2026-12-16",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
@@ -4839,9 +4854,9 @@
    "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQzBYaGFYOFJEMXIxTXJWVlpsSUp0RGVMUXZQOC1mOGEtbjlSR0FYelNjVW9UNk5WdTBtai1Qb2pzcmZNUnAzQ0h1TmNZV1J6M3pTLVdfSERxS280OHp3ajkwckhOX2JHdkMwZ1FDRkhlOXltYlNmNW5yTnhXRFJnQUh5NDg5blZYNUFoTkRJV3d0SHc4bUdIb2ozMG9hcUViSDQta0lNN1dIYmhrdWVTNE1QLXJudVU?oc=5"
   },
   "GRC": {
-   "nextelec": "parliamentary, spring 2027",
+   "nextelec": "parliamentary, Spring 2027",
    "updated": "2026-12-16",
-   "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE45Q0g1OFkteG9JSEM3NlpFYXNxRzBPNkp4VnpTTExFX256enJIRDFONXdBWGFYUWVXbDRDckR2T3Rmbnl4cS1zNG9HZEFOcDVQR2JCWjBCakQ4RVpGOWE3SXJ3ZmFfRzBCSlo5WFczTE84ZHc3NjEtY0JqbTc?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU09MQ01vVEJZOUNxWVhiOFl4dWY1SnFUcFNzRnlTU04wUno3dl9HVERKM2k3aDJRNHA5SWgtZ29TS04wa3V6ZnA1WkhrYk1kYTdQOTN6RnhxcnVGc0dQRG5yOW9IVHZlLWpmOEVEanNQcVlnQUc0UEZqTFhOMzBuWEtpa0ZBOF9fdjFGT01UcHlUSHNGTVVtaGlkSmdQMDZCcGpMZnp0ODM?oc=5"
   }
  }
 }
