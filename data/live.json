@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-17T02:03:02Z",
+  "lastRun": "2026-12-17T11:32:14Z",
   "log": [
    {
     "date": "2026-12-17",
@@ -21,14 +21,34 @@
       "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fNFRtNGlnNGppbkFnOHhSdVlOdlg5R1pudlFWWGRnSC1ZRW11a29MT1pkT19JeTBsUHBBdEVQNVhMMVNpSWoydHByaw?oc=5"
      },
      {
-      "label": "Dominica",
-      "change": "Election update: Roosevelt Skerrit's Labour Party wins general election",
-      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5"
-     },
-     {
       "label": "Gambia",
       "change": "Election update: Adama Barrow elected president for a third term",
       "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQW8zTWk1bWJ1dld5S3ZRX1JQTW11ZE5jalM0Vkp0MlZ0aDI4aG9aSXl5OTBOSE9zbEgwUzBsUzEtQlBobUY3WnFmcTJYczNGOGt1UnE5dnBMZEU0LUF4SF91cHh0QW45NjFUQTA3cjJZMXVibzFBTEUza0Jzam1QNER5T084aUd1Nk1LV1FQNA?oc=5"
+     },
+     {
+      "label": "Armenia–United Arab Emirates",
+      "change": "None → Partner: Yerevan and Abu Dhabi prepare bilateral defence cooperation pact",
+      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0ZxbW1mc1JDTzFMM2VuS19NaE1KU3l0QnNZaXJUaTBWREpFUTJUVkZEeWUwV0QtRXN0R2pJQXlObHZOYThBbHU4V002V3U3d1o1NjRXNHdaMkpIcEVLODJoSjNIRVlmcHZfeHJjRU5mQ3Ixc21OajczajMzdVJFbnp5NU1HNVV3UjVhT3J3?oc=5"
+     },
+     {
+      "label": "Colombia–United States",
+      "change": "Partner: bilateral talks conclude reciprocal tariff elimination deal",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWxNQUpzWi10SGpmcmt3YTJrZktlRzRKWlhFT3ZVeHFCNmVIY0gyUnQzWl9hVXQxdVhKS0pQckZScDdKb25HVXZ5Qm9vNWJXYXN6Sm9TeXNoalBjUy1PcnpfYVFNdjlEcTFNR0s4am9rX0lBS28yU2FEdS1kZHZJNnFLbTVZaGpicUV5djJ6MmNDeUo1aTNxVS0xMl8?oc=5"
+     },
+     {
+      "label": "Germany–Israel",
+      "change": "Partner: Berlin approves €7 billion missile deal with Elbit Systems",
+      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQakRyU0JnRzBVVkpOV2FDRXhJckcyV19qdXJrbW1JUnkxUHFFdVlpd0J2US0wS2FmVzVjWWZMZ2ZiOVp4QUpHUjNxT0RBRWRrekd1VUxJWTVOejFnYTRPeTkyMUIyS1VxT3VCLWM3U3lUOHEzeFJqb19fd1M2THlvMXJwSVVPaEhYNWRzV2hoaUlLSUlCYUVHTzJHOW1LYjJVZGc?oc=5"
+     },
+     {
+      "label": "Ukraine–United States",
+      "change": "Tense: Zelenskyy rebukes Trump peace comments and mediator role",
+      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUVduOHItMVpyQXMta3BLcjdOZ09HSHlNb3MxaVhmOWtUY0lZMlRxY0NJSHNOdFNYR1lsMDBJU3dHRUpTMVNOOFdQLWRCc2FwbE1fTjJJejB2d0VhNlBQbWd0MjRFOS0yX2hIMHZYVGt6dXYzRHEwUGNHOHRVZXBKUw?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Roosevelt Skerrit's DLP wins general election",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5"
      }
     ]
    },
@@ -1488,7 +1508,7 @@
     ]
    }
   ],
-  "summary": "Israel expresses regret after shelling a United Nations facility in southern Syria, Canada accuses Iran of consulate attacks, and election results are reported in Dominica and The Gambia."
+  "summary": "Armenia and the UAE prepare a defence cooperation agreement, Colombia and the United States conclude reciprocal trade talks, and Dominica holds general elections."
  },
  "relations": {
   "DNK-USA": {
@@ -1583,9 +1603,9 @@
    "a": "COL",
    "b": "USA",
    "s": "F",
-   "note": "Long-standing security partners, maintaining strategic cooperation under the government of Abelardo de la Espriella.",
-   "updated": "2026-11-24",
-   "source": "https://www.wikidata.org/wiki/Q739"
+   "note": "Colombia and the United States (US) conclude talks on a reciprocal trade deal eliminating tariffs on 81% of exports.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWxNQUpzWi10SGpmcmt3YTJrZktlRzRKWlhFT3ZVeHFCNmVIY0gyUnQzWl9hVXQxdVhKS0pQckZScDdKb25HVXZ5Qm9vNWJXYXN6Sm9TeXNoalBjUy1PcnpfYVFNdjlEcTFNR0s4am9rX0lBS28yU2FEdS1kZHZJNnFLbTVZaGpicUV5djJ6MmNDeUo1aTNxVS0xMl8?oc=5"
   },
   "FRA-SAU": {
    "a": "FRA",
@@ -2287,9 +2307,9 @@
    "a": "UKR",
    "b": "USA",
    "s": "T",
-   "note": "Tensions escalate as Ukraine launches major drone strikes on Russia, drawing criticism from President Trump over peace efforts.",
-   "updated": "2026-10-19",
-   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdVpzZGxhQzRyZnpMQk5qVVpVdWJWd2tGbWp2UFk3b21KODhCMlpieUxGUEFFRTEwNmVacldMcG9zRUZEbDE2dWRRY2I1cndHZlFBVkVqSDdnNXJBaktWbGtQcVRmY2QxajQ3UDZ3S3NfRDBQSUJ3TGtUQUZWa1IyemJ1ejhHRy1N?oc=5"
+   "note": "Tensions rise as President Volodymyr Zelenskyy criticises Donald Trump's peace terms and accuses him of siding with Russia.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUVduOHItMVpyQXMta3BLcjdOZ09HSHlNb3MxaVhmOWtUY0lZMlRxY0NJSHNOdFNYR1lsMDBJU3dHRUpTMVNOOFdQLWRCc2FwbE1fTjJJejB2d0VhNlBQbWd0MjRFOS0yX2hIMHZYVGt6dXYzRHEwUGNHOHRVZXBKUw?oc=5"
   },
   "PAK-SOM": {
    "a": "PAK",
@@ -4018,6 +4038,22 @@
    "note": "Belgium and India elevate bilateral ties to a Strategic Partnership, expanding cooperation in trade, defence, and counter-terrorism.",
    "updated": "2026-12-16",
    "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWWJBa0VqQkNXYzlzejhDQ2U0SUFaTUxvMEl6V3hJN0pGekxVR0xySzNaZk9ueGRtQXlsY3BuaUZZWUxwQ3ROcDN4NXBYTmtGcDJ0Ym9HRFVrRHRjWHl5c1RUSlpqQ0FCSEl3eC03WlNIOUZ4S2pGUzg3cHdLZmZuTXkzbmt1dmstOXlxVEtRaVRNNmZ4Ylhta09xTG53c0h2Q0hXQjNMTGZUZTNQSkd3bGZDeVlOYXZxdDNfQWtoYUNwRWw1NE9IUHVJS2RUekI1Rmc?oc=5"
+  },
+  "ARE-ARM": {
+   "a": "ARE",
+   "b": "ARM",
+   "s": "F",
+   "note": "Armenia and the UAE (United Arab Emirates) prepare to sign a bilateral defence cooperation agreement.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT0ZxbW1mc1JDTzFMM2VuS19NaE1KU3l0QnNZaXJUaTBWREpFUTJUVkZEeWUwV0QtRXN0R2pJQXlObHZOYThBbHU4V002V3U3d1o1NjRXNHdaMkpIcEVLODJoSjNIRVlmcHZfeHJjRU5mQ3Ixc21OajczajMzdVJFbnp5NU1HNVV3UjVhT3J3?oc=5"
+  },
+  "DEU-ISR": {
+   "a": "DEU",
+   "b": "ISR",
+   "s": "F",
+   "note": "Germany approves a record €7 billion missile defence procurement deal with Israel's Elbit Systems.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQakRyU0JnRzBVVkpOV2FDRXhJckcyV19qdXJrbW1JUnkxUHFFdVlpd0J2US0wS2FmVzVjWWZMZ2ZiOVp4QUpHUjNxT0RBRWRrekd1VUxJWTVOejFnYTRPeTkyMUIyS1VxT3VCLWM3U3lUOHEzeFJqb19fd1M2THlvMXJwSVVPaEhYNWRzV2hoaUlLSUlCYUVHTzJHOW1LYjJVZGc?oc=5"
   }
  },
  "threads": {
@@ -4037,11 +4073,11 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi forces launch missile and drone strikes targeting Jeddah port, Saudi oil pipelines, and Riyadh, triggering deadly Saudi-led coalition airstrikes in Yemen.",
+   "d": "Houthi projectile strikes sink an oil tanker off Djibouti and hit a Jazan power plant, sustaining Red Sea shipping risks and regional escalation.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BTVNfVVFESncxMkpOeDBPR1FBdUF6TE5YMEhBaDhlSWxwajh0eklJWXk5aUh2RWQ5VS1NYUUwMDhJalYwSmxwNmM2dWRhSmNZdkE?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGpzX2pRekVWOURPV0dvTVo1YjBZLXg5bDdRQ2hPZWYzcm9FZW15V00yQ0tGYWxqdVY4Tkp3clB2U0plS2pRLXAtS1ZOT01WaWhUQi1SUFB0OEVuTWdMMW9LSzBzeDh2dlZzR2dRX3NMQmRZMXoxWUY2eFdKVWZSZFhrQ2gwYV9QRmNTZ0dsVDR0WVFib01sZ21RcWp1bmRLSTdSNlAxMGlpZXBkbmdqQ1hpZEVqRHc?oc=5",
    "t": "security",
-   "updated": "2026-12-13"
+   "updated": "2026-12-17"
   },
   "afpak-jihad": {
    "t": "security",
@@ -4807,7 +4843,7 @@
    "nextelec": "general, December 2026",
    "updated": "2026-12-17",
    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit (Dominica Labour Party)"
+   "lastelec": "general, December 2026, Roosevelt Skerrit (DLP)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
