@@ -1,7 +1,37 @@
 {
  "meta": {
-  "lastRun": "2026-12-16T19:53:10Z",
+  "lastRun": "2026-12-17T02:03:02Z",
   "log": [
+   {
+    "date": "2026-12-17",
+    "items": [
+     {
+      "label": "Israel–Syria",
+      "change": "Updated note: Israeli shell hits UN post in southern Syria killing four peacekeepers",
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObVRvSjRSbWE1YjkyazR6Q2NVQ2djbWhSZ3RQeDc3THZPbF90MjRJNTYwNGVYTkRVWGF6dFVQN2NHS0FaTmxyQlNRbC1RM0oyZ2ZSNHZIM0lodmNiUzJ3S2hLdXlOR3BHdmhUT1BHbUhlTXRRV3BveXRsYzZwczZYOWVNNTU2U2YzRWV5a0o2ZDNYSDR5T0xqSGVBVUpOdHo2bndDVk1SbU5VY2dqVUoyRW8zcUNNeV83NW43T080YjFYTUFXNVZKdG1Fcy1zNVk5aUE?oc=5"
+     },
+     {
+      "label": "Canada–Iran",
+      "change": "Updated note: Canada accuses Iran of involvement in attacks on US consulate and Jewish sites",
+      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUTFQMllGSHZReE52aGRBMEtqX2JncVdvVWtHNURtMWQtWTVHVDZISmctTkMzQmZtYXA0RVhvVFBzRUZ4Tko2NEx3LXd4Y2hWR3Z3bE1vRE9zRzJ2ZXluUlRMeERKSGo1Z2VQMF9ORkJ1aFBreHVLTWlsWjVJeVR0RVUxQnlzdm1QZ2N2b004QllYM0FGcjIwdFF30gGYAUFVX3lxTE90T1laWFJ0MHJaZWx6OVhmdmhlMGdtRkZ0azRLYjNkMUtHWjRGTnNXeGR4cDRHYjVYN2FCNWI3RUI3Yk9mdTNUbWFvTTBRbVVmb0JCamhlTG9IS0cyZnFBOWwyRF8yWEhTN3ZUZ0pwV21FaXRKd0NfeDh3OWh4RFZqckI0STZGN3BZZnJFb2hQTjhKZEZ1Szdo?oc=5"
+     },
+     {
+      "label": "Baloch insurgency",
+      "change": "Updated description: Militant attack kills ten civilians and one soldier in Balochistan",
+      "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fNFRtNGlnNGppbkFnOHhSdVlOdlg5R1pudlFWWGRnSC1ZRW11a29MT1pkT19JeTBsUHBBdEVQNVhMMVNpSWoydHByaw?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Election update: Roosevelt Skerrit's Labour Party wins general election",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5"
+     },
+     {
+      "label": "Gambia",
+      "change": "Election update: Adama Barrow elected president for a third term",
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQW8zTWk1bWJ1dld5S3ZRX1JQTW11ZE5jalM0Vkp0MlZ0aDI4aG9aSXl5OTBOSE9zbEgwUzBsUzEtQlBobUY3WnFmcTJYczNGOGt1UnE5dnBMZEU0LUF4SF91cHh0QW45NjFUQTA3cjJZMXVibzFBTEUza0Jzam1QNER5T084aUd1Nk1LV1FQNA?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "items": [
@@ -1456,44 +1486,9 @@
       "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYW9oY2tXcm9BNlJmS1JheVQxMTUxZ3JYRl9oZmg3eGVhR0pod3pXOTVQNVp4ZVhHWU0wMUlac0xkQXZFcEYxeEM5MTlfMWs0TjJVVW93WXJnM1JNdlZnUWpvYUY4ZEtkWlFIcU5ZSldLTzJ3a0Y5LU5ILWUzYW45dGxZZjJHY01XdE1YYktB?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-17",
-    "items": [
-     {
-      "label": "Estonia–Russia",
-      "change": "Tense → Hostile: Complete border closure following sabotage attack",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbTlWdUZsZElwMnUzUGVPdUtFQnNyVGhhTUlIeXN6SXZLc3otb2lQY0JkWFhEdFlVcmVES3JibGdlTTB3ZG1GRlhtbWRJbFdDbmVUaWNid19MOFg5bmpQbFZrUWZEdkh2YjFJdE03QURJeko2eEh1UTVpQllrdER4V2JUeDhpOHpKVkJOR25R?oc=5"
-     },
-     {
-      "label": "Bahrain–Iran",
-      "change": "Tense → Armed conflict: IRGC launches drone strikes on US radar in Bahrain",
-      "source": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTVpjODRHQjFUd3QtZTg2Yk9xSG9KaThHREpsM1JVYVdoOXowbk11MjZXcHY4QnZwd0tXejd5Zlh4SkFJODlud0NTNURPQ19GOEMwU0N0cmpRZXdhOTh5R2Fyd1lfbmprNTc3RXhKemRpT0tzWVQyZ2V4ZmlCQWYzaVpmTXUxOWI3S0xwNDJ0Wmg1cFpWamRuRFJScjFWN21iTm9sSnAwRzhHX2t2Z3RTOXRkVmluQ21zc2owSGIwZE1pX0NUdUpnS2REQ0tzcGlmVkxr?oc=5"
-     },
-     {
-      "label": "United Kingdom–Israel",
-      "change": "Normal/mixed → Tense: UK sanctions Israeli settlement firms",
-      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObEVDWHBSU1REbnl0MmstS0F0ejN5em05UkgxbjctNmVoWjZZZU1WbHhGbE02OXRWS3RVandocHQwTnpYQkxhRE1jNzFmUXpndF9uam5iYmRJLWVHZU4tajh6cmZnTV96OFJMWEhVbGVrZERJenJUaGhhMHhBVjZVYVJLTVRhVFJZbTc4NGcyb3k0NGladGxwX0FVd2xTdW41dTVhVU5tZ0lsX2RWdGxYMdIBtgFBVV95cUxOeHYya19iX3BIbGYyMUhUVzFwaXljdmxQNi1mQkxSeGk0bjFGZWlSQkV0NkZpR2ozXzJFZmtDZS02V3RaR1k4SVZYYkR2UUkwWmhTcFZ3VjcyMm5hR3dNb0lLZEFuVDI0ODBnOERQeGY0dE0yU0YwLTBmaTV6UXQ3eTFZbDc3NXN0UVlRVzZLR1pqdVl2czJfbnhoMzRGa2hiaVZrcUNld000NjhBdWQ1R1AyaFBtUQ?oc=5"
-     },
-     {
-      "label": "Australia–Israel",
-      "change": "Normal/mixed → Tense: Australia sanctions West Bank settlement figures and construction firm",
-      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFgyMWpHWnlNVXd6N2E1amFnOC1sTHJfb0hJRVBOS0h3Yi1rNy1pWTl4X21BbVNSTjhmVVdDU25DMzBMendrd1NvVzJGN2pwM1ZWeXBsZm1wZVY4Q09yYjdiT2ozeWNXdDJBQVRhUlRBSTFMdmN3c3RvcFJPWkhZX0R2T3BBVDNPczlURzREWU5OSnctUlUwaGNTZWE5Q28?oc=5"
-     },
-     {
-      "label": "Bahrain–United States",
-      "change": "Ally note refreshed: US jets strike Iran's Qeshm Island after Bahrain radar base attacked",
-      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMjRBalJpV1NPaXc5a2lhUVJWcktUdExFSXdOcTRqX18zU0xnZ3RyOEFVWkNLUVBqM1dFR2VmaFlfaUNNMHEzX2NuU0dneV9MZHJDQzhLbVB1Y25MMW4weXI1aWltSWMzMlRic2xkWUdTeV9XMHl4M0NBU3d1SW9ub1dZcWZWVmFEM21OX3poekVuLWhMdU5sTi1YbjVNREFaUFJFcGd1ekcxdVU1cmpiT1dIWExzS3poTlA4OUZHZVpFRUJtTmNsUHgydk80QlZEc01USQ?oc=5"
-     },
-     {
-      "label": "Moldova–Russia",
-      "change": "Hostile note updated: Russian drones breach Moldovan airspace and force border closures",
-      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPU2JlZko4MXVtLWZPMnc2R25mdkFfaUYzYTZtSHNQRW16TVJoMFF2MDU0eGlNWldXQkZUMnEteHNQMDZmX1NjbTY2YVRLaUM0LW5KNWRScVFEUWh3UXNwZWgtOUR0T0QybXlDNFBBT0dVMXFfZFRCakREVUNFaUlMNkkxY0ZsRFlMNVN2b19rNEt1Qk12VXY4aWtMMWdoRV9QVjZ5VmctZXgwNENvaDlsV0VHMzFvM2tMOWF1SXVDNA?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "India and Belgium elevate relations to a Strategic Partnership, while maritime security in the Bab-el-Mandeb worsens after a commercial tanker is sunk off Djibouti."
+  "summary": "Israel expresses regret after shelling a United Nations facility in southern Syria, Canada accuses Iran of consulate attacks, and election results are reported in Dominica and The Gambia."
  },
  "relations": {
   "DNK-USA": {
@@ -2236,9 +2231,9 @@
    "a": "ISR",
    "b": "SYR",
    "s": "T",
-   "note": "Tensions remain high as Israeli forces intensify incursions in southern Syria's Quneitra, drawing condemnation from Damascus.",
-   "updated": "2026-10-07",
-   "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81MWtRYlZGWmhtenNxZkQxeWZUWHpZeVBkbVZzYlBzUkFkcWpHaTFLd0s4ck90OG1qdXJqM3hBMW9XYVFJcVgtX1FkUGt1bnpwMXhUMXVRZXlkMElBdTNJVmtrdjJvWHFkdHlFbzNMellhWmFpNjdienZ2Z2VSbnM?oc=5"
+   "note": "Tensions flare as an Israeli shell hits a United Nations (UN) facility in southern Syria, killing four peacekeepers unintentionally.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObVRvSjRSbWE1YjkyazR6Q2NVQ2djbWhSZ3RQeDc3THZPbF90MjRJNTYwNGVYTkRVWGF6dFVQN2NHS0FaTmxyQlNRbC1RM0oyZ2ZSNHZIM0lodmNiUzJ3S2hLdXlOR3BHdmhUT1BHbUhlTXRRV3BveXRsYzZwczZYOWVNNTU2U2YzRWV5a0o2ZDNYSDR5T0xqSGVBVUpOdHo2bndDVk1SbU5VY2dqVUoyRW8zcUNNeV83NW43T080YjFYTUFXNVZKdG1Fcy1zNVk5aUE?oc=5"
   },
   "JPN-RUS": {
    "a": "JPN",
@@ -3116,9 +3111,9 @@
    "a": "CAN",
    "b": "IRN",
    "s": "T",
-   "note": "Canada reimposes sanctions on 11 Iranian state entities, including oil and banking firms, over nuclear non-proliferation violations.",
-   "updated": "2026-11-10",
-   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQS0luay16UWNheHZPMTBhd2t3dElEdmRTMFBKYU9ZZVpkOWRKX2M2SXFJWkJ1NjQ5aDNwRjFtMFJ5MWV0S1UwY085Zkk0S1NhN2FoUjJiQzN4ZzVHRU1zQ3R0RmFYYzZrMW05ZGZvT1BmTnlzLXF2TE1qenV3OEp0WEFITTF4UF9FcGFLSDZUSDRVdjRTdlBRWjVQclBPUGNhOGdLeDNPUmtpUlF3bWFkUVVSU3B6bGJXR3pJcGVoN1hKdldodUHSAcsBQVVfeXFMTXA1UG5RS0JHNmtRUTZiamk5WkRJYnRqVV9GM3NTbVJkWGVBNi1aeTdkaUl0SjFadkV1OEc4OWN0dmxUc1V4TFMzM252aVotSHBZcWhmaUtrUkkwUmw3czcydzZjbldTMEdZSU9RTG9EZFJRbzl5cmJpeXJnX1liU0xnZV9tNUU2aDZ5LW9HTU40NkFvb0F4LW9SYWVjVUVZTW5yaVhuWWJ1Rkw0YjNYcmxzTHE0bzFPaVVyZ1lHVjJ2VjloSzZyYklKN3c?oc=5"
+   "note": "Canada accuses Iran of involvement in attacks targeting a United States (US) consulate and Jewish sites in Canada.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQUTFQMllGSHZReE52aGRBMEtqX2JncVdvVWtHNURtMWQtWTVHVDZISmctTkMzQmZtYXA0RVhvVFBzRUZ4Tko2NEx3LXd4Y2hWR3Z3bE1vRE9zRzJ2ZXluUlRMeERKSGo1Z2VQMF9ORkJ1aFBreHVLTWlsWjVJeVR0RVUxQnlzdm1QZ2N2b004QllYM0FGcjIwdFF30gGYAUFVX3lxTE90T1laWFJ0MHJaZWx6OVhmdmhlMGdtRkZ0azRLYjNkMUtHWjRGTnNXeGR4cDRHYjVYN2FCNWI3RUI3Yk9mdTNUbWFvTTBRbVVmb0JCamhlTG9IS0cyZnFBOWwyRF8yWEhTN3ZUZ0pwV21FaXRKd0NfeDh3OWh4RFZqckI0STZGN3BZZnJFb2hQTjhKZEZ1Szdo?oc=5"
   },
   "DNK-UKR": {
    "a": "DNK",
@@ -4249,7 +4244,7 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "Baloch militants ambush a military convoy killing eight soldiers, following the Reko Diq mine attack and cross-border Afghan strikes.",
+   "d": "Baloch militants kill ten civilians and a soldier in Balochistan following previous mine ambushes and cross-border tension.",
    "c": [
     "PAK",
     "IRN",
@@ -4260,8 +4255,8 @@
     "ZAF",
     "IND"
    ],
-   "updated": "2026-12-12",
-   "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLXpHSVQ2TzY2R21zM3NtSG5ldGNubmltc1BOdlAxOHBYanJjTmxYZWU5amhkYm84NVU5dE1fLWp5Q05GcFV5dmFHaGE4MGdCa2JvWVEzMFlmaWJrdklwMTBCS2hxZU5qdDFtblJFS0YwbUJHeW56NzZGSDhhSm5yN2M2ZW52cWl3a0xETW1ueXNRRk81TGx6SFNnMTd1MnQwVXJEdU42S2ZVdjNUc21ucHFsekFJWHUtU2dKbEVLdVVCaWYybVYxRDE5cWJqei1oVWt6QUN1c3dRZVZ6WkpzZ3NEY3JaMTNQRjBV0gHwAUFVX3lxTE1jTXZ5U0NsNFhHZ3Iwb0QySnBmS2d0NEV2OWlleF9lUkdhbnVtSWJZaHB3NnhaVVZOLThRTDRNN01rcmNWRjZxN3lNd2hUNzdoOVlYckxzRFV6Q2FuYjVoOWFFaEhyTWxnTk1EZzRRMVd5ajduWUdiRE5IdFJGOFZqWmthZ1BJTWZmc1NXamRWQ19fclE5dUtmcC1HV2RWVFM5cW96N2NsUWtyeHc1ZGtOdlNRakxjWHVkdHQ3QUszakhOQ25iZXBNc1FkUVVoVlVOcVU5b1hwT1dXbjZjSFJkRS1vZElQLXVpQ2txbElacw?oc=5"
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fNFRtNGlnNGppbkFnOHhSdVlOdlg5R1pudlFWWGRnSC1ZRW11a29MT1pkT19JeTBsUHBBdEVQNVhMMVNpSWoydHByaw?oc=5"
   },
   "al-shabaab": {
    "t": "security",
@@ -4791,10 +4786,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026",
+   "lastelec": "presidential, December 2026, Adama Barrow",
    "nextelec": "presidential, December 2026",
-   "updated": "2026-12-16",
-   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVURQbXFuaHhNNWxKdmhOY0dqT0Rab1djai1GOU9ZMUxpbDNfOTVfV0dIWDV0RldQSHA2dF9raHpaMGpydE0tNEpVbFJSaUtYMXM2M1prSFktX3BlbjFUQVZmYmdhc1gxRC1mY0ZhZXY2QTFuWjRUdWsybDZHbmh5QkhkNWREcEd2TEVrLTNvbWxhRVNRaHZEY2hPTnhseVpodWUtWXR1clZkRmk4dmV3ZWppeE1DNnNMdkow?oc=5"
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQW8zTWk1bWJ1dld5S3ZRX1JQTW11ZE5jalM0Vkp0MlZ0aDI4aG9aSXl5OTBOSE9zbEgwUzBsUzEtQlBobUY3WnFmcTJYczNGOGt1UnE5dnBMZEU0LUF4SF91cHh0QW45NjFUQTA3cjJZMXVibzFBTEUza0Jzam1QNER5T084aUd1Nk1LV1FQNA?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -4810,8 +4805,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-15",
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5",
+   "lastelec": "general, December 2026, Roosevelt Skerrit (Dominica Labour Party)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
