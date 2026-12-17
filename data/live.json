@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-17T11:32:14Z",
+  "lastRun": "2026-12-17T20:53:57Z",
   "log": [
    {
     "date": "2026-12-17",
@@ -49,6 +49,31 @@
       "label": "Dominica",
       "change": "Roosevelt Skerrit's DLP wins general election",
       "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5"
+     },
+     {
+      "label": "United Arab Emirates–Somaliland",
+      "change": "Normal → Partner: UAE appoints official representative in Somaliland",
+      "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEpTRVVERUNNVWk1UFZQZ09ERDRDTmk2ZUtvZ0ZEQ1pVNXc3X0s1NGRLbHBuaTZ4RWRTanJQTDB4MXU2RzlnTHNpSE1NdlQzdURGSEM2b29TR0poMjhtTUpSRHhkcFdGTFUtM21hZ2FobklvYXZpbGlJdUg2RG5ZRHM0WDZxSFAwMlk2QUVyUFRNZGNMZmc2ckx6bGZua1htMWRoLTI0ZnZnZHFmS1VWbEl5SHkwSDhKZWM4TnRRWkJDUGt2UUxockZkellmc1ZFQmFrM0JR?oc=5"
+     },
+     {
+      "label": "South Korea–Peru",
+      "change": "Normal → Partner: Agreement on joint submarine development and mineral supply",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOb09RbTFYSjdUbGF3R1E4RTB0VEVzMEttdmV6bjhXTE5QYVd1S2NfdVpvd3oxbjdtdF9jZXdzMWRabl80NVBubl9ZcVBfbHY0Q0txNk0yaUdsTmZmNVB4NzJHQW1jWFM4WWZZZElB?oc=5"
+     },
+     {
+      "label": "United Arab Emirates–Somalia",
+      "change": "Hostile: Somalia officially condemns UAE envoy placement in Somaliland",
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEN1SGxUWWRUNmZubTdXRFY1Nk5PNjJQZlBKNjI3ZGNHYVlXOHZWQ2lQR2llc21zRU84aFlRdGlHWWx1YjlMaE1ZV2VwWEpYUDdJXzJ0bDkxdTRpV1BLenItcGlMMlg5bE5PbncwMkpqQlNNZjBPdWhUVnplRnBMRXNqZzhXTXJiQ3VkTjBjbnU0N1k2S3FvMVlKV05JSUc5TzJjVWVLQjJZWUpUa2N2TnFSd2liNWRXY2hPNGNlYw?oc=5"
+     },
+     {
+      "label": "Bangladesh–India",
+      "change": "Tense: Bilateral negotiations open for Ganges Water Treaty renewal",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Iei1GX1M4eUVuYUxZcE1ZTU1nWHhqZWJzcVpEYmFmTDcwR3RRd0xYQ3VxZzBMMFdRZkhRNGxlbkFrNEdxSHo4MVJFb0laZTk1RnFsaVZjMTVSMEVNdWNLejNHZW9mbUU1Sm9XUVR3?oc=5"
+     },
+     {
+      "label": "Armenia–Türkiye",
+      "change": "Tense: Roadmap agreed to reopen border under TRIPP accords",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVl0YW50NjQ3Uk02ZVlrMzNFN3VCdEtPbTh3cmh1MG1rUG11SG1ha1FfcnItekM2Nkw3MnJLdlc2aGxOWmY4bWtQbVdFLTNnRFJENlAydU1saXllVThaQUpoUXFsQ2JLRUNOay1vcXVFWENwTUNFYllqdGhqcHFCcVN2dWYzVzZlajBSdk1feTZFRFpTMHV2TTBTTTYtdjZsSjJGd2p6XzNRcWk2Nm4tdG5EWWEtWmM?oc=5"
      }
     ]
    },
@@ -1508,7 +1533,7 @@
     ]
    }
   ],
-  "summary": "Armenia and the UAE prepare a defence cooperation agreement, Colombia and the United States conclude reciprocal trade talks, and Dominica holds general elections."
+  "summary": "Updates highlight UAE diplomatic representation in Somaliland, South Korea-Peru defense expansion, and renewed Houthi strikes on Red Sea shipping."
  },
  "relations": {
   "DNK-USA": {
@@ -1707,9 +1732,9 @@
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Tensions escalate as Bangladesh downs an unidentified object amid airspace disputes and the lapse of the Ganges Water Treaty.",
-   "updated": "2026-12-12",
-   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRmk4enRCTFV4Z3dkVnFFbzZsa3JvbzJSUURQelJ0UTNYOE5POFY5bXBROE5mOHJuaUFPcl92anBQdzlCNEwwcXVyWmswUjk2UEFFaHZYZFZqR1N1YkpGMzVyaDB2Mzl0VnFISU14eHlWdGxtZ25RSy1ibUhWMWdiREd2WDhGNFo3YW5wRWpTdTVSWVFsZ1MwVWtVa0JmRDdSZDFvb21EU3ktblh3eWphOHhpVUlIbHVjc1pScks4Z05wMHZqdm12NnFiOXLSAdIBQVVfeXFMT1VmSUFDQ3c1azJDSml1alpNWXRWbTNZemM5U2VkaENOREJjV1djc2VIUWF4MjZuU1A2ekZmYUtpdFpjOWlLUFF1VTNKcjZZRFhNT1hUN2pKRGVtcGlCZFl1Y1gwaF9FbE9sUFJPMm13dHgtV1R3MnptQmdub0N1SUcza0tFejUxY2JPc2VTcWJ0R1pjQUVhMWd4S1dlU0pQRTR0ZS1lcmxqaU5ZMkhGUjdoS1FycFdGMDZydk9FZjJyMkVwRkh2N21BaElxZEhDdjVB?oc=5"
+   "note": "Bangladesh and India open talks on renewing the Ganges Water Treaty while addressing recent airspace tensions.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Iei1GX1M4eUVuYUxZcE1ZTU1nWHhqZWJzcVpEYmFmTDcwR3RRd0xYQ3VxZzBMMFdRZkhRNGxlbkFrNEdxSHo4MVJFb0laZTk1RnFsaVZjMTVSMEVNdWNLejNHZW9mbUU1Sm9XUVR3?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -2067,9 +2092,9 @@
    "a": "ARE",
    "b": "SOM",
    "s": "H",
-   "note": "Hostilities deepen as Somalia accuses the UAE (United Arab Emirates) of financing armed groups to destabilise the federal government.",
-   "updated": "2026-12-11",
-   "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZWkd2RFc0d21YRjA3dkdGMmM1ZTNNWnd3T3VVU2dxdDZPVy1fakw4Znk4Q3hVaXNBZEZQNDU2SDNfM2FJOFAtTGdPNTQ5ZWZfQ2c?oc=5"
+   "note": "Somalia condemns the UAE (United Arab Emirates) for appointing a diplomatic representative to Somaliland.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWEN1SGxUWWRUNmZubTdXRFY1Nk5PNjJQZlBKNjI3ZGNHYVlXOHZWQ2lQR2llc21zRU84aFlRdGlHWWx1YjlMaE1ZV2VwWEpYUDdJXzJ0bDkxdTRpV1BLenItcGlMMlg5bE5PbncwMkpqQlNNZjBPdWhUVnplRnBMRXNqZzhXTXJiQ3VkTjBjbnU0N1k2S3FvMVlKV05JSUc5TzJjVWVLQjJZWUpUa2N2TnFSd2liNWRXY2hPNGNlYw?oc=5"
   },
   "PAK-TUR": {
    "a": "PAK",
@@ -2467,9 +2492,9 @@
    "a": "ARM",
    "b": "TUR",
    "s": "T",
-   "note": "Armenia and Türkiye transition to direct customs clearance for mutual trade and plan to restore the Ani border bridge.",
-   "updated": "2026-11-05",
-   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPLXRkR3FTUjhOcTJWNUNldDl3OEpMWC11dWZLS2FKYV90ZDNiQXVyWV9GMV9VdWFYcFBZX2Q4a25FY3E2WnJlUFczaTUta1dCTmJ1U0ZFMFlVMkVUak9NUE5DOU5oSGtnb2hSOW1rRmFBS1hDdDFLN0hYVTlMWTM5ejhncTJOaTE5MUF0M3JuSVVoaUpRQXYwXzM4R1R6SW1UU0wydy13UVFYU0pTR3oyc2lVcXliWU1PS2dUSHJCMUI1QQ?oc=5"
+   "note": "Armenia and Türkiye agree on a roadmap to reopen their land border under the TRIPP (Transit Route) accords.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdVl0YW50NjQ3Uk02ZVlrMzNFN3VCdEtPbTh3cmh1MG1rUG11SG1ha1FfcnItekM2Nkw3MnJLdlc2aGxOWmY4bWtQbVdFLTNnRFJENlAydU1saXllVThaQUpoUXFsQ2JLRUNOay1vcXVFWENwTUNFYllqdGhqcHFCcVN2dWYzVzZlajBSdk1feTZFRFpTMHV2TTBTTTYtdjZsSjJGd2p6XzNRcWk2Nm4tdG5EWWEtWmM?oc=5"
   },
   "CHN-PRK": {
    "a": "CHN",
@@ -4054,6 +4079,22 @@
    "note": "Germany approves a record €7 billion missile defence procurement deal with Israel's Elbit Systems.",
    "updated": "2026-12-17",
    "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQakRyU0JnRzBVVkpOV2FDRXhJckcyV19qdXJrbW1JUnkxUHFFdVlpd0J2US0wS2FmVzVjWWZMZ2ZiOVp4QUpHUjNxT0RBRWRrekd1VUxJWTVOejFnYTRPeTkyMUIyS1VxT3VCLWM3U3lUOHEzeFJqb19fd1M2THlvMXJwSVVPaEhYNWRzV2hoaUlLSUlCYUVHTzJHOW1LYjJVZGc?oc=5"
+  },
+  "ARE-SOL": {
+   "a": "ARE",
+   "b": "SOL",
+   "s": "F",
+   "note": "The UAE (United Arab Emirates) appoints an envoy to Somaliland, establishing formal diplomatic representation in Hargeisa.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQeEpTRVVERUNNVWk1UFZQZ09ERDRDTmk2ZUtvZ0ZEQ1pVNXc3X0s1NGRLbHBuaTZ4RWRTanJQTDB4MXU2RzlnTHNpSE1NdlQzdURGSEM2b29TR0poMjhtTUpSRHhkcFdGTFUtM21hZ2FobklvYXZpbGlJdUg2RG5ZRHM0WDZxSFAwMlk2QUVyUFRNZGNMZmc2ckx6bGZua1htMWRoLTI0ZnZnZHFmS1VWbEl5SHkwSDhKZWM4TnRRWkJDUGt2UUxockZkellmc1ZFQmFrM0JR?oc=5"
+  },
+  "KOR-PER": {
+   "a": "KOR",
+   "b": "PER",
+   "s": "F",
+   "note": "South Korea and Peru expand defence and economic ties, initiating joint submarine development and critical mineral deals.",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOb09RbTFYSjdUbGF3R1E4RTB0VEVzMEttdmV6bjhXTE5QYVd1S2NfdVpvd3oxbjdtdF9jZXdzMWRabl80NVBubl9ZcVBfbHY0Q0txNk0yaUdsTmZmNVB4NzJHQW1jWFM4WWZZZElB?oc=5"
   }
  },
  "threads": {
@@ -4073,9 +4114,9 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi projectile strikes sink an oil tanker off Djibouti and hit a Jazan power plant, sustaining Red Sea shipping risks and regional escalation.",
+   "d": "Houthi missile strikes sink an oil tanker off Djibouti and strike a Saudi power plant, sustaining Red Sea maritime and security risks.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQaGpzX2pRekVWOURPV0dvTVo1YjBZLXg5bDdRQ2hPZWYzcm9FZW15V00yQ0tGYWxqdVY4Tkp3clB2U0plS2pRLXAtS1ZOT01WaWhUQi1SUFB0OEVuTWdMMW9LSzBzeDh2dlZzR2dRX3NMQmRZMXoxWUY2eFdKVWZSZFhrQ2gwYV9QRmNTZ0dsVDR0WVFib01sZ21RcWp1bmRLSTdSNlAxMGlpZXBkbmdqQ1hpZEVqRHc?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXUtMGxpTFc1QURpQU1Xel9QcEVycWlHU2ZhSGdOOHM1dmdnc1pQdmlPSXhlZVZLWXRQdlFaSGJlcmFMMlE0ZHVYSC1PVEJDMFMxUmI3aUdFLThZX18xMlRlbW5ZUTRfc0lQcXdJS0JBdGthNzd4aUIzdVdUQmloU3NVdzVfMzMzWU5rc25EYTNWTGVsRHVTaEtUczNMbmZORTlrcmR5a0hycTBhV2Y0M1luLTkyUUQzdWpwZVpXbw?oc=5",
    "t": "security",
    "updated": "2026-12-17"
   },
@@ -4374,11 +4415,11 @@
  },
  "pois": {
   "bab-el-mandeb": {
-   "d": "A commercial tanker sinks off the coast of Djibouti following a missile attack, leaving multiple casualties amid Red Sea shipping risks.",
+   "d": "The Saudi-linked oil tanker MT Lilac sinks off Djibouti following a Houthi missile strike, leaving seafarers missing.",
    "n": "Bab-el-Mandeb",
-   "s": "Tanker sunk in projectile strike",
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWVVtWTVsQmxZWlpTeWliVUlDNFZEYUV4amhSX3kxZnFTUmdjRGZYYkpiLVhxR0c1Wm9yVThycElUNFhGeEhBQkdwVkhDdnMxb1U3Z2EwYlRkal9hTWRYUlJPbTk4eFFpTXBSMjZCTGsyelNoSVZQbGVjSUhocXJVOHF1WnNIcWhQWXZtRlkzdkpVNVctZ0ZaTEN5TUxqejVrN0Zn?oc=5",
-   "updated": "2026-12-16",
+   "s": "Tanker MT Lilac sunk in strike",
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYUlFN0tRMkxzRU5EWmhvQnVlMVBOeHVqejgwNDZaeXRxeTBWcDVBUGplVWJfTDZWaFVJZnRaQjFNRWRsRU43ejZMMUxwejBHYlptNVNXU3d5b09vTUI0ZW11X0c5MEpnZk95UkhZRkdwQkV2b0VXREZEb3ZyT09HU1B0NVNCVnRVN05RUnJHdzFfMldFM3FIeXhQZUlmT05SU2J3NDVqUmxoY3dZWEE?oc=5",
+   "updated": "2026-12-17",
    "t": "strait",
    "lat": 12.6,
    "lng": 43.3,
@@ -4842,8 +4883,8 @@
   "DMA": {
    "nextelec": "general, December 2026",
    "updated": "2026-12-17",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit (DLP)"
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3JfUkhEMURDc0RjaDM4azI4cTAwb3dRZUt1VjVoYlFXYTBsWmlfblN5NmpYQThNeXppN3luT1Y1WnpxYl9vUGV2VU84UUx6ZHV2dGlVUGh2RjdfOV9BWGs4Z2pXNHlYLXA2a3RNR2R2UVlvZjVsSW0tY3lWT2ozTFRjZHBuX3I2eER3MlZmNElPcEtFR2c?oc=5",
+   "lastelec": "general, December 2026, Roosevelt Skerrit"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -4907,6 +4948,11 @@
    "nextelec": "parliamentary, Spring 2027",
    "updated": "2026-12-16",
    "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU09MQ01vVEJZOUNxWVhiOFl4dWY1SnFUcFNzRnlTU04wUno3dl9HVERKM2k3aDJRNHA5SWgtZ29TS04wa3V6ZnA1WkhrYk1kYTdQOTN6RnhxcnVGc0dQRG5yOW9IVHZlLWpmOEVEanNQcVlnQUc0UEZqTFhOMzBuWEtpa0ZBOF9fdjFGT01UcHlUSHNGTVVtaGlkSmdQMDZCcGpMZnp0ODM?oc=5"
+  },
+  "ARG": {
+   "nextelec": "presidential, October 2027",
+   "updated": "2026-12-17",
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   }
  }
 }
