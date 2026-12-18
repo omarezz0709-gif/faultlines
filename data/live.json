@@ -1,7 +1,22 @@
 {
  "meta": {
-  "lastRun": "2026-12-17T20:53:57Z",
+  "lastRun": "2026-12-18T01:11:06Z",
   "log": [
+   {
+    "date": "2026-12-18",
+    "items": [
+     {
+      "label": "Japan–Taiwan",
+      "change": "Partner: refreshed note following signature of bilateral economic framework agreement",
+      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRG1wNnphdUplYVJfbkpjMTREdE1xOVdMSzFSbmFtUjFjem9XdWpHNEpEakNZbTRKazBqZFFyU2FWdmotSXk5MWx6cTJBbDJXU3Y2dk1OTVpVd3FvMEtNTFU4ZDJZbWlJck55VzlRdkZtMmtYMFZ1MEhjZ1Q2Q1VGUEZxeHhkaWNvX2JPd2xUOG4?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Politics: Roosevelt Skerrit re-elected in December 2026 general election",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3JfUkhEMURDc0RjaDM4azI4cTAwb3dRZUt1VjVoYlFXYTBsWmlfblN5NmpYQThNeXppN3luT1Y1WnpxYl9vUGV2VU84UUx6ZHV2dGlVUGh2RjdfOV9BWGs4Z2pXNHlYLXA2a3RNR2R2UVlvZjVsSW0tY3lWT2ozTFRjZHBuX3I2eER3MlZmNElPcEtFR2c?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-17",
     "items": [
@@ -1506,34 +1521,9 @@
       "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2xkNVVELTN0S3V5dEFLcVBOb2hOV3cxSVNjdFZMc2tHVGQ4RWVFY2hSTnlsSFBrTjkxSFdlZHVEZmVkLUxhMHBjRkc1ZWdiTURGUnhITm4zTHpkSExWaXQ4ZkZQNWtyLTZHUVRyZkRIek9iZGRyS2l0Q0ZXMEdmQzNIQTZ0OExZMUtxdFpkS1BabHQtSzRXS0Y2bEtoNzVOZzVNVGh6QlZQVW8wbkpYc1cybHNWaF9IYXBn?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-18",
-    "items": [
-     {
-      "label": "Australia–Israel",
-      "change": "Normal → Tense: sanctions imposed over West Bank settlement expansion",
-      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQkJmLU9rUkxyNm9QWWVkdzMxcHdNQjk5X294R2FEU3BubXctLXpwUkFwVnRlUXdJQ2owRUtjRV84LVZVb3NBMUIxTVA2aUpsalFsRnVLV20yOGZuY1BXR2pqM2JzeUh3R2o3WDkwVTd1WWo3d2N5RFQ5RVZkTlRTVUFreHh0NklKVmxFeURpT09naXVhMjV6RE1kT2VTWm1fNEZDVTdaRmdsZnp4Xy1QRFl3SEczSGs?oc=5"
-     },
-     {
-      "label": "United States–Venezuela",
-      "change": "Hostile → Partner: US and Venezuela sign a military cooperation agreement during a visit to Caracas",
-      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObXFkV0ZKb3F4WWpRSDg3R2VOckRhdTFGYjB2UllyOGtlakhZMFJZQkQ2UEw5Qk5MdWFIbkhrcU1RYVREU0wzb0RWR0ZTaTViT1NxeXhrWWo4dUNGVkVLLWllZmJSMGx6dUo4dGoydTNmNFItaC1LSDZmZTdoMS16XzNhNEU3TVpmQ056RXpEUTNka3VPdXc1MA?oc=5"
-     },
-     {
-      "label": "Iran–Kuwait",
-      "change": "Normal → Tense: Iran conducts drone strikes targeting US air base in Kuwait",
-      "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPdGl0X3ZfazlwMHhRbE1KOFlmRFhKQkV6eDJ1a2pKWU5fZFlXOFBRTVdTUE5fc2tVMlgxd01NQnhUUkEyMVJzTHdVOThnV2NBYk4teWRnV0pwN2Vsd1N5OFU3blhDWEQ1SWl5amtPVllGR1YtcFJmalcwdmh2R0ZxRXg1WU4wSU5qRWZuaXl6d2I5ZDMyX1d3WXc5WTRPSUxVQXVuRGtNWDdXRkwtTDA5TEpsdVhvZkcxR3ZLcHhPT1lZUUJlY3NpSDlMQk1PYzdxS1NwTXFXVTN6R3lNM3Z6MHZqT3Z0RnZIR1E?oc=5"
-     },
-     {
-      "label": "Dominica",
-      "change": "General election set for December 16, 2026",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYW9oY2tXcm9BNlJmS1JheVQxMTUxZ3JYRl9oZmg3eGVhR0pod3pXOTVQNVp4ZVhHWU0wMUlac0xkQXZFcEYxeEM5MTlfMWs0TjJVVW93WXJnM1JNdlZnUWpvYUY4ZEtkWlFIcU5ZSldLTzJ3a0Y5LU5ILWUzYW45dGxZZjJHY01XdE1YYktB?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Updates highlight UAE diplomatic representation in Somaliland, South Korea-Peru defense expansion, and renewed Houthi strikes on Red Sea shipping."
+  "summary": "Dominica holds general elections re-electing Prime Minister Roosevelt Skerrit, while Japan and Taiwan sign a bilateral economic framework agreement."
  },
  "relations": {
   "DNK-USA": {
@@ -4095,6 +4085,14 @@
    "note": "South Korea and Peru expand defence and economic ties, initiating joint submarine development and critical mineral deals.",
    "updated": "2026-12-17",
    "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBOb09RbTFYSjdUbGF3R1E4RTB0VEVzMEttdmV6bjhXTE5QYVd1S2NfdVpvd3oxbjdtdF9jZXdzMWRabl80NVBubl9ZcVBfbHY0Q0txNk0yaUdsTmZmNVB4NzJHQW1jWFM4WWZZZElB?oc=5"
+  },
+  "JPN-TWN": {
+   "a": "JPN",
+   "b": "TWN",
+   "s": "F",
+   "note": "Japan and Taiwan sign a bilateral economic framework agreement, prompting diplomatic protests from China.",
+   "updated": "2026-12-18",
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRG1wNnphdUplYVJfbkpjMTREdE1xOVdMSzFSbmFtUjFjem9XdWpHNEpEakNZbTRKazBqZFFyU2FWdmotSXk5MWx6cTJBbDJXU3Y2dk1OTVpVd3FvMEtNTFU4ZDJZbWlJck55VzlRdkZtMmtYMFZ1MEhjZ1Q2Q1VGUEZxeHhkaWNvX2JPd2xUOG4?oc=5"
   }
  },
  "threads": {
@@ -4882,9 +4880,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-17",
+   "updated": "2026-12-18",
    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3JfUkhEMURDc0RjaDM4azI4cTAwb3dRZUt1VjVoYlFXYTBsWmlfblN5NmpYQThNeXppN3luT1Y1WnpxYl9vUGV2VU84UUx6ZHV2dGlVUGh2RjdfOV9BWGs4Z2pXNHlYLXA2a3RNR2R2UVlvZjVsSW0tY3lWT2ozTFRjZHBuX3I2eER3MlZmNElPcEtFR2c?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit"
+   "lastelec": "general, December 2026, Roosevelt Skerrit (Dominica Labour Party)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
