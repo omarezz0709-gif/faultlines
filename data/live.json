@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-18T01:11:06Z",
+  "lastRun": "2026-12-18T11:00:56Z",
   "log": [
    {
     "date": "2026-12-18",
@@ -12,8 +12,18 @@
      },
      {
       "label": "Dominica",
-      "change": "Politics: Roosevelt Skerrit re-elected in December 2026 general election",
-      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3JfUkhEMURDc0RjaDM4azI4cTAwb3dRZUt1VjVoYlFXYTBsWmlfblN5NmpYQThNeXppN3luT1Y1WnpxYl9vUGV2VU84UUx6ZHV2dGlVUGh2RjdfOV9BWGs4Z2pXNHlYLXA2a3RNR2R2UVlvZjVsSW0tY3lWT2ozTFRjZHBuX3I2eER3MlZmNElPcEtFR2c?oc=5"
+      "change": "Elections: Prime Minister Roosevelt Skerrit's Labour Party secures victory in general election",
+      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYXVtVFZqRWJ6WmhmRVYwT1p3Z0ZfZGVpWTFSeldHb3ZuMzVWZi14UHdPRW51cHB2aWZaUHh5bFdBcllPdnhVUHlOTHBPb3o3N2hsTWZvM3RfWXd6R1dvcjRFMzRsRlNLNUpDYWQxMnBIRW41MTFXZVBwVW5qelloWmxrZHplSDY0bmF6QzMwQThUNVJIdGZxcldhTGd0clZ1RFJ2dUFjRG5GSnRWU0tXRTF3Q3BJclhBY1VXaGE3WGF6LWxiSjFZb2w1TQ?oc=5"
+     },
+     {
+      "label": "Fiji",
+      "change": "Elections: General election and constitutional referendum scheduled for 3 February 2027",
+      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFobll2ckdhSEtnYzhFVEVjWGFjU0Y2YzRoWWdqYTVaWlJRMDZrUDZlb3Etb2NNdzJOa2Z6YUlGZ3NyM1RwVnpQbVY2OVl6dlVOTDAxRkJQMTVCQ1RnUTRmM1hLTkV4YjNsNGpJWkhLNGNxendyS3NLenV6T3hCRHdMVEoyT1RQOVBjV0pPaVFJdkZkNFViNnZCVDJpUnpPSkZVSTAtTjVtWHNs?oc=5"
+     },
+     {
+      "label": "Bangladesh–India",
+      "change": "Note refreshed: Dhaka and New Delhi resume high-level diplomatic talks ahead of PM Rahman's visit",
+      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWxVXzlHODJVMHhQVlRmc3AtLUQ2THVpYlEzZ1NPTEpuajlXV0RfNDNwOFMzOUhXNUs2ZEk3QkRNcWl1QlpkTGFpWmhXV09STUJIWTREbF9CLWNWbWdMTHNOcGVmQWtlSk1wenZYUW1UZ0w5TXJMOWhRSVd6d180eE1ja3ZMRHRyckxqUVhTOHRjalFtendkSFlfZ1FsY3owN2JvQkJyT016XzRP0gGyAUFVX3lxTFBEOFJBeWJtc1R5YTEyZmM4Qm5HX0hQTkNOUHNuMnhic1hhbmEyM0ExRTktRDRvWnUzMExqUTJyWkduMHdGTnlKRkRIRDV5SzlLWDlDYXRFZmRuMW5UTFYzSG1td3BXVVpBT3I1bFNxMWVIVjlmTm0wRjNvTE5xOHdZTW9lajNKTGk1eG9oR1NCTEdmaVpPdFlrakRIcEtlRDBMNVdhdEVleTBMeXBGaGtRQlE?oc=5"
      }
     ]
    },
@@ -1523,7 +1533,7 @@
     ]
    }
   ],
-  "summary": "Dominica holds general elections re-electing Prime Minister Roosevelt Skerrit, while Japan and Taiwan sign a bilateral economic framework agreement."
+  "summary": "Dominica holds national elections as Prime Minister Roosevelt Skerrit secures victory, while Fiji schedules its next election for February 2027 and Ukraine targets the Kerch Strait bridge."
  },
  "relations": {
   "DNK-USA": {
@@ -1722,9 +1732,9 @@
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Bangladesh and India open talks on renewing the Ganges Water Treaty while addressing recent airspace tensions.",
-   "updated": "2026-12-17",
-   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Iei1GX1M4eUVuYUxZcE1ZTU1nWHhqZWJzcVpEYmFmTDcwR3RRd0xYQ3VxZzBMMFdRZkhRNGxlbkFrNEdxSHo4MVJFb0laZTk1RnFsaVZjMTVSMEVNdWNLejNHZW9mbUU1Sm9XUVR3?oc=5"
+   "note": "Bangladesh and India revive high-level dialogue as both sides prepare for a planned visit by Prime Minister Tarique Rahman.",
+   "updated": "2026-12-18",
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWxVXzlHODJVMHhQVlRmc3AtLUQ2THVpYlEzZ1NPTEpuajlXV0RfNDNwOFMzOUhXNUs2ZEk3QkRNcWl1QlpkTGFpWmhXV09STUJIWTREbF9CLWNWbWdMTHNOcGVmQWtlSk1wenZYUW1UZ0w5TXJMOWhRSVd6d180eE1ja3ZMRHRyckxqUVhTOHRjalFtendkSFlfZ1FsY3owN2JvQkJyT016XzRP0gGyAUFVX3lxTFBEOFJBeWJtc1R5YTEyZmM4Qm5HX0hQTkNOUHNuMnhic1hhbmEyM0ExRTktRDRvWnUzMExqUTJyWkduMHdGTnlKRkRIRDV5SzlLWDlDYXRFZmRuMW5UTFYzSG1td3BXVVpBT3I1bFNxMWVIVjlmTm0wRjNvTE5xOHdZTW9lajNKTGk1eG9oR1NCTEdmaVpPdFlrakRIcEtlRDBMNVdhdEVleTBMeXBGaGtRQlE?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -4573,10 +4583,10 @@
   },
   "kerch-strait": {
    "n": "Kerch Strait",
-   "s": "Bridge traffic halted after repeated Ukrainian strikes",
-   "d": "Repeated Ukrainian strikes hit the Crimean Bridge across the Kerch Strait, interrupting rail and road transit between Russia and Crimea.",
-   "updated": "2026-11-19",
-   "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2xkNVVELTN0S3V5dEFLcVBOb2hOV3cxSVNjdFZMc2tHVGQ4RWVFY2hSTnlsSFBrTjkxSFdlZHVEZmVkLUxhMHBjRkc1ZWdiTURGUnhITm4zTHpkSExWaXQ4ZkZQNWtyLTZHUVRyZkRIek9iZGRyS2l0Q0ZXMEdmQzNIQTZ0OExZMUtxdFpkS1BabHQtSzRXS0Y2bEtoNzVOZzVNVGh6QlZQVW8wbkpYc1cybHNWaF9IYXBn?oc=5",
+   "s": "Crimean Bridge struck by Neptune missiles",
+   "d": "Ukrainian Neptune missiles strike the Crimean Bridge overnight, disrupting transport infrastructure between Russia and occupied Crimea.",
+   "updated": "2026-12-18",
+   "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xRHJjQk4wRVZsMlhHcW92TENKSzc0SjB2NGlvNmZPQzRJeWVZdkdJN0NzN2NTVWs2NzhjVHd1TUtLM01mRXpuVUxUOA?oc=5",
    "t": "strait",
    "lat": 45.3,
    "lng": 36.5,
@@ -4881,8 +4891,8 @@
   "DMA": {
    "nextelec": "general, December 2026",
    "updated": "2026-12-18",
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3JfUkhEMURDc0RjaDM4azI4cTAwb3dRZUt1VjVoYlFXYTBsWmlfblN5NmpYQThNeXppN3luT1Y1WnpxYl9vUGV2VU84UUx6ZHV2dGlVUGh2RjdfOV9BWGs4Z2pXNHlYLXA2a3RNR2R2UVlvZjVsSW0tY3lWT2ozTFRjZHBuX3I2eER3MlZmNElPcEtFR2c?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit (Dominica Labour Party)"
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYXVtVFZqRWJ6WmhmRVYwT1p3Z0ZfZGVpWTFSeldHb3ZuMzVWZi14UHdPRW51cHB2aWZaUHh5bFdBcllPdnhVUHlOTHBPb3o3N2hsTWZvM3RfWXd6R1dvcjRFMzRsRlNLNUpDYWQxMnBIRW41MTFXZVBwVW5qelloWmxrZHplSDY0bmF6QzMwQThUNVJIdGZxcldhTGd0clZ1RFJ2dUFjRG5GSnRWU0tXRTF3Q3BJclhBY1VXaGE3WGF6LWxiSjFZb2w1TQ?oc=5",
+   "lastelec": "general election, Dec 2026, Roosevelt Skerrit (Dominica Labour Party)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -4951,6 +4961,11 @@
    "nextelec": "presidential, October 2027",
    "updated": "2026-12-17",
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
+  },
+  "FJI": {
+   "nextelec": "general election and referendum, 3 Feb 2027",
+   "updated": "2026-12-18",
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFobll2ckdhSEtnYzhFVEVjWGFjU0Y2YzRoWWdqYTVaWlJRMDZrUDZlb3Etb2NNdzJOa2Z6YUlGZ3NyM1RwVnpQbVY2OVl6dlVOTDAxRkJQMTVCQ1RnUTRmM1hLTkV4YjNsNGpJWkhLNGNxendyS3NLenV6T3hCRHdMVEoyT1RQOVBjV0pPaVFJdkZkNFViNnZCVDJpUnpPSkZVSTAtTjVtWHNs?oc=5"
   }
  }
 }
