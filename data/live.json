@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-18T11:00:56Z",
+  "lastRun": "2026-12-18T20:49:35Z",
   "log": [
    {
     "date": "2026-12-18",
@@ -24,6 +24,21 @@
       "label": "Bangladesh–India",
       "change": "Note refreshed: Dhaka and New Delhi resume high-level diplomatic talks ahead of PM Rahman's visit",
       "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYWxVXzlHODJVMHhQVlRmc3AtLUQ2THVpYlEzZ1NPTEpuajlXV0RfNDNwOFMzOUhXNUs2ZEk3QkRNcWl1QlpkTGFpWmhXV09STUJIWTREbF9CLWNWbWdMTHNOcGVmQWtlSk1wenZYUW1UZ0w5TXJMOWhRSVd6d180eE1ja3ZMRHRyckxqUVhTOHRjalFtendkSFlfZ1FsY3owN2JvQkJyT016XzRP0gGyAUFVX3lxTFBEOFJBeWJtc1R5YTEyZmM4Qm5HX0hQTkNOUHNuMnhic1hhbmEyM0ExRTktRDRvWnUzMExqUTJyWkduMHdGTnlKRkRIRDV5SzlLWDlDYXRFZmRuMW5UTFYzSG1td3BXVVpBT3I1bFNxMWVIVjlmTm0wRjNvTE5xOHdZTW9lajNKTGk1eG9oR1NCTEdmaVpPdFlrakRIcEtlRDBMNVdhdEVleTBMeXBGaGtRQlE?oc=5"
+     },
+     {
+      "label": "Kenya–Somalia",
+      "change": "Normal → Tense: diplomatic rift over intelligence chief accusations and threatened trade bans",
+      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdEpJRnB3RVRhRVdGRmNZQjkzWnF4WV9sLVV0MGhhWEJySUZCNHpkR3ZKWGlOUkVIZ00xWHRxVFJIeHNnLVA5SzlSSWJjMDBTcElzeFExNmM1ZGRaNFRtY3hScGxhSWE1YWdtWGphQXFnUm5rYVpPbktfRVRWS1Qta2l0Vjc4c3h4Z1loVWlha3RNdmNPeEF5WUU4TzYyMl9vTG56YkxrZ1R6S25TTmVyNlpiaHIzbnJzTHVVQnlvZktRcXR0cFZuOFNiSk93Zw?oc=5"
+     },
+     {
+      "label": "Canada–Singapore",
+      "change": "Normal → Partner: signed bilateral Economic Partnership Framework",
+      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2d1QTh5b0ZXMXA4a2hrWEQ5MEJ5aVE4dGNfOUdnS1QzNnIzNUk1V1RQZHNHV29pRlMwaFBqU0xyZkFsS3l1MGlmMzlKam9OWXZDRkpubjdHZkp5ci14TG4zRkg3MkFtcEZuaWFtN1BpYUFMSGxISWxPSWRXcXpleWg0ZlRtMzhzU2tKN0NkZ1ZpaFJwOGl3bUhtd3FDRHowQVQtWEtHY0c1d2VFQmxUcHMxeGlDUVJ3V2hNSFJZME5RY1p2X0VuN2ZWQklWQ1U1LVFDZg?oc=5"
+     },
+     {
+      "label": "India–Mauritius",
+      "change": "Normal → Partner: expanded maritime security cooperation after joint drug seizure",
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTFiUktBT2dTd01mN3puTExsby0weENONUtDU1R3Z0wxOG8xY28yemJCNEVjSzVfaGtKa3hkdjc2cDZfUE5MS2JkZW8ycmN4TE51NU1mS0liNmZNMWxINnZ4YzZGQU9UN0FHQnNfcm1fTnQ4RmJvRjA4THhyaWVRek5IdEJRcHFWcjZUTDdlQzRBOUNYSFBHRlJXWDR6LWl6NFFZWl8yYWtoS0ZBYmotWjAwY0ctLTJnazY4VE1Eel9nM05ieF9kQUF2MHkwZ0Jwb1h1WDVNc3drVTAyTlHSAeMBQVVfeXFMT2tGbkZhdWQxV1FVVzhCNExyNHlCVEZnSkpBcFN1b2lubWdLdEV0allDck9hNUxlYW5tMDhXOHRDWEtUYURjLXhqUS01ZkQ0Vkt3UlhzUjd4aVJqZzNMZXp3RU1nUXRlclJkVkszLVVqNFlfLUZXRHB6UFZ6N2RMSTYtU0dlQ2xaeXJXMmdmSkdvTTF5UnQ1UUN6QVhGZFgyZDFPVEVxUGlMcl9Uc3FxWDloOE1pa2NKTTVNQ3R3LWZ4OXg3ZC0xRnMwVVd3bVZMMHhZeXEwREFDREY5b291T0Z5WjQ?oc=5"
      }
     ]
    },
@@ -1533,7 +1548,7 @@
     ]
    }
   ],
-  "summary": "Dominica holds national elections as Prime Minister Roosevelt Skerrit secures victory, while Fiji schedules its next election for February 2027 and Ukraine targets the Kerch Strait bridge."
+  "summary": "Tensions rise between Kenya and Somalia over intelligence allegations, while Canada and Singapore sign a new trade framework and India strengthens security ties with Mauritius."
  },
  "relations": {
   "DNK-USA": {
@@ -3899,10 +3914,10 @@
   "KEN-SOM": {
    "a": "KEN",
    "b": "SOM",
-   "s": "N",
-   "note": "Kenya and Somalia agree to open two new border posts to facilitate cross-border trade and strengthen bilateral security.",
-   "updated": "2026-12-09",
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZXItMHdDSG1JMWcwRDNHdVlaMjluaFdsTjg2eVN6aFpWcXpnNlhZTnZqVWZMV2h4Z2hDYkNXR2VKcF9OeXd1cGplSUlkcDZXZlE5di1JSDZ5OHVIZHhyV2YzZ3NUX3BlekhwNkVjNkpCaVVnd2VuZWtXLUItV3VBb1UtSzI0ZVJNak9MWHBZRkdHSnZwZjlWU21sVFRVZHdaS2dwQTcyOHNRdGpsNE9KRHRYOW5WZlE1R0NwSFN5MGZHU0k?oc=5"
+   "s": "T",
+   "note": "Tensions rise as Somalia's parliament speaker accuses Kenya's intelligence chief of sheltering Al-Shabaab and threatens trade bans.",
+   "updated": "2026-12-18",
+   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdEpJRnB3RVRhRVdGRmNZQjkzWnF4WV9sLVV0MGhhWEJySUZCNHpkR3ZKWGlOUkVIZ00xWHRxVFJIeHNnLVA5SzlSSWJjMDBTcElzeFExNmM1ZGRaNFRtY3hScGxhSWE1YWdtWGphQXFnUm5rYVpPbktfRVRWS1Qta2l0Vjc4c3h4Z1loVWlha3RNdmNPeEF5WUU4TzYyMl9vTG56YkxrZ1R6S25TTmVyNlpiaHIzbnJzTHVVQnlvZktRcXR0cFZuOFNiSk93Zw?oc=5"
   },
   "CZE-IND": {
    "a": "CZE",
@@ -4103,6 +4118,22 @@
    "note": "Japan and Taiwan sign a bilateral economic framework agreement, prompting diplomatic protests from China.",
    "updated": "2026-12-18",
    "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRG1wNnphdUplYVJfbkpjMTREdE1xOVdMSzFSbmFtUjFjem9XdWpHNEpEakNZbTRKazBqZFFyU2FWdmotSXk5MWx6cTJBbDJXU3Y2dk1OTVpVd3FvMEtNTFU4ZDJZbWlJck55VzlRdkZtMmtYMFZ1MEhjZ1Q2Q1VGUEZxeHhkaWNvX2JPd2xUOG4?oc=5"
+  },
+  "CAN-SGP": {
+   "a": "CAN",
+   "b": "SGP",
+   "s": "F",
+   "note": "Canada and Singapore sign an Economic Partnership Framework to elevate bilateral trade and investment cooperation.",
+   "updated": "2026-12-18",
+   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPd2d1QTh5b0ZXMXA4a2hrWEQ5MEJ5aVE4dGNfOUdnS1QzNnIzNUk1V1RQZHNHV29pRlMwaFBqU0xyZkFsS3l1MGlmMzlKam9OWXZDRkpubjdHZkp5ci14TG4zRkg3MkFtcEZuaWFtN1BpYUFMSGxISWxPSWRXcXpleWg0ZlRtMzhzU2tKN0NkZ1ZpaFJwOGl3bUhtd3FDRHowQVQtWEtHY0c1d2VFQmxUcHMxeGlDUVJ3V2hNSFJZME5RY1p2X0VuN2ZWQklWQ1U1LVFDZg?oc=5"
+  },
+  "IND-MUS": {
+   "a": "IND",
+   "b": "MUS",
+   "s": "F",
+   "note": "India and Mauritius strengthen maritime security ties following a successful joint naval drug interdiction operation.",
+   "updated": "2026-12-18",
+   "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTFiUktBT2dTd01mN3puTExsby0weENONUtDU1R3Z0wxOG8xY28yemJCNEVjSzVfaGtKa3hkdjc2cDZfUE5MS2JkZW8ycmN4TE51NU1mS0liNmZNMWxINnZ4YzZGQU9UN0FHQnNfcm1fTnQ4RmJvRjA4THhyaWVRek5IdEJRcHFWcjZUTDdlQzRBOUNYSFBHRlJXWDR6LWl6NFFZWl8yYWtoS0ZBYmotWjAwY0ctLTJnazY4VE1Eel9nM05ieF9kQUF2MHkwZ0Jwb1h1WDVNc3drVTAyTlHSAeMBQVVfeXFMT2tGbkZhdWQxV1FVVzhCNExyNHlCVEZnSkpBcFN1b2lubWdLdEV0allDck9hNUxlYW5tMDhXOHRDWEtUYURjLXhqUS01ZkQ0Vkt3UlhzUjd4aVJqZzNMZXp3RU1nUXRlclJkVkszLVVqNFlfLUZXRHB6UFZ6N2RMSTYtU0dlQ2xaeXJXMmdmSkdvTTF5UnQ1UUN6QVhGZFgyZDFPVEVxUGlMcl9Uc3FxWDloOE1pa2NKTTVNQ3R3LWZ4OXg3ZC0xRnMwVVd3bVZMMHhZeXEwREFDREY5b291T0Z5WjQ?oc=5"
   }
  },
  "threads": {
@@ -4346,7 +4377,7 @@
   "al-shabaab": {
    "t": "security",
    "n": "Al-Shabaab and the Horn of Africa",
-   "d": "Al-Shabaab militants stage deadly ambushes as fierce fighting breaks out in Baidoa between government and opposition forces.",
+   "d": "Al-Shabaab militants stage ambushes while diplomatic disputes flare over cross-border security accusations between Somalia and Kenya.",
    "c": [
     "SOM",
     "KEN",
@@ -4358,8 +4389,8 @@
     "TUR",
     "ARE"
    ],
-   "updated": "2026-12-08",
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLXNNeTl0TUZ6eEo0X3BQRUwtNXFmeTlwcU5fVF9YQVlqWEo2MGpjd3lvRldQTFVuUjI4ZlJTd0JsOG1vU21ldGJJMWM5ZFlGU2kwUkIwRW9kT01UeEdxSUVTbEY0Q3dPUmYwY3hUVFh5OHFoRmx0RGhVRlRRcktkNW5TQ1ExN2ZnQW5naERLaUQ0elZpTlJHZkdCclh0eFdR?oc=5"
+   "updated": "2026-12-18",
+   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdEpJRnB3RVRhRVdGRmNZQjkzWnF4WV9sLVV0MGhhWEJySUZCNHpkR3ZKWGlOUkVIZ00xWHRxVFJIeHNnLVA5SzlSSWJjMDBTcElzeFExNmM1ZGRaNFRtY3hScGxhSWE1YWdtWGphQXFnUm5rYVpPbktfRVRWS1Qta2l0Vjc4c3h4Z1loVWlha3RNdmNPeEF5WUU4TzYyMl9vTG56YkxrZ1R6S25TTmVyNlpiaHIzbnJzTHVVQnlvZktRcXR0cFZuOFNiSk93Zw?oc=5"
   },
   "atlantic-route": {
    "t": "migration",
@@ -4583,10 +4614,10 @@
   },
   "kerch-strait": {
    "n": "Kerch Strait",
-   "s": "Crimean Bridge struck by Neptune missiles",
-   "d": "Ukrainian Neptune missiles strike the Crimean Bridge overnight, disrupting transport infrastructure between Russia and occupied Crimea.",
+   "s": "Crimean Bridge targeted in new strike",
+   "d": "Ukrainian forces launch fresh missile and drone strikes targeting the Kerch Strait bridge between Russia and occupied Crimea.",
    "updated": "2026-12-18",
-   "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE8xRHJjQk4wRVZsMlhHcW92TENKSzc0SjB2NGlvNmZPQzRJeWVZdkdJN0NzN2NTVWs2NzhjVHd1TUtLM01mRXpuVUxUOA?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0zTGhqQndydTNTVzlvUGVTbndfbEh5WE1CVWNUNU82NkZHUG5GOTRpQUIzVWtwTjJEWHp4RlhzSF9UbExQd1dDVDdKNGFXN2VwODY1RnlFaFg0Qm8?oc=5",
    "t": "strait",
    "lat": 45.3,
    "lng": 36.5,
@@ -4891,8 +4922,8 @@
   "DMA": {
    "nextelec": "general, December 2026",
    "updated": "2026-12-18",
-   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYXVtVFZqRWJ6WmhmRVYwT1p3Z0ZfZGVpWTFSeldHb3ZuMzVWZi14UHdPRW51cHB2aWZaUHh5bFdBcllPdnhVUHlOTHBPb3o3N2hsTWZvM3RfWXd6R1dvcjRFMzRsRlNLNUpDYWQxMnBIRW41MTFXZVBwVW5qelloWmxrZHplSDY0bmF6QzMwQThUNVJIdGZxcldhTGd0clZ1RFJ2dUFjRG5GSnRWU0tXRTF3Q3BJclhBY1VXaGE3WGF6LWxiSjFZb2w1TQ?oc=5",
-   "lastelec": "general election, Dec 2026, Roosevelt Skerrit (Dominica Labour Party)"
+   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
+   "lastelec": "general, Dec 2026, Roosevelt Skerrit (DLP)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -4963,7 +4994,7 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general election and referendum, 3 Feb 2027",
+   "nextelec": "general, Feb 2027",
    "updated": "2026-12-18",
    "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFobll2ckdhSEtnYzhFVEVjWGFjU0Y2YzRoWWdqYTVaWlJRMDZrUDZlb3Etb2NNdzJOa2Z6YUlGZ3NyM1RwVnpQbVY2OVl6dlVOTDAxRkJQMTVCQ1RnUTRmM1hLTkV4YjNsNGpJWkhLNGNxendyS3NLenV6T3hCRHdMVEoyT1RQOVBjV0pPaVFJdkZkNFViNnZCVDJpUnpPSkZVSTAtTjVtWHNs?oc=5"
   }
