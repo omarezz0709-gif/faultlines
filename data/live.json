@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-19T10:33:13Z",
+  "lastRun": "2026-12-19T15:27:52Z",
   "log": [
    {
     "date": "2026-12-19",
@@ -59,6 +59,21 @@
       "label": "Fiji",
       "change": "Elections: general election and referendum set for 3 February 2027",
       "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFZNWXQ2WVd2WHljVFZWd2lXNEtvVUFtSG1OR1EydzdPaHNDc2ZmeGtDNl9fUDMzTkw2T04tVGFNSnhJaDFQUFVoLWJiTWEwZW5DZzExbm93ejk1V2ZvRjlnYnRrV1NkLS05em83eVJtWFZRMm1yWHRydDE3VHF0djdZR3lwcjEzdGNaNFNJZUlVZXlqd2pHWGdaZ0taRE1UMUZfZFI2Z1R3dw?oc=5"
+     },
+     {
+      "label": "Denmark–France",
+      "change": "Ally: Denmark orders $1.1 billion French SAMP/T air defense systems",
+      "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGo2RTFPa2lwNjVVWVdnbDZlN3RwZHFta1I4UERpcVdUQXNENlJ0SEh4Y0xCTkZlRG45emVsMEtXdTV6M3lsU0ViVXRMQ0dIMjVieGoxeHhOejVKMWIzc1lVckZEcFlVRFAwOXJ2UlZTTHZDYjVnVndlN1pxNUtPN3BCalpjQUhfRjFtMUNUdlRkWkh3YTFhSThqNWdiMENRMmtMNUo3eko2V3ZsT3JHX0VGd3ZOV1FHNjBSU1ZsZF9McjdhMm5hQVZQMmRzTDBfRWQzSXpILVdLaXlGZ1VKZg?oc=5"
+     },
+     {
+      "label": "Albania–Türkiye",
+      "change": "Partner: Albania and Türkiye establish joint economic body targeting $2 billion trade",
+      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2REeE5Xa3d0cllmb29MQ1JnckpuVzZNLVJ3N1NmQWhPTnA0NzVmaGVyR1JtTEhFeUx3VUYyWVh5cW92TkFFNWpnTHdaUVRBc09YdWRpaXp4U2hPS0RrZzJZcTZJZTh0VVNvaERuaE5qMmFNUnBqWlpJMEw2S19wblpic3BYTGRJandqSURpQk9kbmtxRzc0SkIyaFFmOEk?oc=5"
+     },
+     {
+      "label": "Gambia–Morocco",
+      "change": "Partner: The Gambia reiterates support for Moroccan sovereignty over Western Sahara",
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWDMyS2EwYXlyWk9EZG44Zmd0NUxacGtyTHY5LXNtQlpITWh1ZDZ5d3ZJMHh6WHE2cGdZOVhoYnBJOW5MYUxFT2t5ZWw2aUJKZjZCbmkyYjBHcDBxVnpjeWZQa0lHV0FyaXl2akZRem8xRktqQjhkUmJwX3d0UnZrVDl6aDBWMW9wWnNhb3dPS0t6c2FGMVlua0tGV190Rnc4dGZmMFc1MFlWclhTZnBfOGI5ZDNFNERIbW9aWGdoaFE2N3Z1OHc?oc=5"
      }
     ]
    },
@@ -1578,7 +1593,7 @@
     ]
    }
   ],
-  "summary": "Updated border barrier and maritime incident developments between Estonia, Romania, Russia, Mauritius, and the UK, refreshed Central Mediterranean migration and Hormuz tracking, and recorded election milestones in Dominica and Fiji."
+  "summary": "Denmark expands air defense procurement with France, Albania and Türkiye deepen trade ties, and The Gambia reaffirms support for Morocco over Western Sahara, while elections conclude in Dominica and are set in Fiji."
  },
  "relations": {
   "DNK-USA": {
@@ -3849,9 +3864,9 @@
    "a": "DNK",
    "b": "FRA",
    "s": "A",
-   "note": "Denmark joins France's nuclear deterrence initiative to strengthen European security cooperation.",
-   "updated": "2026-12-04",
-   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMmoyd1FSR1ZPUE1ST1lEUmJzOEFKU3JMTWpsdlh6aVc0bS1fN3U3NWNSUTVOWl9RQ1M0bW5wbmFwV2pSeVFkTnJ3ek1iTEdfT3RBOWtFSHVKMXRqQVFVblZWeHhoYlB5cWhhMVR0R21uMFlZWkFESTFOWGRMVUVvOV9Gamc2THlueGUtUg?oc=5"
+   "note": "Denmark and France deepen defense ties as Copenhagen signs a $1.1 billion agreement for SAMP/T air defense systems.",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQeGo2RTFPa2lwNjVVWVdnbDZlN3RwZHFta1I4UERpcVdUQXNENlJ0SEh4Y0xCTkZlRG45emVsMEtXdTV6M3lsU0ViVXRMQ0dIMjVieGoxeHhOejVKMWIzc1lVckZEcFlVRFAwOXJ2UlZTTHZDYjVnVndlN1pxNUtPN3BCalpjQUhfRjFtMUNUdlRkWkh3YTFhSThqNWdiMENRMmtMNUo3eko2V3ZsT3JHX0VGd3ZOV1FHNjBSU1ZsZF9McjdhMm5hQVZQMmRzTDBfRWQzSXpILVdLaXlGZ1VKZg?oc=5"
   },
   "AGO-IND": {
    "a": "AGO",
@@ -4164,6 +4179,22 @@
    "note": "India and Mauritius strengthen maritime security ties following a successful joint naval drug interdiction operation.",
    "updated": "2026-12-18",
    "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQcTFiUktBT2dTd01mN3puTExsby0weENONUtDU1R3Z0wxOG8xY28yemJCNEVjSzVfaGtKa3hkdjc2cDZfUE5MS2JkZW8ycmN4TE51NU1mS0liNmZNMWxINnZ4YzZGQU9UN0FHQnNfcm1fTnQ4RmJvRjA4THhyaWVRek5IdEJRcHFWcjZUTDdlQzRBOUNYSFBHRlJXWDR6LWl6NFFZWl8yYWtoS0ZBYmotWjAwY0ctLTJnazY4VE1Eel9nM05ieF9kQUF2MHkwZ0Jwb1h1WDVNc3drVTAyTlHSAeMBQVVfeXFMT2tGbkZhdWQxV1FVVzhCNExyNHlCVEZnSkpBcFN1b2lubWdLdEV0allDck9hNUxlYW5tMDhXOHRDWEtUYURjLXhqUS01ZkQ0Vkt3UlhzUjd4aVJqZzNMZXp3RU1nUXRlclJkVkszLVVqNFlfLUZXRHB6UFZ6N2RMSTYtU0dlQ2xaeXJXMmdmSkdvTTF5UnQ1UUN6QVhGZFgyZDFPVEVxUGlMcl9Uc3FxWDloOE1pa2NKTTVNQ3R3LWZ4OXg3ZC0xRnMwVVd3bVZMMHhZeXEwREFDREY5b291T0Z5WjQ?oc=5"
+  },
+  "ALB-TUR": {
+   "a": "ALB",
+   "b": "TUR",
+   "s": "F",
+   "note": "Albania and Türkiye establish a joint economic cooperation body targeting $2 billion in trade to deepen strategic ties.",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOY2REeE5Xa3d0cllmb29MQ1JnckpuVzZNLVJ3N1NmQWhPTnA0NzVmaGVyR1JtTEhFeUx3VUYyWVh5cW92TkFFNWpnTHdaUVRBc09YdWRpaXp4U2hPS0RrZzJZcTZJZTh0VVNvaERuaE5qMmFNUnBqWlpJMEw2S19wblpic3BYTGRJandqSURpQk9kbmtxRzc0SkIyaFFmOEk?oc=5"
+  },
+  "GMB-MAR": {
+   "a": "GMB",
+   "b": "MAR",
+   "s": "F",
+   "note": "The Gambia reiterates its support for Morocco's sovereignty over Western Sahara and the autonomy initiative.",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOWDMyS2EwYXlyWk9EZG44Zmd0NUxacGtyTHY5LXNtQlpITWh1ZDZ5d3ZJMHh6WHE2cGdZOVhoYnBJOW5MYUxFT2t5ZWw2aUJKZjZCbmkyYjBHcDBxVnpjeWZQa0lHV0FyaXl2akZRem8xRktqQjhkUmJwX3d0UnZrVDl6aDBWMW9wWnNhb3dPS0t6c2FGMVlua0tGV190Rnc4dGZmMFc1MFlWclhTZnBfOGI5ZDNFNERIbW9aWGdoaFE2N3Z1OHc?oc=5"
   }
  },
  "threads": {
@@ -4183,9 +4214,9 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi drone and missile strikes target electricity infrastructure in Saudi Arabia's Jazan province, sustaining Red Sea security risks.",
+   "d": "Houthi forces claim strikes on power stations in Saudi Arabia's Jazan region as regional allies condemn ongoing infrastructure attacks.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcFVlZXM1a2tjU0NJdzU3YnBKOU1OXzFNcnhQMFVVdjlYcThsd1Nadl9tMkl6YU9sNF8wNktWcHRBdVhHVG5kS1lNa2ItbktENXlZaWstQmx2ZXVLUktzeHNJVlNHQ0dRZ0R6UFR4SWhqYzNpYjJlSGhTYWUxbHBmam9XMDQxRnM1bmt5MWs2Z1RuNmJUbFd0R3FFTnFPUnpwWjBDay1YZ29nOHpDaWJDYmRMTjdwTGhjQXfSAb8BQVVfeXFMUHJnOGstMWstTUFGY2xnQUlwSEJ1SkFOUGNwT05MVUpROVlJbzM2VnFlS210el9oUldIWEtYSmlnNjZVZ2dBVDl6aGlIU285N1JjRDhMbFJlUmptMV9ULWxqTVp5S29FUng5cnE1MXh0TV83TGcxeWtwTzVpOTh4VTg3NkJjZmVsSzZ1eDJyanY4akxwY3plQjZ0bkwzNFgxTlBOSldhZWNub3pRdVlGQ1ZycmIxNVBJdDZsRDRtSVk?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVlF2cDJSSmV6ekRoZnZQbUJoRmxQNFNMNE1oMzAzcnVnOTJ6WHB1TFZtVllQelFtQU54WkZGWXVUOEd2X3pxSzNOVWVNazRDOER1dzl1Zi00ODFCLUphcjBiOTNNSlhkR3luaTc5d3lEa3VLanVMQTFDel9QSm9rRmNFWkF6VERFSEN2d2dRR1plRUVKSEx6MlJ4enBvV1NTWHFLZDVacnJWazlETGJtQlRBeU5WZw?oc=5",
    "t": "security",
    "updated": "2026-12-19"
   },
@@ -4953,7 +4984,7 @@
    "nextelec": "general, December 2026",
    "updated": "2026-12-19",
    "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYXVtVFZqRWJ6WmhmRVYwT1p3Z0ZfZGVpWTFSeldHb3ZuMzVWZi14UHdPRW51cHB2aWZaUHh5bFdBcllPdnhVUHlOTHBPb3o3N2hsTWZvM3RfWXd6R1dvcjRFMzRsRlNLNUpDYWQxMnBIRW41MTFXZVBwVW5qelloWmxrZHplSDY0bmF6QzMwQThUNVJIdGZxcldhTGd0clZ1RFJ2dUFjRG5GSnRWU0tXRTF3Q3BJclhBY1VXaGE3WGF6LWxiSjFZb2w1TQ?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit (DLP)"
+   "lastelec": "general, December 2026, Roosevelt Skerrit (Dominica Labour Party)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -5024,9 +5055,9 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general and referendum, 3 February 2027",
+   "nextelec": "general and referendum, February 2027",
    "updated": "2026-12-19",
-   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFZNWXQ2WVd2WHljVFZWd2lXNEtvVUFtSG1OR1EydzdPaHNDc2ZmeGtDNl9fUDMzTkw2T04tVGFNSnhJaDFQUFVoLWJiTWEwZW5DZzExbm93ejk1V2ZvRjlnYnRrV1NkLS05em83eVJtWFZRMm1yWHRydDE3VHF0djdZR3lwcjEzdGNaNFNJZUlVZXlqd2pHWGdaZ0taRE1UMUZfZFI2Z1R3dw?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFobll2ckdhSEtnYzhFVEVjWGFjU0Y2YzRoWWdqYTVaWlJRMDZrUDZlb3Etb2NNdzJOa2Z6YUlGZ3NyM1RwVnpQbVY2OVl6dlVOTDAxRkJQMTVCQ1RnUTRmM1hLTkV4YjNsNGpJWkhLNGNxendyS3NLenV6T3hCRHdMVEoyT1RQOVBjV0pPaVFJdkZkNFViNnZCVDJpUnpPSkZVSTAtTjVtWHNs?oc=5"
   }
  }
 }

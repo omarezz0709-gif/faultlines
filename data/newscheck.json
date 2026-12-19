@@ -1,5 +1,13 @@
 {
- "generated": "2026-12-18T20:21:12Z",
- "checked": 121,
- "items": []
+ "generated": "2026-12-19T15:28:56Z",
+ "checked": 131,
+ "items": [
+  {
+   "where": "ticker",
+   "lang": "fr",
+   "k": "https://www.leparisien.fr/culture-loisirs/cinema/apres-avoir-incarne-donald-trump-lacteur-sebastian-stan-va-se-glisser-dans-la-peau-de-volodymyr-zelensky-pour-un-nouveau-biopic-18-12-2026-HFVBUGPSPJA5HOMJ5XPKPOWRB4.php",
+   "t": "Après avoir incarné Donald Trump, l’acteur Sebastian Stan va se glisser dans la peau de Volodymyr Zelensky pour un nouveau biopic",
+   "why": "off-topic word: acteur"
+  }
+ ]
 }
