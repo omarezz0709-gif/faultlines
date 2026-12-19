@@ -1,13 +1,17 @@
 {
- "generated": "2026-12-18T20:39:33Z",
- "berlin": "2026-12-18 21:39",
+ "generated": "2026-12-19T15:32:21Z",
+ "berlin": "2026-12-19 16:32",
  "status": "warn",
  "summary": "0 problem(s), 1 warning(s): AI answers: answered by gemini-3-flash-preview, but slowly (105 s): the fast models' free quota is probably used up for today",
- "repairs": [
-  "re-ran refresh.yml",
-  "back to normal: AI relationship update (live.json)"
- ],
+ "repairs": [],
  "checks": [
+  {
+   "g": "site",
+   "name": "Website",
+   "status": "ok",
+   "detail": "HTTP 200, 431 KB",
+   "ms": 183
+  },
   {
    "g": "security",
    "name": "Page protections",
@@ -15,151 +19,248 @@
    "detail": "all in place"
   },
   {
+   "g": "site",
+   "name": "GitHub Pages copy",
+   "status": "ok",
+   "detail": "HTTP 200",
+   "ms": 154
+  },
+  {
+   "g": "site",
+   "name": "data/news.json",
+   "status": "ok",
+   "detail": "HTTP 200, 516 KB",
+   "ms": 324
+  },
+  {
+   "g": "site",
+   "name": "data/live.json",
+   "status": "ok",
+   "detail": "HTTP 200, 350 KB",
+   "ms": 285
+  },
+  {
+   "g": "site",
+   "name": "data/politics.json",
+   "status": "ok",
+   "detail": "HTTP 200, 42 KB",
+   "ms": 118
+  },
+  {
+   "g": "site",
+   "name": "data/wb.json",
+   "status": "ok",
+   "detail": "HTTP 200, 79 KB",
+   "ms": 121
+  },
+  {
+   "g": "site",
+   "name": "data/geo.json",
+   "status": "ok",
+   "detail": "HTTP 200, 697 KB",
+   "ms": 193
+  },
+  {
+   "g": "site",
+   "name": "data/cities.json",
+   "status": "ok",
+   "detail": "HTTP 200, 151 KB",
+   "ms": 131
+  },
+  {
+   "g": "site",
+   "name": "GitHub Pages copy is up to date",
+   "status": "ok",
+   "detail": "same data as the main site"
+  },
+  {
+   "g": "fresh",
+   "name": "Headlines (news.json)",
+   "status": "ok",
+   "detail": "last update 0.1 h ago"
+  },
+  {
+   "g": "fresh",
+   "name": "AI relationship update (live.json)",
+   "status": "ok",
+   "detail": "last update 0.1 h ago"
+  },
+  {
+   "g": "fresh",
+   "name": "Leaders (politics.json)",
+   "status": "ok",
+   "detail": "last update 18.7 h ago"
+  },
+  {
+   "g": "fresh",
+   "name": "Countries with confirmed headlines",
+   "status": "ok",
+   "detail": "181"
+  },
+  {
+   "g": "fresh",
+   "name": "Headlines to watch",
+   "status": "ok",
+   "detail": "80"
+  },
+  {
+   "g": "fresh",
+   "name": "Leaders known",
+   "status": "ok",
+   "detail": "199 countries"
+  },
+  {
+   "g": "fresh",
+   "name": "World Bank figures",
+   "status": "ok",
+   "detail": "261 countries and regions"
+  },
+  {
    "g": "worker",
    "name": "/live (en)",
    "status": "ok",
-   "detail": "16 items",
-   "ms": 539
+   "detail": "18 items",
+   "ms": 395
   },
   {
    "g": "worker",
    "name": "/top (en)",
    "status": "ok",
    "detail": "6 stories",
-   "ms": 742
+   "ms": 206
   },
   {
    "g": "worker",
    "name": "/videos (en)",
    "status": "ok",
    "detail": "5 videos",
-   "ms": 661
+   "ms": 1460
   },
   {
    "g": "worker",
    "name": "/live (de)",
    "status": "ok",
-   "detail": "11 items",
-   "ms": 1251
+   "detail": "15 items",
+   "ms": 2129
   },
   {
    "g": "worker",
    "name": "/top (de)",
    "status": "ok",
    "detail": "6 stories",
-   "ms": 1653
+   "ms": 82
   },
   {
    "g": "worker",
    "name": "/videos (de)",
    "status": "ok",
-   "detail": "5 videos",
-   "ms": 410
+   "detail": "3 videos",
+   "ms": 1141
   },
   {
    "g": "worker",
    "name": "/live (fr)",
    "status": "ok",
-   "detail": "13 items",
-   "ms": 657
+   "detail": "18 items",
+   "ms": 1278
   },
   {
    "g": "worker",
    "name": "/top (fr)",
    "status": "ok",
    "detail": "6 stories",
-   "ms": 986
+   "ms": 110
   },
   {
    "g": "worker",
    "name": "/videos (fr)",
    "status": "ok",
    "detail": "5 videos",
-   "ms": 467
+   "ms": 406
   },
   {
    "g": "worker",
    "name": "/live (es)",
    "status": "ok",
-   "detail": "3 items",
-   "ms": 687
+   "detail": "4 items",
+   "ms": 336
   },
   {
    "g": "worker",
    "name": "/top (es)",
    "status": "ok",
    "detail": "3 stories",
-   "ms": 119
+   "ms": 59
   },
   {
    "g": "worker",
    "name": "/videos (es)",
    "status": "ok",
-   "detail": "1 videos",
-   "ms": 440
+   "detail": "3 videos",
+   "ms": 429
   },
   {
    "g": "worker",
    "name": "/live (it)",
    "status": "ok",
-   "detail": "13 items",
-   "ms": 958
+   "detail": "14 items",
+   "ms": 1521
   },
   {
    "g": "worker",
    "name": "/top (it)",
    "status": "ok",
    "detail": "6 stories",
-   "ms": 102
+   "ms": 62
   },
   {
    "g": "worker",
    "name": "/videos (it)",
    "status": "ok",
    "detail": "5 videos",
-   "ms": 1594
+   "ms": 936
   },
   {
    "g": "worker",
    "name": "/live (ar)",
    "status": "ok",
-   "detail": "6 items",
-   "ms": 422
+   "detail": "7 items",
+   "ms": 318
   },
   {
    "g": "worker",
    "name": "/top (ar)",
    "status": "ok",
-   "detail": "5 stories",
-   "ms": 452
+   "detail": "4 stories",
+   "ms": 95
   },
   {
    "g": "worker",
    "name": "/videos (ar)",
    "status": "ok",
-   "detail": "3 videos",
-   "ms": 371
+   "detail": "4 videos",
+   "ms": 615
   },
   {
    "g": "worker",
    "name": "Real-time search",
    "status": "ok",
    "detail": "15 reports",
-   "ms": 486
+   "ms": 524
   },
   {
    "g": "security",
    "name": "Other websites are blocked",
    "status": "ok",
    "detail": "HTTP 403 (should be 403)",
-   "ms": 118
+   "ms": 47
   },
   {
    "g": "security",
    "name": "Look-alike Pages projects are blocked",
    "status": "ok",
    "detail": "HTTP 403 (should be 403)",
-   "ms": 46
+   "ms": 40
   },
   {
    "g": "security",
@@ -173,14 +274,14 @@
    "name": "Private chat needs a valid pass",
    "status": "ok",
    "detail": "HTTP 403 (should be 403)",
-   "ms": 61
+   "ms": 54
   },
   {
    "g": "security",
    "name": "Admin login",
    "status": "ok",
    "detail": "HTTP 401 without a code (should be 401)",
-   "ms": 113
+   "ms": 48
   },
   {
    "g": "security",
@@ -193,7 +294,7 @@
    "name": "AI answers",
    "status": "warn",
    "detail": "answered by gemini-3-flash-preview, but slowly (105 s): the fast models' free quota is probably used up for today",
-   "ms": 105837,
+   "ms": 105922,
    "quiet": true
   },
   {
@@ -207,7 +308,7 @@
    "g": "sources",
    "name": "News check",
    "status": "ok",
-   "detail": "121 items in the ticker, Top Story and videos; 0 repeats or off-topic items hidden"
+   "detail": "132 items in the ticker, Top Story and videos; 0 repeats or off-topic items hidden"
   },
   {
    "g": "sources",
@@ -221,7 +322,7 @@
    "name": "Page loads and the globe starts",
    "status": "ok",
    "detail": "",
-   "ms": 2001
+   "ms": 2535
   },
   {
    "g": "browser",
@@ -270,119 +371,9 @@
    "name": "Refresh runs",
    "status": "ok",
    "detail": "none hanging"
-  },
-  {
-   "g": "site",
-   "name": "Website",
-   "status": "ok",
-   "detail": "HTTP 200, 431 KB",
-   "ms": 128
-  },
-  {
-   "g": "security",
-   "name": "Page protections",
-   "status": "ok",
-   "detail": "all in place"
-  },
-  {
-   "g": "site",
-   "name": "GitHub Pages copy",
-   "status": "ok",
-   "detail": "HTTP 200",
-   "ms": 71
-  },
-  {
-   "g": "site",
-   "name": "data/news.json",
-   "status": "ok",
-   "detail": "HTTP 200, 552 KB",
-   "ms": 277
-  },
-  {
-   "g": "site",
-   "name": "data/live.json",
-   "status": "ok",
-   "detail": "HTTP 200, 344 KB",
-   "ms": 265
-  },
-  {
-   "g": "site",
-   "name": "data/politics.json",
-   "status": "ok",
-   "detail": "HTTP 200, 42 KB",
-   "ms": 197
-  },
-  {
-   "g": "site",
-   "name": "data/wb.json",
-   "status": "ok",
-   "detail": "HTTP 200, 79 KB",
-   "ms": 214
-  },
-  {
-   "g": "site",
-   "name": "data/geo.json",
-   "status": "ok",
-   "detail": "HTTP 200, 697 KB",
-   "ms": 81
-  },
-  {
-   "g": "site",
-   "name": "data/cities.json",
-   "status": "ok",
-   "detail": "HTTP 200, 151 KB",
-   "ms": 68
-  },
-  {
-   "g": "site",
-   "name": "GitHub Pages copy is up to date",
-   "status": "ok",
-   "detail": "same data as the main site"
-  },
-  {
-   "g": "fresh",
-   "name": "Headlines (news.json)",
-   "status": "ok",
-   "detail": "last update 0.1 h ago"
-  },
-  {
-   "g": "fresh",
-   "name": "AI relationship update (live.json)",
-   "status": "ok",
-   "detail": "last update 0.1 h ago"
-  },
-  {
-   "g": "fresh",
-   "name": "Leaders (politics.json)",
-   "status": "ok",
-   "detail": "last update 0.1 h ago"
-  },
-  {
-   "g": "fresh",
-   "name": "Countries with confirmed headlines",
-   "status": "ok",
-   "detail": "188"
-  },
-  {
-   "g": "fresh",
-   "name": "Headlines to watch",
-   "status": "ok",
-   "detail": "80"
-  },
-  {
-   "g": "fresh",
-   "name": "Leaders known",
-   "status": "ok",
-   "detail": "199 countries"
-  },
-  {
-   "g": "fresh",
-   "name": "World Bank figures",
-   "status": "ok",
-   "detail": "261 countries and regions"
   }
  ],
  "emailed": [],
  "warn_since": {},
- "ms": 940940
+ "ms": 381138
 }
