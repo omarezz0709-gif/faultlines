@@ -1,7 +1,42 @@
 {
  "meta": {
-  "lastRun": "2026-12-18T20:49:35Z",
+  "lastRun": "2026-12-19T01:02:19Z",
   "log": [
+   {
+    "date": "2026-12-19",
+    "items": [
+     {
+      "label": "Belarus–North Korea",
+      "change": "Normal → Partner: North Korea ratifies bilateral friendship and cooperation treaty",
+      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSTY1Q3JEbUJRTk9Ma3p5YXpfYnRVbWtpUGlSaXNneHVuNUdHNktGenBkT2p5dUdNSUk5ZEpQZ2hLdXpJWFNueGJsWUF6aGdJQWRYNHFlS3Vjb1pSRW1LYVB0ckVjWlU5WC1tV3hObnBkVkZ2bjBqYmFpcUs0MTVfSDI4VzdUVndo0gGcAUFVX3lxTE9yNU9sWlRCdjBXVTRyUm5JbGtLN0pERXFpbm5LWEFfVGZ1WVJvY29PU0pkX2xkMG5nZEZPSHJNNlJSbVlVeXJmdDBCY2dQVEVCZzN3MkJuZkg5OUwzYUdid1hHOXBNSlRQVGwyQnA1UlJJRzMyQzMzTFE0WjJteGE4dkFsMHM5MjZRNUJ6QnA2TWhwRzJDbmFsc2JpRw?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Note refreshed: Cuba mobilizes defenses over potential US military operations",
+      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlldkpIUllCQXBIbEthdFpiTXZoVEFrM0pYdUstcWw0Z0hLQzhGVWhuYWNwOVhRU0YwRlczUlQ2MkltQllCQ1hFWVpSbGZhSVRnRHNfZkpfN19BWGJtUkZaNWp4YkV3M25Ia1B5Z2JfN3dBMFM0bXhIazRWU3QzQWVGTVBJWXBBclowNDMzS2lqSk1yTURwLUZBaTNfOVVzcmc2ZjZ5TDlBUDF2?oc=5"
+     },
+     {
+      "label": "South Korea–United States",
+      "change": "Note refreshed: US threatens troop withdrawal over defense cost-sharing dispute",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5"
+     },
+     {
+      "label": "Houthi Red Sea campaign",
+      "change": "Thread updated: Houthi strikes hit power infrastructure in Saudi Arabia's Jazan province",
+      "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcFVlZXM1a2tjU0NJdzU3YnBKOU1OXzFNcnhQMFVVdjlYcThsd1Nadl9tMkl6YU9sNF8wNktWcHRBdVhHVG5kS1lNa2ItbktENXlZaWstQmx2ZXVLUktzeHNJVlNHQ0dRZ0R6UFR4SWhqYzNpYjJlSGhTYWUxbHBmam9XMDQxRnM1bmt5MWs2Z1RuNmJUbFd0R3FFTnFPUnpwWjBDay1YZ29nOHpDaWJDYmRMTjdwTGhjQXfSAb8BQVVfeXFMUHJnOGstMWstTUFGY2xnQUlwSEJ1SkFOUGNwT05MVUpROVlJbzM2VnFlS210el9oUldIWEtYSmlnNjZVZ2dBVDl6aGlIU285N1JjRDhMbFJlUmptMV9ULWxqTVp5S29FUng5cnE1MXh0TV83TGcxeWtwTzVpOTh4VTg3NkJjZmVsSzZ1eDJyanY4akxwY3plQjZ0bkwzNFgxTlBOSldhZWNub3pRdVlGQ1ZycmIxNVBJdDZsRDRtSVk?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Politics updated: Prime Minister Roosevelt Skerrit wins sixth term in general election",
+      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5"
+     },
+     {
+      "label": "Fiji",
+      "change": "Politics updated: General election scheduled for February 2027",
+      "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFZNWXQ2WVd2WHljVFZWd2lXNEtvVUFtSG1OR1EydzdPaHNDc2ZmeGtDNl9fUDMzTkw2T04tVGFNSnhJaDFQUFVoLWJiTWEwZW5DZzExbm93ejk1V2ZvRjlnYnRrV1NkLS05em83eVJtWFZRMm1yWHRydDE3VHF0djdZR3lwcjEzdGNaNFNJZUlVZXlqd2pHWGdaZ0taRE1UMUZfZFI2Z1R3dw?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-18",
     "items": [
@@ -1516,39 +1551,9 @@
       "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-19",
-    "items": [
-     {
-      "label": "Somalia–United Arab Emirates",
-      "change": "Normal → Hostile: Somalia expels UAE ambassador over alleged interference",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVEVXeUcwb29TTkxoU05OVG02MzV4cVBrX2dQVEp3Q1lPY2xJM1Z4U0l3aFRxck84NWR2eDZncXRsbGhDSkdwdmRVUWlzdGUzLURwUGpKOGN0bjd2NlV4X1BRdE9pZnZKZHo3Zmxwd0JTeVk1b293eHpHcDRnTFJwSFRyOE9IUFhUdU84TnlZOVBjakJHZVFmeHZn?oc=5"
-     },
-     {
-      "label": "Chile–Philippines",
-      "change": "None → Partner: Chile and the Philippines sign a landmark Free Trade Agreement (FTA)",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZ2J4Z1A2ZE5LcmtGR0I1N0gzYVMyVnpGSzA1dUlmazlXaThEWHhjMUtYUkVfZk53LTRJbG5kVFIzV3dSZHdQZ2dnYnBwVzZSN25SZHJ3OUc1VUhEcGYyWkZiYWptd2NxLUg3MlZDdTJpYjhtTnJISlhCdDRsX2NNMzcwckxDeG1YdmZaQ3RBUl92X3JaT3JVQ3JPNTU2UEpvc1ZmNdIBqwFBVV95cUxNTUp1UHBBYUpaQzRsS19qczNCSncwNDJmdHFQRTN0Q2Y2dWtReXFLeVRoZjU1LUZPZ2F4NUNOcVh6TG1PLU1CdWMwc05xZHNQWEVNZC16ZzFRWTEwQ3JLOXZhOUVQWElFaUsxdm9tS3Q5QV9uXzdDTnA1ZWhDM1VtYzc4QkNDU2tsT3dwWFdyYzJvSUNUc29KWXpVUV9MQ0doWU9qa3J3NVh4Nkk?oc=5"
-     },
-     {
-      "label": "Hungary–Ukraine",
-      "change": "Tense → Normal: Hungary lifts block on Ukraine's European Union (EU) accession negotiating clusters",
-      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZUNrNTVTUkl3NkZiVXpNZmFWNTFfVW52RHNLTFVDSUZFVm1DV1dJWXpuWG8yaTZYSDUyUXhTUVB3TlJjUFFWb1h0MldySGZNajlnaHdEalNrcU5ZY1RoUDFnazllYU1QQ3JXLVR4Um9JaGNqZWJwOGtNTDBQRVVlaTE5TU5wSERaMHNZM25ueVNQMWtkb1psTTRvRXlJUURoNXBWR09tdFMtLTA?oc=5"
-     },
-     {
-      "label": "Dominica",
-      "change": "Election scheduled: Prime Minister Skerrit calls early general election for December 16, 2026",
-      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
-     },
-     {
-      "label": "Kerch Strait",
-      "change": "Status refreshed: Crimean Bridge traffic halted after renewed Ukrainian strikes",
-      "source": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2xkNVVELTN0S3V5dEFLcVBOb2hOV3cxSVNjdFZMc2tHVGQ4RWVFY2hSTnlsSFBrTjkxSFdlZHVEZmVkLUxhMHBjRkc1ZWdiTURGUnhITm4zTHpkSExWaXQ4ZkZQNWtyLTZHUVRyZkRIek9iZGRyS2l0Q0ZXMEdmQzNIQTZ0OExZMUtxdFpkS1BabHQtSzRXS0Y2bEtoNzVOZzVNVGh6QlZQVW8wbkpYc1cybHNWaF9IYXBn?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Tensions rise between Kenya and Somalia over intelligence allegations, while Canada and Singapore sign a new trade framework and India strengthens security ties with Mauritius."
+  "summary": "North Korea ratifies a friendship treaty with Belarus, tensions escalate between the United States and Cuba over reported operational planning, and US troop presence in South Korea faces renewed friction over cost-sharing."
  },
  "relations": {
   "DNK-USA": {
@@ -1931,9 +1936,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "Tensions remain high as Cuba mobilizes national defenses following United States (US) military invasion warnings and exile demands.",
-   "updated": "2026-12-13",
-   "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbU1xTTdzVVRWNi1hY01Rbm1zYVVka1hoVmR6bThYMEFjdmhSMzJCc1BaZ01tNG8tdU5xbm0wSlRqdENKNWV2T0oxOWEyYk8wYkhKekZNRnZGa0ZzYjhpRHJVQVdLNE5kV2VDenFyak94ZGN1M0YyS2dfeDFZNWlZNk16XzFjZlZNYlU5VWRTaVZFSEk1V1B3OV83ZnNEUGpKTWFPQmREdzJ2MkFvYUlicUR0d1RqaG5aNkY3MFFFYXpSTjFlbWx6cTlkbU5mN3l2?oc=5"
+   "note": "Tensions escalate as Cuba mobilizes military defenses amid reports of potential United States (US) operations and troop deployments.",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlldkpIUllCQXBIbEthdFpiTXZoVEFrM0pYdUstcWw0Z0hLQzhGVWhuYWNwOVhRU0YwRlczUlQ2MkltQllCQ1hFWVpSbGZhSVRnRHNfZkpfN19BWGJtUkZaNWp4YkV3M25Ia1B5Z2JfN3dBMFM0bXhIazRWU3QzQWVGTVBJWXBBclowNDMzS2lqSk1yTURwLUZBaTNfOVVzcmc2ZjZ5TDlBUDF2?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -1971,9 +1976,9 @@
    "a": "KOR",
    "b": "USA",
    "s": "A",
-   "note": "President Lee Jae Myung and US (United States) President Donald Trump schedule a summit at Mar-a-Lago on nuclear submarines and trade.",
-   "updated": "2026-12-16",
-   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFZrSU01aThZcUNoWU1YX3NYckJWRkRlZmpzU0l5QkFVakNsNnUtLUpNMDZNdlctaEhKVm9pLUdGYlUxbUdIVmJyQWh6UjEzVFEyMUhhX1hfWDhZblVvbURpMGJRcTY0VVdQQzlzcjdkRWw2NlU1VEJETzJXS2JlbDVCS2dyV0FwcUhMbW9lanJLbVRqS2pOTE5oVmhjU2tuY3dfT0R6cV9fMmVkQTJSaFFvTVRfZUlf?oc=5"
+   "note": "The alliance faces friction as United States (US) President Donald Trump threatens troop withdrawal over defense cost-sharing.",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5"
   },
   "GBR-ISR": {
    "a": "GBR",
@@ -2578,10 +2583,10 @@
   "BLR-PRK": {
    "a": "BLR",
    "b": "PRK",
-   "s": "N",
-   "note": "Belarus opens a resident embassy in North Korea to expand bilateral diplomatic and economic ties.",
-   "updated": "2026-10-17",
-   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1oaXFwZlgydXVMb0VqZEdMNVFHNWFUVmpNQlcxazNlUlFpaFJfYWxZUVZldWpOVEpqM1IwZm00Mkowb29idEhpeG9MaDJxLVRzZXZQeGtwLU4wZ29GM0RZQUhUOG1QcVM4VmpORklB?oc=5"
+   "s": "F",
+   "note": "North Korea ratifies a treaty of friendship and cooperation with Belarus to deepen diplomatic and security ties.",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSTY1Q3JEbUJRTk9Ma3p5YXpfYnRVbWtpUGlSaXNneHVuNUdHNktGenBkT2p5dUdNSUk5ZEpQZ2hLdXpJWFNueGJsWUF6aGdJQWRYNHFlS3Vjb1pSRW1LYVB0ckVjWlU5WC1tV3hObnBkVkZ2bjBqYmFpcUs0MTVfSDI4VzdUVndo0gGcAUFVX3lxTE9yNU9sWlRCdjBXVTRyUm5JbGtLN0pERXFpbm5LWEFfVGZ1WVJvY29PU0pkX2xkMG5nZEZPSHJNNlJSbVlVeXJmdDBCY2dQVEVCZzN3MkJuZkg5OUwzYUdid1hHOXBNSlRQVGwyQnA1UlJJRzMyQzMzTFE0WjJteGE4dkFsMHM5MjZRNUJ6QnA2TWhwRzJDbmFsc2JpRw?oc=5"
   },
   "EGY-SAU": {
    "a": "EGY",
@@ -4153,11 +4158,11 @@
     "ARE",
     "TUR"
    ],
-   "d": "Houthi missile strikes sink an oil tanker off Djibouti and strike a Saudi power plant, sustaining Red Sea maritime and security risks.",
+   "d": "Houthi drone and missile strikes target electricity infrastructure in Saudi Arabia's Jazan province, sustaining Red Sea security risks.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZXUtMGxpTFc1QURpQU1Xel9QcEVycWlHU2ZhSGdOOHM1dmdnc1pQdmlPSXhlZVZLWXRQdlFaSGJlcmFMMlE0ZHVYSC1PVEJDMFMxUmI3aUdFLThZX18xMlRlbW5ZUTRfc0lQcXdJS0JBdGthNzd4aUIzdVdUQmloU3NVdzVfMzMzWU5rc25EYTNWTGVsRHVTaEtUczNMbmZORTlrcmR5a0hycTBhV2Y0M1luLTkyUUQzdWpwZVpXbw?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcFVlZXM1a2tjU0NJdzU3YnBKOU1OXzFNcnhQMFVVdjlYcThsd1Nadl9tMkl6YU9sNF8wNktWcHRBdVhHVG5kS1lNa2ItbktENXlZaWstQmx2ZXVLUktzeHNJVlNHQ0dRZ0R6UFR4SWhqYzNpYjJlSGhTYWUxbHBmam9XMDQxRnM1bmt5MWs2Z1RuNmJUbFd0R3FFTnFPUnpwWjBDay1YZ29nOHpDaWJDYmRMTjdwTGhjQXfSAb8BQVVfeXFMUHJnOGstMWstTUFGY2xnQUlwSEJ1SkFOUGNwT05MVUpROVlJbzM2VnFlS210el9oUldIWEtYSmlnNjZVZ2dBVDl6aGlIU285N1JjRDhMbFJlUmptMV9ULWxqTVp5S29FUng5cnE1MXh0TV83TGcxeWtwTzVpOTh4VTg3NkJjZmVsSzZ1eDJyanY4akxwY3plQjZ0bkwzNFgxTlBOSldhZWNub3pRdVlGQ1ZycmIxNVBJdDZsRDRtSVk?oc=5",
    "t": "security",
-   "updated": "2026-12-17"
+   "updated": "2026-12-19"
   },
   "afpak-jihad": {
    "t": "security",
@@ -4921,9 +4926,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
-   "lastelec": "general, Dec 2026, Roosevelt Skerrit (DLP)"
+   "lastelec": "general election, December 2026, Roosevelt Skerrit (DLP)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -4994,9 +4999,9 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general, Feb 2027",
-   "updated": "2026-12-18",
-   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFobll2ckdhSEtnYzhFVEVjWGFjU0Y2YzRoWWdqYTVaWlJRMDZrUDZlb3Etb2NNdzJOa2Z6YUlGZ3NyM1RwVnpQbVY2OVl6dlVOTDAxRkJQMTVCQ1RnUTRmM1hLTkV4YjNsNGpJWkhLNGNxendyS3NLenV6T3hCRHdMVEoyT1RQOVBjV0pPaVFJdkZkNFViNnZCVDJpUnpPSkZVSTAtTjVtWHNs?oc=5"
+   "nextelec": "general election, February 2027",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFZNWXQ2WVd2WHljVFZWd2lXNEtvVUFtSG1OR1EydzdPaHNDc2ZmeGtDNl9fUDMzTkw2T04tVGFNSnhJaDFQUFVoLWJiTWEwZW5DZzExbm93ejk1V2ZvRjlnYnRrV1NkLS05em83eVJtWFZRMm1yWHRydDE3VHF0djdZR3lwcjEzdGNaNFNJZUlVZXlqd2pHWGdaZ0taRE1UMUZfZFI2Z1R3dw?oc=5"
   }
  }
 }
