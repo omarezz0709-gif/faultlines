@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-19T01:02:19Z",
+  "lastRun": "2026-12-19T10:33:13Z",
   "log": [
    {
     "date": "2026-12-19",
@@ -26,13 +26,38 @@
       "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcFVlZXM1a2tjU0NJdzU3YnBKOU1OXzFNcnhQMFVVdjlYcThsd1Nadl9tMkl6YU9sNF8wNktWcHRBdVhHVG5kS1lNa2ItbktENXlZaWstQmx2ZXVLUktzeHNJVlNHQ0dRZ0R6UFR4SWhqYzNpYjJlSGhTYWUxbHBmam9XMDQxRnM1bmt5MWs2Z1RuNmJUbFd0R3FFTnFPUnpwWjBDay1YZ29nOHpDaWJDYmRMTjdwTGhjQXfSAb8BQVVfeXFMUHJnOGstMWstTUFGY2xnQUlwSEJ1SkFOUGNwT05MVUpROVlJbzM2VnFlS210el9oUldIWEtYSmlnNjZVZ2dBVDl6aGlIU285N1JjRDhMbFJlUmptMV9ULWxqTVp5S29FUng5cnE1MXh0TV83TGcxeWtwTzVpOTh4VTg3NkJjZmVsSzZ1eDJyanY4akxwY3plQjZ0bkwzNFgxTlBOSldhZWNub3pRdVlGQ1ZycmIxNVBJdDZsRDRtSVk?oc=5"
      },
      {
+      "label": "Estonia–Russia",
+      "change": "Border barrier: Estonia completes €167m fortified frontier wall",
+      "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR1lva2hLX1VtSGNzb1RuTl9RSG5zclg3djlvdVhvSldwQm1fdUVkNU84clZyTjBKX0pWN3p3cGxaWGlPZXlGdVhSaWdGdFVvSW1MZXVIVHZRSUNmdHVjejlMV3VQRjByZWxsNGt4S2d0Z0sweHpz?oc=5"
+     },
+     {
+      "label": "Mauritius–United Kingdom",
+      "change": "Chagos roadmap: bilateral agreement sets two-month timeline for treaty",
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORTNDaWR3aWlRMm1PNzNPZkxfZ3g2N05MYUl6QUItX1hZZFUza3BqWmlmbV83Mm1JdUpXVWJIYlBJOWoyNXZGYjdfSlRxbUhISW1HZjYwUEt2Q3RxVG92NnNHdzIzRmNUSmhsMGItem93aUltWlBLWTVvS1lzMGpmZlpEWFlmNGwyS0kw0gGTAUFVX3lxTE1maHNfS3NMeHNRNzQ2VXJia3c2OVhoMGVmZ2k3MF9oYU8xdHFKNjBsbWRVYnNIa0hIZ2VhamVwZG9UNDVxeFVFVUFRWi1JeHcyUF9ZSWVsbVVCeEJRTjVmRTZaZnEtbmRVM3hONUU2TGJpeXpjSmk0eURFZjYtYkQ5ZTZQdEdUOVp4VUVUUk1yVUV3UQ?oc=5"
+     },
+     {
+      "label": "Romania–Russia",
+      "change": "Black Sea strikes: Romania probes Russian drone hits on three merchant ships",
+      "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGZaeHB2ZEVLaGdSQTZtZjY4OGFZTERTZDlKWUdDVGE0R2VZamxRYlVnbC1hQTlqQW5NdkhKTmsyUGNuOGZzbE9oQ21IdHVEbUttLVNFTlhCOGxLU1F5dW9CQzg5OE5qT3M2ZVBWOUhFU0c5eDNjUFhQcVhWNXdWLVN2SkRVdjlNSHc?oc=5"
+     },
+     {
+      "label": "Central Mediterranean migration route",
+      "change": "Shipwreck off Lampedusa leaves at least 14 migrants dead",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMU5vZER0ZVdCRF93bzk1YUZHb2VQOTJFcjdyTzhHTWswWWQ4cFBoZVhDcGwzb0VBdWFGX1UxTVRncjdQVGt2aDFHa1ZBNk5JWGI2NlZLV3BqQ2JqSms1dHZtZ21tdUFlSFEwRGRsM1htazBhQlRKajFDaXkzTll4eXN1X0pKMUVjakhKN29kc1d5cmx0b1FsVGkwUTBIRUF0UUl4bDZTV0M5UmRmUUhQQWlTdGczN1k?oc=5"
+     },
+     {
+      "label": "Strait of Hormuz",
+      "change": "Singapore-flagged tanker targeted in projectile attack",
+      "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcl96OEJPd0tPcXV4a1h4X3M1Y0FULVl6anloLXBDdkVWQ3FJN0NkM2I4ZG1iUzZ4SW95RnI0bFlCSUdYUHlMRUU3RjJEUkNYd2N1bXBwY0h0OXZlSVNHcTFkTy1WQWYwQVlLTzFoVW54OE93RkNFaWpwZncxMlFxeU4ydjJiQ2l0OU0yajRILVZ6b2UyZlJqeWxpZzFHT1ZkWWgzNlVVWjBqa1BWMlo1SEJkSUZmRDVWUDJaZmVzaVh2a01lVm5la3dyeW5objlRT2dCQnBSREpaRkRwQXfSAeQBQVVfeXFMTVNCd3RxXzZoVjVPTXpqMEFVSlRQVjVtd0ExM1FFSW1tRFBQUmJ5ajh0a1c0eU4wYk9rVUt4V3RKOVNLRlVFVkNHSmJGdloyOEEzZE9kcXM2ZHVJN0VSelJhaFhCVnNRV3cxd21qeEN0ckFrYXRuVERYQ3lxaXYwd3RHQjcyT0ozU05ZTE8xOFo2TXYya1hsVUZSQ2gzb004cU1wdDYtMDRhbHZfc0o4clJaS2w0aERPcDJoR1lTRXNsSlhac2pETUFyUUJGa0dIbXlxMDVGb19GcGtxQWVkWHJVWm95?oc=5"
+     },
+     {
       "label": "Dominica",
-      "change": "Politics updated: Prime Minister Roosevelt Skerrit wins sixth term in general election",
-      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5"
+      "change": "Elections: Roosevelt Skerrit wins sixth consecutive term",
+      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYXVtVFZqRWJ6WmhmRVYwT1p3Z0ZfZGVpWTFSeldHb3ZuMzVWZi14UHdPRW51cHB2aWZaUHh5bFdBcllPdnhVUHlOTHBPb3o3N2hsTWZvM3RfWXd6R1dvcjRFMzRsRlNLNUpDYWQxMnBIRW41MTFXZVBwVW5qelloWmxrZHplSDY0bmF6QzMwQThUNVJIdGZxcldhTGd0clZ1RFJ2dUFjRG5GSnRWU0tXRTF3Q3BJclhBY1VXaGE3WGF6LWxiSjFZb2w1TQ?oc=5"
      },
      {
       "label": "Fiji",
-      "change": "Politics updated: General election scheduled for February 2027",
+      "change": "Elections: general election and referendum set for 3 February 2027",
       "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFZNWXQ2WVd2WHljVFZWd2lXNEtvVUFtSG1OR1EydzdPaHNDc2ZmeGtDNl9fUDMzTkw2T04tVGFNSnhJaDFQUFVoLWJiTWEwZW5DZzExbm93ejk1V2ZvRjlnYnRrV1NkLS05em83eVJtWFZRMm1yWHRydDE3VHF0djdZR3lwcjEzdGNaNFNJZUlVZXlqd2pHWGdaZ0taRE1UMUZfZFI2Z1R3dw?oc=5"
      }
     ]
@@ -1553,7 +1578,7 @@
     ]
    }
   ],
-  "summary": "North Korea ratifies a friendship treaty with Belarus, tensions escalate between the United States and Cuba over reported operational planning, and US troop presence in South Korea faces renewed friction over cost-sharing."
+  "summary": "Updated border barrier and maritime incident developments between Estonia, Romania, Russia, Mauritius, and the UK, refreshed Central Mediterranean migration and Hormuz tracking, and recorded election milestones in Dominica and Fiji."
  },
  "relations": {
   "DNK-USA": {
@@ -1880,9 +1905,9 @@
    "a": "EST",
    "b": "RUS",
    "s": "H",
-   "note": "Estonia closes all border crossings with Russia following sabotage and hybrid attacks.",
-   "updated": "2026-11-30",
-   "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcV9WSTh5MFQ0WUVSUWo3Zk5rN2ZSc1BRRUJDN1hqNUIzZ1ZPeW1ISUlYUTNrV19teEVyX3BDcGVpbFN1VE9KaDZKdTRoaldKMkI2b21vanNRSk1mcUhrOUpqcHpGR1p2Z0VGZ09mSHFBYW1Kd0hrc3p5a1FVX0ZnQXg5bVpISmMwMk9ldjJ5QTduYUQ1RlFwRUF5eWFfVDZvVnc?oc=5"
+   "note": "Estonia completes a €167 million fortified border barrier along its frontier with Russia to counter hybrid security threats.",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR1lva2hLX1VtSGNzb1RuTl9RSG5zclg3djlvdVhvSldwQm1fdUVkNU84clZyTjBKX0pWN3p3cGxaWGlPZXlGdVhSaWdGdFVvSW1MZXVIVHZRSUNmdHVjejlMV3VQRjByZWxsNGt4S2d0Z0sweHpz?oc=5"
   },
   "KOR-PRK": {
    "a": "KOR",
@@ -2392,9 +2417,9 @@
    "a": "GBR",
    "b": "MUS",
    "s": "N",
-   "note": "The United Kingdom (UK) seeks to recast its treaty handing Chagos Islands to Mauritius to address United States (US) concerns.",
-   "updated": "2026-11-06",
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOFExak1TTVJiaUJMSS1vNUgzOWllX2dZaUxKcE4zWUZDUk9NQzJwLXdVeXU2V2ViNVRyMU5kdWRhME1pcUh0d1RZSkp4Qm5Oa3BlUkxQb2VNa1FLRU1DX0VDTmlDZU90ZkhZamd6bmhmUExDNFBTWkF1LTJNS1ZLeW94YnlmQi1iQ3RURUE2Uy1TQ19kSHlLRWFqYjg2d0NI?oc=5"
+   "note": "The United Kingdom (UK) and Mauritius agree on a two-month roadmap to finalize negotiations over the Chagos Islands treaty.",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORTNDaWR3aWlRMm1PNzNPZkxfZ3g2N05MYUl6QUItX1hZZFUza3BqWmlmbV83Mm1JdUpXVWJIYlBJOWoyNXZGYjdfSlRxbUhISW1HZjYwUEt2Q3RxVG92NnNHdzIzRmNUSmhsMGItem93aUltWlBLWTVvS1lzMGpmZlpEWFlmNGwyS0kw0gGTAUFVX3lxTE1maHNfS3NMeHNRNzQ2VXJia3c2OVhoMGVmZ2k3MF9oYU8xdHFKNjBsbWRVYnNIa0hIZ2VhamVwZG9UNDVxeFVFVUFRWi1JeHcyUF9ZSWVsbVVCeEJRTjVmRTZaZnEtbmRVM3hONUU2TGJpeXpjSmk0eURFZjYtYkQ5ZTZQdEdUOVp4VUVUUk1yVUV3UQ?oc=5"
   },
   "ARG-ISR": {
    "a": "ARG",
@@ -2632,9 +2657,9 @@
    "a": "ROU",
    "b": "RUS",
    "s": "H",
-   "note": "Tensions heighten after a Russian drone strike sinks a merchant ship near Romanian waters, killing a crew member.",
-   "updated": "2026-10-23",
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd1ZiemtqMmtaVjdOdVlwcUwtMGZzWUg4MmJiNUN6dXRLR1J2LUR4OXdjaDVaYkM5Mlo1RGRkQnR2WjNFQkw5cG1fTl9pWUZodmFtMFRkV09tcURJbHgxOU1oUzN1LTZuSVJ6RmlIUi1MOXVCX0NSMV9BVkhfOExkR205V054OF8tUFFYTUs0ZHRKTncxVVp4WWpCSkQ4QzJqR1NiT1hBTXc?oc=5"
+   "note": "Romania probes Russian drone strikes that hit three merchant vessels navigating near its Black Sea territorial waters.",
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOaGZaeHB2ZEVLaGdSQTZtZjY4OGFZTERTZDlKWUdDVGE0R2VZamxRYlVnbC1hQTlqQW5NdkhKTmsyUGNuOGZzbE9oQ21IdHVEbUttLVNFTlhCOGxLU1F5dW9CQzg5OE5qT3M2ZVBWOUhFU0c5eDNjUFhQcVhWNXdWLVN2SkRVdjlNSHc?oc=5"
   },
   "IRN-PAK": {
    "a": "IRN",
@@ -4344,7 +4369,7 @@
   "central-med": {
    "t": "migration",
    "n": "Central Mediterranean migration route",
-   "d": "Migrants transit eastern Libya and North Africa toward Italy and Greece, driving a surge of arrivals on Crete and prompting tighter border interdictions.",
+   "d": "Migrants transit North Africa toward Italy and Greece; a shipwreck off Lampedusa leaves at least 14 people dead amid dangerous crossings.",
    "c": [
     "GIN",
     "CIV",
@@ -4359,8 +4384,8 @@
     "MLT",
     "GRC"
    ],
-   "updated": "2026-11-30",
-   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjM1dXZIVm1yN1Y0aXdSVDN0ODBnckljdGtQVE9wc0hzOWw2YUxyNkRsUGlMOUQ5QnZzNVk2TkNzRGVkdkZmS1JtTl8ybmRicWR1bllfZGRyWTVzWXBCOTI3VTVSQl9qUnM0MjFtVTc2ZUVwQzByQkpGbk9CN2loQQ?oc=5"
+   "updated": "2026-12-19",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMU5vZER0ZVdCRF93bzk1YUZHb2VQOTJFcjdyTzhHTWswWWQ4cFBoZVhDcGwzb0VBdWFGX1UxTVRncjdQVGt2aDFHa1ZBNk5JWGI2NlZLV3BqQ2JqSms1dHZtZ21tdUFlSFEwRGRsM1htazBhQlRKajFDaXkzTll4eXN1X0pKMUVjakhKN29kc1d5cmx0b1FsVGkwUTBIRUF0UUl4bDZTV0M5UmRmUUhQQWlTdGczN1k?oc=5"
   },
   "baloch": {
    "t": "security",
@@ -4488,11 +4513,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "An oil tanker catches fire east of the Strait of Hormuz after an attack, as maritime security tensions escalate.",
+   "d": "Commercial shipping faces rising danger in the strait after a Singapore-flagged tanker is targeted in a projectile strike.",
    "n": "Strait of Hormuz",
-   "s": "Oil tanker attacked east of strait",
-   "source": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVjQ5cnZkMGItZWgwbW1OVDQ0a2pBNWY4Z3BadEswMVo3ZUlXOGRZTGpETFpyRV9sMXFsczhnZm9iNk1hZl9qSXJSN3QzbjhiOVFVOE1ic29lU0Z0WUVLR3RLYjhReUxzc2U3T1FCSGNTLWU0dWdRWUY1MzBmQlc5azdUMF94Zw?oc=5",
-   "updated": "2026-12-16",
+   "s": "Tankers targeted by projectiles",
+   "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcl96OEJPd0tPcXV4a1h4X3M1Y0FULVl6anloLXBDdkVWQ3FJN0NkM2I4ZG1iUzZ4SW95RnI0bFlCSUdYUHlMRUU3RjJEUkNYd2N1bXBwY0h0OXZlSVNHcTFkTy1WQWYwQVlLTzFoVW54OE93RkNFaWpwZncxMlFxeU4ydjJiQ2l0OU0yajRILVZ6b2UyZlJqeWxpZzFHT1ZkWWgzNlVVWjBqa1BWMlo1SEJkSUZmRDVWUDJaZmVzaVh2a01lVm5la3dyeW5objlRT2dCQnBSREpaRkRwQXfSAeQBQVVfeXFMTVNCd3RxXzZoVjVPTXpqMEFVSlRQVjVtd0ExM1FFSW1tRFBQUmJ5ajh0a1c0eU4wYk9rVUt4V3RKOVNLRlVFVkNHSmJGdloyOEEzZE9kcXM2ZHVJN0VSelJhaFhCVnNRV3cxd21qeEN0ckFrYXRuVERYQ3lxaXYwd3RHQjcyT0ozU05ZTE8xOFo2TXYya1hsVUZSQ2gzb004cU1wdDYtMDRhbHZfc0o4clJaS2w0aERPcDJoR1lTRXNsSlhac2pETUFyUUJGa0dIbXlxMDVGb19GcGtxQWVkWHJVWm95?oc=5",
+   "updated": "2026-12-19",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
@@ -4927,8 +4952,8 @@
   "DMA": {
    "nextelec": "general, December 2026",
    "updated": "2026-12-19",
-   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
-   "lastelec": "general election, December 2026, Roosevelt Skerrit (DLP)"
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPYXVtVFZqRWJ6WmhmRVYwT1p3Z0ZfZGVpWTFSeldHb3ZuMzVWZi14UHdPRW51cHB2aWZaUHh5bFdBcllPdnhVUHlOTHBPb3o3N2hsTWZvM3RfWXd6R1dvcjRFMzRsRlNLNUpDYWQxMnBIRW41MTFXZVBwVW5qelloWmxrZHplSDY0bmF6QzMwQThUNVJIdGZxcldhTGd0clZ1RFJ2dUFjRG5GSnRWU0tXRTF3Q3BJclhBY1VXaGE3WGF6LWxiSjFZb2w1TQ?oc=5",
+   "lastelec": "general, December 2026, Roosevelt Skerrit (DLP)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -4999,7 +5024,7 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general election, February 2027",
+   "nextelec": "general and referendum, 3 February 2027",
    "updated": "2026-12-19",
    "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOFZNWXQ2WVd2WHljVFZWd2lXNEtvVUFtSG1OR1EydzdPaHNDc2ZmeGtDNl9fUDMzTkw2T04tVGFNSnhJaDFQUFVoLWJiTWEwZW5DZzExbm93ejk1V2ZvRjlnYnRrV1NkLS05em83eVJtWFZRMm1yWHRydDE3VHF0djdZR3lwcjEzdGNaNFNJZUlVZXlqd2pHWGdaZ0taRE1UMUZfZFI2Z1R3dw?oc=5"
   }
