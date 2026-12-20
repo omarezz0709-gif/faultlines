@@ -1,7 +1,42 @@
 {
  "meta": {
-  "lastRun": "2026-12-19T19:26:26Z",
+  "lastRun": "2026-12-20T00:22:50Z",
   "log": [
+   {
+    "date": "2026-12-20",
+    "items": [
+     {
+      "label": "Gambia",
+      "change": "Presidential election: Adama Barrow clinches third term",
+      "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JN0czMlB0eDlOam9Xd3h0R3lJaEJIYkZfSXpRbE5ObXlKYWl4OFB2QmpqeTBJXzM1b0lVN0xkSVQ4WGVOX0NmZWhrVQ?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "General election: Roosevelt Skerrit and ruling party win majority",
+      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5"
+     },
+     {
+      "label": "Northern Cyprus",
+      "change": "Parliamentary election: Opposition Republican Turkish Party wins majority",
+      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmx4eVU0b2RSMFFpQ19xZXFyVGZ6UUoybmZBWENZRFdvMFV4OUEybmIzdzZKYTJHRjQ4QXdJczEtSDNHaUFZNzUxWlRHcVo5R1F6WFpwM2FTcTRhMzk5c3pZQ3dHSUpiVjRHVVA0aXExalZiLWVUbUFrbHNFRE5yWkotUW43bld4VUtMbFJmVW8?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Updated note: US prepares military exercises at Guantanamo Bay amid new sanctions",
+      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU96akViYm1NVE9hOExBX0FGd0RBRnhraUNRdGF3V0pyRnVWaHMtQWU1dllQemRxSEFTYnFDZktvLWg5Sk9ldktQT0EybkFZZ19zemdCbERycVRiLXY3bTE1ai1ZZHNZR2I0cWpqMmVZU0VtVnQtdTVkRGFBSDM0by1qRU9ERVFLdDJ3MVpzc3pNcTNZSktCcGxpcjRIbnFHVVo0TXB4bw?oc=5"
+     },
+     {
+      "label": "Poland–Russia",
+      "change": "Updated note: Poland accuses Russia of funding monument vandalism",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EU0l4aXF0S3NpMWpIYjNUTWpraDRqT2VhZldiak1hZjdYY0ljcjR1dVRXempJMEtRLV8zM3Z5c2dPcnZyeElEQkVKR3VKYnNaczBqdnVKYThqUl8xYkxMcGVYalNIQWZrajJpQ2lB?oc=5"
+     },
+     {
+      "label": "Romania–Russia",
+      "change": "Updated note: Romania shoots down Russian drone over Black Sea following ship attacks",
+      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlVPanI4TXZsUDhvZlMteFpRajI3MXkxbnd1ZWVxSGhiUkFpSUpydXczYlBlODhGMldpSmVyQy1Ta2l1R2xwVGJRY1RGWTFXNXZxR2M0S2w3Vno4TVFOb3RSNGtILWZ4U3Nwb0xPLWFxcm93T0lTNVpIYXlzY1JsWlA0dHVlVnlNSTFUVWhCaWdTQQ?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-19",
     "items": [
@@ -1571,39 +1606,9 @@
       "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-20",
-    "items": [
-     {
-      "label": "India–Japan",
-      "change": "Partner: updated note on enhanced military and defense industry cooperation",
-      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbTJvWU1BWS1PYVc4VzAzS1FxdWF2QUNfSXJzbFEwWGRIM0wwZGpqSnQxZDg2Q1oyaUo5RkZLUDhZNEhxUWxxemxXZTc0bkdseE5aV19aRUNKZFpjckRORl9vaEF1V3JhWXlSUDVaZGFWTXdiOGxPdVBDYVo4UFVYWnN1cEw3RmxrOWpvcmdITzVkSkVRVUF3VTZzWkpxLTBTejE5TVd3S2JhNUxPOGI2c3Iyd0kta0FlVWlxdENCcDA4YjdrS2hHTE5R?oc=5"
-     },
-     {
-      "label": "Denmark–Russia",
-      "change": "Normal → Hostile: Denmark expels Russian military attaché over alleged murder plot",
-      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSG9fUGR3V3dUQ3lMUlRKWG1oRTJMclNoMVRkeVNQZTVwdFRCWWY3WHUyU2h5dnRJMlgzLWM4OS1zamtqMXVoR2U4U256MTZYVjljLWVlZmh5V21YdDFHaUEzZ19ELWJXemFfaDFHSm42WThENUR0NDBCYXlMR3djTS1lQmt0R0JUTUc2anFDWUhlNllBVzNCNFM3SVFXVHJ5a3ozNEJzd1RnVEFVNDV6Z0YxS1pKajZFNW5tMXFmVFBHbW9SdHVMNFZZWHBrRGJN?oc=5"
-     },
-     {
-      "label": "Germany–Qatar",
-      "change": "Normal → Partner: Bilateral security and military pacts signed in Berlin",
-      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdVFURHROT01oZWJoOFpBeTduS2tTMHN1ZjZTekZ3Vk0ybzB3YTNsYWVJVVpnWFJlSkRDQjF4ZGZaa1FLM01nVFJKMHVKXzlGaF9nc0Q2ZlBRM0VkV1AteHZTLU5FUkR1YWlzQ3ZjS2x5Qjl2RHNsaWxjRVpiQUVuekE2TnFCdHFmeTF2MU0tYzcwS1d4ZlRSaHd0X0ZFVEtsSS00bmdWQ1lZbUZPal8xbWJ0a0xjc2Nf?oc=5"
-     },
-     {
-      "label": "Poland–Russia",
-      "change": "Hostile: Poland condemns Russian missile incursions into its airspace as deliberate provocation",
-      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPUjgyUzVNS2p0cXlUZXFVbWUwcXhfSjRPcXNBc0MtQy1OVktwTEV0WHNIaU1Kd0ZfQ3ZETXB6RlZ1RS1Mc085TFdSVUljbzNJN2R2a2ZIcVA1ZHFaRTlja0NxUDJPZVhqR0ppa2VUOGFrQ3JUbEtROFRlR3BiXzYwZ2VQTV84dWZpTmxxNHNES0c1VHE0VnJZY0tubHk?oc=5"
-     },
-     {
-      "label": "Dominica",
-      "change": "Next election scheduled for December 2026",
-      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Updated relations for Colombia–Ukraine and Bangladesh–Haiti security pacts, logged Romanian accusations against Russia over Black Sea vessel attacks, and recorded election results in Dominica."
+  "summary": "Updated election records for Gambia, Dominica, and Northern Cyprus, and refreshed bilateral relationship notes for Cuba–US, Poland–Russia, and Romania–Russia."
  },
  "relations": {
   "DNK-USA": {
@@ -1882,9 +1887,9 @@
    "a": "POL",
    "b": "RUS",
    "s": "H",
-   "note": "Tensions rise as three Russian missiles breach Polish airspace, prompting emergency NATO (North Atlantic Treaty Organization) talks.",
-   "updated": "2026-11-22",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPN0xjLUozN25XMXlnUGgwLWNYcy1DTDIxaW1MOUstRGd6d2pOVHV3Y09MNFo0YVE2emR3cktkWE5YOWk5VkxaUEtBZ01KWWowY29EdFlQR1EyMUR0LWVkVkJlcEk5dFEyYWVOTFRfZVNXYzZ2eTZPS1hfYk5KX1V2OFdzV2hWaGdqenVOSzlpN1pFb3R0cjg3cllzN1Bnek5rWkliS2tmNnZzQUF5TllQQUhlNUXSAbABQVVfeXFMTnZDam9DM0VITDdSeWxLdlFORG5EcEFuZzh0STlyLWE1MnB6Y3ZjRHhrbTNxb1o0Qm9sbWNaZXhnT293dVQ5OTdsNzlxUE9uNjhXZkp0Y2ducURUckZmRVpsSDNJU1VUZ1FnN2ljQ1l3Q1VKYWVpRDU4R05HS251X3RXZjJ6aXIwTGQ4RzFlU05hVzZJZFdZMVlRNldBWHBrRHFabkxlaTJQczBralVXRVk?oc=5"
+   "note": "Tensions worsen as Poland accuses Russia of paying operatives to vandalize war memorials across the country.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EU0l4aXF0S3NpMWpIYjNUTWpraDRqT2VhZldiak1hZjdYY0ljcjR1dVRXempJMEtRLV8zM3Z5c2dPcnZyeElEQkVKR3VKYnNaczBqdnVKYThqUl8xYkxMcGVYalNIQWZrajJpQ2lB?oc=5"
   },
   "PRK-RUS": {
    "a": "PRK",
@@ -1986,9 +1991,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "Tensions escalate as Cuba mobilizes military defenses amid reports of potential United States (US) operations and troop deployments.",
-   "updated": "2026-12-19",
-   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaXlldkpIUllCQXBIbEthdFpiTXZoVEFrM0pYdUstcWw0Z0hLQzhGVWhuYWNwOVhRU0YwRlczUlQ2MkltQllCQ1hFWVpSbGZhSVRnRHNfZkpfN19BWGJtUkZaNWp4YkV3M25Ia1B5Z2JfN3dBMFM0bXhIazRWU3QzQWVGTVBJWXBBclowNDMzS2lqSk1yTURwLUZBaTNfOVVzcmc2ZjZ5TDlBUDF2?oc=5"
+   "note": "Tensions surge as the United States (US) prepares troop exercises at Guantanamo Bay and approves new sanctions on Cuba.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU96akViYm1NVE9hOExBX0FGd0RBRnhraUNRdGF3V0pyRnVWaHMtQWU1dllQemRxSEFTYnFDZktvLWg5Sk9ldktQT0EybkFZZ19zemdCbERycVRiLXY3bTE1ai1ZZHNZR2I0cWpqMmVZU0VtVnQtdTVkRGFBSDM0by1qRU9ERVFLdDJ3MVpzc3pNcTNZSktCcGxpcjRIbnFHVVo0TXB4bw?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -2682,9 +2687,9 @@
    "a": "ROU",
    "b": "RUS",
    "s": "H",
-   "note": "Romania accuses Russia of directly launching Black Sea drone strikes that hit three merchant vessels near Sulina.",
-   "updated": "2026-12-19",
-   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbHhnOFJWYXppOUFQWGt5Rk9tVzE2OUpvSXIwNG02ZjR4LUVlMVcwQl85c085cVo1ekp4aTd3U2xKQWZTcU9ISmZOV2pPQUJyLTV3Wm9DVjhsR3VYeGZZdjg1WkhUSUhyeUxpN2FER2t5aGVHdW5GMzhZVUEwTzRKN25idGZyS2V3QjFEck90dnNuSlRNSlFfOFMwMDZWN2hzOXU0d2RBUjlFcDQ?oc=5"
+   "note": "Romania downs a Russian drone over the Black Sea following strikes on three commercial vessels in its territorial waters.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlVPanI4TXZsUDhvZlMteFpRajI3MXkxbnd1ZWVxSGhiUkFpSUpydXczYlBlODhGMldpSmVyQy1Ta2l1R2xwVGJRY1RGWTFXNXZxR2M0S2w3Vno4TVFOb3RSNGtILWZ4U3Nwb0xPLWFxcm93T0lTNVpIYXlzY1JsWlA0dHVlVnlNSTFUVWhCaWdTQQ?oc=5"
   },
   "IRN-PAK": {
    "a": "IRN",
@@ -4995,8 +5000,8 @@
   "GMB": {
    "lastelec": "presidential, December 2026, Adama Barrow",
    "nextelec": "presidential, December 2026",
-   "updated": "2026-12-17",
-   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQW8zTWk1bWJ1dld5S3ZRX1JQTW11ZE5jalM0Vkp0MlZ0aDI4aG9aSXl5OTBOSE9zbEgwUzBsUzEtQlBobUY3WnFmcTJYczNGOGt1UnE5dnBMZEU0LUF4SF91cHh0QW45NjFUQTA3cjJZMXVibzFBTEUza0Jzam1QNER5T084aUd1Nk1LV1FQNA?oc=5"
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JN0czMlB0eDlOam9Xd3h0R3lJaEJIYkZfSXpRbE5ObXlKYWl4OFB2QmpqeTBJXzM1b0lVN0xkSVQ4WGVOX0NmZWhrVQ?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -5012,9 +5017,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-19",
+   "updated": "2026-12-20",
    "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
-   "lastelec": "general, December 2026, Dominica Labour Party"
+   "lastelec": "general, December 2026, Roosevelt Skerrit"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -5059,9 +5064,9 @@
    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
   },
   "NCY": {
-   "lastelec": "parliamentary, December 2026",
-   "updated": "2026-12-15",
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNR0pYc2hTNDVWTlJmS2lSN0VialhhQ2syRHRrWDlMUlNXcUhMeUoyenMzTjA0czhhdHN5VnFzRjZyTEpPWVhHUzhKNG9fNkg2ZkF6a25mWHZFcGwwdkNtY1pXZnBrOUtMalRaZ2VTXzRqR2t0eklyTXI5NlVKaXg2cEZITzFjZmR6S0liQmx6UFhCSzN1TU5IaDdJUWNTbHRH?oc=5",
+   "lastelec": "parliamentary, December 2026, Republican Turkish Party",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmx4eVU0b2RSMFFpQ19xZXFyVGZ6UUoybmZBWENZRFdvMFV4OUEybmIzdzZKYTJHRjQ4QXdJczEtSDNHaUFZNzUxWlRHcVo5R1F6WFpwM2FTcTRhMzk5c3pZQ3dHSUpiVjRHVVA0aXExalZiLWVUbUFrbHNFRE5yWkotUW43bld4VUtMbFJmVW8?oc=5",
    "nextelec": "presidential, October 2030"
   },
   "AGO": {
