@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-20T15:39:07Z",
+  "lastRun": "2026-12-20T19:43:12Z",
   "log": [
    {
     "date": "2026-12-20",
@@ -9,11 +9,6 @@
       "label": "Gambia",
       "change": "Presidential election: Adama Barrow clinches third term",
       "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JN0czMlB0eDlOam9Xd3h0R3lJaEJIYkZfSXpRbE5ObXlKYWl4OFB2QmpqeTBJXzM1b0lVN0xkSVQ4WGVOX0NmZWhrVQ?oc=5"
-     },
-     {
-      "label": "Northern Cyprus",
-      "change": "Parliamentary election: Opposition Republican Turkish Party wins majority",
-      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmx4eVU0b2RSMFFpQ19xZXFyVGZ6UUoybmZBWENZRFdvMFV4OUEybmIzdzZKYTJHRjQ4QXdJczEtSDNHaUFZNzUxWlRHcVo5R1F6WFpwM2FTcTRhMzk5c3pZQ3dHSUpiVjRHVVA0aXExalZiLWVUbUFrbHNFRE5yWkotUW43bld4VUtMbFJmVW8?oc=5"
      },
      {
       "label": "Poland–Russia",
@@ -41,11 +36,6 @@
       "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlh4d0kxbmItdlp6cXNkZk1aSUJfclUxOTNpU2ZpRldac1hfZDVUaWFYVVNMUzVOVFhreV9zNUswMDdHQ0FLVFRuWkdFdnphclo0bkxZVzJzVDZEM196NmNFYnRjeHNvNEdYNERWLThKTDJBel9mMldjT18tRV9XZktlNmxsdzFXQzRSVlJtRno2MHkyTTlBMnJ1X0J4c1NSa2d1aHB0VnY4VXdtZWxMQ3ZtZW4ydllqMnMzTkhVcw?oc=5"
      },
      {
-      "label": "Kerch Strait",
-      "change": "Updated status: Ukrainian strikes suspend rail traffic across the Crimean Bridge",
-      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNamFuWWRzTldjYW5kX2k0c0RzOHFCcXVKN3ZmZ21Ld2htWGhfTDBpeTB6UjAyc3drejVMUnFTMzR5eXR1SlNUZVJydmkxZmEwaW10VkFiWVlUVFc0d29LNXlWbzlQTEVhajN6bFE4Znhya3hTdDRVc0ZyMlFXZTNkeE9hc3ZOak0xbkVseHZqcmVxakdOOVg2bFlwYW5vbWRkTDRmQUNlbzJVdkpyWF9JS1FVTDBsUTE10gG-AUFVX3lxTE5wTkVJUXBSYjhsaTBDQXNDQlk1OGJDVTMwaGlfUl9kMWt0VzRvbE56Z0x0dS1WY05RV2FMd2tpdFVGOGFGQUNxYS1mTEJRd18tYURiQV8yeGVEV0xxU3dlMFpUdnM1U1NILVFFMWxqLXlaVzBJd2VsUXpUazBGeGwzb0xmbHVfd1JFR19fVm16aExpLXZ4bVRmMEI1N0xqWFhpSkRvNV9yWmVTUTNFNGgtOUZNeHJ6WGxCMDYwMVE?oc=5"
-     },
-     {
       "label": "Dominica",
       "change": "Election update: Dominica Labour Party wins general election",
       "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmJFRERWclNySWhab29DLWlhU05WT092OWo4MHdyM3lraUFiQnJORWZXbDZtZXZfbmNuZzF0Rm1vMEdZeUNRNTRuRzRoVk05Tm1mRkJhbVZnUHB3clVVdXpOcjYxZFRSa3pXeHk1RmtwMERNZldMQWNRSUhqRGpsdFZmLVJjdF8tdjZ4OHpuWWJnRjUxT1pjQUpISWxPdFVPQTdKZTItUThndXhjOVgxOGEtUzAwZ2h4TlRIR2g0eUttSUJBTlNLWF9zSUZ1QTVVSXl4cnFDeEJ4Wi1YSHdpZ2lJdw?oc=5"
@@ -69,6 +59,26 @@
       "label": "Houthi Red Sea campaign",
       "change": "Thread updated to include strikes on Jeddah gas infrastructure and Jazan power stations",
       "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2TTFoZEJYWlFmcXpHNE94QUhKZ01WVGZYTXRlekpSWlhxN0FEZDAzRFVRT0ZENGUtYlJYS3F1VnZ5ZVdBbmItWHRTVFNhQk1WSWc?oc=5"
+     },
+     {
+      "label": "Poland–Syria",
+      "change": "Normal: Poland reopens its embassy in Damascus after a 14-year closure",
+      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRWl9MMXh3TDUtaHA2VTM1OFhzRkZIQTJMVnoyOEpXYVNfNkVBNWgxT055di0taHFtSFpvLUpLWXhmQ3c0d3dmV291cmF6Rk5xNlBzOUlFbnY?oc=5"
+     },
+     {
+      "label": "Lebanon–Syria",
+      "change": "Normal: Al-Arida border crossing reopens for cross-border traffic",
+      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlp0SGRVeGdRY2RVY0dzbGhFSkp2b3RFbUs2a0JTaHNKY0kxZG1QRGlMQVJ0TlJUa0ZTZ093QWdiVlpjV2NQbHczTWdtVXAyTVRwUllTNVhXMTVsR1VRa1RWTFRYUzZ2R1lyOVYzOHF0a3JvUXhydTJIN2VxNVVoajBFU0FHNmREcVgw?oc=5"
+     },
+     {
+      "label": "Kerch Strait",
+      "change": "Status update: Crimean Bridge rail line destroyed in Ukrainian strike",
+      "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaFlQay1fbHpKS2dxWTdabWlhRkVBbGRGYkIxVXVtcjVTQXNMTk9vX19VS0R6N2wtNVNiY3pOZThLSm45RWVvQm1OV2JodHJKUmZzelFxTndYZU9rWnhOTFFDQTlzWUJhSF91WWZGZzFmUEEtVENlNXVEZTFwcTJrZzlaa295S1hHRGJ5U3BpS3NWd3pUS0FhdVNHQ0l1N3BEcFZVOEhrRmhOZ2dNRGxTWDVEOHVyei1iSjNCTTI0WHIySVRyaDRhSDBscXhFeVpCU3RGa1RQRVFoWEQ5VXJnZWRlMDQ3cTRGMDdYNDR4OA?oc=5"
+     },
+     {
+      "label": "Northern Cyprus",
+      "change": "Election update: Republican Turkish Party wins parliamentary election",
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYWNfdHNLMTR1T3g1MGUwTU9rY09XaDhjWXNoNmlYdHRMaVNrYkNfUU5SOEppVGJ1eF84dmxBUTRHVm5YcFlTcU9rSGF5bG1VVHpMOEpTRTFOeWdOQlJPT29hNnIyTENPOS16MnhJdE5sakY5YllrY0poTXdOb1B0WFdLczRUSUtzbmlKQW11YlNvUEpxS05LSUNjQXhBSzUzcHdSMEwzb1FFVU12UUZFVjUya084RUVEdjlHazZmcGhIZ1ExTHpibg?oc=5"
      }
     ]
    },
@@ -1643,7 +1653,7 @@
     ]
    }
   ],
-  "summary": "Updated Canada–US trade frictions following tariff implementation, Israeli–Emirati diplomatic re-engagement under Prime Minister Eisenkot, and Serbian factory blast tensions with Russia."
+  "summary": "Poland reopens its embassy in Syria after 14 years, Lebanon and Syria reopen the Al-Arida border crossing, and Ukraine destroys the Kerch Strait bridge rail line in a new strike."
  },
  "relations": {
   "DNK-USA": {
@@ -4269,6 +4279,22 @@
    "note": "Ties face strain as Serbia seeks foreign help to probe a deadly factory blast linked by United States (US) intelligence to Russia.",
    "updated": "2026-12-20",
    "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTVlLUHFnUFZxTGw4UTdYRHBQUWlYODYxY19BeF9HV3FzMU1NZWVJQ2FqcENwZ0dOekV5ZXN2R3Vrbko4bDRHUjYyY1FieVMxNGd2ZFh6Y093M0dVam9rVzJhZGt3clJzcjh3TlQtaWtlaktlNWM2a2NjUjg4Ynl1WlRpWlJNRzQwSDZ6bFUzZ00zQU5kSGxXYlFBMGJpTk95QUw0RTBoZ3lYdklTRHFYUG1PNW01dFhCTmN0eko5OVpYTVpxM2JETGlvbmtYUmowM0xXblp4NVgxc0VDcE56NXRyZ2ZpZk5ock95S2N1TVBSUQ?oc=5"
+  },
+  "POL-SYR": {
+   "a": "POL",
+   "b": "SYR",
+   "s": "N",
+   "note": "Poland reopens its embassy in Damascus after a 14-year closure, reaffirming support for Syria's territorial integrity.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRWl9MMXh3TDUtaHA2VTM1OFhzRkZIQTJMVnoyOEpXYVNfNkVBNWgxT055di0taHFtSFpvLUpLWXhmQ3c0d3dmV291cmF6Rk5xNlBzOUlFbnY?oc=5"
+  },
+  "LBN-SYR": {
+   "a": "LBN",
+   "b": "SYR",
+   "s": "N",
+   "note": "Lebanon and Syria reopen the Al-Arida border crossing to facilitate commercial transit and cross-border movement.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlp0SGRVeGdRY2RVY0dzbGhFSkp2b3RFbUs2a0JTaHNKY0kxZG1QRGlMQVJ0TlJUa0ZTZ093QWdiVlpjV2NQbHczTWdtVXAyTVRwUllTNVhXMTVsR1VRa1RWTFRYUzZ2R1lyOVYzOHF0a3JvUXhydTJIN2VxNVVoajBFU0FHNmREcVgw?oc=5"
   }
  },
  "threads": {
@@ -4753,10 +4779,10 @@
   },
   "kerch-strait": {
    "n": "Kerch Strait",
-   "s": "Bridge rail traffic halted after major strike",
-   "d": "Ukrainian forces launch a massive attack with 200 munitions at the Kerch Strait bridge, halting rail traffic into occupied Crimea.",
+   "s": "Bridge rail line destroyed in new strike",
+   "d": "Ukraine executes a new strike on the Kerch Strait bridge, destroying the rail line and completely halting transport into occupied Crimea.",
    "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNamFuWWRzTldjYW5kX2k0c0RzOHFCcXVKN3ZmZ21Ld2htWGhfTDBpeTB6UjAyc3drejVMUnFTMzR5eXR1SlNUZVJydmkxZmEwaW10VkFiWVlUVFc0d29LNXlWbzlQTEVhajN6bFE4Znhya3hTdDRVc0ZyMlFXZTNkeE9hc3ZOak0xbkVseHZqcmVxakdOOVg2bFlwYW5vbWRkTDRmQUNlbzJVdkpyWF9JS1FVTDBsUTE10gG-AUFVX3lxTE5wTkVJUXBSYjhsaTBDQXNDQlk1OGJDVTMwaGlfUl9kMWt0VzRvbE56Z0x0dS1WY05RV2FMd2tpdFVGOGFGQUNxYS1mTEJRd18tYURiQV8yeGVEV0xxU3dlMFpUdnM1U1NILVFFMWxqLXlaVzBJd2VsUXpUazBGeGwzb0xmbHVfd1JFR19fVm16aExpLXZ4bVRmMEI1N0xqWFhpSkRvNV9yWmVTUTNFNGgtOUZNeHJ6WGxCMDYwMVE?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaFlQay1fbHpKS2dxWTdabWlhRkVBbGRGYkIxVXVtcjVTQXNMTk9vX19VS0R6N2wtNVNiY3pOZThLSm45RWVvQm1OV2JodHJKUmZzelFxTndYZU9rWnhOTFFDQTlzWUJhSF91WWZGZzFmUEEtVENlNXVEZTFwcTJrZzlaa295S1hHRGJ5U3BpS3NWd3pUS0FhdVNHQ0l1N3BEcFZVOEhrRmhOZ2dNRGxTWDVEOHVyei1iSjNCTTI0WHIySVRyaDRhSDBscXhFeVpCU3RGa1RQRVFoWEQ5VXJnZWRlMDQ3cTRGMDdYNDR4OA?oc=5",
    "t": "strait",
    "lat": 45.3,
    "lng": 36.5,
@@ -5109,7 +5135,7 @@
   "NCY": {
    "lastelec": "parliamentary, December 2026, Republican Turkish Party",
    "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmx4eVU0b2RSMFFpQ19xZXFyVGZ6UUoybmZBWENZRFdvMFV4OUEybmIzdzZKYTJHRjQ4QXdJczEtSDNHaUFZNzUxWlRHcVo5R1F6WFpwM2FTcTRhMzk5c3pZQ3dHSUpiVjRHVVA0aXExalZiLWVUbUFrbHNFRE5yWkotUW43bld4VUtMbFJmVW8?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYWNfdHNLMTR1T3g1MGUwTU9rY09XaDhjWXNoNmlYdHRMaVNrYkNfUU5SOEppVGJ1eF84dmxBUTRHVm5YcFlTcU9rSGF5bG1VVHpMOEpTRTFOeWdOQlJPT29hNnIyTENPOS16MnhJdE5sakY5YllrY0poTXdOb1B0WFdLczRUSUtzbmlKQW11YlNvUEpxS05LSUNjQXhBSzUzcHdSMEwzb1FFVU12UUZFVjUya084RUVEdjlHazZmcGhIZ1ExTHpibg?oc=5",
    "nextelec": "presidential, October 2030"
   },
   "AGO": {
