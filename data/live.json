@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-20T00:22:50Z",
+  "lastRun": "2026-12-20T10:39:59Z",
   "log": [
    {
     "date": "2026-12-20",
@@ -11,19 +11,9 @@
       "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JN0czMlB0eDlOam9Xd3h0R3lJaEJIYkZfSXpRbE5ObXlKYWl4OFB2QmpqeTBJXzM1b0lVN0xkSVQ4WGVOX0NmZWhrVQ?oc=5"
      },
      {
-      "label": "Dominica",
-      "change": "General election: Roosevelt Skerrit and ruling party win majority",
-      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5"
-     },
-     {
       "label": "Northern Cyprus",
       "change": "Parliamentary election: Opposition Republican Turkish Party wins majority",
       "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmx4eVU0b2RSMFFpQ19xZXFyVGZ6UUoybmZBWENZRFdvMFV4OUEybmIzdzZKYTJHRjQ4QXdJczEtSDNHaUFZNzUxWlRHcVo5R1F6WFpwM2FTcTRhMzk5c3pZQ3dHSUpiVjRHVVA0aXExalZiLWVUbUFrbHNFRE5yWkotUW43bld4VUtMbFJmVW8?oc=5"
-     },
-     {
-      "label": "Cuba–United States",
-      "change": "Updated note: US prepares military exercises at Guantanamo Bay amid new sanctions",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU96akViYm1NVE9hOExBX0FGd0RBRnhraUNRdGF3V0pyRnVWaHMtQWU1dllQemRxSEFTYnFDZktvLWg5Sk9ldktQT0EybkFZZ19zemdCbERycVRiLXY3bTE1ai1ZZHNZR2I0cWpqMmVZU0VtVnQtdTVkRGFBSDM0by1qRU9ERVFLdDJ3MVpzc3pNcTNZSktCcGxpcjRIbnFHVVo0TXB4bw?oc=5"
      },
      {
       "label": "Poland–Russia",
@@ -34,6 +24,31 @@
       "label": "Romania–Russia",
       "change": "Updated note: Romania shoots down Russian drone over Black Sea following ship attacks",
       "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTlVPanI4TXZsUDhvZlMteFpRajI3MXkxbnd1ZWVxSGhiUkFpSUpydXczYlBlODhGMldpSmVyQy1Ta2l1R2xwVGJRY1RGWTFXNXZxR2M0S2w3Vno4TVFOb3RSNGtILWZ4U3Nwb0xPLWFxcm93T0lTNVpIYXlzY1JsWlA0dHVlVnlNSTFUVWhCaWdTQQ?oc=5"
+     },
+     {
+      "label": "India–Pakistan",
+      "change": "Refreshed note: India summons Pakistani diplomat over border patrol attack in Punjab sector",
+      "source": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQeUhoUGhBc3R3ZGNQTmlhNUY0SW5PSUhzTkstUEM4amVzY3NHT0JZMkJGTDkxN3dpcTBFYzNBSFJkQ3BZREZsVkJ1Y0JWWW5laXd3UkIxSVVKejh3WXF6b09TdnQtNnd4c3dSd0ZodzhEeXVOalVHQ3ZIM2Q4bzVEdG5sN0xqYzdMMXdzaHB4bFdqODlSaXpsRDUwU3Jyb0xURGNfNGZCYjFhdDlmTFZOMTJXdFNpVDdzWkhWUHVadF9kdDZBaG5wTWhiWUc2WGQ2RERqT0NQeDFCOXFtYTJYWEF5YXN4cDZRNFdsTWhIbDZoRzQzLWotbk5jNF9JR0pNSUlERUVyZlZ5RXlJZkhvWW91Q0FFYno4RFpWS2NibUQtQ2JrLVg0UHc2X3IwdjVBWV9yc3pybHdBSzhobkxLcTJtMmZKSDFvX08w?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Refreshed note: Cuba warns US of 'hell on Earth' amid escalating military threats",
+      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGtHR1FrdFRyR1NqMlFPbEpyUndNdGxPQ1ZxSFlwVGVrd1RGWkx3cXFQT1kzMFRzbkxsSWlXTjc3SXVaN2Fqc21DY2l4UlRnamZjaHFmcWdrSThKUGlLTVZKd050Znk4dVNBVVhHVDU0THRIeUg5aGFpSVppNHB3S19DcDNzcnhHNlpQLWQyeDh0T29paHBmN3VEajVjcV9xZlBOdlZLTFJvUlk?oc=5"
+     },
+     {
+      "label": "Saudi Arabia–Yemen",
+      "change": "Refreshed note: Houthi drone strikes target Jeddah gas facility as Saudi coalition strikes Sanaa",
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlh4d0kxbmItdlp6cXNkZk1aSUJfclUxOTNpU2ZpRldac1hfZDVUaWFYVVNMUzVOVFhreV9zNUswMDdHQ0FLVFRuWkdFdnphclo0bkxZVzJzVDZEM196NmNFYnRjeHNvNEdYNERWLThKTDJBel9mMldjT18tRV9XZktlNmxsdzFXQzRSVlJtRno2MHkyTTlBMnJ1X0J4c1NSa2d1aHB0VnY4VXdtZWxMQ3ZtZW4ydllqMnMzTkhVcw?oc=5"
+     },
+     {
+      "label": "Kerch Strait",
+      "change": "Updated status: Ukrainian strikes suspend rail traffic across the Crimean Bridge",
+      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNamFuWWRzTldjYW5kX2k0c0RzOHFCcXVKN3ZmZ21Ld2htWGhfTDBpeTB6UjAyc3drejVMUnFTMzR5eXR1SlNUZVJydmkxZmEwaW10VkFiWVlUVFc0d29LNXlWbzlQTEVhajN6bFE4Znhya3hTdDRVc0ZyMlFXZTNkeE9hc3ZOak0xbkVseHZqcmVxakdOOVg2bFlwYW5vbWRkTDRmQUNlbzJVdkpyWF9JS1FVTDBsUTE10gG-AUFVX3lxTE5wTkVJUXBSYjhsaTBDQXNDQlk1OGJDVTMwaGlfUl9kMWt0VzRvbE56Z0x0dS1WY05RV2FMd2tpdFVGOGFGQUNxYS1mTEJRd18tYURiQV8yeGVEV0xxU3dlMFpUdnM1U1NILVFFMWxqLXlaVzBJd2VsUXpUazBGeGwzb0xmbHVfd1JFR19fVm16aExpLXZ4bVRmMEI1N0xqWFhpSkRvNV9yWmVTUTNFNGgtOUZNeHJ6WGxCMDYwMVE?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Election update: Dominica Labour Party wins general election",
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmJFRERWclNySWhab29DLWlhU05WT092OWo4MHdyM3lraUFiQnJORWZXbDZtZXZfbmNuZzF0Rm1vMEdZeUNRNTRuRzRoVk05Tm1mRkJhbVZnUHB3clVVdXpOcjYxZFRSa3pXeHk1RmtwMERNZldMQWNRSUhqRGpsdFZmLVJjdF8tdjZ4OHpuWWJnRjUxT1pjQUpISWxPdFVPQTdKZTItUThndXhjOVgxOGEtUzAwZ2h4TlRIR2g0eUttSUJBTlNLWF9zSUZ1QTVVSXl4cnFDeEJ4Wi1YSHdpZ2lJdw?oc=5"
      }
     ]
    },
@@ -1608,7 +1623,7 @@
     ]
    }
   ],
-  "summary": "Updated election records for Gambia, Dominica, and Northern Cyprus, and refreshed bilateral relationship notes for Cuba–US, Poland–Russia, and Romania–Russia."
+  "summary": "India summoned Pakistan's diplomat over a border patrol attack, Cuba warned the US against military intervention, Houthi strikes hit a Jeddah gas facility, and Ukraine launched a major attack on the Crimean Bridge."
  },
  "relations": {
   "DNK-USA": {
@@ -1647,9 +1662,9 @@
    "a": "SAU",
    "b": "YEM",
    "s": "W",
-   "note": "Hostilities escalate as Houthi drone strikes hit a Riyadh skyscraper and Saudi-led coalition strikes target Yemen.",
-   "updated": "2026-12-08",
-   "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOckxqclB6OXY0SHJCZ1hFWllwVnBOaGRVTzF6UXl6NTFILVM3dFhhdlo1RUxmamRXV2ZsTHJEeVZiUnpXUHJnWWVPM3F1QkxoUmJsd3BXYnRhWEduVE91Uk5HWEVHSk1NbHlDc1NJYldsSUtxTGU5OEp1SUFvSmdiMnhwSmhkMXBF?oc=5"
+   "note": "Hostilities escalate as Houthi drone strikes hit a gas facility in Jeddah and Saudi Arabia carries out retaliatory strikes in Sanaa.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlh4d0kxbmItdlp6cXNkZk1aSUJfclUxOTNpU2ZpRldac1hfZDVUaWFYVVNMUzVOVFhreV9zNUswMDdHQ0FLVFRuWkdFdnphclo0bkxZVzJzVDZEM196NmNFYnRjeHNvNEdYNERWLThKTDJBel9mMldjT18tRV9XZktlNmxsdzFXQzRSVlJtRno2MHkyTTlBMnJ1X0J4c1NSa2d1aHB0VnY4VXdtZWxMQ3ZtZW4ydllqMnMzTkhVcw?oc=5"
   },
   "BEL-RWA": {
    "a": "BEL",
@@ -1991,9 +2006,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "Tensions surge as the United States (US) prepares troop exercises at Guantanamo Bay and approves new sanctions on Cuba.",
+   "note": "Cuba warns the United States (US) of 'hell on Earth' in response to mounting US military threats and sanctions.",
    "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbU96akViYm1NVE9hOExBX0FGd0RBRnhraUNRdGF3V0pyRnVWaHMtQWU1dllQemRxSEFTYnFDZktvLWg5Sk9ldktQT0EybkFZZ19zemdCbERycVRiLXY3bTE1ai1ZZHNZR2I0cWpqMmVZU0VtVnQtdTVkRGFBSDM0by1qRU9ERVFLdDJ3MVpzc3pNcTNZSktCcGxpcjRIbnFHVVo0TXB4bw?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGtHR1FrdFRyR1NqMlFPbEpyUndNdGxPQ1ZxSFlwVGVrd1RGWkx3cXFQT1kzMFRzbkxsSWlXTjc3SXVaN2Fqc21DY2l4UlRnamZjaHFmcWdrSThKUGlLTVZKd050Znk4dVNBVVhHVDU0THRIeUg5aGFpSVppNHB3S19DcDNzcnhHNlpQLWQyeDh0T29paHBmN3VEajVjcV9xZlBOdlZLTFJvUlk?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -3903,9 +3918,9 @@
    "a": "IND",
    "b": "PAK",
    "s": "H",
-   "note": "Pakistan accuses India of orchestrating the Reko Diq mine attack in Balochistan, a charge New Delhi rejects.",
-   "updated": "2026-12-08",
-   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxONUhaLW1JRV93MFl2Q1ZfY1RTbDUyMXlBYmItWVFHZXFoeDBmUFI2Mk1nTE5qVDFjcDR3ZEZmWkFrTGp4WVdFcWlyV3M0OEFpT3J5aGZUS3A2TFA1aU1XUDBsdXJFQzBweUw0cXlObXowa2FydjM5NVh6X2pfYW1hZnFyakxwUTFzakZUVmNqNVBERkNHTmFTc2ZMb0lUQ3Qxc3NRZGQ3dGdvbEh0VmxTRkF2TWJ0dlBOR09iSlpOSWdBYW45MVVIMGlZQzLSAdIBQVVfeXFMTi02YnAzTW5JM0RlR0Yxc0V3eC1UdWhISFQ4V2Jxc1JJbHVjZVp0WW9sVXZLRFVOTHF3dDhrRWpWcVFkNWZ2VkFUZEVSQVZxWDNvLVl4enZCdzVhU3Y5SGhhRnJRUEhnNGgzNXB6U2wwcTUzdHd4Zm5malZiYjdibGNnNjRkRkoyU3dDcm9KdXlVeXdxN280Yzg3Qk5rbndYbG1HbmRHMEs0aTBiSS04N18tNklqWnNCV2hXZWpTVjg3QlUxY1dXdlNBWHdWeEllRTlR?oc=5"
+   "note": "India summons Pakistan's diplomat after an armed intruder attacks a BSF (Border Security Force) patrol in Punjab.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQeUhoUGhBc3R3ZGNQTmlhNUY0SW5PSUhzTkstUEM4amVzY3NHT0JZMkJGTDkxN3dpcTBFYzNBSFJkQ3BZREZsVkJ1Y0JWWW5laXd3UkIxSVVKejh3WXF6b09TdnQtNnd4c3dSd0ZodzhEeXVOalVHQ3ZIM2Q4bzVEdG5sN0xqYzdMMXdzaHB4bFdqODlSaXpsRDUwU3Jyb0xURGNfNGZCYjFhdDlmTFZOMTJXdFNpVDdzWkhWUHVadF9kdDZBaG5wTWhiWUc2WGQ2RERqT0NQeDFCOXFtYTJYWEF5YXN4cDZRNFdsTWhIbDZoRzQzLWotbk5jNF9JR0pNSUlERUVyZlZ5RXlJZkhvWW91Q0FFYno4RFpWS2NibUQtQ2JrLVg0UHc2X3IwdjVBWV9yc3pybHdBSzhobkxLcTJtMmZKSDFvX08w?oc=5"
   },
   "KGZ-NGA": {
    "a": "KGZ",
@@ -4710,10 +4725,10 @@
   },
   "kerch-strait": {
    "n": "Kerch Strait",
-   "s": "Crimean Bridge struck in new attack",
-   "d": "Ukrainian forces launch drone and missile strikes targeting the strategic Kerch Strait bridge connecting Russia with occupied Crimea.",
-   "updated": "2026-12-19",
-   "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE94N2U3LVZ6Z2otRHpUZnV6VGJLQjlJUDRmVkpPSXZOcjM1YWlGREFxY3RtOHJWOS0xSENGbkp4YjE0YzZUWjFDaXlmUncwTUxRNHBXNlVDaGhpdU5NbFdpUE5FS09INFAzbGowbkVrTFZFNWlMaDhrNw?oc=5",
+   "s": "Bridge rail traffic halted after major strike",
+   "d": "Ukrainian forces launch a massive attack with 200 munitions at the Kerch Strait bridge, halting rail traffic into occupied Crimea.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNamFuWWRzTldjYW5kX2k0c0RzOHFCcXVKN3ZmZ21Ld2htWGhfTDBpeTB6UjAyc3drejVMUnFTMzR5eXR1SlNUZVJydmkxZmEwaW10VkFiWVlUVFc0d29LNXlWbzlQTEVhajN6bFE4Znhya3hTdDRVc0ZyMlFXZTNkeE9hc3ZOak0xbkVseHZqcmVxakdOOVg2bFlwYW5vbWRkTDRmQUNlbzJVdkpyWF9JS1FVTDBsUTE10gG-AUFVX3lxTE5wTkVJUXBSYjhsaTBDQXNDQlk1OGJDVTMwaGlfUl9kMWt0VzRvbE56Z0x0dS1WY05RV2FMd2tpdFVGOGFGQUNxYS1mTEJRd18tYURiQV8yeGVEV0xxU3dlMFpUdnM1U1NILVFFMWxqLXlaVzBJd2VsUXpUazBGeGwzb0xmbHVfd1JFR19fVm16aExpLXZ4bVRmMEI1N0xqWFhpSkRvNV9yWmVTUTNFNGgtOUZNeHJ6WGxCMDYwMVE?oc=5",
    "t": "strait",
    "lat": 45.3,
    "lng": 36.5,
@@ -5018,8 +5033,8 @@
   "DMA": {
    "nextelec": "general, December 2026",
    "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit"
+   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmJFRERWclNySWhab29DLWlhU05WT092OWo4MHdyM3lraUFiQnJORWZXbDZtZXZfbmNuZzF0Rm1vMEdZeUNRNTRuRzRoVk05Tm1mRkJhbVZnUHB3clVVdXpOcjYxZFRSa3pXeHk1RmtwMERNZldMQWNRSUhqRGpsdFZmLVJjdF8tdjZ4OHpuWWJnRjUxT1pjQUpISWxPdFVPQTdKZTItUThndXhjOVgxOGEtUzAwZ2h4TlRIR2g0eUttSUJBTlNLWF9zSUZ1QTVVSXl4cnFDeEJ4Wi1YSHdpZ2lJdw?oc=5",
+   "lastelec": "general, December 2026, Dominica Labour Party"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
