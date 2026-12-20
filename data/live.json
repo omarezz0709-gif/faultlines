@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-20T10:39:59Z",
+  "lastRun": "2026-12-20T15:39:07Z",
   "log": [
    {
     "date": "2026-12-20",
@@ -49,6 +49,26 @@
       "label": "Dominica",
       "change": "Election update: Dominica Labour Party wins general election",
       "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmJFRERWclNySWhab29DLWlhU05WT092OWo4MHdyM3lraUFiQnJORWZXbDZtZXZfbmNuZzF0Rm1vMEdZeUNRNTRuRzRoVk05Tm1mRkJhbVZnUHB3clVVdXpOcjYxZFRSa3pXeHk1RmtwMERNZldMQWNRSUhqRGpsdFZmLVJjdF8tdjZ4OHpuWWJnRjUxT1pjQUpISWxPdFVPQTdKZTItUThndXhjOVgxOGEtUzAwZ2h4TlRIR2g0eUttSUJBTlNLWF9zSUZ1QTVVSXl4cnFDeEJ4Wi1YSHdpZ2lJdw?oc=5"
+     },
+     {
+      "label": "Canada–United States",
+      "change": "Note updated: 50% tariffs take effect as PM Carney vows retaliation",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5"
+     },
+     {
+      "label": "Israel–United Arab Emirates",
+      "change": "Note updated: PM Eisenkot holds first official call with UAE President bin Zayed",
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUU5ldW9tMFp1Z05RX3l3NDVEd2M2WVpIbmh5cFdpV2J1RmdOajk0V1RMSXRDUWdEU1UwZTVvSjJYSjBrMGs0bUNISlJDSnlnZFM2ekxISnhrRTFPNDlILVdfdEpnWlRFT1RpQ2RqempMRUIxTFFUZGZ5TWVtOWRZWGx3VEdzTmhST1Y0Yzhwa0VkRjRMVnJTSEhoWS1NMzhLRHBrLWJMSDJwd3p6ZTlV0gG0AUFVX3lxTE0yMUNMeHc4THkydEQzSHdWbXJ4TmdSVEpoV1M3LXRJekZ6Zk4teHhMNU9PYTZWa3lGdWp6RFFHZDBmR09FS0tmR25BODZVREZacEJ2SWtVcUZwSVBrQ1BseERlaFRwUUR0ZXZ2LW1kYjBUdVBYRmdSbnlOTUU3M2IxU2g4cnd0cWgyLVM5UDNwM01WWV9PVktnWjdxbVl0WVoyZUw1eGdXMzBRZTV1aUZPUzU5dg?oc=5"
+     },
+     {
+      "label": "Russia–Serbia",
+      "change": "Note updated: factory explosion linked by US intelligence to Russian GRU",
+      "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTVlLUHFnUFZxTGw4UTdYRHBQUWlYODYxY19BeF9HV3FzMU1NZWVJQ2FqcENwZ0dOekV5ZXN2R3Vrbko4bDRHUjYyY1FieVMxNGd2ZFh6Y093M0dVam9rVzJhZGt3clJzcjh3TlQtaWtlaktlNWM2a2NjUjg4Ynl1WlRpWlJNRzQwSDZ6bFUzZ00zQU5kSGxXYlFBMGJpTk95QUw0RTBoZ3lYdklTRHFYUG1PNW01dFhCTmN0eko5OVpYTVpxM2JETGlvbmtYUmowM0xXblp4NVgxc0VDcE56NXRyZ2ZpZk5ock95S2N1TVBSUQ?oc=5"
+     },
+     {
+      "label": "Houthi Red Sea campaign",
+      "change": "Thread updated to include strikes on Jeddah gas infrastructure and Jazan power stations",
+      "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2TTFoZEJYWlFmcXpHNE94QUhKZ01WVGZYTXRlekpSWlhxN0FEZDAzRFVRT0ZENGUtYlJYS3F1VnZ5ZVdBbmItWHRTVFNhQk1WSWc?oc=5"
      }
     ]
    },
@@ -1623,7 +1643,7 @@
     ]
    }
   ],
-  "summary": "India summoned Pakistan's diplomat over a border patrol attack, Cuba warned the US against military intervention, Houthi strikes hit a Jeddah gas facility, and Ukraine launched a major attack on the Crimean Bridge."
+  "summary": "Updated Canada–US trade frictions following tariff implementation, Israeli–Emirati diplomatic re-engagement under Prime Minister Eisenkot, and Serbian factory blast tensions with Russia."
  },
  "relations": {
   "DNK-USA": {
@@ -1886,9 +1906,9 @@
    "a": "ARE",
    "b": "ISR",
    "s": "F",
-   "note": "Abraham Accords partnership strained as Israel and the UAE coordinate a response to an attack on a Flydubai flight.",
-   "updated": "2026-10-01",
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUi04bVVoM1oyNjhKWlpMbW5uUG9ubGVrdmR6cUFJUndMbGRYOGMyNXBDc2NLYi1zVE5wa280REFwRjZfRGFXeDU2bFd3bDdGeTA0VHhqTG5YWHBNX1JyajhJdlRMVU9xWDNfLXlxNHRPSjhaY2lqYXlvRlhidWNsNGducF9lcEtaTjF3b3MySldJVVNzaUpTZEx5M00weFBPWk1Cem42NUJSQXpxYXN5MlZsdGhOLVd0eW1mUg?oc=5"
+   "note": "Relations warm as Israeli Prime Minister Gadi Eisenkot and United Arab Emirates (UAE) President Mohamed bin Zayed discuss cooperation.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUU5ldW9tMFp1Z05RX3l3NDVEd2M2WVpIbmh5cFdpV2J1RmdOajk0V1RMSXRDUWdEU1UwZTVvSjJYSjBrMGs0bUNISlJDSnlnZFM2ekxISnhrRTFPNDlILVdfdEpnWlRFT1RpQ2RqempMRUIxTFFUZGZ5TWVtOWRZWGx3VEdzTmhST1Y0Yzhwa0VkRjRMVnJTSEhoWS1NMzhLRHBrLWJMSDJwd3p6ZTlV0gG0AUFVX3lxTE0yMUNMeHc4THkydEQzSHdWbXJ4TmdSVEpoV1M3LXRJekZ6Zk4teHhMNU9PYTZWa3lGdWp6RFFHZDBmR09FS0tmR25BODZVREZacEJ2SWtVcUZwSVBrQ1BseERlaFRwUUR0ZXZ2LW1kYjBUdVBYRmdSbnlOTUU3M2IxU2g4cnd0cWgyLVM5UDNwM01WWV9PVktnWjdxbVl0WVoyZUw1eGdXMzBRZTV1aUZPUzU5dg?oc=5"
   },
   "ISR-MAR": {
    "a": "ISR",
@@ -1974,9 +1994,9 @@
    "a": "CAN",
    "b": "USA",
    "s": "T",
-   "note": "The United States (US) Pentagon sharply rebukes Canada over defence spending priorities and its F-35 fighter jet review.",
-   "updated": "2026-11-24",
-   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY3YzaG52VFFVaDA1anAzYlNjdmdUN0JLOTliZzBNR3BSQTFYQS1rdF83bjhoSkMwYWtzN3N6SVBNbGdnSTNhNjR2YkJwWU1uMWdERGhHZDYya1cycTZLUktubWdFLVBUY0lfM2ZDUS15ZG1TNFFma2N0c2oyV2NHUXB0LUY4SmVwaXNYcm1ibWVySE9NbFBXcG5SMWliRHpLRmZXaNIBqgFBVV95cUxOOE9nSDQ0V1poY3hnM0hCQzN5WFYtem9VTU96a1hYN1FtbC1fQndlWnFHYm9vS0ZwZHk4NE04Tm5LMjFLLTlWclZHeGk0eDladGZqcDU5emZYaWdvVGFMX3htV0pfRFYzNm9IYzlJdmctb2ZHRDUyeG83MlBGZjVuZVdxNnFqVHdzUEY1R2NoS1dOMks3aFJhMGJDSFd1c0lXR0Fta3NwVklSUQ?oc=5"
+   "note": "Tensions escalate as steep United States (US) tariffs take effect on Canada and Prime Minister Mark Carney vows retaliation.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5"
   },
   "IRQ-USA": {
    "a": "IRQ",
@@ -4241,6 +4261,14 @@
    "note": "Bangladesh and Haiti sign a bilateral agreement to facilitate deploying Bangladeshi personnel to the GSF (Gang Suppression Force).",
    "updated": "2026-12-19",
    "source": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYSVc5RHdxUDFtZERmeEwzd29PNlJDakxjcXV1SlpNZUdDVkliVlhBbjV1dlJRdHJQQjR1Q1ZDY1RXYjJnRlp5WXpBc0tmb0E?oc=5"
+  },
+  "RUS-SRB": {
+   "a": "RUS",
+   "b": "SRB",
+   "s": "F",
+   "note": "Ties face strain as Serbia seeks foreign help to probe a deadly factory blast linked by United States (US) intelligence to Russia.",
+   "updated": "2026-12-20",
+   "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTVlLUHFnUFZxTGw4UTdYRHBQUWlYODYxY19BeF9HV3FzMU1NZWVJQ2FqcENwZ0dOekV5ZXN2R3Vrbko4bDRHUjYyY1FieVMxNGd2ZFh6Y093M0dVam9rVzJhZGt3clJzcjh3TlQtaWtlaktlNWM2a2NjUjg4Ynl1WlRpWlJNRzQwSDZ6bFUzZ00zQU5kSGxXYlFBMGJpTk95QUw0RTBoZ3lYdklTRHFYUG1PNW01dFhCTmN0eko5OVpYTVpxM2JETGlvbmtYUmowM0xXblp4NVgxc0VDcE56NXRyZ2ZpZk5ock95S2N1TVBSUQ?oc=5"
   }
  },
  "threads": {
@@ -4264,11 +4292,11 @@
     "QAT",
     "BHR"
    ],
-   "d": "Houthi forces launch missile and drone strikes on power plants in Saudi Arabia, triggering widespread condemnation from Gulf and Arab partners.",
+   "d": "Houthi forces expand strikes against Saudi gas facilities and power stations in Jeddah and Jazan, prompting air defense interceptions near Riyadh.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAxNTdLd29sOVV6bGFrSXhid25KcXJGR1lxUkxFc0ZFb21LaVdtZkJlSFpsMVduRVdxVXgyb2tDb210NTl3UUhVeW5Ka19hdjQ0RTB3ZU4xSy1abHVGSFNsbmR4LWtmV0JIb0RxX2xtOEl3d1RrM0FNZnQwWQ?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2TTFoZEJYWlFmcXpHNE94QUhKZ01WVGZYTXRlekpSWlhxN0FEZDAzRFVRT0ZENGUtYlJYS3F1VnZ5ZVdBbmItWHRTVFNhQk1WSWc?oc=5",
    "t": "security",
-   "updated": "2026-12-19"
+   "updated": "2026-12-20"
   },
   "afpak-jihad": {
    "t": "security",
@@ -5033,8 +5061,8 @@
   "DMA": {
    "nextelec": "general, December 2026",
    "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVmJFRERWclNySWhab29DLWlhU05WT092OWo4MHdyM3lraUFiQnJORWZXbDZtZXZfbmNuZzF0Rm1vMEdZeUNRNTRuRzRoVk05Tm1mRkJhbVZnUHB3clVVdXpOcjYxZFRSa3pXeHk1RmtwMERNZldMQWNRSUhqRGpsdFZmLVJjdF8tdjZ4OHpuWWJnRjUxT1pjQUpISWxPdFVPQTdKZTItUThndXhjOVgxOGEtUzAwZ2h4TlRIR2g0eUttSUJBTlNLWF9zSUZ1QTVVSXl4cnFDeEJ4Wi1YSHdpZ2lJdw?oc=5",
-   "lastelec": "general, December 2026, Dominica Labour Party"
+   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
+   "lastelec": "general, December 2026, Roosevelt Skerrit (DLP)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",

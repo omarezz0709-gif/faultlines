@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-19T19:27:49Z",
- "checked": 126,
+ "generated": "2026-12-20T15:41:49Z",
+ "checked": 140,
  "items": [
   {
-   "where": "ticker",
-   "lang": "fr",
-   "k": "https://www.leparisien.fr/culture-loisirs/cinema/apres-avoir-incarne-donald-trump-lacteur-sebastian-stan-va-se-glisser-dans-la-peau-de-volodymyr-zelensky-pour-un-nouveau-biopic-18-12-2026-HFVBUGPSPJA5HOMJ5XPKPOWRB4.php",
-   "t": "Après avoir incarné Donald Trump, l’acteur Sebastian Stan va se glisser dans la peau de Volodymyr Zelensky pour un nouveau biopic",
-   "why": "off-topic word: acteur"
+   "where": "videos",
+   "lang": "en",
+   "k": "XZTeCoqW2c4",
+   "t": "War in Ukraine: Russian drones have turned Kramatorsk into a kill zone • FRANCE 24 English",
+   "why": "same story as: Romanian president blames Russia for drone attacks on 3 ships in Black Sea • FRANCE 24 Eng"
   }
  ]
 }
