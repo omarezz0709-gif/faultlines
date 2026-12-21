@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-21T00:54:55Z",
+  "lastRun": "2026-12-21T19:45:58Z",
   "log": [
    {
     "date": "2026-12-21",
@@ -11,14 +11,34 @@
       "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVEgzSlh4QmM5V181eDdVVDk2Ul9MVjg0djJoWTdZOWx3SmVCZ0NUYTdqOS1URVpaWU5Td0JKNTY5WXJNbVVNMXlJWTdTT3NpckxIbFhlcXQzb2F2dTF0QTNGWWFTX1NNd0RLTWZtSWdoVk94bVVoaHh0WnNkT3lDRXpZNFgzNzZNRnRxZ3hqZV9ubVlBQTFNa25sNkNpSnpoQmt5ZWJpSWNwaTl1MVVYcDM4WTAzRkxJX3JMcmpiSUlTZUkzLTZv?oc=5"
      },
      {
-      "label": "Fiji",
-      "change": "Scheduled general election and referendum for February 3, 2027",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxORHRtSW5RRjY5dU1EemU4WHMzMzA0ZF9oWEVpNnRPSEZCUGZYSjhfSW9lQUdnOU1uU0cxa2lET0o1a25IcTFBeGpZdW43bExqR2RsVHZIazBHYVJpZTNOaDJLbVVKZ3JucjBWazN3UTJMUnozRFBGYzFoY25ocG5Hcm1NYTd3UmNEZGpBenNnbGNodm94N0EybU5YVXBhZw?oc=5"
-     },
-     {
       "label": "France–Germany",
       "change": "Updated leadership notes to reflect Chancellor Friedrich Merz and Prime Minister Sébastien Lecornu",
       "source": "https://www.wikidata.org/wiki/Q183"
+     },
+     {
+      "label": "Niger–Nigeria",
+      "change": "Normal → Tense: Nigeria orders border corridor closures over migrant influx",
+      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzhSdVc4N2pELXR2eGxGblRNSEE3ZHRGb2Y5TTlkeDh2UUdNSjVObzRfX3F0NWl5ejA0ZUlzT0JPblNhd19hODhzWHdUdWZsMl9fZ2s2NEd4Tk5MMFpuSl9iODVXUnA1ZmNVaVRGNm5POVp3aFRLQTJiYndaYW0taVpRX1VuMnR2bldzVUl4SnBSS0lOTzR0N3hCVGREZVhzeUx4ejFBdnRuekQtOFU3S0Rn0gG3AUFVX3lxTFBqUzRkQV96WjQ3YjFYNmRPR3RjOUl3cndwUlpFYnNrU3llbC1wdDNUdUp0WG9SUEVrRjJkYUN5djFtdEUwSmNwNlZLV1NZaDVwZDZNdzV5YWJNQUlrelVrMWRhZU5SOE5SaXhDQnBqbEQ0WUJDaXh4WWlJRmVTNHl0RGEzdXpqRWhWVG5jQm9hRFYwYTVQaS1KdGpiZVdjZlplYloySFlBVzctOTRqR3BZX2ZWT0wxaw?oc=5"
+     },
+     {
+      "label": "Israel–Morocco",
+      "change": "Israel names first ambassador to Morocco",
+      "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMnBvNUZ6Q3o1bmVMbXlkdTJuWEJpY1hETHhzb2FhaEJnTUhvT0Q4cHZtTjNKY1hYdllNYjdlNGFuR0NVanNZNU9TOG9VcndIWVEySkIyTVBwZnZzaVR4SHFMQzNSSlNPTHZ1ckxCMjB0RlhoY0NGVFQ3NGw2RDhvVmJ2TmE1ZVB2dzhvOXdRMGpqVUZJNk1UbUhGa1EzNnhiZE5fTFlOMGlzSnJid0ZOaW8zQ3NKSVY5QW91ZE5PU0pGTnp1ZU1vcXAwMkY?oc=5"
+     },
+     {
+      "label": "Baloch insurgency",
+      "change": "Thread updated with Reko Diq mine attacks and regional accusations",
+      "source": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQT0MzUkxZZEc2bEdGRm96Y2JXV04zRk1DUXNrYjhVeFB1RGRQR25aSjhWMjhsSnRsYTFCeTljaHVGZzdBbkVhLXhfVUlCb3AzclhYSEdSR3ZfWTdXT0dJLWJIb05qUmNrbEoxNkM0OXF0RmQ2eWFvUWlhay1vYVp4UjhBQVo0SnRtUTZqV1VuSjJyQlY3TzVoTVhSbWxkZ3pCcFBqZTBvcDREMG1RUDVhR3V1N3RnNGstd1IxTU8wc050VlJPWGVsVUg1YlhwVGdSLWpZTVU0S3M1QktQVHBjcE9DcmhKNXhtV0VtbXFveDhWQTdRb29vQ0NsbjlTTnFBRTB5bWhlX0phNXYxWC1VR3Y4V0I?oc=5"
+     },
+     {
+      "label": "Fiji",
+      "change": "General election and referendum scheduled for 3 February 2027",
+      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWZrTDZ3T3Y4NmR0am1MMG5EQURBZ0ZGWEp1Xy0tSEg2X3ZOMFdiVzAwZ0N3aTRzQU1CbHRfbGRIQkJRMHZrYnc1OUFPeHNxTDlvdl9acV9wVHlKb2o5ZXUtSGpqVjBYNk1ZQ1JWdG8wMVBZYlZFa1JFcGJlX2RsWlZHbUN2b0Y5UmZnWnoxbE1ZVlJCeGJ5OTNFX1pTYW9OSDgxcHJuako5WTVxblJYMFA5dWdXbE8xc0tjWDJNTFBJZw?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "General election held December 2026, DLP retained power",
+      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5"
      }
     ]
    },
@@ -1613,7 +1633,7 @@
     ]
    }
   ],
-  "summary": "Canada pledges $3.15 billion in 2027 budgetary aid to Ukraine, while election outcomes and schedules are updated for Fiji, The Gambia, Dominica, and Northern Cyprus."
+  "summary": "Nigeria closes border corridors with Niger amid migrant expulsions, Israel names its first ambassador to Morocco, and Fiji calls a February 2027 election."
  },
  "relations": {
   "DNK-USA": {
@@ -1884,9 +1904,9 @@
    "a": "ISR",
    "b": "MAR",
    "s": "A",
-   "note": "Israel and Morocco deepen diplomatic ties as Rabat appoints its first ambassador to Israel.",
-   "updated": "2026-12-15",
-   "source": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOa21zU2N6MnBsXzVnNzl1U0hwOWxMWnVCaUthSzhVRHVNRExKRjNLNl84SE5PRnRpZGVGakt0S3NVQTFaZ0F0LVpkZkFDeDU0bTdmME04enFLd3NYZEdsZjhLQ1JQZ2RKNG9pSXVfbkhHUVhUenBrYkRoNzlJdmVHV0R6WnFsWXQySDl1bkx5X3plcWlqUlJmMV9xdlBDYlRxOWZPaWl0ZVVFZ1JQVGw4bkl5eEVja2tGS1dnUndibTJrc1JPa01RSUM1M3VPelRVT3JrSlM2bWM5ZmlBNXg0NVBYcXVGb1ppZEtzN0xyTmVETk9fallUNFBiZXBXSE5OM3htRE5kVXJ1Q0xUWHdn?oc=5"
+   "note": "Israel appoints its first ambassador to Morocco, reciprocating Rabat's diplomatic move.",
+   "updated": "2026-12-21",
+   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNMnBvNUZ6Q3o1bmVMbXlkdTJuWEJpY1hETHhzb2FhaEJnTUhvT0Q4cHZtTjNKY1hYdllNYjdlNGFuR0NVanNZNU9TOG9VcndIWVEySkIyTVBwZnZzaVR4SHFMQzNSSlNPTHZ1ckxCMjB0RlhoY0NGVFQ3NGw2RDhvVmJ2TmE1ZVB2dzhvOXdRMGpqVUZJNk1UbUhGa1EzNnhiZE5fTFlOMGlzSnJid0ZOaW8zQ3NKSVY5QW91ZE5PU0pGTnp1ZU1vcXAwMkY?oc=5"
   },
   "POL-RUS": {
    "a": "POL",
@@ -2747,10 +2767,10 @@
   "NER-NGA": {
    "a": "NER",
    "b": "NGA",
-   "s": "N",
-   "note": "Nigeria leads ECOWAS (Economic Community of West African States) talks with Niger to negotiate a new regional cooperation agreement.",
-   "updated": "2026-10-18",
-   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNLXFNdWttS0xsSjZmWTE1dVpOX3hOM215SzVQdVpUclMzdm5aVURvMy14My12UFVuZlJla2tTaDNxRDMxR3pTYnRYN3pxbmVZdFZvSW1tWDFrMkVKM1BLQTVQTERhWnlSZDUxV2ZxZXQ1d2ZscmRsWG93Uzc3bkdENlhSVXZrdTREOWdxNTFjRjNqV3FDRVd3VFZoeFhVczN0N25mTmpmUGctV2c2WlVzNURVdFQ1Y2hJNkN2S3RmMmNndFF3Tjl3dWxGYkFkRDY5ZFdybDBramI?oc=5"
+   "s": "T",
+   "note": "Nigeria orders the closure of border corridors with Niger to curb an influx of expelled pastoralist migrants.",
+   "updated": "2026-12-21",
+   "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObzhSdVc4N2pELXR2eGxGblRNSEE3ZHRGb2Y5TTlkeDh2UUdNSjVObzRfX3F0NWl5ejA0ZUlzT0JPblNhd19hODhzWHdUdWZsMl9fZ2s2NEd4Tk5MMFpuSl9iODVXUnA1ZmNVaVRGNm5POVp3aFRLQTJiYndaYW0taVpRX1VuMnR2bldzVUl4SnBSS0lOTzR0N3hCVGREZVhzeUx4ejFBdnRuekQtOFU3S0Rn0gG3AUFVX3lxTFBqUzRkQV96WjQ3YjFYNmRPR3RjOUl3cndwUlpFYnNrU3llbC1wdDNUdUp0WG9SUEVrRjJkYUN5djFtdEUwSmNwNlZLV1NZaDVwZDZNdzV5YWJNQUlrelVrMWRhZU5SOE5SaXhDQnBqbEQ0WUJDaXh4WWlJRmVTNHl0RGEzdXpqRWhWVG5jQm9hRFYwYTVQaS1KdGpiZVdjZlplYloySFlBVzctOTRqR3BZX2ZWT0wxaw?oc=5"
   },
   "CHE-VNM": {
    "a": "CHE",
@@ -4501,7 +4521,7 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "Baloch militants kill ten civilians and a soldier in Balochistan following previous mine ambushes and cross-border tension.",
+   "d": "Baloch militants target resource projects while Pakistan accuses India and Afghanistan of backing attacks on the Reko Diq mining site.",
    "c": [
     "PAK",
     "IRN",
@@ -4512,8 +4532,8 @@
     "ZAF",
     "IND"
    ],
-   "updated": "2026-12-17",
-   "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5fNFRtNGlnNGppbkFnOHhSdVlOdlg5R1pudlFWWGRnSC1ZRW11a29MT1pkT19JeTBsUHBBdEVQNVhMMVNpSWoydHByaw?oc=5"
+   "updated": "2026-12-21",
+   "source": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQT0MzUkxZZEc2bEdGRm96Y2JXV04zRk1DUXNrYjhVeFB1RGRQR25aSjhWMjhsSnRsYTFCeTljaHVGZzdBbkVhLXhfVUlCb3AzclhYSEdSR3ZfWTdXT0dJLWJIb05qUmNrbEoxNkM0OXF0RmQ2eWFvUWlhay1vYVp4UjhBQVo0SnRtUTZqV1VuSjJyQlY3TzVoTVhSbWxkZ3pCcFBqZTBvcDREMG1RUDVhR3V1N3RnNGstd1IxTU8wc050VlJPWGVsVUg1YlhwVGdSLWpZTVU0S3M1QktQVHBjcE9DcmhKNXhtV0VtbXFveDhWQTdRb29vQ0NsbjlTTnFBRTB5bWhlX0phNXYxWC1VR3Y4V0I?oc=5"
   },
   "al-shabaab": {
    "t": "security",
@@ -5020,9 +5040,9 @@
    "source": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSW1iMF9NUE00dy1CRUxvdTczY3VpRV9uVDdVRE9wdkU4WkQ4MnZaTVY4d2cyb1NlMmZHdEloYl96a0t2VWJ3U1Fyb2xCSEdDY1YzeWtKMTNSMnE4S2JVc1I3RVdiYXJMTTlobjNIRTV3TGJIeC05RVQ0SURRbjE0T0tlNFN6WnlrNEVhamprLW45MERVMG5XaGtKZThuUkF1eWZKWW1oY2E3YWhjV1AtRUFBeHJzM3YxZlRickY3Z2VzR0tkT3duZzVNQ2NWWEN4ZlVvTHFZbUg1WXlJZy1SR0tnUDNFLWhyY2E0X0htcW0zUWF0MHA4OF9lSXpwUnB3QTJNajJWel9pRlHSAYsCQVVfeXFMUEltYjBfTVBNNHctQkVMb3U3M2N1aUVfblQ3VURPcHZFOFpEODJ2Wk1WOHdnMm9TZTJmR3RJaGJfemtLdlVid1NRcm9sQkhHQ2NWM3lrSjEzUjJxOEtiVXNSN0VXYmFyTE05aG4zSEU1d0xiSHgtOUVUNElEUW4xNE9LZTRTelp5azRFYWpqay1uOTBEVTBuV2hrSmU4blJBdXlmSlltaGNhN2FoY1dQLUVBQXhyczN2MWZUYnJGN2dlc0dLZE93bmc1TUNjVlhDeGZVb0xxWW1INVl5SWctUkdLZ1AzRS1ocmNhNF9IbXFtM1FhdDBwODhfZUl6cFJwd0EyTWoyVnpfaUZR?oc=5"
   },
   "KGZ": {
-   "nextelec": "Presidential, January 2027",
-   "updated": "2026-12-11",
-   "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTEctSmRIU3lhX3ZXS3RSMVh0LVI4WGFOT0JEU3RoT05lXzQwZEdSTGFFQVBVUW1jWWJIWVMwM2tUMmRhX2tZdjRNYnJ0YzQtTS11bWVNWkNKbTJ1cWY1LTVhaFk3ZUZEeEFSNkRPcDNDZVp0ZVNaOEpuUzM3cUoxOTRWMEVRRXM3QUMzVDBUQk1GVDh3UUJ4UUtia1FQbnFqZGhNVXJCcFcwbE5UN0c5YkJmNmNuRlU0?oc=5",
+   "nextelec": "presidential, January 2027",
+   "updated": "2026-12-21",
+   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOE0zOTRkMnpyMjBlZEJXVXZBdVdkcDhzZXB4UC1MQlRfQUVheUZJTnlpY1JGWGFLcHByc0lYZHFfWjFRVlh4bTBhQ2FBZjBXcXBFdURSRlVibnZIanB0UkZSWEstaDhwVlFsQ21aODc2bHMxSkxUcTBHVXNtV0JzQWxLSmdteHl0NGp5ZkJ5N0R6anFTVUFyVTVlcGhiMnlvZUZVdXFKaUVUaHF6U1hlSXZJb2MyWEZDZ0xPV2h3?oc=5",
    "lastelec": "presidential, Jan 2021, Sadyr Japarov"
   },
   "CMR": {
@@ -5135,9 +5155,9 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general election, February 3, 2027",
+   "nextelec": "general election, 3 February 2027",
    "updated": "2026-12-21",
-   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxORHRtSW5RRjY5dU1EemU4WHMzMzA0ZF9oWEVpNnRPSEZCUGZYSjhfSW9lQUdnOU1uU0cxa2lET0o1a25IcTFBeGpZdW43bExqR2RsVHZIazBHYVJpZTNOaDJLbVVKZ3JucjBWazN3UTJMUnozRFBGYzFoY25ocG5Hcm1NYTd3UmNEZGpBenNnbGNodm94N0EybU5YVXBhZw?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWZrTDZ3T3Y4NmR0am1MMG5EQURBZ0ZGWEp1Xy0tSEg2X3ZOMFdiVzAwZ0N3aTRzQU1CbHRfbGRIQkJRMHZrYnc1OUFPeHNxTDlvdl9acV9wVHlKb2o5ZXUtSGpqVjBYNk1ZQ1JWdG8wMVBZYlZFa1JFcGJlX2RsWlZHbUN2b0Y5UmZnWnoxbE1ZVlJCeGJ5OTNFX1pTYW9OSDgxcHJuako5WTVxblJYMFA5dWdXbE8xc0tjWDJNTFBJZw?oc=5"
   }
  }
 }
