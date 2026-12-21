@@ -1,7 +1,27 @@
 {
  "meta": {
-  "lastRun": "2026-12-20T19:43:12Z",
+  "lastRun": "2026-12-21T00:54:55Z",
   "log": [
+   {
+    "date": "2026-12-21",
+    "items": [
+     {
+      "label": "Canada–Ukraine",
+      "change": "Normal → Partner: Canada pledges $3.15 billion in 2027 budget support for Ukraine",
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVEgzSlh4QmM5V181eDdVVDk2Ul9MVjg0djJoWTdZOWx3SmVCZ0NUYTdqOS1URVpaWU5Td0JKNTY5WXJNbVVNMXlJWTdTT3NpckxIbFhlcXQzb2F2dTF0QTNGWWFTX1NNd0RLTWZtSWdoVk94bVVoaHh0WnNkT3lDRXpZNFgzNzZNRnRxZ3hqZV9ubVlBQTFNa25sNkNpSnpoQmt5ZWJpSWNwaTl1MVVYcDM4WTAzRkxJX3JMcmpiSUlTZUkzLTZv?oc=5"
+     },
+     {
+      "label": "Fiji",
+      "change": "Scheduled general election and referendum for February 3, 2027",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxORHRtSW5RRjY5dU1EemU4WHMzMzA0ZF9oWEVpNnRPSEZCUGZYSjhfSW9lQUdnOU1uU0cxa2lET0o1a25IcTFBeGpZdW43bExqR2RsVHZIazBHYVJpZTNOaDJLbVVKZ3JucjBWazN3UTJMUnozRFBGYzFoY25ocG5Hcm1NYTd3UmNEZGpBenNnbGNodm94N0EybU5YVXBhZw?oc=5"
+     },
+     {
+      "label": "France–Germany",
+      "change": "Updated leadership notes to reflect Chancellor Friedrich Merz and Prime Minister Sébastien Lecornu",
+      "source": "https://www.wikidata.org/wiki/Q183"
+     }
+    ]
+   },
    {
     "date": "2026-12-20",
     "items": [
@@ -1591,69 +1611,9 @@
       "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWjltRW4ydkd0UDMyTFg5T19aMnFxSDc0QUtqQlJfSDJIcXo3MFJ4TUpMWFJUbnBzQ1lUYWtWb2hKREVqajlIZm14UW5rYlZMT1JDeWQxdnVwSGNKY1paRTBfNm9ueDVjWVl2dXNEam95a1VIUTBtVkZqd2swT3JSM3d6RWZFVWVBWmdBVlpKaEo0RXpqWmY2amtNRE0?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-21",
-    "items": [
-     {
-      "label": "Canada–United States",
-      "change": "Note updated: US Defense Secretary restricts military cooperation with Canada",
-      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPLThpNHAzbEIyTzc1LWo2X29EZ2Z2bXk0NUZRMXJJVkVCazVaSVFnNmlkLUFJeG9IRWYwaUhvTUZ1TGNoM2p0RE5wMEVpcEdpVkhnWFVtblVMMFRrbmdGLXZxOFU1M2FHbTJiM1ZadUhIeHhtbGpMWFNiTjU1MF9tYnVOclJ3NFFUcXY0OW5mNFNUckxmMW9fQjBveHZUTExLU1g1a2Raa19FVkhkWDJhSDN1WDJIeVJnTC1uNTl3?oc=5"
-     },
-     {
-      "label": "Cambodia–Rwanda",
-      "change": "Normal → Partner: Signed three cooperation agreements on trade, tourism, and aviation",
-      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdkxwLUdHaG55UXlCVnV6NS1Ia0V1bUExazVqMWR2dy1hYWNKY2ZTSndMMnR3LV9lVGJoZTRrN2FteW92WUpvUnZpZFpCbkRQZnNQLWRVT3R5VUdXaXZ5VDlKNll1WHAwM01QSUo2U19JME53d3BlM21uT1EwV2gySjBOUS1MclAtcjZHT3hwempCYUZnRnhuSC1kRkl5Vkdta2xnd1ZUcE9EMDBQc3hPcXlpMUltUmdlR29Hc0llSTdjTXFBemd4ZkhR?oc=5"
-     },
-     {
-      "label": "Germany–Qatar",
-      "change": "Note updated: Qatar pledges €15B investment in Germany during Berlin summit",
-      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMmlPNUNYemJEVlkyLU13RnBGNjNsOW0wY1UtaGhtdG9YZ05zcU9JNnBrRTg2dUlJR1NkeWlER2F2cnJSdXVSVWZKaGZVOU16STY3MUVOeXZjY2NmV1NiWEZYVllhMFdyMnpuQVZZekpSQkdGVUJBM19wTGdOUlN0M0gteUd5WEk?oc=5"
-     },
-     {
-      "label": "El Salvador",
-      "change": "Nayib Bukele launches campaign for third presidential term",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSDFfeUhtM0QzNk9jaXljUFB0YXpXcjBfWl83WWdMMGJJMGFvRDFEak5iTkJlM1ZtVE8tZDZMOWZvN3M2ZnN4cjZ3YXZvVUVjenBYQzlYOTI3QzRfNWFXWWFiZU1nRnI4QlFGNjRyb0pBczE2N0x6SDhpRGk5bzAxNGNOdVJWaXhfSXNHekxBUnl6bGtZaXY4QWx4SjY4b2tvenV3c2x2SWpFU201dzlxWG12dw?oc=5"
-     },
-     {
-      "label": "Finland–Russia",
-      "change": "Hostile: refreshed note on Gulf of Finland drone attack and maritime traffic restrictions",
-      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNckdVWS12SlNybjQyM09OeDRpY1pUN042NHpYMWNtS1BFNjRGM21ZRGVrdkRuZl9lNHlPZi01Um1ZS0xHZ1dwcUNGQ09mOUs5elIwaXpVZnFqWUc0RUNBcG0wRlE2bWVfcXUyQm0xVlRTaEVEVmJUU05RSmgwMkYwSGM2aDI5ekE3dktId0N4UHpjYjR6?oc=5"
-     },
-     {
-      "label": "Japan–Saudi Arabia",
-      "change": "Partner: added pair following deal to store 16 million barrels of crude oil in Japan",
-      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQV3daVXZJZUs4X2l0RHd0S1RMdVBjaVRqSGlOOU5EcTlqdktWVUVCSXBaR0sxazNwTmxUTWlsbFAzbjFBcWtPcl8tTk1uSUtGcjNvUDNYSGh3ZDM4anFCVl9RZWhaUi0tclBFMHRodUl2aUdmZjhkM2NJWTI0eGd0Z21OX2xwR0lSeGlTWWZKU1VVZEY5b1lPRVpXcFl4OG5FWjdUbmVQMmRaSXRpdm9wSw?oc=5"
-     },
-     {
-      "label": "Guyana–Venezuela",
-      "change": "Hostile: refreshed note on Guyana refusing bilateral border talks over Essequibo",
-      "source": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZEtjYXhpSXAyVXNudUMxcmlZZGxFV3J4QXRBaThKWklnbTQ0TjBTTzNhak50QzFwTEstdDlMMHRrMW9xZFg1QlBKOVBSM1AtaTFrRnY5b1gtVFdXUHQxcWVLZDdJcldRbkc4Z2pkdnFJYnk5UXZTdk0wS2NxVWRReGJkWlMtdmFXalppdXowUm93ZUo2R1J4eHVER2NzNW8?oc=5"
-     },
-     {
-      "label": "Peru–Thailand",
-      "change": "Normal → Partner: Signed a bilateral Free Trade Agreement (FTA) to eliminate tariffs",
-      "source": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMVJrTTN2QWFDajYwN1ZidTFGdHpJYnhtbFBwVGZqWHpiRWg2V3piYmszdVRlcHJVMEdZOTcyeks3ZWd6UDlKSGF5WDB2UF9TUDNpa1VYNk8zUXFtNkU4SVpVTkVXVWYxNFdhaDVxTDdqRF9IVlFTQkdnMW80MWdVRENJVnU?oc=5"
-     },
-     {
-      "label": "Egypt–Democratic Republic of the Congo",
-      "change": "Normal → Partner: Signed a bilateral disarmament cooperation deal",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZnEwd0ZhMUl1WmVUMVdMeW9HVmNYeHpoNGpLdXhvY3dDM1dhNEVGN1F5UjhLendqakxSLU82dzJtOVZWYXFPb1pwQkRMUTZkaEpfdm5WOUdLTWh6ZkZ5MjE1WmhCQ2dpX0xVZmlhbVB1X2sydjE4TXBiRTJRVGFPLWtDUEd2ZUpOY01fam93?oc=5"
-     },
-     {
-      "label": "Algeria–Morocco",
-      "change": "Hostile: Algerian forces kill two Moroccans near the border over drug smuggling allegations",
-      "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRTNvc1dRS1JndlRvMGpFcURiWTdNM21EeE9RU2FxSEZKbXJFQXNRYXB0MU5qV3FzSWRzdFJxaWYxRVhVVWlGdlNzbThFV3Z3S1ZPXzJETUpvUTd3RFU1ZUR1Y2JtQ2xPRWQ5VDhqM3h0aUJTQWYxMXpFR2E4cHB4QWhicFhnOEtXaVhZLUF1N29jQzJ5aXp4a1JzeDBmcDFjaEx4QnJ0VExpdTdlRlg1YWNnSEJodElkbFE?oc=5"
-     },
-     {
-      "label": "Dominica",
-      "change": "Upcoming general election announced for December 16, 2026",
-      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT05DSWRMU2o0VjUxOXNRbkF3S0RPdGF6QUg3ellnZnBqbHAxOUVOZjNodkl2Z2xFRGpEZjA3ZVFLd0hJRDZaR3NnRS1EdFB5VW54Q1VBX18wNFRmdkNmUHhPSno2UTFLVEVlek5fS3k3YkJhbDlhS2FvZVpxY3lPeDk2SXM2bS1FQlo3cmZxUmdnZGdwcnNta3VRNlFYNF8wSW15c1pkeDJqdGNRSjh0eWtFbVlPdUQwOGdvRw?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Poland reopens its embassy in Syria after 14 years, Lebanon and Syria reopen the Al-Arida border crossing, and Ukraine destroys the Kerch Strait bridge rail line in a new strike."
+  "summary": "Canada pledges $3.15 billion in 2027 budgetary aid to Ukraine, while election outcomes and schedules are updated for Fiji, The Gambia, Dominica, and Northern Cyprus."
  },
  "relations": {
   "DNK-USA": {
@@ -4295,6 +4255,22 @@
    "note": "Lebanon and Syria reopen the Al-Arida border crossing to facilitate commercial transit and cross-border movement.",
    "updated": "2026-12-20",
    "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNRlp0SGRVeGdRY2RVY0dzbGhFSkp2b3RFbUs2a0JTaHNKY0kxZG1QRGlMQVJ0TlJUa0ZTZ093QWdiVlpjV2NQbHczTWdtVXAyTVRwUllTNVhXMTVsR1VRa1RWTFRYUzZ2R1lyOVYzOHF0a3JvUXhydTJIN2VxNVVoajBFU0FHNmREcVgw?oc=5"
+  },
+  "CAN-UKR": {
+   "a": "CAN",
+   "b": "UKR",
+   "s": "F",
+   "note": "Canada commits $3.15 billion in budget support to Ukraine for 2027 to assist its war effort and fiscal stability.",
+   "updated": "2026-12-21",
+   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVEgzSlh4QmM5V181eDdVVDk2Ul9MVjg0djJoWTdZOWx3SmVCZ0NUYTdqOS1URVpaWU5Td0JKNTY5WXJNbVVNMXlJWTdTT3NpckxIbFhlcXQzb2F2dTF0QTNGWWFTX1NNd0RLTWZtSWdoVk94bVVoaHh0WnNkT3lDRXpZNFgzNzZNRnRxZ3hqZV9ubVlBQTFNa25sNkNpSnpoQmt5ZWJpSWNwaTl1MVVYcDM4WTAzRkxJX3JMcmpiSUlTZUkzLTZv?oc=5"
+  },
+  "DEU-FRA": {
+   "a": "DEU",
+   "b": "FRA",
+   "s": "A",
+   "note": "Germany and France maintain core EU (European Union) ties under Chancellor Friedrich Merz and Prime Minister Sébastien Lecornu.",
+   "updated": "2026-12-21",
+   "source": "https://www.wikidata.org/wiki/Q183"
   }
  },
  "threads": {
@@ -4693,10 +4669,10 @@
   },
   "eastern-dr-congo": {
    "n": "Eastern DR Congo",
-   "s": "Kabila-aligned rebels advance",
-   "d": "Rebel forces advance in eastern Democratic Republic of the Congo (DRC), displacing thousands as armed attacks also kill Ebola response workers.",
-   "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRml5Yzh6Q2I0czRVakE5a2NCTkx1dlc2MkFVOFhjVXozb0dCX09QajdpcE0wUXg4MkVnSEpvMGpvSW9YcHU1V1NadVR5RjNXUkRpQXdGNlBHX2NHVkYwclBMaUpqeTdvdERraDFiVTlUY3dNRUJibW8ybnJyMkhHa1lvRTdjM3NxODdxNmdXMnRkLXJHc2dQTU5lMXVtVW50X3hyYkZ5X1c?oc=5",
+   "s": "Rebels capture Sange in South Kivu",
+   "d": "Rebel forces capture the town of Sange in eastern Democratic Republic of the Congo (DRC) and advance toward Uvira, heightening insecurity.",
+   "updated": "2026-12-21",
+   "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NSi1QVi1fV184eVlYbE91UV82eGxpcjdqYkdwaFhmeFBicWVvSWVZaDJrZTVSNUNQcW5KWUxpUm5aY095c0RRMkVzQm14Z0NzaUJhd0FXbjg4bUxHNUJxeGZHS0pnWXZTT0E?oc=5",
    "t": "flash",
    "lat": -1.68,
    "lng": 29.22,
@@ -4779,10 +4755,10 @@
   },
   "kerch-strait": {
    "n": "Kerch Strait",
-   "s": "Bridge rail line destroyed in new strike",
-   "d": "Ukraine executes a new strike on the Kerch Strait bridge, destroying the rail line and completely halting transport into occupied Crimea.",
-   "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOaFlQay1fbHpKS2dxWTdabWlhRkVBbGRGYkIxVXVtcjVTQXNMTk9vX19VS0R6N2wtNVNiY3pOZThLSm45RWVvQm1OV2JodHJKUmZzelFxTndYZU9rWnhOTFFDQTlzWUJhSF91WWZGZzFmUEEtVENlNXVEZTFwcTJrZzlaa295S1hHRGJ5U3BpS3NWd3pUS0FhdVNHQ0l1N3BEcFZVOEhrRmhOZ2dNRGxTWDVEOHVyei1iSjNCTTI0WHIySVRyaDRhSDBscXhFeVpCU3RGa1RQRVFoWEQ5VXJnZWRlMDQ3cTRGMDdYNDR4OA?oc=5",
+   "s": "Bridge targeted in major drone and missile attack",
+   "d": "Ukraine launches over 200 drones and missiles targeting the Kerch Strait bridge, damaging infrastructure and halting transit into Crimea.",
+   "updated": "2026-12-21",
+   "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZkRsckx3TF9kNFExOXVYMEMtcDhRY1JoSHBlbl9POEFQLU05Y0tYak1ZNFFGdFRMdDdSMWw4Njkyc0NmQUNncnJfZUxMdzZFNlVJTS1QWDVxczlvcGpyVkJnU3pvQ1laZ3JRVnhubDhqRFc4Y0tENFhLbVFuWVNTSEJDS1hmUlR1UXhiVXZGY0RwVzRmUjc0WUpwemxIRXlwUWgyZ3hCX1FYOUE4aFNhNVI0RHVTZHducWRmd2F4QUl2MFNZVHhNNU1Vd05qUHJTM2lMMmNhR2k1UjhPNEFqVDNhT25VaDkwZ3NvRVNBY2pWb2tBTGhIUE9JemI?oc=5",
    "t": "strait",
    "lat": 45.3,
    "lng": 36.5,
@@ -5067,9 +5043,9 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential, December 2026, Adama Barrow",
+   "lastelec": "presidential election, December 2026, Adama Barrow",
    "nextelec": "presidential, December 2026",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JN0czMlB0eDlOam9Xd3h0R3lJaEJIYkZfSXpRbE5ObXlKYWl4OFB2QmpqeTBJXzM1b0lVN0xkSVQ4WGVOX0NmZWhrVQ?oc=5"
   },
   "COD": {
@@ -5086,9 +5062,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-20",
+   "updated": "2026-12-21",
    "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit (DLP)"
+   "lastelec": "general election, December 2026, Roosevelt Skerrit (DLP)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -5133,9 +5109,9 @@
    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
   },
   "NCY": {
-   "lastelec": "parliamentary, December 2026, Republican Turkish Party",
-   "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYWNfdHNLMTR1T3g1MGUwTU9rY09XaDhjWXNoNmlYdHRMaVNrYkNfUU5SOEppVGJ1eF84dmxBUTRHVm5YcFlTcU9rSGF5bG1VVHpMOEpTRTFOeWdOQlJPT29hNnIyTENPOS16MnhJdE5sakY5YllrY0poTXdOb1B0WFdLczRUSUtzbmlKQW11YlNvUEpxS05LSUNjQXhBSzUzcHdSMEwzb1FFVU12UUZFVjUya084RUVEdjlHazZmcGhIZ1ExTHpibg?oc=5",
+   "lastelec": "parliamentary election, December 2026, Republican Turkish Party (CTP)",
+   "updated": "2026-12-21",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGNteVZicnhNNVMtbFctc3c2eVJmVUpjU2VxTjFPT2lWVVMwZzkyclI3ZHJUTnhmelpnX1NreV81TEV1ajFTTTk1VFJ4akQ1Vzkwbk1NUElWNXRkcW9pOEFMLXQ0ek1DSDFQZzd3MUZVRzAxbUNIZnMxdlU3cjQ2Z3dobzNrWm5LczVCN2NtZkM1dHIxVWU2czIwcmtyblFoNXRNU25yY3FLd0oxNXBWcU8xOURXWTA?oc=5",
    "nextelec": "presidential, October 2030"
   },
   "AGO": {
@@ -5159,9 +5135,9 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general and referendum, February 2027",
-   "updated": "2026-12-19",
-   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPREFobll2ckdhSEtnYzhFVEVjWGFjU0Y2YzRoWWdqYTVaWlJRMDZrUDZlb3Etb2NNdzJOa2Z6YUlGZ3NyM1RwVnpQbVY2OVl6dlVOTDAxRkJQMTVCQ1RnUTRmM1hLTkV4YjNsNGpJWkhLNGNxendyS3NLenV6T3hCRHdMVEoyT1RQOVBjV0pPaVFJdkZkNFViNnZCVDJpUnpPSkZVSTAtTjVtWHNs?oc=5"
+   "nextelec": "general election, February 3, 2027",
+   "updated": "2026-12-21",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxORHRtSW5RRjY5dU1EemU4WHMzMzA0ZF9oWEVpNnRPSEZCUGZYSjhfSW9lQUdnOU1uU0cxa2lET0o1a25IcTFBeGpZdW43bExqR2RsVHZIazBHYVJpZTNOaDJLbVVKZ3JucjBWazN3UTJMUnozRFBGYzFoY25ocG5Hcm1NYTd3UmNEZGpBenNnbGNodm94N0EybU5YVXBhZw?oc=5"
   }
  }
 }
