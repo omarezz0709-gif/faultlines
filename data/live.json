@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-22T12:30:32Z",
+  "lastRun": "2026-12-22T17:30:24Z",
   "log": [
    {
     "date": "2026-12-22",
@@ -26,8 +26,18 @@
       "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFByLXphWHV1dGJQYWp6Vm9wdTVOa0lpZU05bjN0dDJjeGFzVFBBaXczNlVxamJMaElDeTdpTTBhdDhUY0JkalRIRnlYOXgtRXM3S085SjN3aUE3WDdpbXlxUFE0UVI4QVJaVzFRMDk0ZzRuRGVrX0I2Y2VYMkQzbFJSeHR3SVFHc3RNRGhXd1cxcGJVWUU3cmhoRnVKWUZuTTVxM0lR?oc=5"
      },
      {
+      "label": "Egypt–Ethiopia",
+      "change": "Note updated: Ethiopia demands $22.5B compensation over Nile projects",
+      "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR3FSRk9Db2ZOb19jQnd4TTRYejd5RnJScXY5QmwwYlo1X1pSRjhBcnV4S2gzeE9pYlBINzNPcUtfNGk4YW1rdHpya1ZOemJOSGk1cWgwT2habmpEQWR2anhEaDc5RVJIZ1NuNk9QaUFlRjJvZC1fcUZUbV9UUFpYdTZjS2dsVWMxVTN6UGU1czJ2aGdhRVk1MEZ5ZHM2bVJhQUtLV1R6NXE5MzhkeGU4X1cyaWEyMWJnbXJJSk10Tjg2OGFyOHprV2VMLWRIRkdpZTVEenZ6aTA?oc=5"
+     },
+     {
+      "label": "Argentina–United Kingdom",
+      "change": "Note updated: UK considers blocking Argentina's CPTPP trade accession",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDJldkxOdE9qcnJqM2dXekt2Zms5ck1ldVBQZEpRMTc5a3RhLTk4OXZTbWFWYU9NSzhEeUNrZmJCUFI2ZmZHQlo5bnE0WnNSb0VzS09NNXYxWi1IMWtTN3B0MjF3dGNJZzVhWG91VU9yaktPbVhVWkc1T001WEpKbWkyd2JCdjZYMlIxN2dyX0FzVW5oNmc?oc=5"
+     },
+     {
       "label": "Fiji",
-      "change": "Next election set for February 2027 alongside constitutional referendum",
+      "change": "Next election set: General election & referendum scheduled for February 2027",
       "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BQWo1Z2xmV2U1SW5kVklJN3ctSEFTeHc2Q0p2SUIyUmJWLUpqb21Oakc4XzBMQlIyUHNkUklBYWZ1Z2twWDJfM0tmMFhHZ0MtMVJNOWhQQ0pRZw?oc=5"
      }
     ]
@@ -1623,7 +1633,7 @@
     ]
    }
   ],
-  "summary": "Iran vows revenge against the US after a deadly strike on IRGC personnel in Iraq and claims targeting US missile defenses in Kuwait, while Bangladesh troops fire at an Indian border drone."
+  "summary": "Ethiopia demands Nile compensation from Egypt, Britain considers blocking Argentina's trade accession, and Fiji sets its election date."
  },
  "relations": {
   "DNK-USA": {
@@ -1870,9 +1880,9 @@
    "a": "EGY",
    "b": "ETH",
    "s": "T",
-   "note": "Egypt and Ethiopia expel each other's diplomats amid escalating rifts over the Grand Ethiopian Renaissance Dam (GERD).",
-   "updated": "2026-10-02",
-   "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQanp2aHpWOGxWQjlyQ1NENkxjRkxndVEzODhBbVhPcVk1N3I4ZG9LNjNyYkFUM0xFN1FiQVRMSGZ1Q3gzVVRPZUVvSEJvUDFIRXFzd2dwQkdUdlQxNldlcGU2Y2dGWW9kNkR3S1VEc0ZhRHJTdGgtSnJHeUhHTDBfcW1wVFZCcVowM3BZ?oc=5"
+   "note": "Tensions mount as Ethiopia demands $22.5 billion in compensation from Egypt over alleged obstruction of Nile River energy projects.",
+   "updated": "2026-12-22",
+   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNR3FSRk9Db2ZOb19jQnd4TTRYejd5RnJScXY5QmwwYlo1X1pSRjhBcnV4S2gzeE9pYlBINzNPcUtfNGk4YW1rdHpya1ZOemJOSGk1cWgwT2habmpEQWR2anhEaDc5RVJIZ1NuNk9QaUFlRjJvZC1fcUZUbV9UUFpYdTZjS2dsVWMxVTN6UGU1czJ2aGdhRVk1MEZ5ZHM2bVJhQUtLV1R6NXE5MzhkeGU4X1cyaWEyMWJnbXJJSk10Tjg2OGFyOHprV2VMLWRIRkdpZTVEenZ6aTA?oc=5"
   },
   "ETH-SDN": {
    "a": "ETH",
@@ -1918,9 +1928,9 @@
    "a": "ARG",
    "b": "GBR",
    "s": "T",
-   "note": "Tensions mount between Argentina and the UK (United Kingdom) over retaliatory measures in an ongoing Falkland Islands oil dispute.",
-   "updated": "2026-12-12",
-   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNElCcDhLYWM2MjdiMmhRN2c4ZHU2YnNZM045NmFOUExYWWg3VnlhanlnaldQWFNkNEVMelUxNDl3cWQyVlo1cjMzYlVESnNlSl9wckl5ZjEzMnpCVUd5VkwtSzNaWUgtTkVqdTBEaU9xQ0paX096V0k1Rk85aVRUWVBjMEg1d0QxVEVLNnhiUQ?oc=5"
+   "note": "Britain considers blocking Argentina's accession to CPTPP (Comprehensive and Progressive Agreement for Trans-Pacific Partnership).",
+   "updated": "2026-12-22",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDJldkxOdE9qcnJqM2dXekt2Zms5ck1ldVBQZEpRMTc5a3RhLTk4OXZTbWFWYU9NSzhEeUNrZmJCUFI2ZmZHQlo5bnE0WnNSb0VzS09NNXYxWi1IMWtTN3B0MjF3dGNJZzVhWG91VU9yaktPbVhVWkc1T001WEpKbWkyd2JCdjZYMlIxN2dyX0FzVW5oNmc?oc=5"
   },
   "MMR-MYS": {
    "a": "MMR",
@@ -5145,7 +5155,7 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general election, February 2027",
+   "nextelec": "general & referendum, February 2027",
    "updated": "2026-12-22",
    "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BQWo1Z2xmV2U1SW5kVklJN3ctSEFTeHc2Q0p2SUIyUmJWLUpqb21Oakc4XzBMQlIyUHNkUklBYWZ1Z2twWDJfM0tmMFhHZ0MtMVJNOWhQQ0pRZw?oc=5"
   }
