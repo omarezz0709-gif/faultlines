@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-23T01:57:29Z",
+  "lastRun": "2026-12-23T12:04:52Z",
   "log": [
    {
     "date": "2026-12-23",
@@ -14,6 +14,21 @@
       "label": "Fiji",
       "change": "Next election set: general election and referendum on February 3, 2027",
       "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNS1NTFdDOWJZVGVmV3QteXNSei12am1aTEM2VHlwNFo2VGdyVlZycDc3WU9VX1d3T2Z0aV9xWUF0OWRfYWNjejNZbkszN0RONTFKekVfRTVBak8zendjRlVlRG11UFdfZjVudWxVdi1rTWNUVVNMc0RPU3BEUFlCNThlNmtIT0R3TjRCQWJWODlvcEZQQWtqM0h3?oc=5"
+     },
+     {
+      "label": "Afghanistan–Pakistan",
+      "change": "Armed conflict: Pakistan launches airstrikes in Afghanistan killing at least 12 people",
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0NWSXFXbkt6NVVNV2NJVXRhbEdVYTJvMHNRbFFhWkZ1b0NFbnZSN3Q2dzBxOWpQRGNmcm5VZ1drakFCcHFhWHFGWFZ5U3lLMEdxbF9WZl96SXBCeC1OR1hLUE1SQ05hZ3F3ZC1VTTQ1b2lsYVYwYXpTVDBHVE9sRkp2RVYzWVNnMnNjLXFNa2xqUmxtZ09KX0xxal9tZjNUaDExOWJ6RUdra3ZqNHJkNXRndEtxVjViV0lLbQ?oc=5"
+     },
+     {
+      "label": "Israel–Syria",
+      "change": "Tense: Israel expresses openness to dialogue with Syria following US summit",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlJaMlFIRmFXczNDcGpRUGY5Z2dHdHJNZkEzZFpTOGVaNlE3VGlIbVFzbjlFNGJOeXFiSUdFelg1WkxyYjRETUptUG9jY3ZhMEpvb3gxc0FPUlBqWWo5SVBhaFFsNlhERkVnSk1IM2F5cEUwb2FDcHRYNUdvc1ZnZF9GNHBOdEtkWGdCb09QRmh3TTZ3bnBpMzctUDZBN3lJRlRBMXM2QkZ4RVl6Q3ljaQ?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Hostile: US increases Caribbean military drills and planning for strikes on Cuba",
+      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkxuV2NCdDQ5cWRESndPNjlpem01MVlFalg4WnZLNWltWFJOYUx2dExndF9CWXV6cldVTDRUQTJMN2J1Rm9mR1pISXZlZmMyeHVZZlMxTUJ1OWR4RWNGdVpUaGFOeEJGTjdkbEJHcmxDNXVId3V5TV8tMkFoTWdTaWFEWV81XzhfRXZZTEZxZ2E?oc=5"
      }
     ]
    },
@@ -1618,7 +1633,7 @@
     ]
    }
   ],
-  "summary": "The United States and Brazil normalized diplomatic relations following mutual recognition of ambassadors, and Fiji scheduled its general election for February 2027."
+  "summary": "Pakistan conducts airstrikes in Afghanistan escalating cross-border conflict, while Israel signals openness to dialogue with Syria following high-level talks with the US."
  },
  "relations": {
   "DNK-USA": {
@@ -1809,9 +1824,9 @@
    "a": "AFG",
    "b": "PAK",
    "s": "W",
-   "note": "Armed conflict escalates as Afghanistan and Pakistan trade deadly airstrikes and shelling following a militant attack on a mining site.",
-   "updated": "2026-12-09",
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOODFyb0lpc1ctV1BXSkpsZWtFVGZvZ0xjUXg2bmhsR1lyX25QWXMxNXBxZmp4eFcya3pVaUNuR1ZJLTZwaHB0cHAwNGxrMzdKMnVDNlpQeV90U2x2SjJuNTB0dFI0azc3WUVjSUQydHo5WUlhMWlnWnZkTkhMeDVKUEg2aGphMFhZZlVNSVhVOEpTWUU0Y0lfQlVXUUtQWWY5N2JGYm9MWXVZZGRNU29B?oc=5"
+   "note": "Armed conflict escalates as Pakistan launches airstrikes on Afghan territory, killing at least 12 people.",
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0NWSXFXbkt6NVVNV2NJVXRhbEdVYTJvMHNRbFFhWkZ1b0NFbnZSN3Q2dzBxOWpQRGNmcm5VZ1drakFCcHFhWHFGWFZ5U3lLMEdxbF9WZl96SXBCeC1OR1hLUE1SQ05hZ3F3ZC1VTTQ1b2lsYVYwYXpTVDBHVE9sRkp2RVYzWVNnMnNjLXFNa2xqUmxtZ09KX0xxal9tZjNUaDExOWJ6RUdra3ZqNHJkNXRndEtxVjViV0lLbQ?oc=5"
   },
   "BGD-IND": {
    "a": "BGD",
@@ -2001,9 +2016,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "Cuba warns the United States (US) of 'hell on Earth' in response to mounting US military threats and sanctions.",
-   "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdGtHR1FrdFRyR1NqMlFPbEpyUndNdGxPQ1ZxSFlwVGVrd1RGWkx3cXFQT1kzMFRzbkxsSWlXTjc3SXVaN2Fqc21DY2l4UlRnamZjaHFmcWdrSThKUGlLTVZKd050Znk4dVNBVVhHVDU0THRIeUg5aGFpSVppNHB3S19DcDNzcnhHNlpQLWQyeDh0T29paHBmN3VEajVjcV9xZlBOdlZLTFJvUlk?oc=5"
+   "note": "Tensions rise as the United States (US) ramps up military exercises in the Caribbean and plans possible strikes on Cuba.",
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkxuV2NCdDQ5cWRESndPNjlpem01MVlFalg4WnZLNWltWFJOYUx2dExndF9CWXV6cldVTDRUQTJMN2J1Rm9mR1pISXZlZmMyeHVZZlMxTUJ1OWR4RWNGdVpUaGFOeEJGTjdkbEJHcmxDNXVId3V5TV8tMkFoTWdTaWFEWV81XzhfRXZZTEZxZ2E?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -2361,9 +2376,9 @@
    "a": "ISR",
    "b": "SYR",
    "s": "T",
-   "note": "Tensions flare as an Israeli shell hits a United Nations (UN) facility in southern Syria, killing four peacekeepers unintentionally.",
-   "updated": "2026-12-17",
-   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxObVRvSjRSbWE1YjkyazR6Q2NVQ2djbWhSZ3RQeDc3THZPbF90MjRJNTYwNGVYTkRVWGF6dFVQN2NHS0FaTmxyQlNRbC1RM0oyZ2ZSNHZIM0lodmNiUzJ3S2hLdXlOR3BHdmhUT1BHbUhlTXRRV3BveXRsYzZwczZYOWVNNTU2U2YzRWV5a0o2ZDNYSDR5T0xqSGVBVUpOdHo2bndDVk1SbU5VY2dqVUoyRW8zcUNNeV83NW43T080YjFYTUFXNVZKdG1Fcy1zNVk5aUE?oc=5"
+   "note": "Israel agrees to dialogue with Syria following talks between Prime Minister Gadi Eisenkot and United States (US) President Donald Trump.",
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlJaMlFIRmFXczNDcGpRUGY5Z2dHdHJNZkEzZFpTOGVaNlE3VGlIbVFzbjlFNGJOeXFiSUdFelg1WkxyYjRETUptUG9jY3ZhMEpvb3gxc0FPUlBqWWo5SVBhaFFsNlhERkVnSk1IM2F5cEUwb2FDcHRYNUdvc1ZnZF9GNHBOdEtkWGdCb09QRmh3TTZ3bnBpMzctUDZBN3lJRlRBMXM2QkZ4RVl6Q3ljaQ?oc=5"
   },
   "JPN-RUS": {
    "a": "JPN",
@@ -4308,7 +4323,7 @@
   "afpak-jihad": {
    "t": "security",
    "n": "Taliban-era jihadist networks (TTP, IS-Khorasan)",
-   "d": "Pakistan warns of 25 terrorist groups operating from Afghan sanctuaries as TTP (Tehrik-i-Taliban Pakistan) and border clashes persist.",
+   "d": "Cross-border conflict escalates as Pakistan conducts airstrikes against militant targets inside Afghanistan, drawing Taliban condemnation.",
    "c": [
     "AFG",
     "PAK",
@@ -4319,8 +4334,8 @@
     "TUR",
     "CHN"
    ],
-   "updated": "2026-12-12",
-   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYjhlZy1Jd0xZRVBWZkI1TTdZRXZhbXFCVFM1dmYydnN6Y19EMTlpSldSQ0VKQ1JtLVBvTTRBQUtNRmx2b2pURUxRQ1ljTnJRRUlPUTNSWG9icTNnRFZVRWF1X2FyUW5UYi1ZNGFXOGcteTUweVk1OWVYRWFKeHc3VVo1b2Rtc1VuRmN3OWlzb2xPbWJvVnlMbTNFaw?oc=5"
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0sxbWlSMjRvaTFvRVJwMkRUM2xPd1hYZHZpSGJqM3VWSWNRTy1XX2hsMUd5LWliU2N3bzNDeS05UkhRMkxVOWg5QVBXNmVUcDJxRHpTLVBLQlRPdFZlM1RnZmNUd21GY2tFaWNSSUt1RDRnWDBxRG5kUzdHanhYMTh0eFBKVTk5RGFvNlZ3UURLbDdyOTdfNVpNUHQwWXZzSzduRFVXaDJ2NkQ4anJBaW1DYy1SMENmN0VNeHkxYWpEZnBsYUJObW9lNmZqZkdMQmVjcW9mSUI?oc=5"
   },
   "indus": {
    "t": "resource",
@@ -5026,8 +5041,8 @@
   },
   "KGZ": {
    "nextelec": "presidential, January 2027",
-   "updated": "2026-12-21",
-   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOE0zOTRkMnpyMjBlZEJXVXZBdVdkcDhzZXB4UC1MQlRfQUVheUZJTnlpY1JGWGFLcHByc0lYZHFfWjFRVlh4bTBhQ2FBZjBXcXBFdURSRlVibnZIanB0UkZSWEstaDhwVlFsQ21aODc2bHMxSkxUcTBHVXNtV0JzQWxLSmdteHl0NGp5ZkJ5N0R6anFTVUFyVTVlcGhiMnlvZUZVdXFKaUVUaHF6U1hlSXZJb2MyWEZDZ0xPV2h3?oc=5",
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONFpId2Fob21FTGltX2pGX3V3NVdSVEtRbXFvUUk5TEMyRWlxc3UxU3JHNFZpVVV6T09UbWxSSmNiWVhadU4wV2xVejFQT0R5X1h1cHdaay1PYWFMTmYxX0FfRkVmaWM1ME5CNTh4NGp1VzViUllldTN1SjhYRzVEeGxvalRXbUc4Q1BMc282a2RmNklNUjN6NUJUYVlLMnZoTEhQcA?oc=5",
    "lastelec": "presidential, Jan 2021, Sadyr Japarov"
   },
   "CMR": {
@@ -5140,9 +5155,9 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general election and referendum, February 3, 2027",
+   "nextelec": "general election, February 2027",
    "updated": "2026-12-23",
-   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNS1NTFdDOWJZVGVmV3QteXNSei12am1aTEM2VHlwNFo2VGdyVlZycDc3WU9VX1d3T2Z0aV9xWUF0OWRfYWNjejNZbkszN0RONTFKekVfRTVBak8zendjRlVlRG11UFdfZjVudWxVdi1rTWNUVVNMc0RPU3BEUFlCNThlNmtIT0R3TjRCQWJWODlvcEZQQWtqM0h3?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjV3Q3lkOXNSVXJvME1vRDQxWGdIaTZNS0NPY2c2UE91WWJVVnFheV9fQlFBamJFdHQxVTY3c1lETThNZU9LWjBDdzJlYVVtRVFRd3J2Q3NObGdrbHJPQjR6MnpsVHpzVkhxM25ybVhpS2xXUEczcV9fVERsZXl5Q0ZaSEJxOTZ3WFdUaWxZM3lncWxsdWhNQg?oc=5"
   }
  }
 }
