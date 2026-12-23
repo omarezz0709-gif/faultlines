@@ -1,7 +1,22 @@
 {
  "meta": {
-  "lastRun": "2026-12-22T17:30:24Z",
+  "lastRun": "2026-12-23T01:57:29Z",
   "log": [
+   {
+    "date": "2026-12-23",
+    "items": [
+     {
+      "label": "Brazil–United States",
+      "change": "Tense → Normal: US and Brazil resolve diplomatic deadlock with mutual ambassadorial recognition",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOERrcE5SckNsQmd2cXBDVjRBNTB2ZWdwT2ZZb3FNN3gtRHR2dzVjT1BVMXJFRXdIb0RwcmN1YzVqQlFDeVBRVi1FMFZFLUdSeDVYdWJTXzhzTFNrRE5kVjI4Y0QyNlJ2eDNxVVBJLW5sd2lRZmQzVjdXRmlXc0JESVVGVGxoa3huWW15YjZaRWZCZDVBd0ZZdnBKQzBhQdIBowFBVV95cUxQX3RuSkZ5RnlHYXZSVUVqTjdoX19MRHRLWURlMklQNTZiZElFenFQenZNTlFGc1ItcHN6ekJFSjl5Nk00bFVqRjFaUlFmU2k5bW5ObXJVNUNKYk1XZWh4MzRYMlNQYVFaaHJGZ1FuRnQzTmREQTFhUXZReGF4YlplY0J0R1ZHTkhtZUctTjZ3bTZ5WnI5MGM1cWl5SGI0Y2VSM3Iw?oc=5"
+     },
+     {
+      "label": "Fiji",
+      "change": "Next election set: general election and referendum on February 3, 2027",
+      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNS1NTFdDOWJZVGVmV3QteXNSei12am1aTEM2VHlwNFo2VGdyVlZycDc3WU9VX1d3T2Z0aV9xWUF0OWRfYWNjejNZbkszN0RONTFKekVfRTVBak8zendjRlVlRG11UFdfZjVudWxVdi1rTWNUVVNMc0RPU3BEUFlCNThlNmtIT0R3TjRCQWJWODlvcEZQQWtqM0h3?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-22",
     "items": [
@@ -1601,39 +1616,9 @@
       "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tc3VZTjY4VFZQd1hTWkF0MzI3SzZzT0lCbER5TGZlVDYxb09sbWd0LWZmT3daSEowNW5KdFZMQXFQbEh2OWU0Z2QwOUF1MmF6blUwSlp1LU0zY1FiTlhISXB2SWcwVXltMjZxcHBmdmk4OFp2QUtWVjlsSzNiQQ?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-23",
-    "items": [
-     {
-      "label": "Sri Lanka–Thailand",
-      "change": "Normal → Partner: visa-free travel agreement signed for ordinary passport holders",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQXUyV1lhSFZVMUppU2VUSDJWbmVHX0swSUZOMnlkQ0tLU3FJNE5YR0tlOUZHa0ZKVldrVFlMMjROS3NaaXgtZFlLRXlydUdUQ3JickdkNVVaVzZjdXdEUEw3ckhSV3hUM2xETUV2eGI3ejcwMFFRT2hKRjZLcG1uZHJqV1dOS1l3bXEyLVhkVnIxMll5UGx1Q0NTOHllMjFaVEdsWjgxajFqQXZBTi16dzJaNGw4QQ?oc=5"
-     },
-     {
-      "label": "India–Netherlands",
-      "change": "Normal → Partner: strategic partnership reviewed to expand defense and semiconductor ties",
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQblNsakhqQ2tjZ0pHSUhQVEtBTkduUlBIeklHV1FjSG4zODJEWVJEak83MVp5SS1uakQ4SF9mallkU055MzYybTdfSV85Tk9XWmU0V3ItZHhfVFFjUXZFcDdkeURKQmhMOGF3Z0ltQXN5Nlk0aHhicGtLSTBhVEFrVWFfa1JCdUFLN1ljZzZGc1gxaDVJaWJkTjdIcENENFBDb0FpZVNzdHlwUFc4ZlNoc0RONlk?oc=5"
-     },
-     {
-      "label": "Hungary–Ukraine",
-      "change": "Normal → Partner: relations mend as Magyar plans Kyiv visit",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOTBFUXBXN0xKallMS2ZPMHd0SWtmZy1HVkJzYVFwRFZVdXFzYTdkbFRUZkVHNWdsZHBBVGZDSEtSLXNHNEZQNmF4d2twbF9ORHpTSFlwVEVYQVhRYlM1QzdXY1ljRlpxenY1MTZNTHplbzFmbGx5cEVnd0I1czZ1RERpVTJIbUd6dEYzOWQyVXUzN1RxbExDQTU0Tk5VVE40RzZoQzVkU1BSOVZiLXRGdEJfY1BOMi04VF90Nlk1ZHJzUQ?oc=5"
-     },
-     {
-      "label": "Oman–Pakistan",
-      "change": "Normal → Partner: fuel supply deal and trade agreements signed",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQU0NGLUJjQ3lNbHdqWFNrVTFTcTUzVVRJZkdjSXlXRC1FbkFkVjY0LUZsdXBRbFBZeFNDNU1SSGh6WEd6Q0xfZFVVb21mNThpSGdpanl2T2RmLVdsNk11Q0htWVN2bWxrTXNXMkloWDNiMHYyQXRYRVFSTmdwWGJ6aTl5MFhZQ2NIYi1MREJR?oc=5"
-     },
-     {
-      "label": "Estonia–Russia",
-      "change": "Tense → Hostile: Complete border closure and mutual escalation over airspace and security",
-      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUGRpc084TlZaVFlGNkhyWGF1TEpuUXg2elNYQ1VJMFVSckJVNnVyaGN5RF9vSklDZzhDbmNWNF8wak1uUFBUeDM5c09PWk1RZWZyckhFTDYwaDJTUFZoVFpnS1JxUExjSVUtU25VbHhfVEpxdnFwTnYxWDh6TVpyWGZrZlJuYmRIQmotUnBlSVFOOU8tcHZkb2RkaFZ3X2dEbXNxYWloMnJSWjlOYk5TQ1RIV2c?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Ethiopia demands Nile compensation from Egypt, Britain considers blocking Argentina's trade accession, and Fiji sets its election date."
+  "summary": "The United States and Brazil normalized diplomatic relations following mutual recognition of ambassadors, and Fiji scheduled its general election for February 2027."
  },
  "relations": {
   "DNK-USA": {
@@ -2039,10 +2024,10 @@
   "BRA-USA": {
    "a": "BRA",
    "b": "USA",
-   "s": "T",
-   "note": "Tensions persist as President Luiz Inácio Lula da Silva begins a fourth term amid friction with the Trump administration.",
-   "updated": "2026-11-16",
-   "source": "https://www.wikidata.org/wiki/Q155"
+   "s": "N",
+   "note": "The United States (US) and Brazil normalize diplomatic ties after agreeing to mutual ambassadorial recognition.",
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOERrcE5SckNsQmd2cXBDVjRBNTB2ZWdwT2ZZb3FNN3gtRHR2dzVjT1BVMXJFRXdIb0RwcmN1YzVqQlFDeVBRVi1FMFZFLUdSeDVYdWJTXzhzTFNrRE5kVjI4Y0QyNlJ2eDNxVVBJLW5sd2lRZmQzVjdXRmlXc0JESVVGVGxoa3huWW15YjZaRWZCZDVBd0ZZdnBKQzBhQdIBowFBVV95cUxQX3RuSkZ5RnlHYXZSVUVqTjdoX19MRHRLWURlMklQNTZiZElFenFQenZNTlFGc1ItcHN6ekJFSjl5Nk00bFVqRjFaUlFmU2k5bW5ObXJVNUNKYk1XZWh4MzRYMlNQYVFaaHJGZ1FuRnQzTmREQTFhUXZReGF4YlplY0J0R1ZHTkhtZUctTjZ3bTZ5WnI5MGM1cWl5SGI0Y2VSM3Iw?oc=5"
   },
   "GBR-USA": {
    "a": "GBR",
@@ -5155,9 +5140,9 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general & referendum, February 2027",
-   "updated": "2026-12-22",
-   "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BQWo1Z2xmV2U1SW5kVklJN3ctSEFTeHc2Q0p2SUIyUmJWLUpqb21Oakc4XzBMQlIyUHNkUklBYWZ1Z2twWDJfM0tmMFhHZ0MtMVJNOWhQQ0pRZw?oc=5"
+   "nextelec": "general election and referendum, February 3, 2027",
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNS1NTFdDOWJZVGVmV3QteXNSei12am1aTEM2VHlwNFo2VGdyVlZycDc3WU9VX1d3T2Z0aV9xWUF0OWRfYWNjejNZbkszN0RONTFKekVfRTVBak8zendjRlVlRG11UFdfZjVudWxVdi1rTWNUVVNMc0RPU3BEUFlCNThlNmtIT0R3TjRCQWJWODlvcEZQQWtqM0h3?oc=5"
   }
  }
 }
