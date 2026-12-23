@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-23T12:04:52Z",
+  "lastRun": "2026-12-23T20:57:16Z",
   "log": [
    {
     "date": "2026-12-23",
@@ -9,11 +9,6 @@
       "label": "Brazil–United States",
       "change": "Tense → Normal: US and Brazil resolve diplomatic deadlock with mutual ambassadorial recognition",
       "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOERrcE5SckNsQmd2cXBDVjRBNTB2ZWdwT2ZZb3FNN3gtRHR2dzVjT1BVMXJFRXdIb0RwcmN1YzVqQlFDeVBRVi1FMFZFLUdSeDVYdWJTXzhzTFNrRE5kVjI4Y0QyNlJ2eDNxVVBJLW5sd2lRZmQzVjdXRmlXc0JESVVGVGxoa3huWW15YjZaRWZCZDVBd0ZZdnBKQzBhQdIBowFBVV95cUxQX3RuSkZ5RnlHYXZSVUVqTjdoX19MRHRLWURlMklQNTZiZElFenFQenZNTlFGc1ItcHN6ekJFSjl5Nk00bFVqRjFaUlFmU2k5bW5ObXJVNUNKYk1XZWh4MzRYMlNQYVFaaHJGZ1FuRnQzTmREQTFhUXZReGF4YlplY0J0R1ZHTkhtZUctTjZ3bTZ5WnI5MGM1cWl5SGI0Y2VSM3Iw?oc=5"
-     },
-     {
-      "label": "Fiji",
-      "change": "Next election set: general election and referendum on February 3, 2027",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNS1NTFdDOWJZVGVmV3QteXNSei12am1aTEM2VHlwNFo2VGdyVlZycDc3WU9VX1d3T2Z0aV9xWUF0OWRfYWNjejNZbkszN0RONTFKekVfRTVBak8zendjRlVlRG11UFdfZjVudWxVdi1rTWNUVVNMc0RPU3BEUFlCNThlNmtIT0R3TjRCQWJWODlvcEZQQWtqM0h3?oc=5"
      },
      {
       "label": "Afghanistan–Pakistan",
@@ -29,6 +24,41 @@
       "label": "Cuba–United States",
       "change": "Hostile: US increases Caribbean military drills and planning for strikes on Cuba",
       "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkxuV2NCdDQ5cWRESndPNjlpem01MVlFalg4WnZLNWltWFJOYUx2dExndF9CWXV6cldVTDRUQTJMN2J1Rm9mR1pISXZlZmMyeHVZZlMxTUJ1OWR4RWNGdVpUaGFOeEJGTjdkbEJHcmxDNXVId3V5TV8tMkFoTWdTaWFEWV81XzhfRXZZTEZxZ2E?oc=5"
+     },
+     {
+      "label": "Russia–Serbia",
+      "change": "Partner → Tense: Reports link Russian intelligence to a deadly sabotage attack on a Serbian arms factory",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzdHVktFREE4V3NyZ0JBTVpRcWtLVW1teXp1RTl1QUdnYU5KQ19xQ1g4V1VvREF2WkdSUlhrUTEwNGxOSDY1N2J5N2hVQjVsWjJ1SU9YVzYwREhRX0NtbndXSFBRamNUaExSLUduekhNZU9FSFdsSzJlcHAwR1ZBZE1mcVpabXktNmh3cHVTbzQybTBCRm9TZ1R5Q1pUeHVPbWtCcFp1SE1XYVp0YjZYNm5LMNIBuAFBVV95cUxNN3BSZ3Jjd3NzY2tpdm4xNi1iODR6SXVmMUFfeHhYWDg2TExmQWhpTWktaGNlVzcxSGpacWpEc2xsbkRjUkU1NE14RWRtOG9UQ3pJekQzLVMxcDdkYmRkN2t1d0ZCdzJZSEd5QkhHdFhIc0dscGhoRkpvajc5T1JlalRzUnQtTzFDZVRhZHJkVDBjaUtCSkh4WVdYRG1YWHE3bVFocWNQV2dRdmVHYTNmc0pPV1J3Rlk0?oc=5"
+     },
+     {
+      "label": "Finland–Russia",
+      "change": "Refreshed note: Finnish fighter jets shoot down a suspected Russian drone over Finnish airspace",
+      "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNclM4YXFtaUFHZ2lyZDM0N1dRVzlldkNJNFBHX0hkWEl4TFRsMmh1cm5RMHdnb0RBaGpNNFk4T084YVpnbXJYUG5IUVJ1NzF3QWhxM0l6Mlg5MWxRdlhJa005d0V5TGFhYW9Lc09XQ2RpYXduS2JYWkFCSWtjQVh3bXR4NVgwNkRJSXdMN1dqUWhBM2ZXQjYwYmM4ZDdvWVZEMHFBV3dHZlQxNnBRZUFhdlJuUGVzZjhkZWg2TnI4Y0wwSXhS?oc=5"
+     },
+     {
+      "label": "Russia–Thailand",
+      "change": "Normal → Tense: Thailand opens military channel with Moscow over Thai nationals recruited to fight in Ukraine",
+      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rb1V0cmJULTNoc3FiMF9STnY4UVpWTWFFR2ZSNE5YOGJTOXUyMFVJQ0ZHQi1sZ1huN2lmYnctZ0ZZNmVkUXN0UTViejQxLTBBZEFWMjRjdnJrYTNMNkpya1M3a2xNZ2d6OXJhOUpuS0hJMjdBMmI5WjEwNA?oc=5"
+     },
+     {
+      "label": "France",
+      "change": "Politics: Scheduled 2027 presidential election for April 11 and 25",
+      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNHhreDIwaDQ5UlJMWlIyb2tDSTEySlNZWHF6WDJycmJmc1QycFZrOVd6NDNhSWlNckhiQ3JveTJySFlveUtZNTd4ZVZrMFhMTzY2dHg1aXVvSlZMVE9rTHFLWktfVmJpRnhMaGJha0FBbDlBS0Jxd3NJZ3RKTDFFaDdIQTluS2VmT2NkMGdOYWcySDk5UzFFc3BWWmQzU3QwVWRsQ1YzcVBFYzljeHNWSUg2QmU4cjg?oc=5"
+     },
+     {
+      "label": "Kyrgyzstan",
+      "change": "Politics: Scheduled presidential election for January 2027",
+      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONFpId2Fob21FTGltX2pGX3V3NVdSVEtRbXFvUUk5TEMyRWlxc3UxU3JHNFZpVVV6T09UbWxSSmNiWVhadU4wV2xVejFQT0R5X1h1cHdaay1PYWFMTmYxX0FfRkVmaWM1ME5CNTh4NGp1VzViUllldTN1SjhYRzVEeGxvalRXbUc4Q1BMc282a2RmNklNUjN6NUJUYVlLMnZoTEhQcA?oc=5"
+     },
+     {
+      "label": "Fiji",
+      "change": "Politics: Scheduled general election and referendum for February 2027",
+      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjV3Q3lkOXNSVXJvME1vRDQxWGdIaTZNS0NPY2c2UE91WWJVVnFheV9fQlFBamJFdHQxVTY3c1lETThNZU9LWjBDdzJlYVVtRVFRd3J2Q3NObGdrbHJPQjR6MnpsVHpzVkhxM25ybVhpS2xXUEczcV9fVERsZXl5Q0ZaSEJxOTZ3WFdUaWxZM3lncWxsdWhNQg?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Politics: Dominica Labour Party wins general election in December 2026",
+      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5"
      }
     ]
    },
@@ -1633,7 +1663,7 @@
     ]
    }
   ],
-  "summary": "Pakistan conducts airstrikes in Afghanistan escalating cross-border conflict, while Israel signals openness to dialogue with Syria following high-level talks with the US."
+  "summary": "Updated relation statuses and election schedules following Finnish airspace defense actions, reports of Russian sabotage in Serbia, diplomatic inquiries by Thailand, and election updates across several nations."
  },
  "relations": {
   "DNK-USA": {
@@ -3512,9 +3542,9 @@
    "a": "FIN",
    "b": "RUS",
    "s": "H",
-   "note": "Finland fortifies its eastern border with new defenses and drone systems as Russia builds military garrisons near the frontier.",
-   "updated": "2026-12-12",
-   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNcUpjaThIQl9paEVaQkZNMVNLOG5MdUpnOTNRUmtLVjRwWERmYVR4a1lldm1BT09nVkQyRmp0eGloTm44RUlyS2tYc2pkUFVVZnMwa3J4Zk1uX1d2NVpvYzNMem1ZLWM0TTRmRE5IVXFQTGhqdXdyZFRJQkpvTnpuOUFXdVlmTVV0bHVqVjlkb0NqYXZWaThtU1BUcldRdDVfLS1HTDNoQnRRcnh5NmlBSDU0R1RyTHFieHJNQXBwQ1hFS3RxZWJyQmdHVTRlZw?oc=5"
+   "note": "Finland scrambles F/A-18 fighter jets and shoots down a suspected Russian drone violating its airspace.",
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNclM4YXFtaUFHZ2lyZDM0N1dRVzlldkNJNFBHX0hkWEl4TFRsMmh1cm5RMHdnb0RBaGpNNFk4T084YVpnbXJYUG5IUVJ1NzF3QWhxM0l6Mlg5MWxRdlhJa005d0V5TGFhYW9Lc09XQ2RpYXduS2JYWkFCSWtjQVh3bXR4NVgwNkRJSXdMN1dqUWhBM2ZXQjYwYmM4ZDdvWVZEMHFBV3dHZlQxNnBRZUFhdlJuUGVzZjhkZWg2TnI4Y0wwSXhS?oc=5"
   },
   "JPN-SAU": {
    "a": "JPN",
@@ -4255,10 +4285,10 @@
   "RUS-SRB": {
    "a": "RUS",
    "b": "SRB",
-   "s": "F",
-   "note": "Ties face strain as Serbia seeks foreign help to probe a deadly factory blast linked by United States (US) intelligence to Russia.",
-   "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOTVlLUHFnUFZxTGw4UTdYRHBQUWlYODYxY19BeF9HV3FzMU1NZWVJQ2FqcENwZ0dOekV5ZXN2R3Vrbko4bDRHUjYyY1FieVMxNGd2ZFh6Y093M0dVam9rVzJhZGt3clJzcjh3TlQtaWtlaktlNWM2a2NjUjg4Ynl1WlRpWlJNRzQwSDZ6bFUzZ00zQU5kSGxXYlFBMGJpTk95QUw0RTBoZ3lYdklTRHFYUG1PNW01dFhCTmN0eko5OVpYTVpxM2JETGlvbmtYUmowM0xXblp4NVgxc0VDcE56NXRyZ2ZpZk5ock95S2N1TVBSUQ?oc=5"
+   "s": "T",
+   "note": "Tensions rise as reports link Russian intelligence to a deadly sabotage attack on a Serbian explosives plant.",
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVzdHVktFREE4V3NyZ0JBTVpRcWtLVW1teXp1RTl1QUdnYU5KQ19xQ1g4V1VvREF2WkdSUlhrUTEwNGxOSDY1N2J5N2hVQjVsWjJ1SU9YVzYwREhRX0NtbndXSFBRamNUaExSLUduekhNZU9FSFdsSzJlcHAwR1ZBZE1mcVpabXktNmh3cHVTbzQybTBCRm9TZ1R5Q1pUeHVPbWtCcFp1SE1XYVp0YjZYNm5LMNIBuAFBVV95cUxNN3BSZ3Jjd3NzY2tpdm4xNi1iODR6SXVmMUFfeHhYWDg2TExmQWhpTWktaGNlVzcxSGpacWpEc2xsbkRjUkU1NE14RWRtOG9UQ3pJekQzLVMxcDdkYmRkN2t1d0ZCdzJZSEd5QkhHdFhIc0dscGhoRkpvajc5T1JlalRzUnQtTzFDZVRhZHJkVDBjaUtCSkh4WVdYRG1YWHE3bVFocWNQV2dRdmVHYTNmc0pPV1J3Rlk0?oc=5"
   },
   "POL-SYR": {
    "a": "POL",
@@ -4291,6 +4321,14 @@
    "note": "Germany and France maintain core EU (European Union) ties under Chancellor Friedrich Merz and Prime Minister Sébastien Lecornu.",
    "updated": "2026-12-21",
    "source": "https://www.wikidata.org/wiki/Q183"
+  },
+  "RUS-THA": {
+   "a": "RUS",
+   "b": "THA",
+   "s": "T",
+   "note": "Thailand opens a military channel with Russia over 36 Thai nationals lured into fighting in Ukraine.",
+   "updated": "2026-12-23",
+   "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rb1V0cmJULTNoc3FiMF9STnY4UVpWTWFFR2ZSNE5YOGJTOXUyMFVJQ0ZHQi1sZ1huN2lmYnctZ0ZZNmVkUXN0UTViejQxLTBBZEFWMjRjdnJrYTNMNkpya1M3a2xNZ2d6OXJhOUpuS0hJMjdBMmI5WjEwNA?oc=5"
   }
  },
  "threads": {
@@ -4840,11 +4878,11 @@
    "hog": "Sébastien Lecornu, Prime Minister",
    "hos": "Emmanuel Macron, President",
    "lastelec": "Snap legislative election, June–July 2024, hung parliament (left NFP largest bloc)",
-   "nextelec": "Presidential election, April 2027",
+   "nextelec": "presidential, April 2027",
    "ruling": "Minority government led by Macron's centrist bloc (Ensemble) with centre-right support",
-   "source": "https://en.wikipedia.org/wiki/S%C3%A9bastien_Lecornu",
+   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNHhreDIwaDQ5UlJMWlIyb2tDSTEySlNZWHF6WDJycmJmc1QycFZrOVd6NDNhSWlNckhiQ3JveTJySFlveUtZNTd4ZVZrMFhMTzY2dHg1aXVvSlZMVE9rTHFLWktfVmJpRnhMaGJha0FBbDlBS0Jxd3NJZ3RKTDFFaDdIQTluS2VmT2NkMGdOYWcySDk5UzFFc3BWWmQzU3QwVWRsQ1YzcVBFYzljeHNWSUg2QmU4cjg?oc=5",
    "system": "Semi-presidential republic",
-   "updated": "2026-09-23"
+   "updated": "2026-12-23"
   },
   "GBR": {
    "hog": "Andy Burnham, Prime Minister (since 20 July 2026)",
@@ -5082,9 +5120,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-21",
+   "updated": "2026-12-23",
    "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
-   "lastelec": "general election, December 2026, Roosevelt Skerrit (DLP)"
+   "lastelec": "general, December 2026, Dominica Labour Party"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -5155,7 +5193,7 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general election, February 2027",
+   "nextelec": "general, February 2027",
    "updated": "2026-12-23",
    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjV3Q3lkOXNSVXJvME1vRDQxWGdIaTZNS0NPY2c2UE91WWJVVnFheV9fQlFBamJFdHQxVTY3c1lETThNZU9LWjBDdzJlYVVtRVFRd3J2Q3NObGdrbHJPQjR6MnpsVHpzVkhxM25ybVhpS2xXUEczcV9fVERsZXl5Q0ZaSEJxOTZ3WFdUaWxZM3lncWxsdWhNQg?oc=5"
   }
