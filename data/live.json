@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-24T02:10:54Z",
+  "lastRun": "2026-12-24T12:13:33Z",
   "log": [
    {
     "date": "2026-12-24",
@@ -19,6 +19,41 @@
       "label": "Haiti–El Salvador",
       "change": "Updated note: El Salvador announces withdrawal of 293 troops from Haiti mission",
       "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjQyZEp6U015dkdOUl9ZQmJwRmJyZEhtZFhNZElZaTk5WHllQUhrX1oxNWV5NG91Rmota2VJcWVvV2pINkVyMlJfamxUSXdYMngyWTdvb0hFRXZfZDFmQ1BJRnlua0hHZllVeHhrelVkYW9wZU5pYXpCZDExcnk3WGFJQW1oRG1YUWJ5QmpXbWRLUHpyc1JfY0VLaHNrdjBoRWgwdlZn?oc=5"
+     },
+     {
+      "label": "Sudan–Ethiopia",
+      "change": "Note updated: Sudan condemns cross-border drone strikes from Ethiopia into Gedaref",
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21nNDhnbnJ0aTBRQUtobWhxcnFsNGlESkdHSjFkMlpUcFJkbzk5VnVJU20tbmcxQjVCZVp3RF9XcUN4RFRPYmJ0WnFkc1hMQTJwb1ZudFhPTTVTZUVfcl9ib3hrTWcxaUVhUDNmR21EdzIyNWRjVTh5S3g4WHlUaDU5Znpab2luM3ZjQ2JtWQ?oc=5"
+     },
+     {
+      "label": "Bangladesh–India",
+      "change": "Note updated: Bangladesh suspends cargo trains amid tensions over Sheikh Hasina",
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZm9yMm84MHREMDNCZTZ0MFM5SkdtLVVCeFFUdjVJNE5sY244ejUxZzk1WGZLSW5PMTdUNGlwZzhBbXJmOFBOZ2ZZSjlhY1loVWg5aFFfbUoxX1NIZEJpODhEZTFEdXlsQkVJNG1MNzJZYXZidU1jNGE0OTdMNHFlSWNTRW5uZ2ZfeUc3V0xGRlQ0bjlTTUhlY2gyVno0ajZYZ1Zia2ptUkhKVC1fWF9mb0llREVrZm1ZTlhnQ9IBvwFBVV95cUxOTUVPazFrTFBfNlRVSmVzZGlBSTdqNHpUMXBlYnpYSWZGWEZwN2EwWmF1LWpiSHhlOFpneVZ0MDVRTm1xUXctVEprcHF1Rjd1SE1RcTZuUTFOR1hEcTE2aXNvY2FXS3ZJTkJYNjBUNzEteDBzWVp6LUhFYnh5eTNiRmNMNGNzd2VFX1hfZnNlM0h4Y25oMTB3TmxXSG9uczhjTFFkQVFDekFYdS11M0RISUMweGxvTUlOMGRfQUxpUQ?oc=5"
+     },
+     {
+      "label": "Iran–Qatar",
+      "change": "Note updated: Qatar accuses Iran of a hostile attack on LNG carrier Al Shamal",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV0d3SVg4Mk1kSnVrV2FuaFhsUGp3YUxNS2pGRGpQUGJSc1lidEwzczF6cHN4bnl4V2I0MzdmSmJBMDlyRUw0dm9rdFQ3czBVdWhzeFh5bXdrYzBiNnNCQmIyRWRaV3VfR3NOVU13?oc=5"
+     },
+     {
+      "label": "Sudan's war and its outside backers",
+      "change": "Thread updated: cross-border drone strikes from Ethiopia into Gedaref escalate tensions",
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21nNDhnbnJ0aTBRQUtobWhxcnFsNGlESkdHSjFkMlpUcFJkbzk5VnVJU20tbmcxQjVCZVp3RF9XcUN4RFRPYmJ0WnFkc1hMQTJwb1ZudFhPTTVTZUVfcl9ib3hrTWcxaUVhUDNmR21EdzIyNWRjVTh5S3g4WHlUaDU5Znpab2luM3ZjQ2JtWQ?oc=5"
+     },
+     {
+      "label": "Strait of Hormuz",
+      "change": "Location updated: mine and projectile strikes hit multiple commercial tankers",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV0d3SVg4Mk1kSnVrV2FuaFhsUGp3YUxNS2pGRGpQUGJSc1lidEwzczF6cHN4bnl4V2I0MzdmSmJBMDlyRUw0dm9rdFQ3czBVdWhzeFh5bXdrYzBiNnNCQmIyRWRaV3VfR3NOVU13?oc=5"
+     },
+     {
+      "label": "France",
+      "change": "Next election set: presidential election scheduled for 11 April 2027",
+      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wZGpSM1k1a2VBS0pHdzAwV0RiWGtiOVBqZE9VejdoWG9TakNzZTJwci1ESkVBNEl3Mm1hZ2ViNXBNSW1ia2tvUEk3M3BscklJWkVfS3JXbFM?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Election recorded: Roosevelt Skerrit's DLP wins December 2026 general election",
+      "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5"
      }
     ]
    },
@@ -1643,7 +1678,7 @@
     ]
    }
   ],
-  "summary": "Updated relationship notes for cross-border Afghan-Pakistan strikes, the US-China trade truce extension, and Salvadoran troop withdrawal from Haiti, alongside scheduled election dates for France and Fiji."
+  "summary": "Updated relations and flashpoints following cross-border drone strikes between Sudan and Ethiopia, Iranian attacks on Gulf shipping, railway suspensions between Bangladesh and India, and French and Dominican electoral developments."
  },
  "relations": {
   "DNK-USA": {
@@ -1842,9 +1877,9 @@
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Border Guard Bangladesh (BGB) fires at an Indian drone entering Bangladeshi airspace along the Chuadanga border.",
-   "updated": "2026-12-22",
-   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkx3eFJMV0tyMVo1OWdvSk1RSlRxb2oxZkFMRld6VUNTSUVpR1NHV285YjZTaHVrZjRLZFNuMUZXMVhIQnlhRjl6YUdObkRrcnVOZUZrc1RBT01TSGh6X3F6RlBlZnhkTGRiaVdFaEVrTXVwbTFhOVRPblg2OGhYSXVqVWwwbFNIcWVCZnk2bXM0b2lvWDhWdXIyVlFMdldxbVJuZFp5ck55cDNVMTAyX2lfRUJXTDk3dF9GOGtNZkM3SWN3VlE4?oc=5"
+   "note": "Bangladesh suspends cross-border cargo trains from India amid mounting friction over the status of former leader Sheikh Hasina.",
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZm9yMm84MHREMDNCZTZ0MFM5SkdtLVVCeFFUdjVJNE5sY244ejUxZzk1WGZLSW5PMTdUNGlwZzhBbXJmOFBOZ2ZZSjlhY1loVWg5aFFfbUoxX1NIZEJpODhEZTFEdXlsQkVJNG1MNzJZYXZidU1jNGE0OTdMNHFlSWNTRW5uZ2ZfeUc3V0xGRlQ0bjlTTUhlY2gyVno0ajZYZ1Zia2ptUkhKVC1fWF9mb0llREVrZm1ZTlhnQ9IBvwFBVV95cUxOTUVPazFrTFBfNlRVSmVzZGlBSTdqNHpUMXBlYnpYSWZGWEZwN2EwWmF1LWpiSHhlOFpneVZ0MDVRTm1xUXctVEprcHF1Rjd1SE1RcTZuUTFOR1hEcTE2aXNvY2FXS3ZJTkJYNjBUNzEteDBzWVp6LUhFYnh5eTNiRmNMNGNzd2VFX1hfZnNlM0h4Y25oMTB3TmxXSG9uczhjTFFkQVFDekFYdS11M0RISUMweGxvTUlOMGRfQUxpUQ?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -1898,9 +1933,9 @@
    "a": "ETH",
    "b": "SDN",
    "s": "H",
-   "note": "Sudan accuses Ethiopia of permitting RSF (Rapid Support Forces) drones to launch strikes on Khartoum from Ethiopian territory.",
-   "updated": "2026-12-14",
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaVJaQVloaU8tNElWSFZfTUJkQmE2Wm1zYVVwN1J1RjR5Sy1sdTZlM3NaYUppRzIwbDVXd1FUSFdETzU4dFlnMEhlejdldmlUc0pqdV9FWWF5N0VoY0wtWWtnUTJ3Q0dha2dncHZhaFhVTDZjNFRobVpZUDdfUUt4cVpBVmJ2UFFjRlZHeUZQUE5pcUtKbER1OEpjQld1UXYzQkdlVktRbkJsNG8xeEhr?oc=5"
+   "note": "Sudan condemns Ethiopia after cross-border drone strikes launch seven missiles into Gedaref, vowing to defend its territorial integrity.",
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21nNDhnbnJ0aTBRQUtobWhxcnFsNGlESkdHSjFkMlpUcFJkbzk5VnVJU20tbmcxQjVCZVp3RF9XcUN4RFRPYmJ0WnFkc1hMQTJwb1ZudFhPTTVTZUVfcl9ib3hrTWcxaUVhUDNmR21EdzIyNWRjVTh5S3g4WHlUaDU5Znpab2luM3ZjQ2JtWQ?oc=5"
   },
   "ARE-ISR": {
    "a": "ARE",
@@ -3970,9 +4005,9 @@
    "a": "IRN",
    "b": "QAT",
    "s": "T",
-   "note": "Relations sour after Qatar accuses Iran of a hostile attack on the Qatari LNG (Liquefied Natural Gas) tanker Umm Slal in the Strait of Hormuz.",
-   "updated": "2026-12-08",
-   "source": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMFc4NUREZFhocE5XamtTR2JCVE9HS210NGZIc2h1Wlh4ZTJNeHY5UTlUMHA5QzVrS1J0N1Q5dExwaU41ZXNpZU5Md0tTc2ZQdEZkc3JHVEhPZEl2akNZNFN3WDJNLTlkN0VHU2N2Mk4xVVJFQlVRb3llU1VpVk5CTGVmNlowSERES0FobDVROVFBcUhrYUR0aGxFcUs1bzkxNjR0YjloemFndw?oc=5"
+   "note": "Qatar accuses Iran of a hostile act after an Iranian attack strikes the Qatari LNG (Liquefied Natural Gas) tanker Al Shamal.",
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV0d3SVg4Mk1kSnVrV2FuaFhsUGp3YUxNS2pGRGpQUGJSc1lidEwzczF6cHN4bnl4V2I0MzdmSmJBMDlyRUw0dm9rdFQ3czBVdWhzeFh5bXdrYzBiNnNCQmIyRWRaV3VfR3NOVU13?oc=5"
   },
   "AZE-KGZ": {
    "a": "AZE",
@@ -4371,7 +4406,7 @@
   "sudan-war": {
    "t": "proxy",
    "n": "Sudan's war and its outside backers",
-   "d": "Sudan's war intensifies as the UAE (United Arab Emirates) reportedly trains Colombian mercenaries to support the RSF (Rapid Support Forces).",
+   "d": "Sudan's war spills across borders as drone strikes launched from Ethiopia hit Gedaref, prompting military alerts and regional tensions.",
    "c": [
     "SDN",
     "ARE",
@@ -4387,8 +4422,8 @@
     "SOM",
     "COL"
    ],
-   "updated": "2026-12-08",
-   "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xSVlGRTVRdnFYenkzclp4T3l3T3k2SlFzQkZwWDBwcUF0S0pwS2V6ZjBubEJNUjdQaFRNMWZkdTVNMWJXaXltYmpiQk5fdHJyYnB0NzN6eHZPaHBxTEpERlQwNVlqeS1uWXhQaVQzM0dXdw?oc=5"
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21nNDhnbnJ0aTBRQUtobWhxcnFsNGlESkdHSjFkMlpUcFJkbzk5VnVJU20tbmcxQjVCZVp3RF9XcUN4RFRPYmJ0WnFkc1hMQTJwb1ZudFhPTTVTZUVfcl9ib3hrTWcxaUVhUDNmR21EdzIyNWRjVTh5S3g4WHlUaDU5Znpab2luM3ZjQ2JtWQ?oc=5"
   },
   "cocaine-europe": {
    "t": "trafficking",
@@ -4662,11 +4697,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "Commercial shipping faces rising danger in the strait after a Singapore-flagged tanker is targeted in a projectile strike.",
+   "d": "Commercial tankers face critical disruption after multiple LNG (Liquefied Natural Gas) and oil vessels are struck by mines and projectiles.",
    "n": "Strait of Hormuz",
-   "s": "Tankers targeted by projectiles",
-   "source": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPcl96OEJPd0tPcXV4a1h4X3M1Y0FULVl6anloLXBDdkVWQ3FJN0NkM2I4ZG1iUzZ4SW95RnI0bFlCSUdYUHlMRUU3RjJEUkNYd2N1bXBwY0h0OXZlSVNHcTFkTy1WQWYwQVlLTzFoVW54OE93RkNFaWpwZncxMlFxeU4ydjJiQ2l0OU0yajRILVZ6b2UyZlJqeWxpZzFHT1ZkWWgzNlVVWjBqa1BWMlo1SEJkSUZmRDVWUDJaZmVzaVh2a01lVm5la3dyeW5objlRT2dCQnBSREpaRkRwQXfSAeQBQVVfeXFMTVNCd3RxXzZoVjVPTXpqMEFVSlRQVjVtd0ExM1FFSW1tRFBQUmJ5ajh0a1c0eU4wYk9rVUt4V3RKOVNLRlVFVkNHSmJGdloyOEEzZE9kcXM2ZHVJN0VSelJhaFhCVnNRV3cxd21qeEN0ckFrYXRuVERYQ3lxaXYwd3RHQjcyT0ozU05ZTE8xOFo2TXYya1hsVUZSQ2gzb004cU1wdDYtMDRhbHZfc0o4clJaS2w0aERPcDJoR1lTRXNsSlhac2pETUFyUUJGa0dIbXlxMDVGb19GcGtxQWVkWHJVWm95?oc=5",
-   "updated": "2026-12-19",
+   "s": "Tankers hit by mines and missiles",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV0d3SVg4Mk1kSnVrV2FuaFhsUGp3YUxNS2pGRGpQUGJSc1lidEwzczF6cHN4bnl4V2I0MzdmSmJBMDlyRUw0dm9rdFQ3czBVdWhzeFh5bXdrYzBiNnNCQmIyRWRaV3VfR3NOVU13?oc=5",
+   "updated": "2026-12-24",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
@@ -4858,9 +4893,9 @@
    "hog": "Sébastien Lecornu, Prime Minister",
    "hos": "Emmanuel Macron, President",
    "lastelec": "Snap legislative election, June–July 2024, hung parliament (left NFP largest bloc)",
-   "nextelec": "presidential, April 2027",
+   "nextelec": "presidential, 11 April 2027",
    "ruling": "Minority government led by Macron's centrist bloc (Ensemble) with centre-right support",
-   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMERtMlFuRGE1dzFoMXVQQWxPOTVhR1EtdEJsUTJDVUxSMGg4T0RZbGdFM2lodlVFdEpZMUlISE5VT29rVUY4YUhCWEtXNWI4RVVGQmJTWndob2xZdzhMQUpBeHlEYTdkTDJnZ0J0MWo1U19ZZWtXcFRTT0dQUkJnWmZlWHFtZ0xENFHSAYoBQVVfeXFMTnlhcmV6TUdKRzE4NUNCcjdMQUNqd2xzNXhjYnRrekZQT096eWVLNFJoVE5sSlZUS0hKZDhQR0dfM2hfamd3a2ZqcWZUUEpyS3dIaW1tZGlSclFremgzZUxtVEI0OVZYdmdYY2E1LUZjd0F1WWtBSGN4VzRuRWdMWmZfODJhNVYza1ZB?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wZGpSM1k1a2VBS0pHdzAwV0RiWGtiOVBqZE9VejdoWG9TakNzZTJwci1ESkVBNEl3Mm1hZ2ViNXBNSW1ia2tvUEk3M3BscklJWkVfS3JXbFM?oc=5",
    "system": "Semi-presidential republic",
    "updated": "2026-12-24"
   },
@@ -5100,9 +5135,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-23",
+   "updated": "2026-12-24",
    "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
-   "lastelec": "general, December 2026, Dominica Labour Party"
+   "lastelec": "general, December 2026, Roosevelt Skerrit (DLP)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
