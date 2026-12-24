@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-23T17:28:50Z",
- "berlin": "2026-12-23 18:28",
- "status": "warn",
- "summary": "0 problem(s), 1 warning(s): AI answers: answered by gemini-3.5-flash, but slowly (78 s): the fast models' free quota is probably used up for today",
+ "generated": "2026-12-24T17:23:47Z",
+ "berlin": "2026-12-24 18:23",
+ "status": "ok",
+ "summary": "All checks passed.",
  "repairs": [],
  "checks": [
   {
@@ -10,7 +10,7 @@
    "name": "Website",
    "status": "ok",
    "detail": "HTTP 200, 431 KB",
-   "ms": 245
+   "ms": 146
   },
   {
    "g": "security",
@@ -23,49 +23,49 @@
    "name": "GitHub Pages copy",
    "status": "ok",
    "detail": "HTTP 200",
-   "ms": 222
+   "ms": 60
   },
   {
    "g": "site",
    "name": "data/news.json",
    "status": "ok",
-   "detail": "HTTP 200, 531 KB",
-   "ms": 317
+   "detail": "HTTP 200, 540 KB",
+   "ms": 374
   },
   {
    "g": "site",
    "name": "data/live.json",
    "status": "ok",
-   "detail": "HTTP 200, 358 KB",
-   "ms": 322
+   "detail": "HTTP 200, 366 KB",
+   "ms": 310
   },
   {
    "g": "site",
    "name": "data/politics.json",
    "status": "ok",
    "detail": "HTTP 200, 42 KB",
-   "ms": 148
+   "ms": 228
   },
   {
    "g": "site",
    "name": "data/wb.json",
    "status": "ok",
    "detail": "HTTP 200, 83 KB",
-   "ms": 96
+   "ms": 77
   },
   {
    "g": "site",
    "name": "data/geo.json",
    "status": "ok",
    "detail": "HTTP 200, 697 KB",
-   "ms": 454
+   "ms": 54
   },
   {
    "g": "site",
    "name": "data/cities.json",
    "status": "ok",
    "detail": "HTTP 200, 151 KB",
-   "ms": 103
+   "ms": 62
   },
   {
    "g": "site",
@@ -77,25 +77,25 @@
    "g": "fresh",
    "name": "Headlines (news.json)",
    "status": "ok",
-   "detail": "last update 0.4 h ago"
+   "detail": "last update 0.3 h ago"
   },
   {
    "g": "fresh",
    "name": "AI relationship update (live.json)",
    "status": "ok",
-   "detail": "last update 5.4 h ago"
+   "detail": "last update 0.2 h ago"
   },
   {
    "g": "fresh",
    "name": "Leaders (politics.json)",
    "status": "ok",
-   "detail": "last update 20.3 h ago"
+   "detail": "last update 5.1 h ago"
   },
   {
    "g": "fresh",
    "name": "Countries with confirmed headlines",
    "status": "ok",
-   "detail": "177"
+   "detail": "182"
   },
   {
    "g": "fresh",
@@ -120,168 +120,168 @@
    "name": "/live (en)",
    "status": "ok",
    "detail": "16 items",
-   "ms": 634
+   "ms": 476
   },
   {
    "g": "worker",
    "name": "/top (en)",
    "status": "ok",
    "detail": "6 stories",
-   "ms": 776
+   "ms": 216
   },
   {
    "g": "worker",
    "name": "/videos (en)",
    "status": "ok",
    "detail": "5 videos",
-   "ms": 775
+   "ms": 500
   },
   {
    "g": "worker",
    "name": "/live (de)",
    "status": "ok",
-   "detail": "14 items",
-   "ms": 5184
+   "detail": "13 items",
+   "ms": 1923
   },
   {
    "g": "worker",
    "name": "/top (de)",
    "status": "ok",
    "detail": "6 stories",
-   "ms": 129
+   "ms": 1691
   },
   {
    "g": "worker",
    "name": "/videos (de)",
    "status": "ok",
-   "detail": "5 videos",
-   "ms": 517
+   "detail": "2 videos",
+   "ms": 226
   },
   {
    "g": "worker",
    "name": "/live (fr)",
    "status": "ok",
-   "detail": "20 items",
-   "ms": 1249
+   "detail": "16 items",
+   "ms": 808
   },
   {
    "g": "worker",
    "name": "/top (fr)",
    "status": "ok",
    "detail": "6 stories",
-   "ms": 125
+   "ms": 267
   },
   {
    "g": "worker",
    "name": "/videos (fr)",
    "status": "ok",
    "detail": "5 videos",
-   "ms": 426
+   "ms": 958
   },
   {
    "g": "worker",
    "name": "/live (es)",
    "status": "ok",
-   "detail": "5 items",
-   "ms": 803
+   "detail": "4 items",
+   "ms": 417
   },
   {
    "g": "worker",
    "name": "/top (es)",
    "status": "ok",
    "detail": "3 stories",
-   "ms": 135
+   "ms": 66
   },
   {
    "g": "worker",
    "name": "/videos (es)",
    "status": "ok",
-   "detail": "3 videos",
-   "ms": 208
+   "detail": "5 videos",
+   "ms": 328
   },
   {
    "g": "worker",
    "name": "/live (it)",
    "status": "ok",
-   "detail": "11 items",
-   "ms": 1570
+   "detail": "14 items",
+   "ms": 1939
   },
   {
    "g": "worker",
    "name": "/top (it)",
    "status": "ok",
    "detail": "6 stories",
-   "ms": 122
+   "ms": 1191
   },
   {
    "g": "worker",
    "name": "/videos (it)",
    "status": "ok",
    "detail": "3 videos",
-   "ms": 437
+   "ms": 282
   },
   {
    "g": "worker",
    "name": "/live (ar)",
    "status": "ok",
-   "detail": "6 items",
-   "ms": 525
+   "detail": "7 items",
+   "ms": 445
   },
   {
    "g": "worker",
    "name": "/top (ar)",
    "status": "ok",
-   "detail": "4 stories",
-   "ms": 5163
+   "detail": "6 stories",
+   "ms": 172
   },
   {
    "g": "worker",
    "name": "/videos (ar)",
    "status": "ok",
-   "detail": "2 videos",
-   "ms": 531
+   "detail": "4 videos",
+   "ms": 849
   },
   {
    "g": "worker",
    "name": "Real-time search",
    "status": "ok",
-   "detail": "12 reports",
-   "ms": 705
+   "detail": "11 reports",
+   "ms": 488
   },
   {
    "g": "security",
    "name": "Other websites are blocked",
    "status": "ok",
    "detail": "HTTP 403 (should be 403)",
-   "ms": 79
+   "ms": 40
   },
   {
    "g": "security",
    "name": "Look-alike Pages projects are blocked",
    "status": "ok",
    "detail": "HTTP 403 (should be 403)",
-   "ms": 110
+   "ms": 72
   },
   {
    "g": "security",
    "name": "Only the site's own prompts are answered",
    "status": "ok",
    "detail": "HTTP 400 (should be 400)",
-   "ms": 80
+   "ms": 101
   },
   {
    "g": "security",
    "name": "Private chat needs a valid pass",
    "status": "ok",
    "detail": "HTTP 403 (should be 403)",
-   "ms": 89
+   "ms": 71
   },
   {
    "g": "security",
    "name": "Admin login",
    "status": "ok",
    "detail": "HTTP 401 without a code (should be 401)",
-   "ms": 120
+   "ms": 44
   },
   {
    "g": "security",
@@ -292,10 +292,9 @@
   {
    "g": "ai",
    "name": "AI answers",
-   "status": "warn",
-   "detail": "answered by gemini-3.5-flash, but slowly (78 s): the fast models' free quota is probably used up for today",
-   "ms": 78254,
-   "quiet": true
+   "status": "ok",
+   "detail": "answered by gemini-3.6-flash",
+   "ms": 12277
   },
   {
    "g": "sources",
@@ -322,7 +321,7 @@
    "name": "Page loads and the globe starts",
    "status": "ok",
    "detail": "",
-   "ms": 2423
+   "ms": 2560
   },
   {
    "g": "browser",
@@ -375,5 +374,5 @@
  ],
  "emailed": [],
  "warn_since": {},
- "ms": 352932
+ "ms": 312160
 }
