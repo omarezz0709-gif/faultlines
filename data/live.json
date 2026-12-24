@@ -1,7 +1,27 @@
 {
  "meta": {
-  "lastRun": "2026-12-23T20:57:16Z",
+  "lastRun": "2026-12-24T02:10:54Z",
   "log": [
+   {
+    "date": "2026-12-24",
+    "items": [
+     {
+      "label": "Afghanistan–Pakistan",
+      "change": "Updated note: Afghan retaliatory airstrikes follow Pakistani strikes in Paktika",
+      "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM2lZcEdtajZjWDVBdUJCRnJiNUpkVFdHNmtjaUVDcTVwcGVhN0RnN1czekt0Ml9lMjh1NWxvdEpsQzRzeGxZVHlwaDRxOEE2MmNvMmtjLXRBbWJFNS0yZ3F4RUlpSkoxVmp0NS1CVWFRam1ncWhDTkhqamk5QW1DU3pfV044dVJnazEySlpTSkNubUVvS3IteURRaDkwSWVmSWVyTWc1Zl9fckllSjlqdmJNem9fQkdySkdicXFRcTBfSWZGeGJHZjFkaFhSLVR2aEI5TU9PVEZValdiSUxWZmN3U3RudDM5QzNyN1dWN2R3alhIM3hNTi1jckFDRzBi0gGGAkFVX3lxTE9iUzNHOVdPZjVNUHkwNjhhanFzY3p3U1VxOWp0SHA5SVhrUkRhRXlNOW5OX09nR0N4S1VzcHJyd2FWclFRQ3pvdFpiR3U4TUVpN0pFVjR1U0pUN1VvZlBMLTVkVHJ0Mi1FM2RPZUNVVFdnX096NG1vSDZUVzRWZkhfR3ljY2JhNXFWd01aZjk2RU04elR0YlQ0U1hMeDl6UUNfMTB5ZHNWdFlmTXBZSWdyZkpVWjVNVGNOcVl5LTdTUlJWQlBETzg4MHZJdUMxR3QtQmhXM1RFcnlpOWNvZmVKaVl4Y3ZXbEVacW1QeWxKZzF2VTZSUDVLU3dac0E1UGVLTFBNX3c?oc=5"
+     },
+     {
+      "label": "China–United States",
+      "change": "Updated note: US and China extend trade truce by six months to July 2027",
+      "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IT2ZqQWVrMU1seWthSDI0em5rSTNNd0xaekJYMjRTTG52SWtaRXJxcUNJaUVSRWFRbWhYY0JZWEItUWVwMW5SUS03ZVM5NFE5UmV2MzFrbVJCUQ?oc=5"
+     },
+     {
+      "label": "Haiti–El Salvador",
+      "change": "Updated note: El Salvador announces withdrawal of 293 troops from Haiti mission",
+      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjQyZEp6U015dkdOUl9ZQmJwRmJyZEhtZFhNZElZaTk5WHllQUhrX1oxNWV5NG91Rmota2VJcWVvV2pINkVyMlJfamxUSXdYMngyWTdvb0hFRXZfZDFmQ1BJRnlua0hHZllVeHhrelVkYW9wZU5pYXpCZDExcnk3WGFJQW1oRG1YUWJ5QmpXbWRLUHpyc1JfY0VLaHNrdjBoRWgwdlZn?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-23",
     "items": [
@@ -1621,49 +1641,9 @@
       "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tc3VZTjY4VFZQd1hTWkF0MzI3SzZzT0lCbER5TGZlVDYxb09sbWd0LWZmT3daSEowNW5KdFZMQXFQbEh2OWU0Z2QwOUF1MmF6blUwSlp1LU0zY1FiTlhISXB2SWcwVXltMjZxcHBmdmk4OFp2QUtWVjlsSzNiQQ?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-24",
-    "items": [
-     {
-      "label": "Egypt–Iraq",
-      "change": "Normal → Partner: Egypt and Iraq sign 11 cooperation agreements and abolish visa requirements",
-      "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVm83T0VDbDczSmpYcE9WS3ZXZjZmSVdRWno3dEtHNzQ3ZzZjSDJaR0pJWkFxLXVhMEtvRkF3bFhyRDVPUWUzcjgtNUp2U3RhM0FvMHRGWl9GTUxHbWYydlJxeDRURGxpUzA0cWtMdGVtMl9XSzdUZDE5bTRSUHBnSUt0X0ZKZGEtdWhhUWs3c205RWdVR0J4UW1Zb253WTJPeGZDd3BIcXY1ZGtza0Nqd2RSeG5EM21PZFE?oc=5"
-     },
-     {
-      "label": "Canada–United States",
-      "change": "Note refreshed: US Pentagon rebukes Canada over defence spending and F-35 review",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY3YzaG52VFFVaDA1anAzYlNjdmdUN0JLOTliZzBNR3BSQTFYQS1rdF83bjhoSkMwYWtzN3N6SVBNbGdnSTNhNjR2YkJwWU1uMWdERGhHZDYya1cycTZLUktubWdFLVBUY0lfM2ZDUS15ZG1TNFFma2N0c2oyV2NHUXB0LUY4SmVwaXNYcm1ibWVySE9NbFBXcG5SMWliRHpLRmZXaNIBqgFBVV95cUxOOE9nSDQ0V1poY3hnM0hCQzN5WFYtem9VTU96a1hYN1FtbC1fQndlWnFHYm9vS0ZwZHk4NE04Tm5LMjFLLTlWclZHeGk0eDladGZqcDU5emZYaWdvVGFMX3htV0pfRFYzNm9IYzlJdmctb2ZHRDUyeG83MlBGZjVuZVdxNnFqVHdzUEY1R2NoS1dOMks3aFJhMGJDSFd1c0lXR0Fta3NwVklSUQ?oc=5"
-     },
-     {
-      "label": "Libya's divided state and its backers",
-      "change": "Thread updated: Ukrainian USV strikes on Russian ships in Benghazi extend conflict to Mediterranean",
-      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPV20xUGlHSnVvUEZleTFMQlpfeEctdDFYZ2d2LXppQ0RqWndqWGpvMVVsSzhXeEdscVZCa3U1NmdCUEt2bzdWdGFmTHVhdkFMdFZMSk5MbVdIWjlhX0thSGlqSTlNVklUbGhjRWJDdHY5WHJFa3JGRmJYWm8za0JyQTJKRUtSYTVkanlHTnNSLVFUTFhmdFlJXzZZcjR4UTJleHJfMGlJU0xkbE1hNXNteGQzMWJRUlE?oc=5"
-     },
-     {
-      "label": "Democratic Republic of the Congo–Kenya",
-      "change": "Normal → Partner: full diplomatic relations restored",
-      "source": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPb1NaT2xkWkRjVl9EdzdDWG1HRzZJVjJNY09Lek5acjloZ1BFcnVQUlFDcTY4WVJpaGZETGEzTGo2QU5wYUZic0lQMDlxb2FCbE1LUFRUQnN6al90OHZUaWhvMVZtSG54VTlHejZfemM1NGtkM1V4cFo4ZGlJNkZiSlNld1pQdl9YYjhF?oc=5"
-     },
-     {
-      "label": "Armenia–Romania",
-      "change": "New relationship: Strategic partnership signed",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc0htLW5vRElsV2djaUhWV0JBMlI1ZG9PRTFFSWJQRXJpa2dXcHk0XzFTQV9SWG9VSl92eEtQZHdnc0xXQnhHczdLdHpMd3VYdDVRU2NWQVZ6ODREXzdJX1VHdkxvXy1QSXQ4NC14SElFaEhLdEhoR0t4VmU3M2JVQ0dYTE00Ylp4YXRkaW5Yc1hOME0xVTRqV3FPTjd3M3FhRUHSAacBQVVfeXFMTzRwbWp0T3AxaVo3OHFWNXh6c2d6Y05JQmliNGplUkhuc2wtYmhvZTZWRENVZ1RBTDJhX284cHZFSHpoQTk1ZWRtbDJNejREUUdTejZmQjA1SWg2OGQ1RWNoZVBLcjBKbmZwQmhBMU1nWEpSOVg3SklOMzl5XzJGdTNhZDR5OHVLWjFNWExKbE9OenR5d21hcDhEdXlKTlktZG51bzl3LU0?oc=5"
-     },
-     {
-      "label": "Jordan–Uzbekistan",
-      "change": "New relationship: Strategic partnership established",
-      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOX05mSll2RmVZcDJnZDB5aEpFTGdCM2E3Ul9yRXVpSXh0eFlkbTZjV3V1U1RscHgtWHRVa3E5ZXdQU0NBdEV5TnFkcWJhNG9fQlduUGx0UGpPQmFiQUgxc3k0eWEtdWE5clYtUm5iUlFvT1puVENNZ2ZIcDB0SWNGaFItTTh3QXg3RVFXSw?oc=5"
-     },
-     {
-      "label": "Dominica",
-      "change": "General election scheduled for December 2026",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tc3VZTjY4VFZQd1hTWkF0MzI3SzZzT0lCbER5TGZlVDYxb09sbWd0LWZmT3daSEowNW5KdFZMQXFQbEh2OWU0Z2QwOUF1MmF6blUwSlp1LU0zY1FiTlhISXB2SWcwVXltMjZxcHBmdmk4OFp2QUtWVjlsSzNiQQ?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Updated relation statuses and election schedules following Finnish airspace defense actions, reports of Russian sabotage in Serbia, diplomatic inquiries by Thailand, and election updates across several nations."
+  "summary": "Updated relationship notes for cross-border Afghan-Pakistan strikes, the US-China trade truce extension, and Salvadoran troop withdrawal from Haiti, alongside scheduled election dates for France and Fiji."
  },
  "relations": {
   "DNK-USA": {
@@ -1782,9 +1762,9 @@
    "a": "CHN",
    "b": "USA",
    "s": "T",
-   "note": "President Xi Jinping and US (United States) President Donald Trump meet at the G20 dinner, agreeing on semiconductor cooperation.",
-   "updated": "2026-12-16",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPQnMwNFpqUXo5NXZYVDk1aDloOFdQSmlUM2MzNl9ickUtaFB0VURELTc4OVpzOHFBYzZBNGR0S0l1OUYxTFJHQzZkQTdLREpMM09XZ083Q25GWk9OOUU4amdmSlcwcjlPOF9hNkRRWHAzczhwTGZ5SEZ0Y3FHa2JGWlltcHg1OGhvODNaSlJRRE1yWjZOanFQRFhhUEUwUFRsWTZha1ZUeVFJVnJyaFZXVUtTd08?oc=5"
+   "note": "The United States (US) and China agree to extend their trade war truce for six months through July 2027.",
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IT2ZqQWVrMU1seWthSDI0em5rSTNNd0xaekJYMjRTTG52SWtaRXJxcUNJaUVSRWFRbWhYY0JZWEItUWVwMW5SUS03ZVM5NFE5UmV2MzFrbVJCUQ?oc=5"
   },
   "BLZ-GTM": {
    "a": "BLZ",
@@ -1854,9 +1834,9 @@
    "a": "AFG",
    "b": "PAK",
    "s": "W",
-   "note": "Armed conflict escalates as Pakistan launches airstrikes on Afghan territory, killing at least 12 people.",
-   "updated": "2026-12-23",
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM0NWSXFXbkt6NVVNV2NJVXRhbEdVYTJvMHNRbFFhWkZ1b0NFbnZSN3Q2dzBxOWpQRGNmcm5VZ1drakFCcHFhWHFGWFZ5U3lLMEdxbF9WZl96SXBCeC1OR1hLUE1SQ05hZ3F3ZC1VTTQ1b2lsYVYwYXpTVDBHVE9sRkp2RVYzWVNnMnNjLXFNa2xqUmxtZ09KX0xxal9tZjNUaDExOWJ6RUdra3ZqNHJkNXRndEtxVjViV0lLbQ?oc=5"
+   "note": "Cross-border conflict escalates as Pakistan strikes targets in Paktika and Afghanistan retaliates with airstrikes on Pakistani sites.",
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM2lZcEdtajZjWDVBdUJCRnJiNUpkVFdHNmtjaUVDcTVwcGVhN0RnN1czekt0Ml9lMjh1NWxvdEpsQzRzeGxZVHlwaDRxOEE2MmNvMmtjLXRBbWJFNS0yZ3F4RUlpSkoxVmp0NS1CVWFRam1ncWhDTkhqamk5QW1DU3pfV044dVJnazEySlpTSkNubUVvS3IteURRaDkwSWVmSWVyTWc1Zl9fckllSjlqdmJNem9fQkdySkdicXFRcTBfSWZGeGJHZjFkaFhSLVR2aEI5TU9PVEZValdiSUxWZmN3U3RudDM5QzNyN1dWN2R3alhIM3hNTi1jckFDRzBi0gGGAkFVX3lxTE9iUzNHOVdPZjVNUHkwNjhhanFzY3p3U1VxOWp0SHA5SVhrUkRhRXlNOW5OX09nR0N4S1VzcHJyd2FWclFRQ3pvdFpiR3U4TUVpN0pFVjR1U0pUN1VvZlBMLTVkVHJ0Mi1FM2RPZUNVVFdnX096NG1vSDZUVzRWZkhfR3ljY2JhNXFWd01aZjk2RU04elR0YlQ0U1hMeDl6UUNfMTB5ZHNWdFlmTXBZSWdyZkpVWjVNVGNOcVl5LTdTUlJWQlBETzg4MHZJdUMxR3QtQmhXM1RFcnlpOWNvZmVKaVl4Y3ZXbEVacW1QeWxKZzF2VTZSUDVLU3dac0E1UGVLTFBNX3c?oc=5"
   },
   "BGD-IND": {
    "a": "BGD",
@@ -2958,9 +2938,9 @@
    "a": "HTI",
    "b": "SLV",
    "s": "F",
-   "note": "Salvadoran forces expand anti-gang operations in Haiti, liberating key infrastructure including a power plant and Coast Guard base.",
-   "updated": "2026-12-05",
-   "source": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNSXFnS3MzdHcyXzU1Yzd4Ynl2UGI0QUdoMUdkLUp6TGV3b09jUzNOSzhvdk9fVHhmM2ZGYXU4OG81QmRneFE2X0JtTHNHX3dCc0lOUXFIb3VLZWNqSE0tY1NQdXktN1FRc1prLW5YQ0NZaVMxUk1qOThSa19xOENfVXpvVVNpeW4xd19saUM1Rm5pbmp0YTVzNGZDMVA3czhlTldxdDUwcXVicW42ZE8zWFZDUWhXWkVsXzY1Q3dISUFvemd5OFc5MWE1NGE?oc=5"
+   "note": "El Salvador announces the return of 293 troops deployed in Haiti following anti-gang security operations.",
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVjQyZEp6U015dkdOUl9ZQmJwRmJyZEhtZFhNZElZaTk5WHllQUhrX1oxNWV5NG91Rmota2VJcWVvV2pINkVyMlJfamxUSXdYMngyWTdvb0hFRXZfZDFmQ1BJRnlua0hHZllVeHhrelVkYW9wZU5pYXpCZDExcnk3WGFJQW1oRG1YUWJ5QmpXbWRLUHpyc1JfY0VLaHNrdjBoRWgwdlZn?oc=5"
   },
   "IRN-IRQ": {
    "a": "IRN",
@@ -4361,7 +4341,7 @@
   "afpak-jihad": {
    "t": "security",
    "n": "Taliban-era jihadist networks (TTP, IS-Khorasan)",
-   "d": "Cross-border conflict escalates as Pakistan conducts airstrikes against militant targets inside Afghanistan, drawing Taliban condemnation.",
+   "d": "Cross-border conflict escalates as Pakistan strikes targets in Paktika and Afghan forces launch retaliatory airstrikes on Pakistani intelligence sites.",
    "c": [
     "AFG",
     "PAK",
@@ -4372,8 +4352,8 @@
     "TUR",
     "CHN"
    ],
-   "updated": "2026-12-23",
-   "source": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOd0sxbWlSMjRvaTFvRVJwMkRUM2xPd1hYZHZpSGJqM3VWSWNRTy1XX2hsMUd5LWliU2N3bzNDeS05UkhRMkxVOWg5QVBXNmVUcDJxRHpTLVBLQlRPdFZlM1RnZmNUd21GY2tFaWNSSUt1RDRnWDBxRG5kUzdHanhYMTh0eFBKVTk5RGFvNlZ3UURLbDdyOTdfNVpNUHQwWXZzSzduRFVXaDJ2NkQ4anJBaW1DYy1SMENmN0VNeHkxYWpEZnBsYUJObW9lNmZqZkdMQmVjcW9mSUI?oc=5"
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM2lZcEdtajZjWDVBdUJCRnJiNUpkVFdHNmtjaUVDcTVwcGVhN0RnN1czekt0Ml9lMjh1NWxvdEpsQzRzeGxZVHlwaDRxOEE2MmNvMmtjLXRBbWJFNS0yZ3F4RUlpSkoxVmp0NS1CVWFRam1ncWhDTkhqamk5QW1DU3pfV044dVJnazEySlpTSkNubUVvS3IteURRaDkwSWVmSWVyTWc1Zl9fckllSjlqdmJNem9fQkdySkdicXFRcTBfSWZGeGJHZjFkaFhSLVR2aEI5TU9PVEZValdiSUxWZmN3U3RudDM5QzNyN1dWN2R3alhIM3hNTi1jckFDRzBi0gGGAkFVX3lxTE9iUzNHOVdPZjVNUHkwNjhhanFzY3p3U1VxOWp0SHA5SVhrUkRhRXlNOW5OX09nR0N4S1VzcHJyd2FWclFRQ3pvdFpiR3U4TUVpN0pFVjR1U0pUN1VvZlBMLTVkVHJ0Mi1FM2RPZUNVVFdnX096NG1vSDZUVzRWZkhfR3ljY2JhNXFWd01aZjk2RU04elR0YlQ0U1hMeDl6UUNfMTB5ZHNWdFlmTXBZSWdyZkpVWjVNVGNOcVl5LTdTUlJWQlBETzg4MHZJdUMxR3QtQmhXM1RFcnlpOWNvZmVKaVl4Y3ZXbEVacW1QeWxKZzF2VTZSUDVLU3dac0E1UGVLTFBNX3c?oc=5"
   },
   "indus": {
    "t": "resource",
@@ -4880,9 +4860,9 @@
    "lastelec": "Snap legislative election, June–July 2024, hung parliament (left NFP largest bloc)",
    "nextelec": "presidential, April 2027",
    "ruling": "Minority government led by Macron's centrist bloc (Ensemble) with centre-right support",
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNHhreDIwaDQ5UlJMWlIyb2tDSTEySlNZWHF6WDJycmJmc1QycFZrOVd6NDNhSWlNckhiQ3JveTJySFlveUtZNTd4ZVZrMFhMTzY2dHg1aXVvSlZMVE9rTHFLWktfVmJpRnhMaGJha0FBbDlBS0Jxd3NJZ3RKTDFFaDdIQTluS2VmT2NkMGdOYWcySDk5UzFFc3BWWmQzU3QwVWRsQ1YzcVBFYzljeHNWSUg2QmU4cjg?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMERtMlFuRGE1dzFoMXVQQWxPOTVhR1EtdEJsUTJDVUxSMGg4T0RZbGdFM2lodlVFdEpZMUlISE5VT29rVUY4YUhCWEtXNWI4RVVGQmJTWndob2xZdzhMQUpBeHlEYTdkTDJnZ0J0MWo1U19ZZWtXcFRTT0dQUkJnWmZlWHFtZ0xENFHSAYoBQVVfeXFMTnlhcmV6TUdKRzE4NUNCcjdMQUNqd2xzNXhjYnRrekZQT096eWVLNFJoVE5sSlZUS0hKZDhQR0dfM2hfamd3a2ZqcWZUUEpyS3dIaW1tZGlSclFremgzZUxtVEI0OVZYdmdYY2E1LUZjd0F1WWtBSGN4VzRuRWdMWmZfODJhNVYza1ZB?oc=5",
    "system": "Semi-presidential republic",
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "GBR": {
    "hog": "Andy Burnham, Prime Minister (since 20 July 2026)",
@@ -5193,8 +5173,8 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general, February 2027",
-   "updated": "2026-12-23",
+   "nextelec": "general election and referendum, February 2027",
+   "updated": "2026-12-24",
    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjV3Q3lkOXNSVXJvME1vRDQxWGdIaTZNS0NPY2c2UE91WWJVVnFheV9fQlFBamJFdHQxVTY3c1lETThNZU9LWjBDdzJlYVVtRVFRd3J2Q3NObGdrbHJPQjR6MnpsVHpzVkhxM25ybVhpS2xXUEczcV9fVERsZXl5Q0ZaSEJxOTZ3WFdUaWxZM3lncWxsdWhNQg?oc=5"
   }
  }
