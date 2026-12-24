@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-24T12:13:33Z",
+  "lastRun": "2026-12-24T17:09:36Z",
   "log": [
    {
     "date": "2026-12-24",
@@ -54,6 +54,21 @@
       "label": "Dominica",
       "change": "Election recorded: Roosevelt Skerrit's DLP wins December 2026 general election",
       "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5"
+     },
+     {
+      "label": "Bangladesh–China",
+      "change": "Normal → Partner: Bangladesh signs deal to buy 20 Chinese J-10CE fighter jets",
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUZOcTBmdHFscFNYMHZTclpBUHFQdHd6T2VVUDlKbUdiVkpzR0ktcjFZUnRFYnpuOHhPalhFUF9HcS1oMXAxb3l1b1lJRXhhczlwWGFmVE5HdThZWWJ1UnJteHlsT3pvdl9jTmYzMGRqeWl0S3hVa2w5dy04c013UzAyOUQ3U3g3UlM4d0JhenBFR3hNNXloQlNLaExCWElOZVZ4alJxYk91MlpnRHRPeWVSVklLbWRrWTFUdnVIWWdUM1I4d2pF0gHOAUFVX3lxTE5uLWRiRjN6U2NLSW5kZkVEZmlDdFR2QmFual9UY0dZQW4wenBlX3FsREU4Vnk5MGkwV3NOMm53Vm9obUF1QllnZk9SUmg3YWRkRTRtblhNQi04NTk3Z013Mnczd3ByamFqZjI2dkZGREFOSDZRWnRwWFMzUmpiUktuNkNMUUM3amQ1UTh1eVlBdmJzOTVoM2NpcFN6QzhxTWY0a09YZlhZSjJ5MF9DdFMwUWtGX1R5bjFaZnlWRVc5U0k4SnRsNnZmd1dzWWt3?oc=5"
+     },
+     {
+      "label": "North Korea–Russia",
+      "change": "Note updated: Arms shipments to Russia dry up as ammunition deliveries halt",
+      "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWswNXFYUENZTFQ1WnYtVWJ6REtseWprNndDamN5WWtleUpNQnlQV19QcWtIVzdtRDl1SXBVNHIxMUlxOGIxMG1lck15clVxX0Q1V1U1NXQzclNxOGtwTE1JQ1ItckxiSkJTbHNfMkxTcGhKbDhLMnV0dmJrdlg0dGVCZS1VN2tISWpsLWhSTDJhMlZPVW9WWXkybldIS2Z4MmMyY3Z0dFNLTzNVY3VSWms2TXJBVVViSVFnczFCcncxVzVyU1gzZHQyalppanNkTlRMWl9EWDh3Tzh1b3JtX2U4cw?oc=5"
+     },
+     {
+      "label": "Fiji",
+      "change": "Next election set: General election and constitutional referendum scheduled for February 2027",
+      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjV3Q3lkOXNSVXJvME1vRDQxWGdIaTZNS0NPY2c2UE91WWJVVnFheV9fQlFBamJFdHQxVTY3c1lETThNZU9LWjBDdzJlYVVtRVFRd3J2Q3NObGdrbHJPQjR6MnpsVHpzVkhxM25ybVhpS2xXUEczcV9fVERsZXl5Q0ZaSEJxOTZ3WFdUaWxZM3lncWxsdWhNQg?oc=5"
      }
     ]
    },
@@ -1678,7 +1693,7 @@
     ]
    }
   ],
-  "summary": "Updated relations and flashpoints following cross-border drone strikes between Sudan and Ethiopia, Iranian attacks on Gulf shipping, railway suspensions between Bangladesh and India, and French and Dominican electoral developments."
+  "summary": "Bangladesh signs a major fighter jet deal with China, North Korean arms supplies to Russia dry up, and Fiji sets election dates for February 2027."
  },
  "relations": {
   "DNK-USA": {
@@ -1965,9 +1980,9 @@
    "a": "PRK",
    "b": "RUS",
    "s": "A",
-   "note": "North Korea temporarily suspends missile deliveries to Russia following diplomatic friction over Moscow's stance on South Korea.",
-   "updated": "2026-11-27",
-   "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3LXU1R1ZPNVBYMk9PVGg3VHJFMU5RQ2syeTNGbDlfTnNkZnJFdVpnN0s0RlJ2Ri1NNEs5U29TMUx3S1dPd2p4eUpEdUczZXZNR1l3Mkg0dW44UEc4Q3RHNGxCeFdrRnZkcHFoWHNCQQ?oc=5"
+   "note": "North Korea's arms pipeline to Russia dries up as ammunition shipments virtually halt.",
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNLWswNXFYUENZTFQ1WnYtVWJ6REtseWprNndDamN5WWtleUpNQnlQV19QcWtIVzdtRDl1SXBVNHIxMUlxOGIxMG1lck15clVxX0Q1V1U1NXQzclNxOGtwTE1JQ1ItckxiSkJTbHNfMkxTcGhKbDhLMnV0dmJrdlg0dGVCZS1VN2tISWpsLWhSTDJhMlZPVW9WWXkybldIS2Z4MmMyY3Z0dFNLTzNVY3VSWms2TXJBVVViSVFnczFCcncxVzVyU1gzZHQyalppanNkTlRMWl9EWDh3Tzh1b3JtX2U4cw?oc=5"
   },
   "ARG-GBR": {
    "a": "ARG",
@@ -4344,6 +4359,14 @@
    "note": "Thailand opens a military channel with Russia over 36 Thai nationals lured into fighting in Ukraine.",
    "updated": "2026-12-23",
    "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rb1V0cmJULTNoc3FiMF9STnY4UVpWTWFFR2ZSNE5YOGJTOXUyMFVJQ0ZHQi1sZ1huN2lmYnctZ0ZZNmVkUXN0UTViejQxLTBBZEFWMjRjdnJrYTNMNkpya1M3a2xNZ2d6OXJhOUpuS0hJMjdBMmI5WjEwNA?oc=5"
+  },
+  "BGD-CHN": {
+   "a": "BGD",
+   "b": "CHN",
+   "s": "F",
+   "note": "Bangladesh signs a deal to purchase 20 Chinese J-10CE fighter jets to boost military cooperation.",
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUZOcTBmdHFscFNYMHZTclpBUHFQdHd6T2VVUDlKbUdiVkpzR0ktcjFZUnRFYnpuOHhPalhFUF9HcS1oMXAxb3l1b1lJRXhhczlwWGFmVE5HdThZWWJ1UnJteHlsT3pvdl9jTmYzMGRqeWl0S3hVa2w5dy04c013UzAyOUQ3U3g3UlM4d0JhenBFR3hNNXloQlNLaExCWElOZVZ4alJxYk91MlpnRHRPeWVSVklLbWRrWTFUdnVIWWdUM1I4d2pF0gHOAUFVX3lxTE5uLWRiRjN6U2NLSW5kZkVEZmlDdFR2QmFual9UY0dZQW4wenBlX3FsREU4Vnk5MGkwV3NOMm53Vm9obUF1QllnZk9SUmg3YWRkRTRtblhNQi04NTk3Z013Mnczd3ByamFqZjI2dkZGREFOSDZRWnRwWFMzUmpiUktuNkNMUUM3amQ1UTh1eVlBdmJzOTVoM2NpcFN6QzhxTWY0a09YZlhZSjJ5MF9DdFMwUWtGX1R5bjFaZnlWRVc5U0k4SnRsNnZmd1dzWWt3?oc=5"
   }
  },
  "threads": {
@@ -4365,13 +4388,15 @@
     "JOR",
     "KWT",
     "QAT",
-    "BHR"
+    "BHR",
+    "OMN",
+    "IND"
    ],
-   "d": "Houthi forces expand strikes against Saudi gas facilities and power stations in Jeddah and Jazan, prompting air defense interceptions near Riyadh.",
+   "d": "Houthi and Iranian maritime strikes expand across the Gulf of Oman and Red Sea, hitting commercial tankers and leaving Indian crew missing.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB2TTFoZEJYWlFmcXpHNE94QUhKZ01WVGZYTXRlekpSWlhxN0FEZDAzRFVRT0ZENGUtYlJYS3F1VnZ5ZVdBbmItWHRTVFNhQk1WSWc?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXZsNDlaaHZ3TEgtN2N3N2VjQXZLTFY4UlV1ekRQNFhzQlNGM2V3ZVhGanZ2anRPUlYzQThwdVhYU0hmVTd1a2VtSkZMUlV5Q1lFREdYTnhtbzJEWWxUc1NiQnRWdlFOSEtLOTJZcVducjBYX1NhMkoyWVQ1RkoxeUpwU2JZVDYybzlSNjh0OU9rbVBXalB5UEJ5MGFZWHQ2Q1RR0gGoAUFVX3lxTE9KbDZLVlNXZktyYzdRVU1YTzYwLXNvc2c3Nk5FWmN6TE9LZGRDeDVLY1FSVnQtMHFScDA5bjZYRlU0QURyUWpjemJMcDVPYTFfSkNacXZYTFpjMjNjM1N6d2NYZ3cwT2lFdTFEUDJFbUNzU2VfZ1RIeDVLYmpDS1JPNnN1OEJIUnRGaUpVejlOazF0MXp3bkxleHY1THVhV1Bjb2tvQVAxWQ?oc=5",
    "t": "security",
-   "updated": "2026-12-20"
+   "updated": "2026-12-24"
   },
   "afpak-jihad": {
    "t": "security",
@@ -5093,9 +5118,9 @@
    "source": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQSW1iMF9NUE00dy1CRUxvdTczY3VpRV9uVDdVRE9wdkU4WkQ4MnZaTVY4d2cyb1NlMmZHdEloYl96a0t2VWJ3U1Fyb2xCSEdDY1YzeWtKMTNSMnE4S2JVc1I3RVdiYXJMTTlobjNIRTV3TGJIeC05RVQ0SURRbjE0T0tlNFN6WnlrNEVhamprLW45MERVMG5XaGtKZThuUkF1eWZKWW1oY2E3YWhjV1AtRUFBeHJzM3YxZlRickY3Z2VzR0tkT3duZzVNQ2NWWEN4ZlVvTHFZbUg1WXlJZy1SR0tnUDNFLWhyY2E0X0htcW0zUWF0MHA4OF9lSXpwUnB3QTJNajJWel9pRlHSAYsCQVVfeXFMUEltYjBfTVBNNHctQkVMb3U3M2N1aUVfblQ3VURPcHZFOFpEODJ2Wk1WOHdnMm9TZTJmR3RJaGJfemtLdlVid1NRcm9sQkhHQ2NWM3lrSjEzUjJxOEtiVXNSN0VXYmFyTE05aG4zSEU1d0xiSHgtOUVUNElEUW4xNE9LZTRTelp5azRFYWpqay1uOTBEVTBuV2hrSmU4blJBdXlmSlltaGNhN2FoY1dQLUVBQXhyczN2MWZUYnJGN2dlc0dLZE93bmc1TUNjVlhDeGZVb0xxWW1INVl5SWctUkdLZ1AzRS1ocmNhNF9IbXFtM1FhdDBwODhfZUl6cFJwd0EyTWoyVnpfaUZR?oc=5"
   },
   "KGZ": {
-   "nextelec": "presidential, January 2027",
-   "updated": "2026-12-23",
-   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONFpId2Fob21FTGltX2pGX3V3NVdSVEtRbXFvUUk5TEMyRWlxc3UxU3JHNFZpVVV6T09UbWxSSmNiWVhadU4wV2xVejFQT0R5X1h1cHdaay1PYWFMTmYxX0FfRkVmaWM1ME5CNTh4NGp1VzViUllldTN1SjhYRzVEeGxvalRXbUc4Q1BMc282a2RmNklNUjN6NUJUYVlLMnZoTEhQcA?oc=5",
+   "nextelec": "presidential, 2027",
+   "updated": "2026-12-24",
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX204Q05MQk1HNU9VMWZ0OHlKbE5IXy0tTWpPejJtdlA4OVVNMlFvcW5faXJqLXBodzlGdjMwLWE4aUx0b211ZDhfakhCcV9TUS1FeEdVWXIwMkJqZXVVbk5VanAwV2xCeF9xbnNiODNOcFJvMmJiMDI1VzRrcnE3WnVYSEZVUEhGVWdLdC1ZWGFIdmM2Y2RjZ0xXeWJPQzBzaXJGSXdkaE05eklXMnc?oc=5",
    "lastelec": "presidential, Jan 2021, Sadyr Japarov"
   },
   "CMR": {
@@ -5208,7 +5233,7 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general election and referendum, February 2027",
+   "nextelec": "general and referendum, February 2027",
    "updated": "2026-12-24",
    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjV3Q3lkOXNSVXJvME1vRDQxWGdIaTZNS0NPY2c2UE91WWJVVnFheV9fQlFBamJFdHQxVTY3c1lETThNZU9LWjBDdzJlYVVtRVFRd3J2Q3NObGdrbHJPQjR6MnpsVHpzVkhxM25ybVhpS2xXUEczcV9fVERsZXl5Q0ZaSEJxOTZ3WFdUaWxZM3lncWxsdWhNQg?oc=5"
   }
