@@ -1,7 +1,37 @@
 {
  "meta": {
-  "lastRun": "2026-12-24T17:09:36Z",
+  "lastRun": "2026-12-25T02:04:52Z",
   "log": [
+   {
+    "date": "2026-12-25",
+    "items": [
+     {
+      "label": "Kenya–Somalia",
+      "change": "Tense → Normal: border reopening agreed after 15-year closure",
+      "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSVVoS195cFFCdzhfelhYM2JYN1JSd2Y3Rm5IZlBtZm9BQWM1Um4yUF80Q0QyelpPNG5xd1VSUnZsaVBqMXhfZzZNTnRDbEVNZjNKaGdBNUVldDlrSHYycWptdS0yV2VMWVZJWjIzTGtNX2VEWXdLSFh6RFFuYTJvZGYyR0NZT2dOQWpqdWVpZlVIZ2RiUEx6bTBxZWprWU00N2JnSE1oRTFpRkdVMEZzVzVLQVNrMWdMYWhnWm1CVUJGWGZXeWhr?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Hostile note updated: Trump threatens military action within weeks",
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclVibEVJa0ZlRy1oQ2wydEdzU2hnR0E1LXktM0hqZDlsWEJBTGZ6NUN0M3RqUVlsaks1QUVrd0NhUnhUalAyNGxjdjFqRmE2dmtLRllqS1hoczlYelZnWDNRZUFfTVBaTEN1UWk5OHJZcmRlYWR1b21mdGQ3UzF6dTYzblk2RENyS291QUhpbXQ4ZVphTlVpSVQybU1sLXN1NUg5X2dJNkQxZV9OSjdBUWNKWDNvbHNjbTkwODZwMA?oc=5"
+     },
+     {
+      "label": "Russia–Ukraine",
+      "change": "Armed conflict note updated: temporary Christmas ceasefire takes hold",
+      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay1OdnRhU1pVeE0ybkpMQTJqMkZ4dXZrVGFTZGpnNGlVZWpzNGlaWDc2aE1tSXd5eFBlc1FDYi1IYXdjM2tDMHNMWVY2V3JvWjhvQXVMYXBqOUQ1akVfcFl6MDM3alh4YU9fUHBZaThZaFhpOWYwQ21qRTQ2Z2hUenduNDRhalNMOW15NGpKWHh1ckM5eWFLSEx1MExMUW5FU1lYRl9qMDd0cTRoTnc?oc=5"
+     },
+     {
+      "label": "Dokdo / Takeshima",
+      "change": "POI updated: South Korea conducts defense drills on disputed islets",
+      "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdkN4TjVZMmliYkM2QnluOU1UWTJvNUpIOS13aG5ueTRMdFd0YlozYWxTUldJLXJ2YWd2MEhfQmoxOW1yeXZZTHFRTHVTSXdzOVNEQVh2V1EzcDRGdl9rbi1nOGNUT2ZpVktuZ3RIV1VmLUxHRzZ6ZHBDZG1iT09NajJlLUNoSkE0Q2xmQmN2RGU3OHNXQnpKRVRRVFB5QTAxY1lSRzBPUzRoTEFz?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Politics updated: general election won by Roosevelt Skerrit",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNjFBWmdqWDlCVGQ4ZG9jUThBWlBJV2UyMnI4T1FWNUF0Wkx0LWtrcGk0dmR6UDJNVno5MTdHWkpzb2JEOC1fYTd2akVJM3U1eUNjR1FPQTg0NVBMOENJa05qTE5rVksyQjdRbkpYWjkyd3hZR3A3enkwaWpRQQ?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-24",
     "items": [
@@ -1626,74 +1656,9 @@
       "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUtXLU5EMWhfczRiMlNiRWdzU0Q4NEpqQWtCbm41S0Q2bTBqelJ5NXVYZFhZc2RwTEZYelYtRTYtcFFPWHp2S0tLQXVIQ1RRcVhhamM1MHo3YXdub3ZvT0c1SDlKQVlwZVpuS09zZm5CRjM0OWxHN0pXQlF1RzRENjQ1S1p1Y0lhVFBIRDM5YzZKYmpYbW5r?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-25",
-    "items": [
-     {
-      "label": "Libya's divided state and its backers",
-      "change": "Updated description to reflect Ukrainian naval drone strikes on Russian ships off Benghazi",
-      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYXZOSVl5SDg3TnZrMGhLWkNZb29lcXVzSlh6TkJfbkZXalZwbjh1ZU0xdWZHR1NsUWpnWG0zY2dGb2VSYmowN0dJa3JnYWdrSl9MUl9XTGtXbDdLZ18tMElEbmZ1bERETTBkNlJ3d1YxdW5nSS16WnBtcjZkZmV5c0pmWXZ2dEFRdTRoMmFIOXY2SkJ4VEdXUEtITzhPTEotVW0zSnJ0ekM5N1lQZVBnT2hn?oc=5"
-     },
-     {
-      "label": "Australia–Solomon Islands",
-      "change": "Normal → Ally: Signed new security treaty",
-      "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KZkJ3YnIwNGdXNkVVTmFCbVhYdEE5ZTBsWFhoLVBOMmFGZTdnSjdaR0hHejRfVjdBWjlsS2JkTzR5X0tmRWR1ZkFRNng2UGtRcnNpXzhiZDlnUQ?oc=5"
-     },
-     {
-      "label": "China–Solomon Islands",
-      "change": "Partner → Normal: Scrapped security pact",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeDI4MlptOE5LblFyWUtaZ0kwajlveURHR29XcVVtT2FqeDJKUDBheWJjNmVua3NZNEFNVDRIX2lzRjVlcnBRZ0xDTGtlZXRTS29fa19CbGZKdG5uVmdkQkhxLUY2TWRXSnN2UXNJaEo4UUc4cl9VOWdCQmRJVjNUNHdvVWxmdjRlOENWcXpvUXNYTGlxNUU5akxR?oc=5"
-     },
-     {
-      "label": "United Arab Emirates–Somalia",
-      "change": "Partner → Hostile: Expelled ambassador",
-      "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSVJ4Ul9nWXc2WnBkTE1GanUtT0Nqd2ktdGxNY2w0NVF0VmFVRnF6RHZOUFg0dmIxLTBZZzh0R0RQTm4xOVd0QWptWDRreC1wOFFNZEVlZmdBQ25VMkN4Zk9XMlFWZHplMlQtUmhCMWVYRjVOX1ZGN19NbVBFZGZGdTZDbU52TUhyX2RhZTV1X2p0WmY0OEljV1BjNko0REhsbmxEZ1pVRnBmU3NiQ3JzUTBrWmxxNWthWmdFaWktTzVGU05SMlY4aFZNRzI1QQ?oc=5"
-     },
-     {
-      "label": "North Korea–Switzerland",
-      "change": "Normal → Tense: North Korea expels Swiss diplomats; Switzerland closes its Pyongyang office",
-      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNalMxMlZZU2NURmZlZF80eXM2TzFzWjRReFctZjJ1SU9WdjhoeUhIbmgxTkdpNXpnYURfSVhYMFRVR3pOdTg3VUVXd0NhWVlrb2hkYm1RdW9MQTcycm5SdGVuSmE5V25INGN5UGFSNk9JaTBkbWpMYUxwcWN6V05tZmZGUnc5UEE5ZjBScg?oc=5"
-     },
-     {
-      "label": "Azerbaijan–Lithuania",
-      "change": "Normal → Partner: Joint Declaration on Strategic Partnership signed",
-      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUzUxVFJiaEd4V21sUjRJVHFoRzdoTFBmdENzTWNsNXYtZlAzeG1mOXFuWHBFbjVxOGtTZk5VNU5meGxUa2dyZGFGVW54aVJ1VnIzVkM2RmhiQjAtcU15ZGp0dThKbTdXdEtKSnJ4Y2pjZ0hIU1VBM3NxSzYwVjlDOW10SVBreU15NnlNdWpDUV9wWDVBeE82T1EzckkzWGQ3QXVrTjhQQ1ZwMWtRVVZsaVFR?oc=5"
-     },
-     {
-      "label": "Brunei–Russia",
-      "change": "Normal → Partner: bilateral declaration elevating ties to strategic partnership",
-      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWTItZkdLT2M1Wm1hU0h1LUxEdmlad2hXNzRSbHU0d0lxckk5MWxOejRFeG53VFNESUxLUHU2QjVRc0FlQkpkd2tHS1ZGRDM0OUNwcjBCeDZYT053aU11UnVjSG1GaXRmUDZVQ2RXZTdqX2RmcnNjYVNmcm5XZGdfc2V4aklFMEN6X19XSWtDLXY0RVh5LWZpRk45R2xudWl6Tk52T01IS0FaSGMtb1AzZFE5V3FKSG81d3JKSA?oc=5"
-     },
-     {
-      "label": "Egypt–Sudan",
-      "change": "Tense → Partner: Egypt commits to defend Sudan under joint defence pact",
-      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTVRBWVdtVHEySlhEUUtIUmFuUVFkZDRtdFNvaFV4cUJPQXo5TXNyaWR4UnZOQ0RxUDBKMTlQaWctcHd1VmcxQzNOSFlpU0R0SjR6Zll2TVAxYXlsLU8wbEFkc1lPUUtvRGNodzFpUFQ4cV9IM0dKMkFxdDRUN0xzTE9jYXl3TGw1QVBEdVpabF9YUEhqejhxTEtmVmlEcFBCVG1VSFdFUDg?oc=5"
-     },
-     {
-      "label": "Sudan's war and its outside backers",
-      "change": "Updated: RSF drone strikes hit Blue Nile as Egypt reaffirms defence pact",
-      "source": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUEtVMTB0cTBqMEVyaVJCOGs3SmxSSWQzdjZDZlN6X2dYN0VVWVpqLUIyNGpLSTJoN1E4MC1Jc0NCam5fQ2NfekNYSzJnbGw0MGt2Y1hPc1YxNGVwb040TTFQcFd1cTZMQmI4a2FHZ1VGYVFoUUZORmNyS0k1Q185VWtkbVFwVElVZU1CQjFhS3ZvSmRkTjRiUU84THpMQjVmUTMwWU54cTk1WDVGMXY1NWY4WTBJMDJTTEhLX3ZWYmEzdmdZNzJJbllQV085SkNyaHVwVnpDRkp3U3RsSHFJbUk4MDA?oc=5"
-     },
-     {
-      "label": "Strait of Hormuz",
-      "change": "Updated: Tanker catches fire following mine strike in the waterway",
-      "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd25oRzVVWnZ6VTFNd1N6VHZvN2RfN3VjTW5PZ2VYcUw0eDBQM2RhNkcyOTZkOVJHZGJIdGYyNDZkZWN2T0FXeHpJVk5XODFrNEFTWS1vdU96SkZET2VpOEtPWWV0WW9nLURORmIySWtFUnZmZmp5YWhaTDZYVUNLeEhtVl95UE5xa0hDMVNfYUJDcUFZd01xY3FnZ2pDVDZJNnZSZE5n?oc=5"
-     },
-     {
-      "label": "Thailand",
-      "change": "Election scheduled: General election set for 24 February 2027",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ05Jek5Ya0RnUEJQbjR0NVQ3bjU1bjdaOUZjYUk2RWhYU0FUaERVVFZEYXpFdTc2dllrOHJjUmRNZVFScDkxVmNNSnpsVWVrUDBON0x6RkxONzBodmxVUDFwSmdMZHJBR0xwUk9tV1Q5U1ppOEs5RW5adnZBRHRINFV3c0Z0QjZVdXRGeFZwdWhMWlB0N3ZnVnBB?oc=5"
-     },
-     {
-      "label": "Dominica",
-      "change": "Election scheduled: General election set for 16 December 2026",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tc3VZTjY4VFZQd1hTWkF0MzI3SzZzT0lCbER5TGZlVDYxb09sbWd0LWZmT3daSEowNW5KdFZMQXFQbEh2OWU0Z2QwOUF1MmF6blUwSlp1LU0zY1FiTlhISXB2SWcwVXltMjZxcHBmdmk4OFp2QUtWVjlsSzNiQQ?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Bangladesh signs a major fighter jet deal with China, North Korean arms supplies to Russia dry up, and Fiji sets election dates for February 2027."
+  "summary": "Updated Kenya–Somalia relations following an agreement to reopen their border, noted US military threats against Cuba, and recorded the Ukraine Christmas truce."
  },
  "relations": {
   "DNK-USA": {
@@ -2076,9 +2041,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "Tensions rise as the United States (US) ramps up military exercises in the Caribbean and plans possible strikes on Cuba.",
-   "updated": "2026-12-23",
-   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMkxuV2NCdDQ5cWRESndPNjlpem01MVlFalg4WnZLNWltWFJOYUx2dExndF9CWXV6cldVTDRUQTJMN2J1Rm9mR1pISXZlZmMyeHVZZlMxTUJ1OWR4RWNGdVpUaGFOeEJGTjdkbEJHcmxDNXVId3V5TV8tMkFoTWdTaWFEWV81XzhfRXZZTEZxZ2E?oc=5"
+   "note": "Tensions escalate as United States (US) President Trump threatens military intervention against Cuba within weeks.",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclVibEVJa0ZlRy1oQ2wydEdzU2hnR0E1LXktM0hqZDlsWEJBTGZ6NUN0M3RqUVlsaks1QUVrd0NhUnhUalAyNGxjdjFqRmE2dmtLRllqS1hoczlYelZnWDNRZUFfTVBaTEN1UWk5OHJZcmRlYWR1b21mdGQ3UzF6dTYzblk2RENyS291QUhpbXQ4ZVphTlVpSVQybU1sLXN1NUg5X2dJNkQxZV9OSjdBUWNKWDNvbHNjbTkwODZwMA?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -3004,9 +2969,9 @@
    "a": "RUS",
    "b": "UKR",
    "s": "W",
-   "note": "Russia and Ukraine begin exchanging 3,404 prisoners of war in Belarus under a temporary Christmas ceasefire agreement.",
-   "updated": "2026-12-15",
-   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTm1penYtaGJSRERyQmZhcjJnN19QQXFoeDBCbEdEQ05iOWRwalBKOGQ1UDZUVjBCUWJZdVJRNk95MXpZWnVvYWtubGJEdGM1aWZSSjFqMUROdWJSZUd5Qjc1bF9fV1AwTkdHUFBRVFhzaktPM2NpRV9BWWZLdXFzWThheXA4Sl8xQ0s4NUtZR1VjTmh2Q1hyS2dyRS1nd2Z5NGRac3c2S19lWktHLVF5VkVmZ2F4elJYRW5GeE15TWNsZFpLaDlGdGxwQmJQQU1XUVE?oc=5"
+   "note": "A fragile temporary Christmas ceasefire brokered by the United States (US) takes hold along the front line despite reported violations.",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay1OdnRhU1pVeE0ybkpMQTJqMkZ4dXZrVGFTZGpnNGlVZWpzNGlaWDc2aE1tSXd5eFBlc1FDYi1IYXdjM2tDMHNMWVY2V3JvWjhvQXVMYXBqOUQ1akVfcFl6MDM3alh4YU9fUHBZaThZaFhpOWYwQ21qRTQ2Z2hUenduNDRhalNMOW15NGpKWHh1ckM5eWFLSEx1MExMUW5FU1lYRl9qMDd0cTRoTnc?oc=5"
   },
   "CAN-TUR": {
    "a": "CAN",
@@ -4059,10 +4024,10 @@
   "KEN-SOM": {
    "a": "KEN",
    "b": "SOM",
-   "s": "T",
-   "note": "Tensions rise as Somalia's parliament speaker accuses Kenya's intelligence chief of sheltering Al-Shabaab and threatens trade bans.",
-   "updated": "2026-12-18",
-   "source": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdEpJRnB3RVRhRVdGRmNZQjkzWnF4WV9sLVV0MGhhWEJySUZCNHpkR3ZKWGlOUkVIZ00xWHRxVFJIeHNnLVA5SzlSSWJjMDBTcElzeFExNmM1ZGRaNFRtY3hScGxhSWE1YWdtWGphQXFnUm5rYVpPbktfRVRWS1Qta2l0Vjc4c3h4Z1loVWlha3RNdmNPeEF5WUU4TzYyMl9vTG56YkxrZ1R6S25TTmVyNlpiaHIzbnJzTHVVQnlvZktRcXR0cFZuOFNiSk93Zw?oc=5"
+   "s": "N",
+   "note": "Kenya and Somalia agree to reopen their shared border after nearly 15 years of closure, easing bilateral tensions.",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSVVoS195cFFCdzhfelhYM2JYN1JSd2Y3Rm5IZlBtZm9BQWM1Um4yUF80Q0QyelpPNG5xd1VSUnZsaVBqMXhfZzZNTnRDbEVNZjNKaGdBNUVldDlrSHYycWptdS0yV2VMWVZJWjIzTGtNX2VEWXdLSFh6RFFuYTJvZGYyR0NZT2dOQWpqdWVpZlVIZ2RiUEx6bTBxZWprWU00N2JnSE1oRTFpRkdVMEZzVzVLQVNrMWdMYWhnWm1CVUJGWGZXeWhr?oc=5"
   },
   "CZE-IND": {
    "a": "CZE",
@@ -4871,6 +4836,13 @@
    "d": "The United States (US) Fifth Fleet naval base operates under disruption after Iranian strikes caused $400 million in damage.",
    "updated": "2026-11-29",
    "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbEU3ai0yWFJ1Q3V0WlFOSkxBYWdvVFFsNXMxbm92a0JZa1dEc2t0eHlmeV81US1ZOElTcVpyVHFueUEydWIxOUZybFgtdzd1Yk9iSVFKQ0sxaHU5UE9xVHBYZTlUUTY4TTcyS2FtdERsdDMtdTJwMkM4QWJHZ3ZCN1JTU21TZDdpZU1Zdll1dmtIY2hrSmZIdDRmNTNPQUFmTVZxY1dXWXBkMWtHTTBDUjJuS1hhNEFiZGN1aTYzTGtlLWlCT2JfeTRSblhuV09Nbzg3dQ?oc=5"
+  },
+  "dokdo-takeshima": {
+   "n": "Dokdo / Takeshima",
+   "s": "South Korea stages Dokdo drills",
+   "d": "South Korea deploys Marines for defense drills around disputed Dokdo/Takeshima islets, prompting formal protests from Japan.",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOdkN4TjVZMmliYkM2QnluOU1UWTJvNUpIOS13aG5ueTRMdFd0YlozYWxTUldJLXJ2YWd2MEhfQmoxOW1yeXZZTHFRTHVTSXdzOVNEQVh2V1EzcDRGdl9rbi1nOGNUT2ZpVktuZ3RIV1VmLUxHRzZ6ZHBDZG1iT09NajJlLUNoSkE0Q2xmQmN2RGU3OHNXQnpKRVRRVFB5QTAxY1lSRzBPUzRoTEFz?oc=5"
   }
  },
  "politics": {
@@ -5160,8 +5132,8 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-24",
-   "source": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTEt3VVNiTEZQcXQ1TC16OUdhRG9TZklRVmJFRHBLTklfLU1jWWIycHhZSTJ5T0toanFFWjdvZGpKZlRELUtjMm9PS1c5UkF2aGI1cFlYMlhWSXdSVTdzbk83ZUtBZmZyQjh4MUJUNERpXzJJUzBSU2Q1X0RlbVBRdmFrYVhKQkJ0bk80alFxTlNBTGdZM1VFVlZoaGYyTmsyalVDOUdHQ1hSNGd2WWxwcWk4ZmV5TmUyRzJsTElzNGVmYVlqejhDbTlR?oc=5",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNjFBWmdqWDlCVGQ4ZG9jUThBWlBJV2UyMnI4T1FWNUF0Wkx0LWtrcGk0dmR6UDJNVno5MTdHWkpzb2JEOC1fYTd2akVJM3U1eUNjR1FPQTg0NVBMOENJa05qTE5rVksyQjdRbkpYWjkyd3hZR3A3enkwaWpRQQ?oc=5",
    "lastelec": "general, December 2026, Roosevelt Skerrit (DLP)"
   },
   "PHL": {
