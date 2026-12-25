@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-25T12:01:24Z",
+  "lastRun": "2026-12-25T17:11:21Z",
   "log": [
    {
     "date": "2026-12-25",
@@ -39,6 +39,21 @@
       "label": "Sudan's war and its outside backers",
       "change": "Thread updated: Escalating border clashes with RSF elements entering from Ethiopia",
       "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGFHYnRZT2sxZ0RNMl9KVU00bGhzTlVUa2hQLU1uVFZReVZzQlV6TF84R0MyNWtYOHJQVnRSUlNQQnBpZDFyaDZuSXZINWo4NFRRdGRBekZHcGNQaFQ2MWRaWjFuMXNvWVFCUFZIXzdwazRKUFpyRlBKYVpmbG5ZUm5xc0FqZUdtUldFbHhaM3hwSWFkMUNZbFZGQ0NJaWZMVUJhUkxoVUNGNkRjYk9SZXNtTWdkS21GYWlWWA?oc=5"
+     },
+     {
+      "label": "Iraq–Kuwait",
+      "change": "Normal → Tense: Kuwait targeted by drone attacks launched by militias from Iraq",
+      "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52ZlpfLXRLeTNlb0Y2ZHkzRF96QVRRU3pSMGtZRmJzd0xoUVJaTnVicEtDdDBPMVhaV0hQRC1EbUt3ZDF4U3FSd2VYVQ?oc=5"
+     },
+     {
+      "label": "Ethiopia–Sudan",
+      "change": "Hostile note updated: Sudan closes Gallabat crossing after repelling cross-border RSF attack",
+      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWlOMThYRGRHMDBORGJma2llQmRWeFVDMk1EaVJ6ZGZrbWhfTUhOSVhMXzZPWjhfMjFiaERncE8yejBsMU9rSzJMQlQ0dWV3TFMtSGRKV2NJTWV3eHAtVHpTYlk1S3VmbmxYN09JT0ljNFQxYnRZY1pOY0w1T2JkYU1RcTBGT2Y1ZVZubWJNd0JMUXVhS05jV01tYTVhTHY0QnFsMFVUVE9Jb3pfZE85cml2ams?oc=5"
+     },
+     {
+      "label": "Finland–Russia",
+      "change": "Hostile note updated: Finland summons ambassador after downing Russian Kh-101 cruise missile",
+      "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWU1RXR6V3RXM1ZWU3V6UXJXTzRoQ2lacjFVaEZvMlN3dDRxc01lNnE4QkRvbVU4X3VDd0JSdFVqY0EtbzVNS2dFTE9GUnhDNjJseG1WYlVXSlE4YzJQdnFWbGlOS1lvSTlINWtYdnVzTks0dTROci12ZFVQR2RoUzU4WmhHTGdaNWxhNnZSNHVLMW9lUlJNVjQ3ZFlBb2xrbW82bGk1TE1LQzVCOUJnRGE1VDFUZmROTDFHZmpiUmhZRXhLbWluZ3pxNnFkSDd2Z1ZzSG51OA?oc=5"
      }
     ]
    },
@@ -1668,7 +1683,7 @@
     ]
    }
   ],
-  "summary": "Trinidad and Tobago severs diplomatic relations with Cuba as US military threats against Havana mount, while clashes intensify on the Ethiopia–Sudan border."
+  "summary": "Kuwait activates air defenses against drone attacks launched from Iraq, Finland summons the Russian ambassador over a cruise missile airspace violation, and Sudan closes its border crossing with Ethiopia following cross-border RSF attacks."
  },
  "relations": {
   "DNK-USA": {
@@ -1923,9 +1938,9 @@
    "a": "ETH",
    "b": "SDN",
    "s": "H",
-   "note": "Sudan condemns Ethiopia after cross-border drone strikes launch seven missiles into Gedaref, vowing to defend its territorial integrity.",
-   "updated": "2026-12-24",
-   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21nNDhnbnJ0aTBRQUtobWhxcnFsNGlESkdHSjFkMlpUcFJkbzk5VnVJU20tbmcxQjVCZVp3RF9XcUN4RFRPYmJ0WnFkc1hMQTJwb1ZudFhPTTVTZUVfcl9ib3hrTWcxaUVhUDNmR21EdzIyNWRjVTh5S3g4WHlUaDU5Znpab2luM3ZjQ2JtWQ?oc=5"
+   "note": "Sudan closes the Gallabat border crossing after repelling a Rapid Support Forces (RSF) attack launched from Ethiopian territory.",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWlOMThYRGRHMDBORGJma2llQmRWeFVDMk1EaVJ6ZGZrbWhfTUhOSVhMXzZPWjhfMjFiaERncE8yejBsMU9rSzJMQlQ0dWV3TFMtSGRKV2NJTWV3eHAtVHpTYlk1S3VmbmxYN09JT0ljNFQxYnRZY1pOY0w1T2JkYU1RcTBGT2Y1ZVZubWJNd0JMUXVhS05jV01tYTVhTHY0QnFsMFVUVE9Jb3pfZE85cml2ams?oc=5"
   },
   "ARE-ISR": {
    "a": "ARE",
@@ -3547,9 +3562,9 @@
    "a": "FIN",
    "b": "RUS",
    "s": "H",
-   "note": "Finland scrambles F/A-18 fighter jets and shoots down a suspected Russian drone violating its airspace.",
-   "updated": "2026-12-23",
-   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNclM4YXFtaUFHZ2lyZDM0N1dRVzlldkNJNFBHX0hkWEl4TFRsMmh1cm5RMHdnb0RBaGpNNFk4T084YVpnbXJYUG5IUVJ1NzF3QWhxM0l6Mlg5MWxRdlhJa005d0V5TGFhYW9Lc09XQ2RpYXduS2JYWkFCSWtjQVh3bXR4NVgwNkRJSXdMN1dqUWhBM2ZXQjYwYmM4ZDdvWVZEMHFBV3dHZlQxNnBRZUFhdlJuUGVzZjhkZWg2TnI4Y0wwSXhS?oc=5"
+   "note": "Finland summons Russia's ambassador after shooting down a Russian Kh-101 cruise missile that violated its airspace.",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWU1RXR6V3RXM1ZWU3V6UXJXTzRoQ2lacjFVaEZvMlN3dDRxc01lNnE4QkRvbVU4X3VDd0JSdFVqY0EtbzVNS2dFTE9GUnhDNjJseG1WYlVXSlE4YzJQdnFWbGlOS1lvSTlINWtYdnVzTks0dTROci12ZFVQR2RoUzU4WmhHTGdaNWxhNnZSNHVLMW9lUlJNVjQ3ZFlBb2xrbW82bGk1TE1LQzVCOUJnRGE1VDFUZmROTDFHZmpiUmhZRXhLbWluZ3pxNnFkSDd2Z1ZzSG51OA?oc=5"
   },
   "JPN-SAU": {
    "a": "JPN",
@@ -4350,6 +4365,14 @@
    "note": "Trinidad and Tobago severs diplomatic relations with Cuba amid rising pressure from the United States (US).",
    "updated": "2026-12-25",
    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVkSmM0aERMcUJ2NTdKaGNLTHl3dGFzZWhIUGJJakh5Q0hNUUM2b0xsVXlZQmNpWWZIeko1Z01WUk5JXzE4eS10aVI2VE5TVHJPeXhKVjNhdV9OQzYtYm5Wb3I3aEdTcF9lSVVtaUFXUTV0YW11SUJ3bXBiY3dmWkdiZ1dEb3JUV2NBYUR2eDV6Q1oyaVNQSmlNN003ODB1eGd3OVhtNUJ2WWhUa2JrMA?oc=5"
+  },
+  "IRQ-KWT": {
+   "a": "IRQ",
+   "b": "KWT",
+   "s": "T",
+   "note": "Kuwait urges Iraq to halt attacks after pro-Iran militias launch drones from Iraqi territory targeting Kuwait.",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52ZlpfLXRLeTNlb0Y2ZHkzRF96QVRRU3pSMGtZRmJzd0xoUVJaTnVicEtDdDBPMVhaV0hQRC1EbUt3ZDF4U3FSd2VYVQ?oc=5"
   }
  },
  "threads": {
@@ -4414,7 +4437,7 @@
   "sudan-war": {
    "t": "proxy",
    "n": "Sudan's war and its outside backers",
-   "d": "Sudan's war spills across borders with heavy fighting along the Ethiopian border as Sudanese forces battle Rapid Support Forces (RSF) troops crossing from Ethiopia.",
+   "d": "Sudan's war spills across borders as Sudanese forces repel Rapid Support Forces (RSF) attacks launched from Ethiopia and close the Gallabat crossing.",
    "c": [
     "SDN",
     "ARE",
@@ -4431,7 +4454,7 @@
     "COL"
    ],
    "updated": "2026-12-25",
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGFHYnRZT2sxZ0RNMl9KVU00bGhzTlVUa2hQLU1uVFZReVZzQlV6TF84R0MyNWtYOHJQVnRSUlNQQnBpZDFyaDZuSXZINWo4NFRRdGRBekZHcGNQaFQ2MWRaWjFuMXNvWVFCUFZIXzdwazRKUFpyRlBKYVpmbG5ZUm5xc0FqZUdtUldFbHhaM3hwSWFkMUNZbFZGQ0NJaWZMVUJhUkxoVUNGNkRjYk9SZXNtTWdkS21GYWlWWA?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWlOMThYRGRHMDBORGJma2llQmRWeFVDMk1EaVJ6ZGZrbWhfTUhOSVhMXzZPWjhfMjFiaERncE8yejBsMU9rSzJMQlQ0dWV3TFMtSGRKV2NJTWV3eHAtVHpTYlk1S3VmbmxYN09JT0ljNFQxYnRZY1pOY0w1T2JkYU1RcTBGT2Y1ZVZubWJNd0JMUXVhS05jV01tYTVhTHY0QnFsMFVUVE9Jb3pfZE85cml2ams?oc=5"
   },
   "cocaine-europe": {
    "t": "trafficking",
