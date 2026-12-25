@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-25T02:04:52Z",
+  "lastRun": "2026-12-25T12:01:24Z",
   "log": [
    {
     "date": "2026-12-25",
@@ -9,11 +9,6 @@
       "label": "Kenya–Somalia",
       "change": "Tense → Normal: border reopening agreed after 15-year closure",
       "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSVVoS195cFFCdzhfelhYM2JYN1JSd2Y3Rm5IZlBtZm9BQWM1Um4yUF80Q0QyelpPNG5xd1VSUnZsaVBqMXhfZzZNTnRDbEVNZjNKaGdBNUVldDlrSHYycWptdS0yV2VMWVZJWjIzTGtNX2VEWXdLSFh6RFFuYTJvZGYyR0NZT2dOQWpqdWVpZlVIZ2RiUEx6bTBxZWprWU00N2JnSE1oRTFpRkdVMEZzVzVLQVNrMWdMYWhnWm1CVUJGWGZXeWhr?oc=5"
-     },
-     {
-      "label": "Cuba–United States",
-      "change": "Hostile note updated: Trump threatens military action within weeks",
-      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclVibEVJa0ZlRy1oQ2wydEdzU2hnR0E1LXktM0hqZDlsWEJBTGZ6NUN0M3RqUVlsaks1QUVrd0NhUnhUalAyNGxjdjFqRmE2dmtLRllqS1hoczlYelZnWDNRZUFfTVBaTEN1UWk5OHJZcmRlYWR1b21mdGQ3UzF6dTYzblk2RENyS291QUhpbXQ4ZVphTlVpSVQybU1sLXN1NUg5X2dJNkQxZV9OSjdBUWNKWDNvbHNjbTkwODZwMA?oc=5"
      },
      {
       "label": "Russia–Ukraine",
@@ -29,6 +24,21 @@
       "label": "Dominica",
       "change": "Politics updated: general election won by Roosevelt Skerrit",
       "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNjFBWmdqWDlCVGQ4ZG9jUThBWlBJV2UyMnI4T1FWNUF0Wkx0LWtrcGk0dmR6UDJNVno5MTdHWkpzb2JEOC1fYTd2akVJM3U1eUNjR1FPQTg0NVBMOENJa05qTE5rVksyQjdRbkpYWjkyd3hZR3A3enkwaWpRQQ?oc=5"
+     },
+     {
+      "label": "Cuba–Trinidad and Tobago",
+      "change": "Normal → Hostile: Trinidad and Tobago severs diplomatic ties with Cuba",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVkSmM0aERMcUJ2NTdKaGNLTHl3dGFzZWhIUGJJakh5Q0hNUUM2b0xsVXlZQmNpWWZIeko1Z01WUk5JXzE4eS10aVI2VE5TVHJPeXhKVjNhdV9OQzYtYm5Wb3I3aEdTcF9lSVVtaUFXUTV0YW11SUJ3bXBiY3dmWkdiZ1dEb3JUV2NBYUR2eDV6Q1oyaVNQSmlNN003ODB1eGd3OVhtNUJ2WWhUa2JrMA?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Hostile: Note updated on US military options against Cuba",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWpCRjFac3lubmtqcUlNSmRianh1ZWprZVFOcTRQVHhpVkFua01FSzBKeWtzYi1nLTNRZmZRb1pWRUZKbEVkUDkwS2tFYXdjZ25YcnNZMUlOZVF1OHgyYzJESkc0S0VMTndYbVkwNmJ2bFBnUm9pcjFHUVdCOHNmS05vbENkdVhkSGs4Sk9mQzhydmlMa3JybUJhWEdhdw?oc=5"
+     },
+     {
+      "label": "Sudan's war and its outside backers",
+      "change": "Thread updated: Escalating border clashes with RSF elements entering from Ethiopia",
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGFHYnRZT2sxZ0RNMl9KVU00bGhzTlVUa2hQLU1uVFZReVZzQlV6TF84R0MyNWtYOHJQVnRSUlNQQnBpZDFyaDZuSXZINWo4NFRRdGRBekZHcGNQaFQ2MWRaWjFuMXNvWVFCUFZIXzdwazRKUFpyRlBKYVpmbG5ZUm5xc0FqZUdtUldFbHhaM3hwSWFkMUNZbFZGQ0NJaWZMVUJhUkxoVUNGNkRjYk9SZXNtTWdkS21GYWlWWA?oc=5"
      }
     ]
    },
@@ -1658,7 +1668,7 @@
     ]
    }
   ],
-  "summary": "Updated Kenya–Somalia relations following an agreement to reopen their border, noted US military threats against Cuba, and recorded the Ukraine Christmas truce."
+  "summary": "Trinidad and Tobago severs diplomatic relations with Cuba as US military threats against Havana mount, while clashes intensify on the Ethiopia–Sudan border."
  },
  "relations": {
   "DNK-USA": {
@@ -2041,9 +2051,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "H",
-   "note": "Tensions escalate as United States (US) President Trump threatens military intervention against Cuba within weeks.",
+   "note": "Tensions escalate as United States (US) President Donald Trump weighs military options against Cuba.",
    "updated": "2026-12-25",
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNclVibEVJa0ZlRy1oQ2wydEdzU2hnR0E1LXktM0hqZDlsWEJBTGZ6NUN0M3RqUVlsaks1QUVrd0NhUnhUalAyNGxjdjFqRmE2dmtLRllqS1hoczlYelZnWDNRZUFfTVBaTEN1UWk5OHJZcmRlYWR1b21mdGQ3UzF6dTYzblk2RENyS291QUhpbXQ4ZVphTlVpSVQybU1sLXN1NUg5X2dJNkQxZV9OSjdBUWNKWDNvbHNjbTkwODZwMA?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWpCRjFac3lubmtqcUlNSmRianh1ZWprZVFOcTRQVHhpVkFua01FSzBKeWtzYi1nLTNRZmZRb1pWRUZKbEVkUDkwS2tFYXdjZ25YcnNZMUlOZVF1OHgyYzJESkc0S0VMTndYbVkwNmJ2bFBnUm9pcjFHUVdCOHNmS05vbENkdVhkSGs4Sk9mQzhydmlMa3JybUJhWEdhdw?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -4332,6 +4342,14 @@
    "note": "Bangladesh signs a deal to purchase 20 Chinese J-10CE fighter jets to boost military cooperation.",
    "updated": "2026-12-24",
    "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVUZOcTBmdHFscFNYMHZTclpBUHFQdHd6T2VVUDlKbUdiVkpzR0ktcjFZUnRFYnpuOHhPalhFUF9HcS1oMXAxb3l1b1lJRXhhczlwWGFmVE5HdThZWWJ1UnJteHlsT3pvdl9jTmYzMGRqeWl0S3hVa2w5dy04c013UzAyOUQ3U3g3UlM4d0JhenBFR3hNNXloQlNLaExCWElOZVZ4alJxYk91MlpnRHRPeWVSVklLbWRrWTFUdnVIWWdUM1I4d2pF0gHOAUFVX3lxTE5uLWRiRjN6U2NLSW5kZkVEZmlDdFR2QmFual9UY0dZQW4wenBlX3FsREU4Vnk5MGkwV3NOMm53Vm9obUF1QllnZk9SUmg3YWRkRTRtblhNQi04NTk3Z013Mnczd3ByamFqZjI2dkZGREFOSDZRWnRwWFMzUmpiUktuNkNMUUM3amQ1UTh1eVlBdmJzOTVoM2NpcFN6QzhxTWY0a09YZlhZSjJ5MF9DdFMwUWtGX1R5bjFaZnlWRVc5U0k4SnRsNnZmd1dzWWt3?oc=5"
+  },
+  "CUB-TTO": {
+   "a": "CUB",
+   "b": "TTO",
+   "s": "H",
+   "note": "Trinidad and Tobago severs diplomatic relations with Cuba amid rising pressure from the United States (US).",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQdlVkSmM0aERMcUJ2NTdKaGNLTHl3dGFzZWhIUGJJakh5Q0hNUUM2b0xsVXlZQmNpWWZIeko1Z01WUk5JXzE4eS10aVI2VE5TVHJPeXhKVjNhdV9OQzYtYm5Wb3I3aEdTcF9lSVVtaUFXUTV0YW11SUJ3bXBiY3dmWkdiZ1dEb3JUV2NBYUR2eDV6Q1oyaVNQSmlNN003ODB1eGd3OVhtNUJ2WWhUa2JrMA?oc=5"
   }
  },
  "threads": {
@@ -4396,7 +4414,7 @@
   "sudan-war": {
    "t": "proxy",
    "n": "Sudan's war and its outside backers",
-   "d": "Sudan's war spills across borders as drone strikes launched from Ethiopia hit Gedaref, prompting military alerts and regional tensions.",
+   "d": "Sudan's war spills across borders with heavy fighting along the Ethiopian border as Sudanese forces battle Rapid Support Forces (RSF) troops crossing from Ethiopia.",
    "c": [
     "SDN",
     "ARE",
@@ -4412,8 +4430,8 @@
     "SOM",
     "COL"
    ],
-   "updated": "2026-12-24",
-   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOb21nNDhnbnJ0aTBRQUtobWhxcnFsNGlESkdHSjFkMlpUcFJkbzk5VnVJU20tbmcxQjVCZVp3RF9XcUN4RFRPYmJ0WnFkc1hMQTJwb1ZudFhPTTVTZUVfcl9ib3hrTWcxaUVhUDNmR21EdzIyNWRjVTh5S3g4WHlUaDU5Znpab2luM3ZjQ2JtWQ?oc=5"
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGFHYnRZT2sxZ0RNMl9KVU00bGhzTlVUa2hQLU1uVFZReVZzQlV6TF84R0MyNWtYOHJQVnRSUlNQQnBpZDFyaDZuSXZINWo4NFRRdGRBekZHcGNQaFQ2MWRaWjFuMXNvWVFCUFZIXzdwazRKUFpyRlBKYVpmbG5ZUm5xc0FqZUdtUldFbHhaM3hwSWFkMUNZbFZGQ0NJaWZMVUJhUkxoVUNGNkRjYk9SZXNtTWdkS21GYWlWWA?oc=5"
   },
   "cocaine-europe": {
    "t": "trafficking",
@@ -4964,9 +4982,9 @@
    "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
   },
   "SRB": {
-   "nextelec": "presidential, December 2026",
-   "updated": "2026-12-12",
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWER3a2k4eTBNV0lkUHlYcnp0MkpMbmdDVVR6XzdWdURzT2Q2dll4c3prd2dMc0NjQTQ3NmxpRlZBOVVLZkdXcEFGbWVoWWcyOHpLT0ZiMFlIS05aTEF1Zi15ZDdNa0JHYzhCbFBmeU5yS0RIemNEWXlEdno5N2hQcUxGMEgxSURmNXVGV0tWZXF4Q2hJNkRlMGxaTVBRRHJKMlRN0gGjAUFVX3lxTFBYRHdraTh5ME1XSWRQeVhyenQySkxuZ0NVVHpfN1Z1RHNPZDZ2WXhzemt3Z0xzQ2NBNDc2bGlGVkE5VUtmR1dwQUZtZWhZZzI4ektPRmIwWUhLTlpMQXVmLXlkN01rQkdjOEJsUGZ5TnJLREh6Y0RZeUR2ejk3aFBxTEYwSDFJRGY1dUZXS1ZlcXhDaEk2RGUwbFpNUFFEckoyVE0?oc=5",
+   "nextelec": "presidential election, December 2026",
+   "updated": "2026-12-25",
+   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbDhNaHRSak1LUEwwOFBuam03bWhQYnUyakxDQ1NyUTF3SEtTYWlrVGRqQjhoN0F6MVM3cGhtZE5oS3NmV3pLckw4TGxrN0xxUUkzSnUwQTN0WVM3dVlDSnBfV3lIWDJqZDZMY3pJb2tFdHpIZDJNZnZkai1vUG5IakRTMHcxUUxUZjQ4dmlpcm1mcGVOLUE2TTBSTGtfMElPckRhdXJYYkJNOGxXNUtWcWtiNHZVSV9JcWlWWTZXdHNEOEFjTnMw?oc=5",
    "lastelec": "parliamentary, Nov 2026, Student List movement"
   },
   "CHE": {
