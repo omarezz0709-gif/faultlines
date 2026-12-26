@@ -1,7 +1,27 @@
 {
  "meta": {
-  "lastRun": "2026-12-25T17:11:21Z",
+  "lastRun": "2026-12-26T02:00:44Z",
   "log": [
+   {
+    "date": "2026-12-26",
+    "items": [
+     {
+      "label": "Argentina–United Kingdom",
+      "change": "Note refreshed: Tensions rise over Falkland Islands sovereignty rhetoric",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pOTczUDNDVl9iRnUwbmxqSFN2c2dzelFFWE0zZmtjMm5kY2FBUWNFd2U2YmE0emxjSFdya0xDRTlBQmliejRyVGZ2N1BhOUR3UGJVZnRWd24yOHlLeWk1bnJhRnhJeXdCYzJRM0x3Q3FhcElqMlcyUlhvYkxPdw?oc=5"
+     },
+     {
+      "label": "India–Sri Lanka",
+      "change": "Note refreshed: Resumed ETCA trade negotiations",
+      "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOemJMUFY5SmdLbS16anBXcm04cDRhaF9QcGNGUGt1ZFVkQTc1MU5qV1Z1VlVsVW9oN2pGOGlOVFp2dWF0dkY4YWJnc1B2QTBiY1pZRFFPdVBuMDJidGwzN0w1UzhiZVplcE5oRmJKZU5PYmdXQkl2T2dhbWdXeEFVLWFpYVRVb3JwWDB1cm03UFQ1U1dKcmxZTnJBQ2hwQlN5TVZ1OERXUnRCOE1pNG5MNWZtNkkxX2NSd1ppYlp6U0VSTXVSZmdfd3JPeHpWTGt3WVp5NzJqY3JpLU1JcGtSelo4T1haNWRWaVNz?oc=5"
+     },
+     {
+      "label": "Russia–Ukraine",
+      "change": "Note refreshed: Christmas ceasefire ends with renewed strikes on Kyiv",
+      "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-25",
     "items": [
@@ -1666,24 +1686,9 @@
       "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUduRW5ITzI3ckVPczhybk12bGFQY3Z2NWYyYUZiamY3UjFibEZnajF2ajR0ZmpndGlwdHhZem5rVEV3NUplQ0U4VlFuVVJ0YkVIa0RvS3BPdG9JWFVRWHZXMDFzbTBjR1JLUS04ZVFHMTQzcmVBdS1YUURINy1RaFRzeUZ5bmVEakhsc09hS2VxMjF1UDVJeV9XeXZzRUtiWEppSVh1RHJrY3lLajI0?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-26",
-    "items": [
-     {
-      "label": "Iran–Kuwait",
-      "change": "Tense → Hostile: Iranian drone attack in Kuwait kills two Italian technicians.",
-      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaFA1eHM2MXluV05sMGhwVFMtb0xxRXVkLWlsZF9lM2duOE5KdmhpSlZJeHFmOE5saXBzdWxMX1ppSUZyZDYxNjBVamFzZW9DYnFYOWRrU2VJQklQcXZyd1dmWjlqb09pNlJybnhaYnNxT1BGT1loQWxQTWg2LUM4azZpOWtEazhoa0pJcG1oV1R3TUpSTXk5VUln?oc=5"
-     },
-     {
-      "label": "Armenia–Russia",
-      "change": "Note updated: Armenia announces full removal of Russian border guards from its frontiers.",
-      "source": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZUtXLU5EMWhfczRiMlNiRWdzU0Q4NEpqQWtCbm41S0Q2bTBqelJ5NXVYZFhZc2RwTEZYelYtRTYtcFFPWHp2S0tLQXVIQ1RRcVhhamM1MHo3YXdub3ZvT0c1SDlKQVlwZVpuS09zZm5CRjM0OWxHN0pXQlF1RzRENjQ1S1p1Y0lhVFBIRDM5YzZKYmpYbW5r?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Kuwait activates air defenses against drone attacks launched from Iraq, Finland summons the Russian ambassador over a cruise missile airspace violation, and Sudan closes its border crossing with Ethiopia following cross-border RSF attacks."
+  "summary": "Russia resumes missile attacks on Kyiv following the expiration of the Christmas ceasefire, while Sudan clashes with RSF forces along the Ethiopian border and Argentina-UK rhetoric over the Falkland Islands sharpens."
  },
  "relations": {
   "DNK-USA": {
@@ -1978,9 +1983,9 @@
    "a": "ARG",
    "b": "GBR",
    "s": "T",
-   "note": "Britain considers blocking Argentina's accession to CPTPP (Comprehensive and Progressive Agreement for Trans-Pacific Partnership).",
-   "updated": "2026-12-22",
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaDJldkxOdE9qcnJqM2dXekt2Zms5ck1ldVBQZEpRMTc5a3RhLTk4OXZTbWFWYU9NSzhEeUNrZmJCUFI2ZmZHQlo5bnE0WnNSb0VzS09NNXYxWi1IMWtTN3B0MjF3dGNJZzVhWG91VU9yaktPbVhVWkc1T001WEpKbWkyd2JCdjZYMlIxN2dyX0FzVW5oNmc?oc=5"
+   "note": "Tensions escalate as Argentina suggests United States (US) backing for its Falkland Islands claim, drawing a firm British rejection.",
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pOTczUDNDVl9iRnUwbmxqSFN2c2dzelFFWE0zZmtjMm5kY2FBUWNFd2U2YmE0emxjSFdya0xDRTlBQmliejRyVGZ2N1BhOUR3UGJVZnRWd24yOHlLeWk1bnJhRnhJeXdCYzJRM0x3Q3FhcElqMlcyUlhvYkxPdw?oc=5"
   },
   "MMR-MYS": {
    "a": "MMR",
@@ -2354,9 +2359,9 @@
    "a": "IND",
    "b": "LKA",
    "s": "F",
-   "note": "India and Sri Lanka, led by Prime Minister Harini Amarasuriya, boost food supply and cooperative networks.",
-   "updated": "2026-10-07",
-   "source": "https://www.wikidata.org/wiki/Q854"
+   "note": "India and Sri Lanka resume talks on the Economic and Technology Cooperation Agreement (ETCA) after a two-year stall.",
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOemJMUFY5SmdLbS16anBXcm04cDRhaF9QcGNGUGt1ZFVkQTc1MU5qV1Z1VlVsVW9oN2pGOGlOVFp2dWF0dkY4YWJnc1B2QTBiY1pZRFFPdVBuMDJidGwzN0w1UzhiZVplcE5oRmJKZU5PYmdXQkl2T2dhbWdXeEFVLWFpYVRVb3JwWDB1cm03UFQ1U1dKcmxZTnJBQ2hwQlN5TVZ1OERXUnRCOE1pNG5MNWZtNkkxX2NSd1ppYlp6U0VSTXVSZmdfd3JPeHpWTGt3WVp5NzJqY3JpLU1JcGtSelo4T1haNWRWaVNz?oc=5"
   },
   "ESP-MAR": {
    "a": "ESP",
@@ -2994,9 +2999,9 @@
    "a": "RUS",
    "b": "UKR",
    "s": "W",
-   "note": "A fragile temporary Christmas ceasefire brokered by the United States (US) takes hold along the front line despite reported violations.",
-   "updated": "2026-12-25",
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPay1OdnRhU1pVeE0ybkpMQTJqMkZ4dXZrVGFTZGpnNGlVZWpzNGlaWDc2aE1tSXd5eFBlc1FDYi1IYXdjM2tDMHNMWVY2V3JvWjhvQXVMYXBqOUQ1akVfcFl6MDM3alh4YU9fUHBZaThZaFhpOWYwQ21qRTQ2Z2hUenduNDRhalNMOW15NGpKWHh1ckM5eWFLSEx1MExMUW5FU1lYRl9qMDd0cTRoTnc?oc=5"
+   "note": "Russia resumes heavy missile attacks on Kyiv as the 48-hour Christmas ceasefire expires.",
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5"
   },
   "CAN-TUR": {
    "a": "CAN",
@@ -4437,7 +4442,7 @@
   "sudan-war": {
    "t": "proxy",
    "n": "Sudan's war and its outside backers",
-   "d": "Sudan's war spills across borders as Sudanese forces repel Rapid Support Forces (RSF) attacks launched from Ethiopia and close the Gallabat crossing.",
+   "d": "Sudan's civil war expands as army forces clash with Rapid Support Forces (RSF) launching attacks across the Ethiopian border near Gedaref.",
    "c": [
     "SDN",
     "ARE",
@@ -4453,8 +4458,8 @@
     "SOM",
     "COL"
    ],
-   "updated": "2026-12-25",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWlOMThYRGRHMDBORGJma2llQmRWeFVDMk1EaVJ6ZGZrbWhfTUhOSVhMXzZPWjhfMjFiaERncE8yejBsMU9rSzJMQlQ0dWV3TFMtSGRKV2NJTWV3eHAtVHpTYlk1S3VmbmxYN09JT0ljNFQxYnRZY1pOY0w1T2JkYU1RcTBGT2Y1ZVZubWJNd0JMUXVhS05jV01tYTVhTHY0QnFsMFVUVE9Jb3pfZE85cml2ams?oc=5"
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYUc2SWZTRUZIWkxYcktSRW0tMkFpNUtPLW9sVVZjeU9nYWhjamdHOFB5amFsWGdGakxOdXRhVC16ZUwtU0VuM211ZFVRcGgwazJVbm1WUnNmbll6UHVPaHR4dUNIY03SAVxBVV95cUxNeXhjWVNrUllzcUdjdk92TjhTTk52Mk56U1FPZHhkMXpJVmVtcG12bEt1cTlnYWNjUl9sRHptbzlaTGdXM1o1TWRlUUpOd2FIM2NkdUM5UEktN3lUbw?oc=5"
   },
   "cocaine-europe": {
    "t": "trafficking",
@@ -5005,9 +5010,9 @@
    "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
   },
   "SRB": {
-   "nextelec": "presidential election, December 2026",
-   "updated": "2026-12-25",
-   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbDhNaHRSak1LUEwwOFBuam03bWhQYnUyakxDQ1NyUTF3SEtTYWlrVGRqQjhoN0F6MVM3cGhtZE5oS3NmV3pLckw4TGxrN0xxUUkzSnUwQTN0WVM3dVlDSnBfV3lIWDJqZDZMY3pJb2tFdHpIZDJNZnZkai1vUG5IakRTMHcxUUxUZjQ4dmlpcm1mcGVOLUE2TTBSTGtfMElPckRhdXJYYkJNOGxXNUtWcWtiNHZVSV9JcWlWWTZXdHNEOEFjTnMw?oc=5",
+   "nextelec": "presidential, December 2026",
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWFGUW9ZMjQyOXNjbE5XVmNhWUpiX3V3c0FIMDFETzZ0ZEFrSmQ0VlNjeWl1N0VmZGk3bDFCOTFsS3BWMmNiR3NJcVBvNUdieTVoajU2Y252cWlkckZXbU5FdXRjMzlINkZWNnNNNXNuWjNDOXktSmltQ3NXeUI3UnZIVFE4WnNUN1F6OUVSaGNrYlU5dHBaaE9HeVQ?oc=5",
    "lastelec": "parliamentary, Nov 2026, Student List movement"
   },
   "CHE": {
