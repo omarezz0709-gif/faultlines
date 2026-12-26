@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-26T11:32:37Z",
+  "lastRun": "2026-12-26T19:49:58Z",
   "log": [
    {
     "date": "2026-12-26",
@@ -34,6 +34,36 @@
       "label": "United States–Colombia",
       "change": "Note refreshed: Updated leadership reference to Abelardo de la Espriella",
       "source": "https://www.wikidata.org/wiki/Q739"
+     },
+     {
+      "label": "Malaysia–Philippines",
+      "change": "Normal → Tense: Malaysia places military on alert following renewed Sabah claim",
+      "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzdnI3cHJ0QUx4RlV3MzBqVFVrWlFOMkRHZTd1OTI5RVBlaWVyRlpOcDktcmhtay1tdVZhVndGeVV4RzllQkFQTFFhSDlkdWpKNXE0NWc5ZHhPeE12bzlaZndoM1pzZ3k0R2ZKR2lObXZPZEpqTlJneHFVem0zVlE?oc=5"
+     },
+     {
+      "label": "Japan–United States",
+      "change": "Ally: Japan agrees to raise US troop host-nation support by over 50%",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY2g5Nnc5Yml3SDRLcUNpWDRWeWlNM1ZKYmhTbGVET2k0Y2JrQ2VNb2JpUVNWRFJGMEVocW5DT3lxUUR5cFZ0OFBqeVFHWjhRU18ybkFBa3NmVG0wdWI0cDNkRzNkaU50NEMwQkcyS1VBZVpxdTllTW51d1dWbFJ3cVF1TkZVTEtUMjdLOQ?oc=5"
+     },
+     {
+      "label": "Israel–Maldives",
+      "change": "Hostile: Maldives enacts permanent entry ban on Israeli passport holders",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmhKOUNQbXBaYjNNdGEyTVl1a1A2eldLc3JpOVpoRENjUTFvQTRXZGlrOG1iNGxkTVhTYkp0djk0bnZ0aWlYMkhfU3JrbXJWMjJHTTF0NG5qUUFPd0ltLWJPbDhZU0RranhfeUdnV2ZnaWVuUnBMSUptMFd3UWd5RU9yaGVPTm8?oc=5"
+     },
+     {
+      "label": "Lake Chad jihadism (Boko Haram, ISWAP)",
+      "change": "Boko Haram attack kills 56 Chadian soldiers near Niger border",
+      "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5"
+     },
+     {
+      "label": "Serbia",
+      "change": "nextelec: presidential election set for 27 December 2026",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWFGUW9ZMjQyOXNjbE5XVmNhWUpiX3V3c0FIMDFETzZ0ZEFrSmQ0VlNjeWl1N0VmZGk3bDFCOTFsS3BWMmNiR3NJcVBvNUdieTVoajU2Y252cWlkckZXbU5FdXRjMzlINkZWNnNNNXNuWjNDOXktSmltQ3NXeUI3UnZIVFE4WnNUN1F6OUVSaGNrYlU5dHBaaE9HeVQ?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "lastelec: general election won by Roosevelt Skerrit",
+      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNjFBWmdqWDlCVGQ4ZG9jUThBWlBJV2UyMnI4T1FWNUF0Wkx0LWtrcGk0dmR6UDJNVno5MTdHWkpzb2JEOC1fYTd2akVJM3U1eUNjR1FPQTg0NVBMOENJa05qTE5rVksyQjdRbkpYWjkyd3hZR3A3enkwaWpRQQ?oc=5"
      }
     ]
    },
@@ -1703,7 +1733,7 @@
     ]
    }
   ],
-  "summary": "Sudan accuses Ethiopia of a declaration of war over cross-border RSF attacks, while Bangladesh and India heighten border security ahead of Sheikh Hasina's planned return."
+  "summary": "Malaysia raises military readiness over Sabah, Japan hikes US troop hosting payments by over 50%, the Maldives bans Israeli passport holders, and Boko Haram kills 56 Chadian soldiers."
  },
  "relations": {
   "DNK-USA": {
@@ -1934,9 +1964,9 @@
    "a": "JPN",
    "b": "USA",
    "s": "A",
-   "note": "The alliance under Prime Minister Sanae Takaichi faces scrutiny over a murder linked to a United States (US) Marine in Okinawa.",
-   "updated": "2026-10-07",
-   "source": "https://www.wikidata.org/wiki/Q17"
+   "note": "Japan agrees to increase host-nation financial support for United States (US) military forces by over 50% across five years.",
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY2g5Nnc5Yml3SDRLcUNpWDRWeWlNM1ZKYmhTbGVET2k0Y2JrQ2VNb2JpUVNWRFJGMEVocW5DT3lxUUR5cFZ0OFBqeVFHWjhRU18ybkFBa3NmVG0wdWI0cDNkRzNkaU50NEMwQkcyS1VBZVpxdTllTW51d1dWbFJ3cVF1TkZVTEtUMjdLOQ?oc=5"
   },
   "ISR-NLD": {
    "a": "ISR",
@@ -4393,6 +4423,22 @@
    "note": "Kuwait urges Iraq to halt attacks after pro-Iran militias launch drones from Iraqi territory targeting Kuwait.",
    "updated": "2026-12-25",
    "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE52ZlpfLXRLeTNlb0Y2ZHkzRF96QVRRU3pSMGtZRmJzd0xoUVJaTnVicEtDdDBPMVhaV0hQRC1EbUt3ZDF4U3FSd2VYVQ?oc=5"
+  },
+  "MYS-PHL": {
+   "a": "MYS",
+   "b": "PHL",
+   "s": "T",
+   "note": "Tensions rise as Malaysia places armed forces on heightened alert off eastern Sabah following renewed Philippine territorial claims.",
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzdnI3cHJ0QUx4RlV3MzBqVFVrWlFOMkRHZTd1OTI5RVBlaWVyRlpOcDktcmhtay1tdVZhVndGeVV4RzllQkFQTFFhSDlkdWpKNXE0NWc5ZHhPeE12bzlaZndoM1pzZ3k0R2ZKR2lObXZPZEpqTlJneHFVem0zVlE?oc=5"
+  },
+  "ISR-MDV": {
+   "a": "ISR",
+   "b": "MDV",
+   "s": "H",
+   "note": "The Maldives permanently bans all Israeli passport holders from entry in protest against military operations in Gaza.",
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmhKOUNQbXBaYjNNdGEyTVl1a1A2eldLc3JpOVpoRENjUTFvQTRXZGlrOG1iNGxkTVhTYkp0djk0bnZ0aWlYMkhfU3JrbXJWMjJHTTF0NG5qUUFPd0ltLWJPbDhZU0RranhfeUdnV2ZnaWVuUnBMSUptMFd3UWd5RU9yaGVPTm8?oc=5"
   }
  },
  "threads": {
@@ -4715,6 +4761,19 @@
    ],
    "updated": "2026-12-09",
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSzcxNm5kUURLTmVjWEh4aFduLUt3TkpXLXdJaVYzNEh2V3lESG1DWmRvTGsxVTE3NV9tMVJ4azVXVWctWnUtVUJoa2pqUXFvQU5ycC1Zc19CS1A2Ql9fNUh2S0hhd1R3a2NyOU5ERk5HOXRyb3E4R0ZLdDZwbzRWMlh4a3RQanNXT3V0VGhIYTZzOTR3QnJfX2FoYTNDbFNMUVM2U0E4eHpjenhFSjlXbTlfY2RDaXVvRjd5T0NB?oc=5"
+  },
+  "lake-chad": {
+   "t": "security",
+   "n": "Lake Chad jihadism (Boko Haram, ISWAP)",
+   "d": "Boko Haram and ISWAP (Islamic State West Africa Province) attack regional forces, killing 56 Chadian soldiers near the Niger border.",
+   "c": [
+    "NGA",
+    "NER",
+    "TCD",
+    "CMR"
+   ],
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5"
   }
  },
  "pois": {
@@ -5025,9 +5084,9 @@
    "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
   },
   "SRB": {
-   "nextelec": "presidential, Dec 2026",
+   "nextelec": "presidential 27 December 2026",
    "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeW5iZ3ljZFhQV003dzdHaWo2U1puYm1meUM0VTVKN1FYSDRKM1Z3TDVaeEMxZm82Z0M2eGVhdzlMTVBrOUtDcE5IdWx6TzY1aG1IWGRFYkFWUEdKSnR3V2NMdHNvU3pMQ25oWUJwTU5wMy1KTW5GRDhTc250NV9CcWdWN1lmMWU4WXFqejBQX2dqcUIyYmE1UTl5OFlHa29VZjRhRXNGOXZLVm43dWhLbW5UTlA0a3FaNXJtZHNMWQ?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWFGUW9ZMjQyOXNjbE5XVmNhWUpiX3V3c0FIMDFETzZ0ZEFrSmQ0VlNjeWl1N0VmZGk3bDFCOTFsS3BWMmNiR3NJcVBvNUdieTVoajU2Y252cWlkckZXbU5FdXRjMzlINkZWNnNNNXNuWjNDOXktSmltQ3NXeUI3UnZIVFE4WnNUN1F6OUVSaGNrYlU5dHBaaE9HeVQ?oc=5",
    "lastelec": "parliamentary, Nov 2026, Student List movement"
   },
   "CHE": {
@@ -5193,9 +5252,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-25",
+   "updated": "2026-12-26",
    "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNjFBWmdqWDlCVGQ4ZG9jUThBWlBJV2UyMnI4T1FWNUF0Wkx0LWtrcGk0dmR6UDJNVno5MTdHWkpzb2JEOC1fYTd2akVJM3U1eUNjR1FPQTg0NVBMOENJa05qTE5rVksyQjdRbkpYWjkyd3hZR3A3enkwaWpRQQ?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit (DLP)"
+   "lastelec": "general, December 2026, Roosevelt Skerrit"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
