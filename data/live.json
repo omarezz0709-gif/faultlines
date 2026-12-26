@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-26T02:00:44Z",
+  "lastRun": "2026-12-26T11:32:37Z",
   "log": [
    {
     "date": "2026-12-26",
@@ -19,6 +19,21 @@
       "label": "Russia–Ukraine",
       "change": "Note refreshed: Christmas ceasefire ends with renewed strikes on Kyiv",
       "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5"
+     },
+     {
+      "label": "Sudan–Ethiopia",
+      "change": "Hostile: Sudan calls Ethiopian cross-border RSF attacks a declaration of war",
+      "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5"
+     },
+     {
+      "label": "Bangladesh–India",
+      "change": "Tense: Security heightened along border ahead of Sheikh Hasina's return",
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM1psT0ZUQzJXYl9JRlBkZjJuWU5kbUNBU0g4cEtFdzIzSnNibDJ2QklBdGZZRXE3ZjR5VjhNTWluRF95REpmODBKQUNGYmRFSTduakNnZlMwRHo0U0JydzdRWGxQR1lJOUNVTy1obU80NzNPNENScFlkTjhPcGVQTzdVMndNZzc2ZnhVVUQ2X0pScHp2MERhZVNISVZhZGhHcUk3LTZiVEU3RUhiOXhaMUl3SlFJUkcyWElnR3o5SdIBwgFBVV95cUxPQ3N5bE11YWt0dzBjM1hILWdlM29CSkc5aE9wVXdGOFlZRjc1bjd2QW9yQ0hqVGVuUVpLOW9Pc25yMkNUbzhDN0t1WlVfXzdTZXVURDB6dmhMa1g2QmRXdnpkbUtWcHV1aVU2YVc1M2w0ZXlGQUppTlBaRnVwTndDaVdqc1YxV3YzODBXbE1GdUU1SlNJeGhiS25KSjRVX2V6b1FLQ2dxWjNCWEJFOU5DQ19La3RFaGxFZXZjaGZiT0VJUQ?oc=5"
+     },
+     {
+      "label": "United States–Colombia",
+      "change": "Note refreshed: Updated leadership reference to Abelardo de la Espriella",
+      "source": "https://www.wikidata.org/wiki/Q739"
      }
     ]
    },
@@ -1688,7 +1703,7 @@
     ]
    }
   ],
-  "summary": "Russia resumes missile attacks on Kyiv following the expiration of the Christmas ceasefire, while Sudan clashes with RSF forces along the Ethiopian border and Argentina-UK rhetoric over the Falkland Islands sharpens."
+  "summary": "Sudan accuses Ethiopia of a declaration of war over cross-border RSF attacks, while Bangladesh and India heighten border security ahead of Sheikh Hasina's planned return."
  },
  "relations": {
   "DNK-USA": {
@@ -1782,10 +1797,10 @@
   "COL-USA": {
    "a": "COL",
    "b": "USA",
-   "s": "F",
-   "note": "Colombia and the United States (US) conclude talks on a reciprocal trade deal eliminating tariffs on 81% of exports.",
-   "updated": "2026-12-17",
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYWxNQUpzWi10SGpmcmt3YTJrZktlRzRKWlhFT3ZVeHFCNmVIY0gyUnQzWl9hVXQxdVhKS0pQckZScDdKb25HVXZ5Qm9vNWJXYXN6Sm9TeXNoalBjUy1PcnpfYVFNdjlEcTFNR0s4am9rX0lBS28yU2FEdS1kZHZJNnFLbTVZaGpicUV5djJ6MmNDeUo1aTNxVS0xMl8?oc=5"
+   "s": "N",
+   "note": "The United States (US) maintains security ties with Colombia under President Abelardo de la Espriella.",
+   "updated": "2026-12-26",
+   "source": "https://www.wikidata.org/wiki/Q739"
   },
   "FRA-SAU": {
    "a": "FRA",
@@ -1887,9 +1902,9 @@
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Bangladesh suspends cross-border cargo trains from India amid mounting friction over the status of former leader Sheikh Hasina.",
-   "updated": "2026-12-24",
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZm9yMm84MHREMDNCZTZ0MFM5SkdtLVVCeFFUdjVJNE5sY244ejUxZzk1WGZLSW5PMTdUNGlwZzhBbXJmOFBOZ2ZZSjlhY1loVWg5aFFfbUoxX1NIZEJpODhEZTFEdXlsQkVJNG1MNzJZYXZidU1jNGE0OTdMNHFlSWNTRW5uZ2ZfeUc3V0xGRlQ0bjlTTUhlY2gyVno0ajZYZ1Zia2ptUkhKVC1fWF9mb0llREVrZm1ZTlhnQ9IBvwFBVV95cUxOTUVPazFrTFBfNlRVSmVzZGlBSTdqNHpUMXBlYnpYSWZGWEZwN2EwWmF1LWpiSHhlOFpneVZ0MDVRTm1xUXctVEprcHF1Rjd1SE1RcTZuUTFOR1hEcTE2aXNvY2FXS3ZJTkJYNjBUNzEteDBzWVp6LUhFYnh5eTNiRmNMNGNzd2VFX1hfZnNlM0h4Y25oMTB3TmxXSG9uczhjTFFkQVFDekFYdS11M0RISUMweGxvTUlOMGRfQUxpUQ?oc=5"
+   "note": "Tensions rise and border security tightens along the frontier as ousted Prime Minister Sheikh Hasina prepares to return to Bangladesh.",
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM1psT0ZUQzJXYl9JRlBkZjJuWU5kbUNBU0g4cEtFdzIzSnNibDJ2QklBdGZZRXE3ZjR5VjhNTWluRF95REpmODBKQUNGYmRFSTduakNnZlMwRHo0U0JydzdRWGxQR1lJOUNVTy1obU80NzNPNENScFlkTjhPcGVQTzdVMndNZzc2ZnhVVUQ2X0pScHp2MERhZVNISVZhZGhHcUk3LTZiVEU3RUhiOXhaMUl3SlFJUkcyWElnR3o5SdIBwgFBVV95cUxPQ3N5bE11YWt0dzBjM1hILWdlM29CSkc5aE9wVXdGOFlZRjc1bjd2QW9yQ0hqVGVuUVpLOW9Pc25yMkNUbzhDN0t1WlVfXzdTZXVURDB6dmhMa1g2QmRXdnpkbUtWcHV1aVU2YVc1M2w0ZXlGQUppTlBaRnVwTndDaVdqc1YxV3YzODBXbE1GdUU1SlNJeGhiS25KSjRVX2V6b1FLQ2dxWjNCWEJFOU5DQ19La3RFaGxFZXZjaGZiT0VJUQ?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -1943,9 +1958,9 @@
    "a": "ETH",
    "b": "SDN",
    "s": "H",
-   "note": "Sudan closes the Gallabat border crossing after repelling a Rapid Support Forces (RSF) attack launched from Ethiopian territory.",
-   "updated": "2026-12-25",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSWlOMThYRGRHMDBORGJma2llQmRWeFVDMk1EaVJ6ZGZrbWhfTUhOSVhMXzZPWjhfMjFiaERncE8yejBsMU9rSzJMQlQ0dWV3TFMtSGRKV2NJTWV3eHAtVHpTYlk1S3VmbmxYN09JT0ljNFQxYnRZY1pOY0w1T2JkYU1RcTBGT2Y1ZVZubWJNd0JMUXVhS05jV01tYTVhTHY0QnFsMFVUVE9Jb3pfZE85cml2ams?oc=5"
+   "note": "Sudan terms Ethiopian cross-border aggression via the RSF (Rapid Support Forces) a declaration of war and requests an emergency UN session.",
+   "updated": "2026-12-26",
+   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5"
   },
   "ARE-ISR": {
    "a": "ARE",
@@ -5010,9 +5025,9 @@
    "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
   },
   "SRB": {
-   "nextelec": "presidential, December 2026",
+   "nextelec": "presidential, Dec 2026",
    "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWFGUW9ZMjQyOXNjbE5XVmNhWUpiX3V3c0FIMDFETzZ0ZEFrSmQ0VlNjeWl1N0VmZGk3bDFCOTFsS3BWMmNiR3NJcVBvNUdieTVoajU2Y252cWlkckZXbU5FdXRjMzlINkZWNnNNNXNuWjNDOXktSmltQ3NXeUI3UnZIVFE4WnNUN1F6OUVSaGNrYlU5dHBaaE9HeVQ?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeW5iZ3ljZFhQV003dzdHaWo2U1puYm1meUM0VTVKN1FYSDRKM1Z3TDVaeEMxZm82Z0M2eGVhdzlMTVBrOUtDcE5IdWx6TzY1aG1IWGRFYkFWUEdKSnR3V2NMdHNvU3pMQ25oWUJwTU5wMy1KTW5GRDhTc250NV9CcWdWN1lmMWU4WXFqejBQX2dqcUIyYmE1UTl5OFlHa29VZjRhRXNGOXZLVm43dWhLbW5UTlA0a3FaNXJtZHNMWQ?oc=5",
    "lastelec": "parliamentary, Nov 2026, Student List movement"
   },
   "CHE": {
@@ -5225,8 +5240,8 @@
    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
   },
   "NCY": {
-   "lastelec": "parliamentary election, December 2026, Republican Turkish Party (CTP)",
-   "updated": "2026-12-21",
+   "lastelec": "parliamentary, Dec 2026, CTP (Republican Turkish Party)",
+   "updated": "2026-12-26",
    "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGNteVZicnhNNVMtbFctc3c2eVJmVUpjU2VxTjFPT2lWVVMwZzkyclI3ZHJUTnhmelpnX1NreV81TEV1ajFTTTk1VFJ4akQ1Vzkwbk1NUElWNXRkcW9pOEFMLXQ0ek1DSDFQZzd3MUZVRzAxbUNIZnMxdlU3cjQ2Z3dobzNrWm5LczVCN2NtZkM1dHIxVWU2czIwcmtyblFoNXRNU25yY3FLd0oxNXBWcU8xOURXWTA?oc=5",
    "nextelec": "presidential, October 2030"
   },
