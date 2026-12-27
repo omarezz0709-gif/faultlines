@@ -1,7 +1,27 @@
 {
  "meta": {
-  "lastRun": "2026-12-26T19:49:58Z",
+  "lastRun": "2026-12-27T11:40:41Z",
   "log": [
+   {
+    "date": "2026-12-27",
+    "items": [
+     {
+      "label": "Poland–Russia",
+      "change": "Hostile note updated: Russian drone breaches Polish airspace and crashes",
+      "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG9TTjREOGRTRTNOMHZmOFRaaUxpVUJDR0RqUDFlRzdoa1gxX1ZmRUlpb0huQ044Q0lsdVoxbWdPRmdBeFdxWjQyZVh0RHZkaDR4bGNSRFJWeFBMbUR2QTBKZHA5QXRlOE9BUEJ0bm5YeVpZUFJJQ0tvMllINFN4eGwwcXlWbksyd1hBZ2F3MlVFUkpVaERWX3N3?oc=5"
+     },
+     {
+      "label": "Israel–Lebanon",
+      "change": "Tense note updated: Israeli airstrike near Beirut kills top Hezbollah commander",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVpROTdfMm00cHJIdzQwb3VIaGpkdjdqZ2RsRnN1eU1TX0FqaG5BR0xDaFBJWXV5cW5nWW9sOERxZlBCaGpxRVhPSXFmMXg0YmRCZWJ4ZHVKS1p0MXQxN2tTU0JtWXBtMl9BTmJSOWtYdXM2RXJwOFplSWJ4dlpEVEk3Nk9RTkg1UHRuUmE0enczd0JBZDJjZFhEcXRLbEZyM05YMUw2eXFJZHpDWVVSOElQWQ?oc=5"
+     },
+     {
+      "label": "Saudi Arabia–Yemen",
+      "change": "Armed conflict note updated: Houthi missile strike on Riyadh prompts Saudi airstrikes on Sanaa",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWRRVDYtZ1paWHF2azNRUXRqVUVPOHhFdHJVZUZoMDZRbjFwNUtUVFRZZEhmM01FdzBTdlNVZUh3YllUUy1TZG5zQWMyRmJpelBWa05jOHFyZDdXTFZFRU9xN0sxM09NeFV4S0JYdkVXbHJERElyMUhYeFcxVmJlTE5uQjExQVNhMF9hS2hQRFIzSzc5bXlReTlSUEJEdW5Ec2Vz?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-26",
     "items": [
@@ -1666,74 +1686,9 @@
       "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBueU0xSDhjcVlVS21GY2tpenZxM0dvT1AwbnBQcGdPWmUxMVpTckZGeFEtSWFCV3hPMzlCLUVqN0lNT1RWSWZOazRPQldybk4zMnFacmlaZUtTV1NFc2ZqM25aX3E?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-27",
-    "items": [
-     {
-      "label": "North Korea–Russia",
-      "change": "Note updated: Pyongyang temporarily suspends missile deliveries to Moscow",
-      "source": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3LXU1R1ZPNVBYMk9PVGg3VHJFMU5RQ2syeTNGbDlfTnNkZnJFdVpnN0s0RlJ2Ri1NNEs5U29TMUx3S1dPd2p4eUpEdUczZXZNR1l3Mkg0dW44UEc4Q3RHNGxCeFdrRnZkcHFoWHNCQQ?oc=5"
-     },
-     {
-      "label": "Eritrea–Ethiopia",
-      "change": "Note updated: Prime Minister Abiy warns Asmara against arming rebels",
-      "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxORGxaMXFSNHFIVGVyMnFHdlZTNjBqSkVFT01FYjc4OUtkRjlkUmt0eHMwMXBjZ0pDVW9waEp4VnZWS3A0S3JiTlg5SjRqTEVCNTY2aHN4YUNSRm1VYmlfRHlTSWNnUFJQVEZ0c3ptTkt5SzhnUHFRZS12WVRId0NXMElDeUMydDd2N3FkQ0M3N25GcVRpQW9kRlVWWXRoSWtCdGFfd3IzRWZ1a2M?oc=5"
-     },
-     {
-      "label": "Democratic Republic of the Congo–Uganda",
-      "change": "Note updated: Kinshasa summons Kampala envoy over military chief's online threats",
-      "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PTHB6Y1hIUGlydGU0M1VIWVlHcDZtdXJtMFhlcl9qTVgySmswdVJqZzJpamI2MDhtRThrb2U3TEdhUDBYTmtsVWxVSkZGV2dScWJ6aDFkeGR4d2FPa2xnZ1h3bTlWQnRvQkE?oc=5"
-     },
-     {
-      "label": "Iran–United States",
-      "change": "Wartime update: US military disables vessel attempting to run Iranian port blockade",
-      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdDBSR3hPZmVmT3ZRdm1LVTR2YmV3X0h2X3hmZk80MVZ0bUhZaXNheU91WmZBcWNqN0J4NDVLVEg0QlR6Qm1QaGVveEtiYW0xT2VuSUpMdEp0Vm0xaFdJVUtjZG13VnpiQzRQeVcwNkRmWFlKWWU3dWM3dU9RNWkxREpwVk9mWUotUVl3c1BFVjJRNmUxR2J6aVpQNGlWbWs5?oc=5"
-     },
-     {
-      "label": "Mexico–United States",
-      "change": "Tense: Mexico files formal complaint over US DEA tip line",
-      "source": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE85OWwxUlNIWElMeEtqelV1cjhWczRNTUkxVmp3Qm5uRTdkendGM3RWXzdFMVJWTmhZSWU2Y2V5d2pTTE9WN3VPTWFsN3JBZVZENjlF?oc=5"
-     },
-     {
-      "label": "Libya's divided state and its backers",
-      "change": "Thread update: Russian flotilla turns back following Ukrainian strikes in Libyan waters",
-      "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOYmlHdGhKd3RFRUNYajhTdlVqdUdrckt5RmtIZEltNjE0OTVPMDhaSS1DTFlGQTU5Z19LRFpLRmpXdVJkcVpRY19iLU40eXpEWUhYdDNjMXhfRkJqckxleW8tY25rOVJFTzlGeGVaUTlwb1M1NVBXSzQwSG9hX2VQR1JiMVhXYk1mdG01ei1nR1ZmOFY5RWpnejVHRkJSa2RVTHRLeURHS3hCSHJMcGluWG1fQWNjS19wTy1RejVTWE5BMW8?oc=5"
-     },
-     {
-      "label": "Argentina–Brazil",
-      "change": "Tense → Hostile: Brazil permanently recalls ambassador and excludes Milei from inauguration",
-      "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUF9OQ1ZuNHctU0U5V2c5di1KbFZxSEJCa3hkVzNTSkszYm5kQTdvSzRHcGN6Umdyd2lCeDJSMXhkZ0lGb3A1bDVUQndYbUJRNG9iT3hZbVdUX3UyU20wcEhLM2p1MmdzdVc5S2N5VjN3YV9NS3hoRlJvNlNub1ZBckwyUVozTk5Sc05FYlBiSF8?oc=5"
-     },
-     {
-      "label": "Ethiopia–Kenya",
-      "change": "Tense → Normal: Ceasefire reported in Moyale as federal forces escort Kenyan trucks",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaURqMks0ZUxKX2lrYXNvdjI2WjJKRkNGcWlnX29janhtVTMtTGhlMmFIMDliNmxhY2dXUWcyRkZPT0Zrek9fLWdhQ1VtWHNydktjd1liR1A3NjJMZjhvQkcxU1dMVUsxTi0zUmxIWF9qZURFWGhXUGY5TWxuMmlqYlBqZFZuamh2X0NOc3hlTldnSU9vcEtrWENRcWZ1X053SFpMbE1NQk5VQS1PdEc1N3VEaGJkQQ?oc=5"
-     },
-     {
-      "label": "Eastern DR Congo",
-      "change": "Updated status: Uganda announces troop withdrawal from Lubero within two weeks",
-      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zbXFMYVRRWG90VG05SURqbUl1TXVJeWZla2JSbEVfMHFhWGVBOWtBTTd6Y0N0ZEloM3BfeUY1QXZqaHFjenFqVEFQaUFHelZRNENaTmxoVFBPRTJmckRtSXVXUEJXVTI3Yi1N?oc=5"
-     },
-     {
-      "label": "New Zealand",
-      "change": "Election result: Deadlocked final election result leaves centrist newcomer as kingmaker",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTUQ1YzJiOVpUQWczN2lmR3E0aGRNSXFuMWtkVUY2c2NrQWo5ai1XX3B4M2hLazYyaWJhLUl0V1pqRTNHaW5JUm9vU3YtMjJwdjNlV1pGZURab0ZsRjlfbUhMOV9kemw4eVBFUkxuNjNBcjczQWE0X3N3Y3JSbDUteEx6djZWUWhGalNXOENKRmdwN3RxSkNmdngtUFhaRzk2STNPV2NNYlZReVc5Y0M2X19ONmd1dw?oc=5"
-     },
-     {
-      "label": "Guinea-Bissau",
-      "change": "Election update: Military government postpones national elections until 2028",
-      "source": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTDlrTm5nMWF0Q3hadklIOE5GbldORWRoTUVZdDlSNXZMVUlLSkdxNGhnUHcyMXVSVldsVnlWUVFHUlkybkhFb1NmSkQ5VW1GOWViSWV0eGZGTW1BU1gxZHZIVTNPNzFRaFpFZk5Nd0lEa2pNcDJOclcwMXRWY2Nubm5XaEZZX2cw?oc=5"
-     },
-     {
-      "label": "Taiwan",
-      "change": "Election update: Holds local elections for municipal leaders amid Beijing pressure",
-      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVUduRW5ITzI3ckVPczhybk12bGFQY3Z2NWYyYUZiamY3UjFibEZnajF2ajR0ZmpndGlwdHhZem5rVEV3NUplQ0U4VlFuVVJ0YkVIa0RvS3BPdG9JWFVRWHZXMDFzbTBjR1JLUS04ZVFHMTQzcmVBdS1YUURINy1RaFRzeUZ5bmVEakhsc09hS2VxMjF1UDVJeV9XeXZzRUtiWEppSVh1RHJrY3lLajI0?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Malaysia raises military readiness over Sabah, Japan hikes US troop hosting payments by over 50%, the Maldives bans Israeli passport holders, and Boko Haram kills 56 Chadian soldiers."
+  "summary": "Updated international developments including a Russian drone incursion into Polish airspace, escalating Israeli strikes on Hezbollah targets in Lebanon, and Houthi missile attacks on Riyadh."
  },
  "relations": {
   "DNK-USA": {
@@ -1772,9 +1727,9 @@
    "a": "SAU",
    "b": "YEM",
    "s": "W",
-   "note": "Hostilities escalate as Houthi drone strikes hit a gas facility in Jeddah and Saudi Arabia carries out retaliatory strikes in Sanaa.",
-   "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMlh4d0kxbmItdlp6cXNkZk1aSUJfclUxOTNpU2ZpRldac1hfZDVUaWFYVVNMUzVOVFhreV9zNUswMDdHQ0FLVFRuWkdFdnphclo0bkxZVzJzVDZEM196NmNFYnRjeHNvNEdYNERWLThKTDJBel9mMldjT18tRV9XZktlNmxsdzFXQzRSVlJtRno2MHkyTTlBMnJ1X0J4c1NSa2d1aHB0VnY4VXdtZWxMQ3ZtZW4ydllqMnMzTkhVcw?oc=5"
+   "note": "Hostilities escalate after a Houthi missile strike on Riyadh kills two civilians, prompting retaliatory Saudi airstrikes on Sanaa.",
+   "updated": "2026-12-27",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWRRVDYtZ1paWHF2azNRUXRqVUVPOHhFdHJVZUZoMDZRbjFwNUtUVFRZZEhmM01FdzBTdlNVZUh3YllUUy1TZG5zQWMyRmJpelBWa05jOHFyZDdXTFZFRU9xN0sxM09NeFV4S0JYdkVXbHJERElyMUhYeFcxVmJlTE5uQjExQVNhMF9hS2hQRFIzSzc5bXlReTlSUEJEdW5Ec2Vz?oc=5"
   },
   "BEL-RWA": {
    "a": "BEL",
@@ -2012,9 +1967,9 @@
    "a": "POL",
    "b": "RUS",
    "s": "H",
-   "note": "Tensions worsen as Poland accuses Russia of paying operatives to vandalize war memorials across the country.",
-   "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1EU0l4aXF0S3NpMWpIYjNUTWpraDRqT2VhZldiak1hZjdYY0ljcjR1dVRXempJMEtRLV8zM3Z5c2dPcnZyeElEQkVKR3VKYnNaczBqdnVKYThqUl8xYkxMcGVYalNIQWZrajJpQ2lB?oc=5"
+   "note": "Tensions escalate after a Russian drone breaches Polish airspace by 20 kilometres and crashes, putting air defences on high alert.",
+   "updated": "2026-12-27",
+   "source": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcG9TTjREOGRTRTNOMHZmOFRaaUxpVUJDR0RqUDFlRzdoa1gxX1ZmRUlpb0huQ044Q0lsdVoxbWdPRmdBeFdxWjQyZVh0RHZkaDR4bGNSRFJWeFBMbUR2QTBKZHA5QXRlOE9BUEJ0bm5YeVpZUFJJQ0tvMllINFN4eGwwcXlWbksyd1hBZ2F3MlVFUkpVaERWX3N3?oc=5"
   },
   "PRK-RUS": {
    "a": "PRK",
@@ -2724,9 +2679,9 @@
    "a": "ISR",
    "b": "LBN",
    "s": "T",
-   "note": "Tensions remain high as violent Hezbollah protests in Beirut injure over 100 Lebanese military and security personnel.",
-   "updated": "2026-12-07",
-   "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeU1TM2tmajdXaTZyZDEzWHBXazVXa2xJWUE2RFhiLXdGb1ZCaVItMnpWZHpEUGVYa0VyWktYX05Nd0dDVjBWTDEzb1BXRTBwUVItclJwck5vZ09McmYtVVpITkdxM1ZXN09Wdjk0eDhnOTVJV0YwaTlmdXZ4YmxsSVhrTVVjNUEyb0RpbVhHYzNkdXhWNGdwUS11akw0WFUyR0V2Y09xQ0RMZGRNb2fSAbMBQVVfeXFMTW9GazItQXVISXcydHZPc3pLNDV6ZEJ5aVFWN0puMTIyVlJJNEtHRkFqTm9WbW1ZaTBvcGdYTGwteGFFUGQ0dnNXU0dZVTd5NVp2eHRIZVFvazRBUW9XTzFGU0Q0aDNEbVNKMENQWkxFbm5hbnU3N0VHSF8wOU1lQWVBZmJZdDFuUGtrTTh5NzBNYXpCa1R2cUlYVDVzTm9WcTJMY20tejh0R0xvUjFxU20ySXM?oc=5"
+   "note": "Tensions surge after an Israeli airstrike near Beirut kills Hezbollah's top military commander and triggers heavy Bekaa Valley strikes.",
+   "updated": "2026-12-27",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVpROTdfMm00cHJIdzQwb3VIaGpkdjdqZ2RsRnN1eU1TX0FqaG5BR0xDaFBJWXV5cW5nWW9sOERxZlBCaGpxRVhPSXFmMXg0YmRCZWJ4ZHVKS1p0MXQxN2tTU0JtWXBtMl9BTmJSOWtYdXM2RXJwOFplSWJ4dlpEVEk3Nk9RTkg1UHRuUmE0enczd0JBZDJjZFhEcXRLbEZyM05YMUw2eXFJZHpDWVVSOElQWQ?oc=5"
   },
   "RUS-SYR": {
    "a": "RUS",
@@ -5085,9 +5040,9 @@
   },
   "SRB": {
    "nextelec": "presidential 27 December 2026",
-   "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTWFGUW9ZMjQyOXNjbE5XVmNhWUpiX3V3c0FIMDFETzZ0ZEFrSmQ0VlNjeWl1N0VmZGk3bDFCOTFsS3BWMmNiR3NJcVBvNUdieTVoajU2Y252cWlkckZXbU5FdXRjMzlINkZWNnNNNXNuWjNDOXktSmltQ3NXeUI3UnZIVFE4WnNUN1F6OUVSaGNrYlU5dHBaaE9HeVQ?oc=5",
-   "lastelec": "parliamentary, Nov 2026, Student List movement"
+   "updated": "2026-12-27",
+   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzlEZzNoUWNZR3d4VzhUTEFrYlY1UDY0RE14S1JMU25JVlJKcGpMZmk0S3NaclZBMnJYWGkxU25STjBBMi1WTHZMSzF1Zk9jdC1iek04dzZLN2lBS3AzbHFucmcycjU3M29IZ1RDeXlCNlFpY0V3dDJSMS1uVVZwZ2dHb3YydzlfNTdzVDQ2U2JrSm44Qm5hNE5EWjlYRFZGQ0dJTGxRa0RHNTg?oc=5",
+   "lastelec": "presidential, December 2026"
   },
   "CHE": {
    "lastelec": "referendum, Sep 2026, rejected stricter neutrality",
