@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-27T11:40:41Z",
+  "lastRun": "2026-12-27T20:17:47Z",
   "log": [
    {
     "date": "2026-12-27",
@@ -19,6 +19,21 @@
       "label": "Saudi Arabia–Yemen",
       "change": "Armed conflict note updated: Houthi missile strike on Riyadh prompts Saudi airstrikes on Sanaa",
       "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPdWRRVDYtZ1paWHF2azNRUXRqVUVPOHhFdHJVZUZoMDZRbjFwNUtUVFRZZEhmM01FdzBTdlNVZUh3YllUUy1TZG5zQWMyRmJpelBWa05jOHFyZDdXTFZFRU9xN0sxM09NeFV4S0JYdkVXbHJERElyMUhYeFcxVmJlTE5uQjExQVNhMF9hS2hQRFIzSzc5bXlReTlSUEJEdW5Ec2Vz?oc=5"
+     },
+     {
+      "label": "Somalia–United States",
+      "change": "Partner → Tense: US moves to ban remittances to Somalia via executive order",
+      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTk1ek1qcmhYR05fV00zalo4V2RISVRMSFJtNzgydHNwQ2U1bjdEaHM1cUI2Z3BNVmZ2RGJtRTNTNjlVLXg0YnBFS1lNSGFfZTYwYUh4SUhCNmg4bmt2ZGFVeXB3R1ppdFUwWWQwdk0yd1dCbzJwNGxfa2pLTlp1YkFCUEtnbWE0SXd5Q1IxUG1RZTJ4Ukl4Y1VraU1RZ21iQV9IMl9STXhueUpZR3lsU1BFMA?oc=5"
+     },
+     {
+      "label": "Cuba–Dominican Republic",
+      "change": "Normal → Tense: Dominican Republic seizes Cuba-bound fuel tanker with US assistance",
+      "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mQklUT2ZaalAzVjhNWkN0WlhjeG1wcWVRbnlhcnpYcFJKcHo2SDI0WmFBaDd3QlVxbDBYaUI2ZjVUbkRndXUzZHZSMmhPb091M0s1VXd4V0s?oc=5"
+     },
+     {
+      "label": "Ethiopia–Sudan",
+      "change": "Note updated: Sudan recalls ambassador and declares Ethiopia an aggressor state",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0V0QXpIcjc5Y0xDZTJWeFBMZmp0RGk1SWN2akJzcVRTY1dfU28ySEt3ZWlXcU9JUl9LeFBfSm1OZGc3V1k5R1J4dHhEZk9VeDZsbjNSV0E3a25OWmNVR0drcmpHTlRnLU9EcmRzQTktcGhBV0ZVMGxVbnExYm5ONkI4WE1hMDdhUms2RU1qS2gxZkJUb19QTUJqY3l6bmpUSWFXVDI3ZndPTTZnWXVRZldfazNnZw?oc=5"
      }
     ]
    },
@@ -1688,7 +1703,7 @@
     ]
    }
   ],
-  "summary": "Updated international developments including a Russian drone incursion into Polish airspace, escalating Israeli strikes on Hezbollah targets in Lebanon, and Houthi missile attacks on Riyadh."
+  "summary": "Sudan recalls its ambassador and brands Ethiopia an aggressor state over border attacks, the US moves to cut remittances to Somalia, and the Dominican Republic intercepts a Cuba-bound fuel ship."
  },
  "relations": {
   "DNK-USA": {
@@ -1943,9 +1958,9 @@
    "a": "ETH",
    "b": "SDN",
    "s": "H",
-   "note": "Sudan terms Ethiopian cross-border aggression via the RSF (Rapid Support Forces) a declaration of war and requests an emergency UN session.",
-   "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUdEYW9OTEs1WU51cUEzN2RObEhoSXV5M1QxV3hUWWtxNHB4azlhQ3pNSXh1ZkZiU20ybU9INjkyT1JMMGpZeWg5Y3ZqVU13SWctM3dJY0M3ak94RjhXbEFsc3VaUGtSMENlS3NLT093aHc5SERGaVE4UG1MZTBqN29VWkVLcVpsWU1UeUJKWlFuUHVoTmFWcjRtUVNqVkY5N1pKcmxFcFfSAa4BQVVfeXFMUE9KcUR2YVU4SHhkNzg0RkdtdmlaUGYtZDdSVUdxRHpyNkhQRTBtbm9hendwNmpwNG1mVllpOFlOVUhDNDhib1BRaGJDMkVuVnhtOUN0YnZWOUVMMmtoOFByZ1hKTnRjeTlOWlFSNFo2ZHhhWVR1OVFZM0dBUDNoZWt5Rk03X1hKLTdScnZFNjN4RDBZN3ozMTJ2YWRBTFBoel80dU56UEhvZzIzdVRB?oc=5"
+   "note": "Sudan recalls its envoy and declares Ethiopia an aggressor state over Rapid Support Forces (RSF) cross-border incursions.",
+   "updated": "2026-12-27",
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0V0QXpIcjc5Y0xDZTJWeFBMZmp0RGk1SWN2akJzcVRTY1dfU28ySEt3ZWlXcU9JUl9LeFBfSm1OZGc3V1k5R1J4dHhEZk9VeDZsbjNSV0E3a25OWmNVR0drcmpHTlRnLU9EcmRzQTktcGhBV0ZVMGxVbnExYm5ONkI4WE1hMDdhUms2RU1qS2gxZkJUb19QTUJqY3l6bmpUSWFXVDI3ZndPTTZnWXVRZldfazNnZw?oc=5"
   },
   "ARE-ISR": {
    "a": "ARE",
@@ -3398,10 +3413,10 @@
   "SOM-USA": {
    "a": "SOM",
    "b": "USA",
-   "s": "F",
-   "note": "The United States (US) withdraws its troops from Baledogle Airfield after a 14-year presence, citing runway repair costs.",
-   "updated": "2026-11-13",
-   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUxYNHl3RC0wMzlFNjBPcHZ2NWttUFF4T0ZNeHdRYi1ZTHBjOXc3bXlmYkJvcEM0bmdjMzRnb2FrbGp4amdIMEZ5Zmx3d19pb2pYRXRtY1VhVDRLU2l3RTBiSlJabkt2OU9hbld1d3kyS1d0cHVVQVpsTmJ1RnZyUUNzTDVCdGhkT21GTkhTNVpuTE9BODJ2XzFtckw0Z3R5dnVGSkxOM2tMN0tsTTVPRzZZOXo?oc=5"
+   "s": "T",
+   "note": "Relations sour as the United States (US) prepares an executive order banning remittances to Somalia over security concerns.",
+   "updated": "2026-12-27",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTk1ek1qcmhYR05fV00zalo4V2RISVRMSFJtNzgydHNwQ2U1bjdEaHM1cUI2Z3BNVmZ2RGJtRTNTNjlVLXg0YnBFS1lNSGFfZTYwYUh4SUhCNmg4bmt2ZGFVeXB3R1ppdFUwWWQwdk0yd1dCbzJwNGxfa2pLTlp1YkFCUEtnbWE0SXd5Q1IxUG1RZTJ4Ukl4Y1VraU1RZ21iQV9IMl9STXhueUpZR3lsU1BFMA?oc=5"
   },
   "POL-USA": {
    "a": "POL",
@@ -4394,6 +4409,14 @@
    "note": "The Maldives permanently bans all Israeli passport holders from entry in protest against military operations in Gaza.",
    "updated": "2026-12-26",
    "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQmhKOUNQbXBaYjNNdGEyTVl1a1A2eldLc3JpOVpoRENjUTFvQTRXZGlrOG1iNGxkTVhTYkp0djk0bnZ0aWlYMkhfU3JrbXJWMjJHTTF0NG5qUUFPd0ltLWJPbDhZU0RranhfeUdnV2ZnaWVuUnBMSUptMFd3UWd5RU9yaGVPTm8?oc=5"
+  },
+  "CUB-DOM": {
+   "a": "CUB",
+   "b": "DOM",
+   "s": "T",
+   "note": "Ties strain after the Dominican Republic, aided by the United States (US), intercepts and seizes a fuel tanker destined for Cuba.",
+   "updated": "2026-12-27",
+   "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mQklUT2ZaalAzVjhNWkN0WlhjeG1wcWVRbnlhcnpYcFJKcHo2SDI0WmFBaDd3QlVxbDBYaUI2ZjVUbkRndXUzZHZSMmhPb091M0s1VXd4V0s?oc=5"
   }
  },
  "threads": {
@@ -4458,7 +4481,7 @@
   "sudan-war": {
    "t": "proxy",
    "n": "Sudan's war and its outside backers",
-   "d": "Sudan's civil war expands as army forces clash with Rapid Support Forces (RSF) launching attacks across the Ethiopian border near Gedaref.",
+   "d": "Sudan's war risks regional conflict as RSF (Rapid Support Forces) staging from Ethiopia prompts Khartoum to recall its envoy and declare an aggressor state.",
    "c": [
     "SDN",
     "ARE",
@@ -4472,10 +4495,13 @@
     "TUR",
     "RUS",
     "SOM",
-    "COL"
+    "COL",
+    "QAT",
+    "KWT",
+    "PAK"
    ],
-   "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JYUc2SWZTRUZIWkxYcktSRW0tMkFpNUtPLW9sVVZjeU9nYWhjamdHOFB5amFsWGdGakxOdXRhVC16ZUwtU0VuM211ZFVRcGgwazJVbm1WUnNmbll6UHVPaHR4dUNIY03SAVxBVV95cUxNeXhjWVNrUllzcUdjdk92TjhTTk52Mk56U1FPZHhkMXpJVmVtcG12bEt1cTlnYWNjUl9sRHptbzlaTGdXM1o1TWRlUUpOd2FIM2NkdUM5UEktN3lUbw?oc=5"
+   "updated": "2026-12-27",
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0V0QXpIcjc5Y0xDZTJWeFBMZmp0RGk1SWN2akJzcVRTY1dfU28ySEt3ZWlXcU9JUl9LeFBfSm1OZGc3V1k5R1J4dHhEZk9VeDZsbjNSV0E3a25OWmNVR0drcmpHTlRnLU9EcmRzQTktcGhBV0ZVMGxVbnExYm5ONkI4WE1hMDdhUms2RU1qS2gxZkJUb19QTUJqY3l6bmpUSWFXVDI3ZndPTTZnWXVRZldfazNnZw?oc=5"
   },
   "cocaine-europe": {
    "t": "trafficking",
@@ -5041,7 +5067,7 @@
   "SRB": {
    "nextelec": "presidential 27 December 2026",
    "updated": "2026-12-27",
-   "source": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYzlEZzNoUWNZR3d4VzhUTEFrYlY1UDY0RE14S1JMU25JVlJKcGpMZmk0S3NaclZBMnJYWGkxU25STjBBMi1WTHZMSzF1Zk9jdC1iek04dzZLN2lBS3AzbHFucmcycjU3M29IZ1RDeXlCNlFpY0V3dDJSMS1uVVZwZ2dHb3YydzlfNTdzVDQ2U2JrSm44Qm5hNE5EWjlYRFZGQ0dJTGxRa0RHNTg?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdW42bHVTQ3ppVjBKbVA1WEtpVGxWYkU5QkVPS09ZM09qT05kUS0teVN1U2YySEVXakdMeWNPR29YbkM4VkZFa0dRVHk3QkpPUHJ2cWFWZmdaQXBpNktGZVF6bkROT1U5Zk16VFY0bWV5UzViV2Z4dWVsVldXVS1sTkwyMnotS2pmR2lGTzMwU18zT016Q0VfTkRDemNZU0d1dDJKc2c3Q0szM1dCX3hXc0dpWGxyc3k4UjFYNm5ERXRIX21uTkJ3QWRua3FOYkJfWmc?oc=5",
    "lastelec": "presidential, December 2026"
   },
   "CHE": {
