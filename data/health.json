@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-27T17:02:41Z",
- "berlin": "2026-12-27 18:02",
+ "generated": "2026-12-28T20:58:17Z",
+ "berlin": "2026-12-28 21:58",
  "status": "warn",
- "summary": "0 problem(s), 1 warning(s): AI answers: the first try failed, the second worked (gemini-3.5-flash)",
+ "summary": "0 problem(s), 1 warning(s): Real-time search: 0 reports",
  "repairs": [],
  "checks": [
   {
@@ -10,7 +10,7 @@
    "name": "Website",
    "status": "ok",
    "detail": "HTTP 200, 431 KB",
-   "ms": 118
+   "ms": 128
   },
   {
    "g": "security",
@@ -23,49 +23,49 @@
    "name": "GitHub Pages copy",
    "status": "ok",
    "detail": "HTTP 200",
-   "ms": 190
+   "ms": 327
   },
   {
    "g": "site",
    "name": "data/news.json",
    "status": "ok",
-   "detail": "HTTP 200, 417 KB",
-   "ms": 301
+   "detail": "HTTP 200, 469 KB",
+   "ms": 291
   },
   {
    "g": "site",
    "name": "data/live.json",
    "status": "ok",
-   "detail": "HTTP 200, 369 KB",
-   "ms": 331
+   "detail": "HTTP 200, 370 KB",
+   "ms": 197
   },
   {
    "g": "site",
    "name": "data/politics.json",
    "status": "ok",
    "detail": "HTTP 200, 43 KB",
-   "ms": 250
+   "ms": 229
   },
   {
    "g": "site",
    "name": "data/wb.json",
    "status": "ok",
    "detail": "HTTP 200, 83 KB",
-   "ms": 135
+   "ms": 74
   },
   {
    "g": "site",
    "name": "data/geo.json",
    "status": "ok",
    "detail": "HTTP 200, 697 KB",
-   "ms": 150
+   "ms": 70
   },
   {
    "g": "site",
    "name": "data/cities.json",
    "status": "ok",
    "detail": "HTTP 200, 151 KB",
-   "ms": 161
+   "ms": 82
   },
   {
    "g": "site",
@@ -77,25 +77,25 @@
    "g": "fresh",
    "name": "Headlines (news.json)",
    "status": "ok",
-   "detail": "last update 5.4 h ago"
+   "detail": "last update 0.3 h ago"
   },
   {
    "g": "fresh",
    "name": "AI relationship update (live.json)",
    "status": "ok",
-   "detail": "last update 5.4 h ago"
+   "detail": "last update 0.2 h ago"
   },
   {
    "g": "fresh",
    "name": "Leaders (politics.json)",
    "status": "ok",
-   "detail": "last update 5.3 h ago"
+   "detail": "last update 0.2 h ago"
   },
   {
    "g": "fresh",
    "name": "Countries with confirmed headlines",
    "status": "ok",
-   "detail": "160"
+   "detail": "173"
   },
   {
    "g": "fresh",
@@ -119,169 +119,169 @@
    "g": "worker",
    "name": "/live (en)",
    "status": "ok",
-   "detail": "17 items",
-   "ms": 518
+   "detail": "18 items",
+   "ms": 661
   },
   {
    "g": "worker",
    "name": "/top (en)",
    "status": "ok",
    "detail": "6 stories",
-   "ms": 195
+   "ms": 358
   },
   {
    "g": "worker",
    "name": "/videos (en)",
    "status": "ok",
    "detail": "5 videos",
-   "ms": 1408
+   "ms": 434
   },
   {
    "g": "worker",
    "name": "/live (de)",
    "status": "ok",
-   "detail": "14 items",
-   "ms": 1888
+   "detail": "11 items",
+   "ms": 1541
   },
   {
    "g": "worker",
    "name": "/top (de)",
    "status": "ok",
-   "detail": "5 stories",
-   "ms": 87
+   "detail": "4 stories",
+   "ms": 176
   },
   {
    "g": "worker",
    "name": "/videos (de)",
    "status": "ok",
-   "detail": "5 videos",
-   "ms": 1010
+   "detail": "2 videos",
+   "ms": 1344
   },
   {
    "g": "worker",
    "name": "/live (fr)",
    "status": "ok",
-   "detail": "23 items",
-   "ms": 1260
+   "detail": "12 items",
+   "ms": 1136
   },
   {
    "g": "worker",
    "name": "/top (fr)",
    "status": "ok",
-   "detail": "6 stories",
-   "ms": 88
+   "detail": "2 stories",
+   "ms": 214
   },
   {
    "g": "worker",
    "name": "/videos (fr)",
    "status": "ok",
-   "detail": "5 videos",
-   "ms": 774
+   "detail": "2 videos",
+   "ms": 1313
   },
   {
    "g": "worker",
    "name": "/live (es)",
    "status": "ok",
-   "detail": "6 items",
-   "ms": 471
+   "detail": "2 items",
+   "ms": 462
   },
   {
    "g": "worker",
    "name": "/top (es)",
    "status": "ok",
-   "detail": "3 stories",
-   "ms": 67
+   "detail": "1 stories",
+   "ms": 117
   },
   {
    "g": "worker",
    "name": "/videos (es)",
    "status": "ok",
-   "detail": "3 videos",
-   "ms": 286
+   "detail": "1 videos",
+   "ms": 1231
   },
   {
    "g": "worker",
    "name": "/live (it)",
    "status": "ok",
-   "detail": "16 items",
-   "ms": 1180
+   "detail": "9 items",
+   "ms": 1172
   },
   {
    "g": "worker",
    "name": "/top (it)",
    "status": "ok",
-   "detail": "6 stories",
-   "ms": 64
+   "detail": "2 stories",
+   "ms": 171
   },
   {
    "g": "worker",
    "name": "/videos (it)",
    "status": "ok",
-   "detail": "5 videos",
-   "ms": 478
+   "detail": "4 videos",
+   "ms": 1329
   },
   {
    "g": "worker",
    "name": "/live (ar)",
    "status": "ok",
-   "detail": "3 items",
-   "ms": 415
+   "detail": "6 items",
+   "ms": 350
   },
   {
    "g": "worker",
    "name": "/top (ar)",
    "status": "ok",
-   "detail": "3 stories",
-   "ms": 78
+   "detail": "4 stories",
+   "ms": 157
   },
   {
    "g": "worker",
    "name": "/videos (ar)",
    "status": "ok",
    "detail": "5 videos",
-   "ms": 605
+   "ms": 1469
   },
   {
    "g": "worker",
    "name": "Real-time search",
-   "status": "ok",
-   "detail": "9 reports",
-   "ms": 624
+   "status": "warn",
+   "detail": "0 reports",
+   "ms": 600
   },
   {
    "g": "security",
    "name": "Other websites are blocked",
    "status": "ok",
    "detail": "HTTP 403 (should be 403)",
-   "ms": 41
+   "ms": 115
   },
   {
    "g": "security",
    "name": "Look-alike Pages projects are blocked",
    "status": "ok",
    "detail": "HTTP 403 (should be 403)",
-   "ms": 33
+   "ms": 53
   },
   {
    "g": "security",
    "name": "Only the site's own prompts are answered",
    "status": "ok",
    "detail": "HTTP 400 (should be 400)",
-   "ms": 58
+   "ms": 135
   },
   {
    "g": "security",
    "name": "Private chat needs a valid pass",
    "status": "ok",
    "detail": "HTTP 403 (should be 403)",
-   "ms": 55
+   "ms": 155
   },
   {
    "g": "security",
    "name": "Admin login",
    "status": "ok",
    "detail": "HTTP 401 without a code (should be 401)",
-   "ms": 52
+   "ms": 139
   },
   {
    "g": "security",
@@ -292,10 +292,9 @@
   {
    "g": "ai",
    "name": "AI answers",
-   "status": "warn",
-   "detail": "the first try failed, the second worked (gemini-3.5-flash)",
-   "ms": 134768,
-   "quiet": true
+   "status": "ok",
+   "detail": "answered by gemini-3.6-flash",
+   "ms": 38110
   },
   {
    "g": "sources",
@@ -308,7 +307,7 @@
    "g": "sources",
    "name": "News check",
    "status": "ok",
-   "detail": "136 items in the ticker, Top Story and videos; 1 repeats or off-topic items hidden"
+   "detail": "96 items in the ticker, Top Story and videos; 1 repeats or off-topic items hidden"
   },
   {
    "g": "sources",
@@ -322,7 +321,7 @@
    "name": "Page loads and the globe starts",
    "status": "ok",
    "detail": "",
-   "ms": 2745
+   "ms": 3564
   },
   {
    "g": "browser",
@@ -374,6 +373,8 @@
   }
  ],
  "emailed": [],
- "warn_since": {},
- "ms": 643433
+ "warn_since": {
+  "Real-time search": "2026-12-28T20:58:17Z"
+ },
+ "ms": 479037
 }
