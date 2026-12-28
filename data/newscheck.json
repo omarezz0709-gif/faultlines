@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-28T14:05:47Z",
- "checked": 109,
+ "generated": "2026-12-28T20:46:24Z",
+ "checked": 97,
  "items": [
   {
-   "where": "videos",
-   "lang": "en",
-   "k": "IDELbDBIhaU",
-   "t": "Student-backed professor Radomir Saicic wins Serbia presidential vote • FRANCE 24 English",
-   "why": "same story as: US strikes Cuba, warns against retaliation • FRANCE 24 English"
+   "where": "ticker",
+   "lang": "fr",
+   "k": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert",
+   "t": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+   "why": "off-topic word: concert"
   }
  ]
 }

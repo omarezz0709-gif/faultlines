@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-28T01:55:36Z",
+  "lastRun": "2026-12-28T20:43:53Z",
   "log": [
    {
     "date": "2026-12-28",
@@ -11,9 +11,29 @@
       "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3dkNlBwOGxXdkJGSGRVWEpGTGd6QUpGU1VfWFJYSzFaWEJQSnpRZEpSU3NhNnBaVExnaUZzSGpUc1gta1pYY0FTYVBEQk5iLTZoaGpkbUh4b1ZrcF95amdEUEVybHFXV2xLNzI0Z1lYR09DWk5vVGNxZjZpSGNGLQ?oc=5"
      },
      {
+      "label": "Cuba–United States",
+      "change": "Hostile → Armed conflict: Cuba severs ties following US military airstrikes on Havana",
+      "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNUFfeFB5RFh3QTQyQlN4WHN0M09OcU1ncl9oVnBNazUyemlFUFZqSTRCLTVWMzE1UG9ZY21Jazc3TEZqemFWWFhPSndPYWR3LW9aMUMyUXpGMVUzMUo4UDR4RmluT01temtkb24zT2NRd3ZCckVOX2FqdzFLaUszUWtTenlxcnlJb09KaGlTTzViTWZoNENCNVZ5ZGthT0l2NElJMjNUR3l2RUduOVI5dWR5aTZVU0E1Rmt0Z1RjYkdBMVZIMzc1YUhURjNlSDV0cHc?oc=5"
+     },
+     {
+      "label": "Islamic State in Central & Southern Africa",
+      "change": "Updated description to reflect deadly church and market raids in Cabo Delgado",
+      "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1MtMzBjODZ5SFhNRG9SR0FMNlB3TGRrb3R1QXo4NUNBbnltMUZVODVtRnE4V0tyLWJ0UFVSM25sdU9FdmpjZTNrdVc4OWdzUkVEdEVlMU9KbS1GaWhST3dDdUNkUTlmYUR5MTBEbXVkQVRPTVVUYWh3bkRLcEFrUw?oc=5"
+     },
+     {
+      "label": "Strait of Hormuz",
+      "change": "Updated status to reflect fatal projectile strike on tanker Al Tarf off Khasab",
+      "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS3RSWktrTEJqTkRMQnhyYWYzX3FQUFI1R2xIMnJUbk5YekhiY1pHLW5NVzN4RzY0OXowSDI0V1dQSTZkaV83WkZzZ3UyRVJUT0dSZUI0bmVnOFBLYUlZY29obGl6ME5zV215NlpMY1ZwVHFoZ09fVTRhbUk3TzlpTVBYU3czS09MUXYtUHdxamtBRmhpcFNRenZMQ2UwSF9DVlhvZnphR2J2Tm9pUWRBUVJKLWh6N0hMdnlfdQ?oc=5"
+     },
+     {
       "label": "Serbia",
-      "change": "Presidential election: candidate Radomir Saicic declared winner.",
-      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3pKSVJTRDE1RkVSbnNWNkUwWFhhVEJtc0E4blgySl9YOTVNQmQwQ0laS2lyU1ZlYkVnUE5fcnF0ek9xNTJycGVWR2pZb2RUSk5tbEZkbmVleWR3Vkt5ZkxfX2Z0TUFZTk85cGhDaDRLU2tDQW13bzNQLVlHcFlWb2cwT3Vrb0k?oc=5"
+      "change": "Recorded presidential election victory of Radomir Saicic",
+      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmlmeVJiNzkzZnpfcVhYa3Y3cVBvXzd0U1ZpUkR4eTBxU2thdXJObHVkMmo4cGQyUHczUEROazViUDVFRjRUVlFkLTFUTDkzcEc1TVEwWHlpcXFaSnRJM2JuSE9oT0dGeVpSV2JMTHlDNk1LdHVhTlVNbXV6SlBBMHQtQnVTR0ItanlIbDl6UGpybEFvZHY4bGJPSkt2SDRl0gGgAUFVX3lxTE1nVGR5a0FRMmlYdVZIX2xlcVBJbWs1bW5IM2NuZFducXR0ZU1wYXdUbDc4U1lRZDZCXy16ZmRHdTZpU3gwd0ZCZGpfV01ZbWI2NTJXN2NiWVFWaEdValB3LXdPWUVCVTFodXh0dnM1dkh0MF9ydkpORXpnMEllb0FZYmEybEtfRmlUb0hwNGtUMllsbzYzNTJ5RkJmX0I4UUY?oc=5"
+     },
+     {
+      "label": "South Sudan",
+      "change": "Scheduled presidential election recorded for 11 February 2027",
+      "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWllyMkhqMWlNZG9lZHpIWWMzV3hOV2lLSUhjNDZpb0h5Y0NoNkE3Q0x0eEFZdHdqbk1YOU5QVjA0aFgwZl9TWTU3TlNtYUM5bVYxY1FCTWRaMlgwbms2ekJlbTQxc3pXZnBtdVFZMjBEZHo5akwwdnU5MFd5T0w1VkdVNG40TmpMNmY1ZDZhT3NjTTZxT0l5THFoVUZQVW9QWUZUYlp6Wmt1MU9OQUZ2RU5Zb192aTI1UW1Vd2FNN2RKLUYw?oc=5"
      }
     ]
    },
@@ -1673,7 +1693,7 @@
     ]
    }
   ],
-  "summary": "Sudan closes its border with Ethiopia amid worsening frontier clashes, while Serbia holds a presidential election won by student movement candidate Radomir Saicic."
+  "summary": "Cuba severs diplomatic relations with the United States following airstrikes on Havana, while Serbia elects Radomir Saicic as president."
  },
  "relations": {
   "DNK-USA": {
@@ -2055,10 +2075,10 @@
   "CUB-USA": {
    "a": "CUB",
    "b": "USA",
-   "s": "H",
-   "note": "Tensions escalate as United States (US) President Donald Trump weighs military options against Cuba.",
-   "updated": "2026-12-25",
-   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcWpCRjFac3lubmtqcUlNSmRianh1ZWprZVFOcTRQVHhpVkFua01FSzBKeWtzYi1nLTNRZmZRb1pWRUZKbEVkUDkwS2tFYXdjZ25YcnNZMUlOZVF1OHgyYzJESkc0S0VMTndYbVkwNmJ2bFBnUm9pcjFHUVdCOHNmS05vbENkdVhkSGs4Sk9mQzhydmlMa3JybUJhWEdhdw?oc=5"
+   "s": "W",
+   "note": "Cuba severs diplomatic ties with the United States (US) after US military airstrikes hit targets in Havana.",
+   "updated": "2026-12-28",
+   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNUFfeFB5RFh3QTQyQlN4WHN0M09OcU1ncl9oVnBNazUyemlFUFZqSTRCLTVWMzE1UG9ZY21Jazc3TEZqemFWWFhPSndPYWR3LW9aMUMyUXpGMVUzMUo4UDR4RmluT01temtkb24zT2NRd3ZCckVOX2FqdzFLaUszUWtTenlxcnlJb09KaGlTTzViTWZoNENCNVZ5ZGthT0l2NElJMjNUR3l2RUduOVI5dWR5aTZVU0E1Rmt0Z1RjYkdBMVZIMzc1YUhURjNlSDV0cHc?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -4725,6 +4745,21 @@
    ],
    "updated": "2026-12-26",
    "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5"
+  },
+  "iscap": {
+   "t": "security",
+   "n": "Islamic State in Central & Southern Africa",
+   "d": "ISCAP (Islamic State Central Africa Province) militants execute chapel raids in Cabo Delgado, terrorizing northern Mozambique while multinational forces protect energy projects.",
+   "c": [
+    "MOZ",
+    "COD",
+    "UGA",
+    "RWA",
+    "TZA",
+    "ZAF"
+   ],
+   "updated": "2026-12-28",
+   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1MtMzBjODZ5SFhNRG9SR0FMNlB3TGRrb3R1QXo4NUNBbnltMUZVODVtRnE4V0tyLWJ0UFVSM25sdU9FdmpjZTNrdVc4OWdzUkVEdEVlMU9KbS1GaWhST3dDdUNkUTlmYUR5MTBEbXVkQVRPTVVUYWh3bkRLcEFrUw?oc=5"
   }
  },
  "pois": {
@@ -4758,11 +4793,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "Commercial tankers face critical disruption after multiple LNG (Liquefied Natural Gas) and oil vessels are struck by mines and projectiles.",
+   "d": "Projectiles strike the tanker Al Tarf off Oman's Musandam Peninsula near the Strait of Hormuz, killing two crew and escalating shipping risks.",
    "n": "Strait of Hormuz",
-   "s": "Tankers hit by mines and missiles",
-   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV0d3SVg4Mk1kSnVrV2FuaFhsUGp3YUxNS2pGRGpQUGJSc1lidEwzczF6cHN4bnl4V2I0MzdmSmJBMDlyRUw0dm9rdFQ3czBVdWhzeFh5bXdrYzBiNnNCQmIyRWRaV3VfR3NOVU13?oc=5",
-   "updated": "2026-12-24",
+   "s": "Tanker Al Tarf struck off Khasab",
+   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS3RSWktrTEJqTkRMQnhyYWYzX3FQUFI1R2xIMnJUbk5YekhiY1pHLW5NVzN4RzY0OXowSDI0V1dQSTZkaV83WkZzZ3UyRVJUT0dSZUI0bmVnOFBLYUlZY29obGl6ME5zV215NlpMY1ZwVHFoZ09fVTRhbUk3TzlpTVBYU3czS09MUXYtUHdxamtBRmhpcFNRenZMQ2UwSF9DVlhvZnphR2J2Tm9pUWRBUVJKLWh6N0hMdnlfdQ?oc=5",
+   "updated": "2026-12-28",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
@@ -5030,15 +5065,15 @@
    "lastelec": "presidential, November 2026, Iliana Iotova"
   },
   "SSD": {
-   "nextelec": "general, February 2027",
-   "updated": "2026-12-05",
-   "source": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iOWlhX0RhZFhqVTJ1OElhNktBNmQ1TkxXRzVrSGJHY0tZcEhCdXpoeEFPb2hPYXI4cGJmZzNLdHctZktPblByRnIzX3dzRE1yVVNGREFDdk8xZw?oc=5"
+   "nextelec": "presidential, 11 February 2027",
+   "updated": "2026-12-28",
+   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWllyMkhqMWlNZG9lZHpIWWMzV3hOV2lLSUhjNDZpb0h5Y0NoNkE3Q0x0eEFZdHdqbk1YOU5QVjA0aFgwZl9TWTU3TlNtYUM5bVYxY1FCTWRaMlgwbms2ekJlbTQxc3pXZnBtdVFZMjBEZHo5akwwdnU5MFd5T0w1VkdVNG40TmpMNmY1ZDZhT3NjTTZxT0l5THFoVUZQVW9QWUZUYlp6Wmt1MU9OQUZ2RU5Zb192aTI1UW1Vd2FNN2RKLUYw?oc=5"
   },
   "SRB": {
    "nextelec": "presidential 27 December 2026",
    "updated": "2026-12-28",
-   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQV3pKSVJTRDE1RkVSbnNWNkUwWFhhVEJtc0E4blgySl9YOTVNQmQwQ0laS2lyU1ZlYkVnUE5fcnF0ek9xNTJycGVWR2pZb2RUSk5tbEZkbmVleWR3Vkt5ZkxfX2Z0TUFZTk85cGhDaDRLU2tDQW13bzNQLVlHcFlWb2cwT3Vrb0k?oc=5",
-   "lastelec": "presidential, Dec 2026, Radomir Saicic"
+   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmlmeVJiNzkzZnpfcVhYa3Y3cVBvXzd0U1ZpUkR4eTBxU2thdXJObHVkMmo4cGQyUHczUEROazViUDVFRjRUVlFkLTFUTDkzcEc1TVEwWHlpcXFaSnRJM2JuSE9oT0dGeVpSV2JMTHlDNk1LdHVhTlVNbXV6SlBBMHQtQnVTR0ItanlIbDl6UGpybEFvZHY4bGJPSkt2SDRl0gGgAUFVX3lxTE1nVGR5a0FRMmlYdVZIX2xlcVBJbWs1bW5IM2NuZFducXR0ZU1wYXdUbDc4U1lRZDZCXy16ZmRHdTZpU3gwd0ZCZGpfV01ZbWI2NTJXN2NiWVFWaEdValB3LXdPWUVCVTFodXh0dnM1dkh0MF9ydkpORXpnMEllb0FZYmEybEtfRmlUb0hwNGtUMllsbzYzNTJ5RkJmX0I4UUY?oc=5",
+   "lastelec": "presidential, December 2026, Radomir Saicic"
   },
   "CHE": {
    "lastelec": "referendum, Sep 2026, rejected stricter neutrality",
