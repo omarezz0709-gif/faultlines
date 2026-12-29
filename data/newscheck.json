@@ -1,13 +1,20 @@
 {
- "generated": "2026-12-29T13:24:32Z",
- "checked": 93,
+ "generated": "2026-12-29T17:56:37Z",
+ "checked": 108,
  "items": [
   {
    "where": "ticker",
    "lang": "fr",
-   "k": "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s",
-   "t": "Cameroun : les organisateurs du concert de Tiakola interpellés",
+   "k": "https://www.liberation.fr/international/afrique/plus-dune-vingtaine-de-morts-lors-dun-concert-de-tiakola-au-cameroun-lorganisation-et-des-militaires-mis-en-cause-20261228_UPVXCRUPFRHSDOUCXOCL2KFP3M/",
+   "t": "Plus d’une vingtaine de morts lors d’un concert de Tiakola au Cameroun : l’organisation et des militaires mis en cause",
    "why": "off-topic word: concert"
+  },
+  {
+   "where": "videos",
+   "lang": "fr",
+   "k": "A7FnIi9zJNA",
+   "t": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo • FRANCE 24",
+   "why": "same story as: Guerre en Ukraine : au moins trois personnes tuées à Soumy • FRANCE 24"
   }
  ]
 }
