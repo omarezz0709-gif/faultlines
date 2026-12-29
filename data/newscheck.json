@@ -1,7 +1,14 @@
 {
- "generated": "2026-12-29T00:24:38Z",
- "checked": 109,
+ "generated": "2026-12-29T04:05:24Z",
+ "checked": 91,
  "items": [
+  {
+   "where": "videos",
+   "lang": "en",
+   "k": "W8PXnBh7ipc",
+   "t": "Sudan clashes with Ethiopia over RSF cross border attacks • FRANCE 24 English",
+   "why": "same story as: US strikes Cuba in a major escalation leading to a diplomatic rupture • FRANCE 24 English"
+  },
   {
    "where": "ticker",
    "lang": "fr",
