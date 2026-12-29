@@ -1,14 +1,7 @@
 {
- "generated": "2026-12-29T17:56:37Z",
- "checked": 108,
+ "generated": "2026-12-29T18:15:30Z",
+ "checked": 112,
  "items": [
-  {
-   "where": "ticker",
-   "lang": "fr",
-   "k": "https://www.liberation.fr/international/afrique/plus-dune-vingtaine-de-morts-lors-dun-concert-de-tiakola-au-cameroun-lorganisation-et-des-militaires-mis-en-cause-20261228_UPVXCRUPFRHSDOUCXOCL2KFP3M/",
-   "t": "Plus d’une vingtaine de morts lors d’un concert de Tiakola au Cameroun : l’organisation et des militaires mis en cause",
-   "why": "off-topic word: concert"
-  },
   {
    "where": "videos",
    "lang": "fr",
