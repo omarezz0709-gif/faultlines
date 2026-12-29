@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-29T13:24:12Z",
+  "lastRun": "2026-12-29T21:57:25Z",
   "log": [
    {
     "date": "2026-12-29",
@@ -34,6 +34,16 @@
       "label": "Haiti–Ivory Coast",
       "change": "Normal → Partner: Ivory Coast dispatches 750 troops to Haiti for a security mission",
       "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVFhYTlHblY4Z1NjLTRwVVJWSWgtU3dNWFAtSUJ6NFg3MnFzMmpxX3BWSksyLVNuNFlWcV9NLWlCNEdkVHlrc3FHTFpyY2xGSl8zZ283SjZyOUc1cW9ONmgtOHB6ZlBHQWtEbjI5QUlpZW1uUFg4OWpoaDFGV1BHOHp0STNOajlERUQzMU9QeDFURk40ZTNjRg?oc=5"
+     },
+     {
+      "label": "Cuba–United States",
+      "change": "Normal/mixed → Armed conflict: Cuba severs ties after US strikes",
+      "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEViOVppaGxZeDRmbnBvMW9NNWhYTmNUdmw3OEpkdlV0c3MtLUYyQlR6Y1VSMEI2S1RIWmQyRVZPR0tnaXRCSUtKZnowUWU5clVqTXBTNnlSR21rMkQ5S2ZVSzNfTnRRQkJHWkdWS2VlRHduRTdBNW1hNlluSFNaVnlWUW1DX21LOUUzU0VNUWZ6TEFjV1E?oc=5"
+     },
+     {
+      "label": "Spain politics",
+      "change": "King Felipe nominates Alberto Núñez Feijóo for prime minister",
+      "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNzR1Mk5obUxPTjMzMkJ1b05mSE1sakc4ODctSlRzVVJIamlEVWJLa21rcC1kVk80VDFuRzI5WXlTelhPRUNUdjZ5cHhWbHdVakEwVmNmZ2luSjdLYkZMaTNxeWUxNm04ZEQzMEgwZFFDZFFCb3hQeFN4ajNGNGdGRnM0OGxTcXQ3LVRpSXd4d0hNVUgzekR5VGktYTVKSDJKSmxxMmhaemRvTWk3aXlWd21vS2N1U045MHBhMGhKcDRlbk54VDJxREtNbGY2a19mejhLOVFTTGRNOTZqUGcwNDg5N3VUYVVYbzgtczA1RdIB9AFBVV95cUxOdmxMTVFpZzZ0TVUwUjlybVQ4UlZTRERiai1jVFpiSFZWdnBhU2s5eG5CTUtpbk1ReHZVQkFDVnJoQWJPTlUtNC14YjJWRmhGdlNLdndmRGNhOVpKbVpNT2VuMkt4b0Q4UF91WndkYy14ek9ObE9kdF9oQjQ4Y2VkTDMwYmZuVjB6Z1k3WHUyc3VFYW93Rm5qeTFoQ0tVYU1TcEsyZzJQc2MwLVVFQkpESElGR2NsVk14MVVyQzJoRnh6WmJQLTVLMnA4VGhERWFjU2g5Vm9QY3lmbENvNWluZlAtUVVTdV9RdThYUXpTcmVCdDVw?oc=5"
      }
     ]
    },
@@ -1653,7 +1663,7 @@
     ]
    }
   ],
-  "summary": "Maldives restricts diplomatic contact with India, Bangladesh signs a helicopter defense deal with Türkiye, and Ivory Coast deploys troops to Haiti."
+  "summary": "Spain's king nominates Alberto Núñez Feijóo for prime minister after far-right backing, while international reactions mount following US strikes on Cuba."
  },
  "relations": {
   "DNK-USA": {
@@ -2036,9 +2046,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "W",
-   "note": "Cuba severs diplomatic ties with the United States (US) after US military airstrikes hit targets in Havana.",
-   "updated": "2026-12-28",
-   "source": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNUFfeFB5RFh3QTQyQlN4WHN0M09OcU1ncl9oVnBNazUyemlFUFZqSTRCLTVWMzE1UG9ZY21Jazc3TEZqemFWWFhPSndPYWR3LW9aMUMyUXpGMVUzMUo4UDR4RmluT01temtkb24zT2NRd3ZCckVOX2FqdzFLaUszUWtTenlxcnlJb09KaGlTTzViTWZoNENCNVZ5ZGthT0l2NElJMjNUR3l2RUduOVI5dWR5aTZVU0E1Rmt0Z1RjYkdBMVZIMzc1YUhURjNlSDV0cHc?oc=5"
+   "note": "Cuba severs diplomatic ties and faces ongoing tensions with the United States after US military airstrikes hit Havana.",
+   "updated": "2026-12-29",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEViOVppaGxZeDRmbnBvMW9NNWhYTmNUdmw3OEpkdlV0c3MtLUYyQlR6Y1VSMEI2S1RIWmQyRVZPR0tnaXRCSUtKZnowUWU5clVqTXBTNnlSR21rMkQ5S2ZVSzNfTnRRQkJHWkdWS2VlRHduRTdBNW1hNlluSFNaVnlWUW1DX21LOUUzU0VNUWZ6TEFjV1E?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -5102,10 +5112,10 @@
    "source": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSGtaN0YzYTJnMjB2WGU1X1Z0Q0hwYmNjel9ZOXdiLU1yQmpNOXdTdlIwYnRlazZLXy1vQ05EUWsxbkhGUlpVYWhwR2x2a1FNcUpFaktWZXBOc2dfSDh6aEtFbGRDY3RsRDRnNHZwMGRGdUlfM050VkhZXy1SNXBfSXJvNmRpejdyS3c?oc=5"
   },
   "ESP": {
-   "nextelec": "General, 2030",
-   "updated": "2026-12-06",
-   "source": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZXQxeVBiUFJPZzdDc0xQYlJXX1h5WnRZaHlCWjZUa21FdWt4OWFqcXdhVVVRZEhvbFE5TmtFcHdSSkJTSUtGcXRjcC1BUWlLU0VYYktVU0Nla1VSOTFkQXhMLU1RS2hCVS1GSDJTOWZLZ2tDbDJiNnExRm1OSGlxaFdGRlpDVDR2a29KWGdDZndXaFgxSTBjcmVXM3NqV2w3WlNMbXRBNFYtb183VXpodTlWRWprajZSX0w0WlBDaEFpZ0Z5Um1ldzJCUmxNcFJWTUhBVzhDZjBrUU42T0pXQ29HeF9LWC02b2c?oc=5",
-   "lastelec": "snap parliamentary, December 2026, People's Party"
+   "nextelec": "2027",
+   "updated": "2026-12-29",
+   "source": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNzR1Mk5obUxPTjMzMkJ1b05mSE1sakc4ODctSlRzVVJIamlEVWJLa21rcC1kVk80VDFuRzI5WXlTelhPRUNUdjZ5cHhWbHdVakEwVmNmZ2luSjdLYkZMaTNxeWUxNm04ZEQzMEgwZFFDZFFCb3hQeFN4ajNGNGdGRnM0OGxTcXQ3LVRpSXd4d0hNVUgzekR5VGktYTVKSDJKSmxxMmhaemRvTWk3aXlWd21vS2N1U045MHBhMGhKcDRlbk54VDJxREtNbGY2a19mejhLOVFTTGRNOTZqUGcwNDg5N3VUYVVYbzgtczA1RdIB9AFBVV95cUxOdmxMTVFpZzZ0TVUwUjlybVQ4UlZTRERiai1jVFpiSFZWdnBhU2s5eG5CTUtpbk1ReHZVQkFDVnJoQWJPTlUtNC14YjJWRmhGdlNLdndmRGNhOVpKbVpNT2VuMkt4b0Q4UF91WndkYy14ek9ObE9kdF9oQjQ4Y2VkTDMwYmZuVjB6Z1k3WHUyc3VFYW93Rm5qeTFoQ0tVYU1TcEsyZzJQc2MwLVVFQkpESElGR2NsVk14MVVyQzJoRnh6WmJQLTVLMnA4VGhERWFjU2g5Vm9QY3lmbENvNWluZlAtUVVTdV9RdThYUXpTcmVCdDVw?oc=5",
+   "lastelec": "General election, July 2023, Pedro Sánchez"
   },
   "XKX": {
    "lastelec": "presidential, October 2026, Justina Shiroka Pula",

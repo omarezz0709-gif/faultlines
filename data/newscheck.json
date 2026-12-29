@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-29T18:15:30Z",
- "checked": 112,
+ "generated": "2026-12-29T22:00:56Z",
+ "checked": 107,
  "items": [
   {
-   "where": "videos",
+   "where": "ticker",
    "lang": "fr",
-   "k": "A7FnIi9zJNA",
-   "t": "\"Arrêtez les guerres\" : le message de paix de Cristiano Ronaldo • FRANCE 24",
-   "why": "same story as: Guerre en Ukraine : au moins trois personnes tuées à Soumy • FRANCE 24"
+   "k": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
+   "t": "Bousculade au concert de Tiakola : le Cameroun sous le choc, les familles en deuil",
+   "why": "off-topic word: concert"
   }
  ]
 }
