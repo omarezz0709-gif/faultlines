@@ -1,7 +1,27 @@
 {
  "meta": {
-  "lastRun": "2026-12-28T20:43:53Z",
+  "lastRun": "2026-12-29T00:22:51Z",
   "log": [
+   {
+    "date": "2026-12-29",
+    "items": [
+     {
+      "label": "Bangladesh–India",
+      "change": "Note: Bangladesh denies entry to ousted leader Sheikh Hasina, sparking border clashes",
+      "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5"
+     },
+     {
+      "label": "Finland–Russia",
+      "change": "Note: Vladimir Putin acknowledges Russian missile incursion into Finnish territory",
+      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYUV3ckdLWXNyLWNoTmdDZDEzVTAySDVmQ0l5VldVRDh5dV85bTVSZXJuTDNfNjlBWGZwR1NnNlAzSTVHNW9ZQlZTZXZmUmpZWGo1NGQ1WnI0amstNnNpSWV5cjNPWmxVRjdEUHQxZ3pDWWdCVlZPOVQtdll4MU00TFc1dXVlTVh0RGt6WlBMZ2NSdUk?oc=5"
+     },
+     {
+      "label": "Serbia",
+      "change": "Election: Radomir Saicic wins presidential election",
+      "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmlmeVJiNzkzZnpfcVhYa3Y3cVBvXzd0U1ZpUkR4eTBxU2thdXJObHVkMmo4cGQyUHczUEROazViUDVFRjRUVlFkLTFUTDkzcEc1TVEwWHlpcXFaSnRJM2JuSE9oT0dGeVpSV2JMTHlDNk1LdHVhTlVNbXV6SlBBMHQtQnVTR0ItanlIbDl6UGpybEFvZHY4bGJPSkt2SDRl0gGgAUFVX3lxTE1nVGR5a0FRMmlYdVZIX2xlcVBJbWs1bW5IM2NuZFducXR0ZU1wYXdUbDc4U1lRZDZCXy16ZmRHdTZpU3gwd0ZCZGpfV01ZbWI2NTJXN2NiWVFWaEdValB3LXdPWUVCVTFodXh0dnM1dkh0MF9ydkpORXpnMEllb0FZYmEybEtfRmlUb0hwNGtUMllsbzYzNTJ5RkJmX0I4UUY?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-28",
     "items": [
@@ -1616,84 +1636,9 @@
       "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUFZJT0ExX0FLbENDQk1rWWl0aVNBdV9zak82RzdlSGRzU1RmN3F2eHJRUDJwcEw5WE1seF84VXQyRDZkRVpWazVvR2pBckk3eHZ5YkdjeXQwWTl1VTdCRThVX05BTmtDNWtZUE0xSGl1STR0cjRhTDRNWHh3dUYyb2VJNXlhQjVEckU0eE4tTERYZlA2dXh0d2pmNU5ZWWQxaFZvdDVqTHpxS1g3c2VTNHduMWpwdFNhTE5ESDdRd3dQNEdnaFZPSnNqOGRwNmt1Y1BOQmxFVXFnWm5sMXNYRGt0NF95RWhqby1OeTlHX3R2VEw2dGhPOA?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-29",
-    "items": [
-     {
-      "label": "Saudi Arabia–Türkiye",
-      "change": "Note updated: President Erdoğan approves Mecca defence pact against Houthi strikes",
-      "source": "https://news.google.com/rss/articles/CBMickFVX3lxTE1hNjAtakoyOWlhWlBHX2ZYTVBuVUZhQWU3LVI3eDJ2N3BVVzBWbzRZXzhoQXIwSnZTNXVRMTdIaW5KYklXcG9CQVZSTWk0VGp2dFJkaHAtQmtzZV96dUctb3o4R3p3SzE0b1Q1NFBzb0pXd9IBd0FVX3lxTE16VlhIR2lRbng5VzgyTlMtMXplaHp3bnFTTTFzSWpBck5UOC00WFdISEhFcldLMVVWdmNMcmQwY28xSUg2elB5OXFlTkE5VnpHSEVSM3ZBcE1rYzg3aThuVjNkck5BamF2aUZvZ3lXeU1GODBBNHo0?oc=5"
-     },
-     {
-      "label": "Saudi Arabia–Yemen",
-      "change": "Note updated: Saudi forces down Houthi ballistic missiles targeting Riyadh",
-      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQmpvbjJTbWIzMnh2Y2tfOU8zLVJxWC1pQVl4aFY0bjBVa1BWa3FBUWp5S0Z6bHRrVVUwTlZaV2lVZkJZWUIzblNiY2VHOE1wMVlVaWZiRVdFRm1YT2hMU1VLd0Y1a0JYdjk0c2FRWnJ3ZjY4Q0tURnhZSGpLYmN5SFpnMVZNYTkydDNJT0JfbVBoZDNQUnVpMTdnU1c1cjRFVXZFTHJhVnhKcmsta2NIaE1xQlJCRjQ?oc=5"
-     },
-     {
-      "label": "Democratic Republic of the Congo–Uganda",
-      "change": "Note updated: Uganda agrees to two-week troop withdrawal from Lubero",
-      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9zbXFMYVRRWG90VG05SURqbUl1TXVJeWZla2JSbEVfMHFhWGVBOWtBTTd6Y0N0ZEloM3BfeUY1QXZqaHFjenFqVEFQaUFHelZRNENaTmxoVFBPRTJmckRtSXVXUEJXVTI3Yi1N?oc=5"
-     },
-     {
-      "label": "NSA Bahrain",
-      "change": "Base status updated: $400 million damage from Iranian missile and drone strikes",
-      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbEU3ai0yWFJ1Q3V0WlFOSkxBYWdvVFFsNXMxbm92a0JZa1dEc2t0eHlmeV81US1ZOElTcVpyVHFueUEydWIxOUZybFgtdzd1Yk9iSVFKQ0sxaHU5UE9xVHBYZTlUUTY4TTcyS2FtdERsdDMtdTJwMkM4QWJHZ3ZCN1JTU21TZDdpZU1Zdll1dmtIY2hrSmZIdDRmNTNPQUFmTVZxY1dXWXBkMWtHTTBDUjJuS1hhNEFiZGN1aTYzTGtlLWlCT2JfeTRSblhuV09Nbzg3dQ?oc=5"
-     },
-     {
-      "label": "Spain",
-      "change": "Election recorded: snap general election held on 29 November 2026",
-      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aNXZwbTFQQVlHcWdlS2IwMVNNbXA5LXVyTzFhNjdCSnhvbmhaSzIxaEloaXJMc0lWZnBJdHJ1SUdtUTJlbnFCcm45a01MVW1fT0E4V0o3c2NMQmdRek1yeTVrQWhjMzQ3bndmWU93?oc=5"
-     },
-     {
-      "label": "Kuwait–Iran",
-      "change": "Normal/mixed → Hostile: deadly drone attack kills two Italians in Kuwait",
-      "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZF9sNllaUU9IUlRESWJTYVE1dnNpLWQ4ZWZVanBUbTYyVDhCR2RGSnFjaGVmRnRTLURPYTVDRURpUk9jMTVFMWRCT09qWUQtZVpxLTQ4bWhzMHlNVTU5UWdBTzFQc3gzbVBOb1FkMm9RVElrRDU5Y3BBb3lvSVc0YURTSGpuVUhWLUZGb3pCQmlKN0wzUG14ZjREdUkzZVF6bnBzag?oc=5"
-     },
-     {
-      "label": "Italy–Iran",
-      "change": "Normal/mixed → Tense: Italian citizens killed in Iran-linked drone strike",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9xX2d3dlI5WmhrRVo5V2pMRkxfQzZrWUVOc19yX094ZWtRN1FtSjlnelVfTGtPbzFQM3BMZG9Tam95N2RkT0l2MHRTTFRSTnVrU0VCTmVvcTdRY2Fp?oc=5"
-     },
-     {
-      "label": "Libya–Ukraine",
-      "change": "None → Tense: Libya recalls ambassador to Kyiv after Benghazi port strike",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRm5uNXFMY2FObGtibUxGcTQ1NVZtWkgwTHJSeGRWd09ncFRHQXhOb1FlRkd0OExhbXJlNFdMYVpUSjFzSG1jaUVwNXhLVFk3dUFONUpqREtHZWRZSTl6cTdQWXBaQ19LQlVuMnpfeWR3bWFFWWhoc2lDenZHVFlsMVhOSjh1b0ZNS0dXeTNqa3lma0ZTR2xXWVB2VQ?oc=5"
-     },
-     {
-      "label": "Bosnia and Herzegovina–Iran",
-      "change": "Normal → Tense: Bosnia expels Iranian diplomats over suspected espionage",
-      "source": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNR2dzb1BxSlduSzVuQTJJUlhiS2oyT2VMUjNBck13SldVZVM2VU52ZXRrYzdzM2ZnSnVrclJKS2hsYmFmTGtMV25EcHl0bHhFbW9oVUZBU0VRSktSZ0Z1SkN0b19kOTBvcUkxYl9rZVZ2b09yZUFSRWkwZU94V0J6enBnNmlTY0JDdm52Mkx2QUJZbzFnbWM2M1k4T0Z0bXF5LUprZ0F6N1FieEJiWWpmdnl6bC1ndy1W?oc=5"
-     },
-     {
-      "label": "Algeria–France",
-      "change": "Note update: Algeria accuses France of economic warfare targeting exports",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQX2l5TFVlclBGSmtnVWRPOVl4eFJZTVRSbWhCRE15UkdSMDZiOGw0cXRueERRRmE0cGtRSThkSG1OVFBRd3BURTJUU19wN2FuR1luQ2djeWxKV3gyU3pRQVdRUk0tcWVjVHZnSTlOSFdiR01nS2E1aEZzcUVUeDJZNTZuWC1aRk1wazFmMjJScG82RnItTV8yRUg0OGkyZw?oc=5"
-     },
-     {
-      "label": "Houthi Red Sea campaign",
-      "change": "Updated description with Houthi threats to Red Sea ports and Pakistani troop deployment",
-      "source": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5rcGxkUE5RV3Z4RUpzU0xTdHh6enFydzRFLXB6MFlMaTlYbXFrZ1NfTFlqMXFUN3U4Wm1lWGhsbDQwNElKOWtPbTRXODBNV05yUnhPRnNIN2tpN2ZkeEVaaG12bE9oNVZ6RVE1QmxRX2tXaWpTMFpORGEwSQ?oc=5"
-     },
-     {
-      "label": "New Zealand",
-      "change": "Recorded general election producing hung parliament in Nov 2026",
-      "source": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hS2hSQVhtS1R4WUJycWJ3TzlHTl9HVm9oajlsbUVBNTJaaG5BTUctLUVvZC0tMTBCZUdiWmRQMDlqXzBlMVVibmZSU0NvSnl0Tk51ZDEtTmEtdjZHNFloS3pFMW1IanNHVUVn?oc=5"
-     },
-     {
-      "label": "Dominica",
-      "change": "Recorded general election scheduled for 16 Dec 2026",
-      "source": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVXVQVkR2M3Joc3J1c01TNkp3eFNzQ3p0M25ISVhsOVVERVFPd295U01lTzhWb3lVWXFzdFphbUZKUjVBV1JoMHNzQ3ZwNkdKYjlFSGdrZ244bGhIZUk0SXNCVHVDXzlMYjNlRlZneHFDTVNTbHFvNkNDMy1wRkJEZ2pMZmJsTnhnTFZSTnh0b1hiMmdIUGd0cE5aTm56YkxZRmZ5eERMWQ?oc=5"
-     },
-     {
-      "label": "Guinea-Bissau",
-      "change": "Recorded presidential election postponed to 2028",
-      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNel9ESDV1SEJPNk9kV3V5eHdVZW1RaENUS0VaRmVmM1NXMzlyZ0FRdnZOUGJRMm5Bdk94WV9CNzRRUVFIckhYTzZ6M3NzYmRzS3Y5V2NuYkF1cDZXMEItazgtSl8zd29vcmZoYUxCY1gwYkNQbUZFbmhqb0lURVJnalF0NEMzWmtJOGRkYU1faVN4dHZ5N25KVTJfQzllejBId2Vic0FEczdRY0k2cm00?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Cuba severs diplomatic relations with the United States following airstrikes on Havana, while Serbia elects Radomir Saicic as president."
+  "summary": "Updated notes on the Russia-Finland missile incursion and the India-Bangladesh border clashes over Sheikh Hasina, and logged Serbia's presidential election result."
  },
  "relations": {
   "DNK-USA": {
@@ -1892,9 +1837,9 @@
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Tensions rise and border security tightens along the frontier as ousted Prime Minister Sheikh Hasina prepares to return to Bangladesh.",
-   "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOM1psT0ZUQzJXYl9JRlBkZjJuWU5kbUNBU0g4cEtFdzIzSnNibDJ2QklBdGZZRXE3ZjR5VjhNTWluRF95REpmODBKQUNGYmRFSTduakNnZlMwRHo0U0JydzdRWGxQR1lJOUNVTy1obU80NzNPNENScFlkTjhPcGVQTzdVMndNZzc2ZnhVVUQ2X0pScHp2MERhZVNISVZhZGhHcUk3LTZiVEU3RUhiOXhaMUl3SlFJUkcyWElnR3o5SdIBwgFBVV95cUxPQ3N5bE11YWt0dzBjM1hILWdlM29CSkc5aE9wVXdGOFlZRjc1bjd2QW9yQ0hqVGVuUVpLOW9Pc25yMkNUbzhDN0t1WlVfXzdTZXVURDB6dmhMa1g2QmRXdnpkbUtWcHV1aVU2YVc1M2w0ZXlGQUppTlBaRnVwTndDaVdqc1YxV3YzODBXbE1GdUU1SlNJeGhiS25KSjRVX2V6b1FLQ2dxWjNCWEJFOU5DQ19La3RFaGxFZXZjaGZiT0VJUQ?oc=5"
+   "note": "Border tensions escalate after Bangladesh denies entry to ousted prime minister Sheikh Hasina, sparking clashes that killed seven.",
+   "updated": "2026-12-29",
+   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -3572,9 +3517,9 @@
    "a": "FIN",
    "b": "RUS",
    "s": "H",
-   "note": "Finland summons Russia's ambassador after shooting down a Russian Kh-101 cruise missile that violated its airspace.",
-   "updated": "2026-12-25",
-   "source": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOaWU1RXR6V3RXM1ZWU3V6UXJXTzRoQ2lacjFVaEZvMlN3dDRxc01lNnE4QkRvbVU4X3VDd0JSdFVqY0EtbzVNS2dFTE9GUnhDNjJseG1WYlVXSlE4YzJQdnFWbGlOS1lvSTlINWtYdnVzTks0dTROci12ZFVQR2RoUzU4WmhHTGdaNWxhNnZSNHVLMW9lUlJNVjQ3ZFlBb2xrbW82bGk1TE1LQzVCOUJnRGE1VDFUZmROTDFHZmpiUmhZRXhLbWluZ3pxNnFkSDd2Z1ZzSG51OA?oc=5"
+   "note": "Tensions persist as Vladimir Putin admits a Russian cruise missile entered Finnish airspace, blaming a technical malfunction.",
+   "updated": "2026-12-29",
+   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYUV3ckdLWXNyLWNoTmdDZDEzVTAySDVmQ0l5VldVRDh5dV85bTVSZXJuTDNfNjlBWGZwR1NnNlAzSTVHNW9ZQlZTZXZmUmpZWGo1NGQ1WnI0amstNnNpSWV5cjNPWmxVRjdEUHQxZ3pDWWdCVlZPOVQtdll4MU00TFc1dXVlTVh0RGt6WlBMZ2NSdUk?oc=5"
   },
   "JPN-SAU": {
    "a": "JPN",
@@ -5071,7 +5016,7 @@
   },
   "SRB": {
    "nextelec": "presidential 27 December 2026",
-   "updated": "2026-12-28",
+   "updated": "2026-12-29",
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmlmeVJiNzkzZnpfcVhYa3Y3cVBvXzd0U1ZpUkR4eTBxU2thdXJObHVkMmo4cGQyUHczUEROazViUDVFRjRUVlFkLTFUTDkzcEc1TVEwWHlpcXFaSnRJM2JuSE9oT0dGeVpSV2JMTHlDNk1LdHVhTlVNbXV6SlBBMHQtQnVTR0ItanlIbDl6UGpybEFvZHY4bGJPSkt2SDRl0gGgAUFVX3lxTE1nVGR5a0FRMmlYdVZIX2xlcVBJbWs1bW5IM2NuZFducXR0ZU1wYXdUbDc4U1lRZDZCXy16ZmRHdTZpU3gwd0ZCZGpfV01ZbWI2NTJXN2NiWVFWaEdValB3LXdPWUVCVTFodXh0dnM1dkh0MF9ydkpORXpnMEllb0FZYmEybEtfRmlUb0hwNGtUMllsbzYzNTJ5RkJmX0I4UUY?oc=5",
    "lastelec": "presidential, December 2026, Radomir Saicic"
   },

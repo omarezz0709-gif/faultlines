@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-28T20:46:24Z",
- "checked": 97,
+ "generated": "2026-12-29T00:24:38Z",
+ "checked": 109,
  "items": [
   {
    "where": "ticker",
    "lang": "fr",
-   "k": "https://www.france24.com/fr/vid%C3%A9o/20261228-cameroun-21-morts-et-plusieurs-bless%C3%A9s-dans-une-bousculade-lors-d-un-concert",
-   "t": "Cameroun : 21 morts et plusieurs blessés dans une bousculade lors d'un concert",
+   "k": "https://fr.euronews.com/video/2026/12/28/au-cameroun-le-bilan-de-la-bousculade-avant-le-concert-de-tiakola-atteint-21-morts",
+   "t": "Au Cameroun, le bilan de la bousculade avant le concert de Tiakola atteint 21 morts",
    "why": "off-topic word: concert"
   }
  ]
