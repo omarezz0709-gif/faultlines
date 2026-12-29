@@ -1,19 +1,12 @@
 {
- "generated": "2026-12-29T04:05:24Z",
- "checked": 91,
+ "generated": "2026-12-29T13:24:32Z",
+ "checked": 93,
  "items": [
-  {
-   "where": "videos",
-   "lang": "en",
-   "k": "W8PXnBh7ipc",
-   "t": "Sudan clashes with Ethiopia over RSF cross border attacks • FRANCE 24 English",
-   "why": "same story as: US strikes Cuba in a major escalation leading to a diplomatic rupture • FRANCE 24 English"
-  },
   {
    "where": "ticker",
    "lang": "fr",
-   "k": "https://fr.euronews.com/video/2026/12/28/au-cameroun-le-bilan-de-la-bousculade-avant-le-concert-de-tiakola-atteint-21-morts",
-   "t": "Au Cameroun, le bilan de la bousculade avant le concert de Tiakola atteint 21 morts",
+   "k": "https://www.france24.com/fr/vid%C3%A9o/20261229-cameroun-les-organisateurs-du-concert-de-tiakola-interpell%C3%A9s",
+   "t": "Cameroun : les organisateurs du concert de Tiakola interpellés",
    "why": "off-topic word: concert"
   }
  ]

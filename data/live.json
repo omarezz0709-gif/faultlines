@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-29T00:22:51Z",
+  "lastRun": "2026-12-29T13:24:12Z",
   "log": [
    {
     "date": "2026-12-29",
@@ -19,6 +19,21 @@
       "label": "Serbia",
       "change": "Election: Radomir Saicic wins presidential election",
       "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmlmeVJiNzkzZnpfcVhYa3Y3cVBvXzd0U1ZpUkR4eTBxU2thdXJObHVkMmo4cGQyUHczUEROazViUDVFRjRUVlFkLTFUTDkzcEc1TVEwWHlpcXFaSnRJM2JuSE9oT0dGeVpSV2JMTHlDNk1LdHVhTlVNbXV6SlBBMHQtQnVTR0ItanlIbDl6UGpybEFvZHY4bGJPSkt2SDRl0gGgAUFVX3lxTE1nVGR5a0FRMmlYdVZIX2xlcVBJbWs1bW5IM2NuZFducXR0ZU1wYXdUbDc4U1lRZDZCXy16ZmRHdTZpU3gwd0ZCZGpfV01ZbWI2NTJXN2NiWVFWaEdValB3LXdPWUVCVTFodXh0dnM1dkh0MF9ydkpORXpnMEllb0FZYmEybEtfRmlUb0hwNGtUMllsbzYzNTJ5RkJmX0I4UUY?oc=5"
+     },
+     {
+      "label": "India–Maldives",
+      "change": "Partner → Tense: Maldives President orders ministries to stop direct contact with the Indian High Commission",
+      "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb245bzkxZUx5UEZOSGJhN1FEREhpM0EtWV9KYW1fTnRkcl9LVTY0MU15czFzVDFPR3hvSHhocWxzV19hZmRmakNMYWd3MUdPb0F1aVluWnk3dXRXUUp3VElucG94dnVlRDh6d01SYTI0eXVmVnVzSzREeGJ3TlByYnBIN2xVX2dReUVIVURzSUlUNUJHNmpCV0VTUXYxOUljSnJuMjFNaGlYQjRjWkZ4djRoMUh6YmxPYk9hQ1BSZlJWeExabkJfSkRYRTVlSnJ1S1kyaG1nT19tSlNIM083OQ?oc=5"
+     },
+     {
+      "label": "Bangladesh–Türkiye",
+      "change": "Normal → Partner: Bangladesh signs deal to procure six attack helicopters from Türkiye",
+      "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeW5majEyRzRUUnNRS1hDTFlGTEVVQlZrZk9BZWs4eVlRN045bDRaOXRlSHJTdXN4Y0c5MEJ5c3FtQllBeTNrZ0ZBaXFPRDJ0dVdKQ2xTWXIxQWgxY285SWZveWZYRjJUWHg2cFJSdmRnWjZTV2VPY1RmUjlobGF5Sl9ZVl84c2NDc2NOVUVQcEtpOEZHTWVXb0N3UTQtNGIwanUyMExGRXVOWDVDbWR0dG5TdUFxRnJ1S01SMWdGX01YY1p2QjRzb0hVbFV3dnROVDZoYndzZnFqZw?oc=5"
+     },
+     {
+      "label": "Haiti–Ivory Coast",
+      "change": "Normal → Partner: Ivory Coast dispatches 750 troops to Haiti for a security mission",
+      "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVFhYTlHblY4Z1NjLTRwVVJWSWgtU3dNWFAtSUJ6NFg3MnFzMmpxX3BWSksyLVNuNFlWcV9NLWlCNEdkVHlrc3FHTFpyY2xGSl8zZ283SjZyOUc1cW9ONmgtOHB6ZlBHQWtEbjI5QUlpZW1uUFg4OWpoaDFGV1BHOHp0STNOajlERUQzMU9QeDFURk40ZTNjRg?oc=5"
      }
     ]
    },
@@ -1638,7 +1653,7 @@
     ]
    }
   ],
-  "summary": "Updated notes on the Russia-Finland missile incursion and the India-Bangladesh border clashes over Sheikh Hasina, and logged Serbia's presidential election result."
+  "summary": "Maldives restricts diplomatic contact with India, Bangladesh signs a helicopter defense deal with Türkiye, and Ivory Coast deploys troops to Haiti."
  },
  "relations": {
   "DNK-USA": {
@@ -2692,10 +2707,10 @@
   "IND-MDV": {
    "a": "IND",
    "b": "MDV",
-   "s": "F",
-   "note": "India extends a 30 billion rupee ($360 million) currency swap facility to the Maldives on concessional terms.",
-   "updated": "2026-10-17",
-   "source": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQT3ZvYmo4cEFidDY4RTBjWUhrMWxNbVVGMWk4eUxzblFaMUpVeEpQQU1BRWFTSVZuS2F6VFpLV0laekowWEI2ZHlieDNrZmtZZ0FhTHRKNzFHaXpCZXkxdTYyend6YnpIWE8zZDY4MVY4clZUaGkwQW9RczVoSjRSMG01Z2Rra0t4T3A0QnRTTWZ1V1ZURHRZMWlQckFIczJaajVScGJFMGRDNzhnWUM2Q2hKRUhHVm8zei1LZVJfWV8tbVd0aVE00gHHAUFVX3lxTFBPdm9iajhwQWJ0NjhFMGNZSGsxbE1tVUYxaTh5THNuUVoxSlV4SlBBTUFFYVNJVm5LYXpUWktXSVp6SjBYQjZkeWJ4M2tma1lnQWFMdEo3MUdpekJleTF1NjJ6d3piekhYTzNkNjgxVjhyVlRoaTBBb1FzNWhKNFIwbTVnZGtrS3hPcDRCdFNNZnVXVlREdFkxaVByQUhzMlpqNVJwYkUwZEM3OGdZQzZDaEpFSEdWbzN6LUtlUl9ZXy1tV3RpUTQ?oc=5"
+   "s": "T",
+   "note": "Tensions resurface as the Maldives orders government ministries to halt direct contact with the Indian High Commission.",
+   "updated": "2026-12-29",
+   "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb245bzkxZUx5UEZOSGJhN1FEREhpM0EtWV9KYW1fTnRkcl9LVTY0MU15czFzVDFPR3hvSHhocWxzV19hZmRmakNMYWd3MUdPb0F1aVluWnk3dXRXUUp3VElucG94dnVlRDh6d01SYTI0eXVmVnVzSzREeGJ3TlByYnBIN2xVX2dReUVIVURzSUlUNUJHNmpCV0VTUXYxOUljSnJuMjFNaGlYQjRjWkZ4djRoMUh6YmxPYk9hQ1BSZlJWeExabkJfSkRYRTVlSnJ1S1kyaG1nT19tSlNIM083OQ?oc=5"
   },
   "IRN-LBN": {
    "a": "IRN",
@@ -4352,6 +4367,22 @@
    "note": "Ties strain after the Dominican Republic, aided by the United States (US), intercepts and seizes a fuel tanker destined for Cuba.",
    "updated": "2026-12-27",
    "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mQklUT2ZaalAzVjhNWkN0WlhjeG1wcWVRbnlhcnpYcFJKcHo2SDI0WmFBaDd3QlVxbDBYaUI2ZjVUbkRndXUzZHZSMmhPb091M0s1VXd4V0s?oc=5"
+  },
+  "BGD-TUR": {
+   "a": "BGD",
+   "b": "TUR",
+   "s": "F",
+   "note": "Bangladesh and Türkiye strengthen defence ties as Dhaka signs a deal to procure six T-129 ATAK attack helicopters.",
+   "updated": "2026-12-29",
+   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeW5majEyRzRUUnNRS1hDTFlGTEVVQlZrZk9BZWs4eVlRN045bDRaOXRlSHJTdXN4Y0c5MEJ5c3FtQllBeTNrZ0ZBaXFPRDJ0dVdKQ2xTWXIxQWgxY285SWZveWZYRjJUWHg2cFJSdmRnWjZTV2VPY1RmUjlobGF5Sl9ZVl84c2NDc2NOVUVQcEtpOEZHTWVXb0N3UTQtNGIwanUyMExGRXVOWDVDbWR0dG5TdUFxRnJ1S01SMWdGX01YY1p2QjRzb0hVbFV3dnROVDZoYndzZnFqZw?oc=5"
+  },
+  "CIV-HTI": {
+   "a": "CIV",
+   "b": "HTI",
+   "s": "F",
+   "note": "Ivory Coast deploys 750 troops to Haiti as part of an international security support mission.",
+   "updated": "2026-12-29",
+   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVFhYTlHblY4Z1NjLTRwVVJWSWgtU3dNWFAtSUJ6NFg3MnFzMmpxX3BWSksyLVNuNFlWcV9NLWlCNEdkVHlrc3FHTFpyY2xGSl8zZ283SjZyOUc1cW9ONmgtOHB6ZlBHQWtEbjI5QUlpZW1uUFg4OWpoaDFGV1BHOHp0STNOajlERUQzMU9QeDFURk40ZTNjRg?oc=5"
   }
  },
  "threads": {
@@ -5010,9 +5041,9 @@
    "lastelec": "presidential, November 2026, Iliana Iotova"
   },
   "SSD": {
-   "nextelec": "presidential, 11 February 2027",
-   "updated": "2026-12-28",
-   "source": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWllyMkhqMWlNZG9lZHpIWWMzV3hOV2lLSUhjNDZpb0h5Y0NoNkE3Q0x0eEFZdHdqbk1YOU5QVjA0aFgwZl9TWTU3TlNtYUM5bVYxY1FCTWRaMlgwbms2ekJlbTQxc3pXZnBtdVFZMjBEZHo5akwwdnU5MFd5T0w1VkdVNG40TmpMNmY1ZDZhT3NjTTZxT0l5THFoVUZQVW9QWUZUYlp6Wmt1MU9OQUZ2RU5Zb192aTI1UW1Vd2FNN2RKLUYw?oc=5"
+   "nextelec": "general election, 2026",
+   "updated": "2026-12-29",
+   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcXJpRWF5WWV5dHVPYjdxR2VWMlVVYVNHRlFfSFlCdG5zR28xbGgyOGhwaHdhWF80MmN1MlI0Tm9nUmRGaDhVMWlWd3ZjT3NuaThicG9ybzhIZS1oZmNURElwcU9ONjdUcjNMM01PWDB3MVBTelo3cmpsUGtmQjl1YnU2UDhkdHNKNm9YWU1rbXVzdUVFOE5pTHpCYTREMEIwY0FCVkpLVWhYbjFBNXRzSEFYV3hFcUFWLW9MQ04yU23SAcYBQVVfeXFMTzZpSE5JYVBxMWFPS3Y4ejBYbjRWWDJianllVFZlOUlPazAzZldDRnFXcTdybjBWUTVmNE5xTS1tVjRiNE10MmhpQUhrZ0dCTEZwdGF4TEhQZF9WTVBmaHFNS3Azbm4xQ1BSMThNUnFBZGhoSjcwYjd4Q24tTzFDQ2RYN3RzcGR3dmc0YXYwR3p3S1BWQ3VnN1U2aDFQMFQwbEZZdTM1YjNYcUZKcFZhQ1pCNnlsbzd3LTlPa3Q1MXFFaUFxejJB?oc=5"
   },
   "SRB": {
    "nextelec": "presidential 27 December 2026",
