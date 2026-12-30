@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-30T12:39:16Z",
+  "lastRun": "2026-12-30T17:34:30Z",
   "log": [
    {
     "date": "2026-12-30",
@@ -29,6 +29,31 @@
       "label": "Kyrgyzstan–Russia",
       "change": "Note updated: Sanctions evasion crackdown",
       "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SDM4U0daXzhHQjhvb3A0bVVkOTRqc09qRjNaS1pvOGREdkNRc0VtZ1NVVUlRQ1AxMXVTNEc0Y01ac3QtNnp2b2x2ZHFRTmtxTlo1b2s3TmQyaVpaOGVUWXVLZUfSAXBBVV95cUxNdThLVUp6RFh4ZW9iZUZOVmdLVWhCVE5QamNPV3ZPZTJpTTRCUFQ0SjZVTzdVS1haRnNWdnBndGU2Z0JtMUxsZk9Qc0UzSTFrSzJ4YXp4LUVjU3lnUEpVeHRZa3FWRGlpQzlYLUxOcXp5?oc=5"
+     },
+     {
+      "label": "India–Maldives",
+      "change": "Normal → Tense: note updated after Indian border officials deny entry to Maldivian presidential aide",
+      "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVFBOdms2M3RjdUpMYlpoOUhBSUNUX1NDM2ZLb0J3NE5RdjZ2V1RKVUxJSFZxMXpsWkJEM3VreTNYUWFnVDJCWG5rVEd6Z2U2N3cxSlVrbTBLSmdzS0wzeThkeksxbXh3RUU5TFBwSzhlMGlIbDluaWFwbk8zNXRDaUZ1MkgxdnZSRTgtUkZ3MFV3UTF6LUtRdEpxY0JaV3haWElZRVFEeUM3ZmJ6dDY3QkkycVR2LXpyMlU3ZElIR0VlSlNtRFNtd2MyQjhIbzc1aWFvdkZTRi1sbVnSAeABQVVfeXFMT0t4bERmSGgwR3pvZWdiYU1ZQ0k3QWt5Tm5MZUV6c1pOQUM0SHJNYWktdUhVNjhCZ2I4MXZHUldGMlp4VUNybTVOVVpPLWxuMy1HZlZDWEZyR3h6VVNTSy1oNEZyTUY5SUktZHZPWDd4QjZVMUN3WDUyZ0FWMm5QeFBjdWNpYUo2NU9IUk5MOEo1aWMwZjBMTTEyQlhYVlhhQzZKMjllbmpfeko1d3ltTnFjdUZBbnZxcUNrYjZLRXVnNW5Nc25OOG9uQmtqSG1YNVdUN3hOUzhhdGZqLXk2V2w?oc=5"
+     },
+     {
+      "label": "Panama–United States",
+      "change": "Normal: note updated as Mulino disputes Trump comments over the Panama Canal",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3hna3ZQOS1kbjVCS1JqWGZFNkFMVmFkblR0QnQ3c2J6d193SHFPeVZic1VEQkh6Z3d2VjZwWWxualBwSVFIRWNVb1dPNWZIakQ3di1CU2l5MVNtVEYzMDRIYkZRNGhEaDJDM21fWVp0S2NfeW9hREowZGl1bGQ4Z2pxREtpd3BaejRzZtIBkgFBVV95cUxNVm1kOU1xdHJZOVVPakxWdVJic2FoMzBpeV95VlI5UUFKd3pkamJuTWQzU1dJWjhJNFFNd0NxWDNDaU84M05SWWg0VDN6SHM4ekVGNzN6Y1dyWlBJRFlwVWxGeFlrcGQzcnQ5M0g5NGtvNktfUWRXcll3Xy1ydGZReFBLZnMxMDVnWURRVlh0eHV1dw?oc=5"
+     },
+     {
+      "label": "Kosovo–Serbia",
+      "change": "Hostile: note updated after Serbian president-elect asserts territorial claims over Kosovo",
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWZpN0xJQjlKZGVCQV9icUk2TWEzQlRENXFQeTA1a21XMEsyakpGbmF3T09XeGxLaFlReDI2X3RZWXNRQ2hkbk80NjVNRkVkdlhLaDVZaE9RSXd6UTJCRkIxMjJWU2pVRk1NZ3pubTBfOEZmbEZFeWptX1BSTkxjczJvT1lnOW9nRlQtTktBbw?oc=5"
+     },
+     {
+      "label": "Eastern DR Congo",
+      "change": "Status updated: rebels advance towards Uvira and capture territory in Masisi",
+      "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT04wYjZLaG9LT2RWTlhzbGRPY3RlM09xNWIwdnd1WlBIS0h2ZDRhRUhhMmlOel85dFJKdktGLWNCY3RvQ3puMmRBNE5OdWlMUFl4MHJtX3c3d0NLQUZUVjB5bjgyTEJqNm1ZTXJhM18wb0pJb01sZjhZNllXSG4tYi0wdkNmbW9yOEtEZw?oc=5"
+     },
+     {
+      "label": "Serbia",
+      "change": "Radomir Saičić elected president ending the Vučić era",
+      "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUElGbzNmQVVhZk52ZkZpU3lLZXNxOS00S05vRXpibHdZZXBEZ1gwV0pza3VaVkhTSVBUSE5oaTlYMk5qYWo1SVBtbk1wQ0tTTnowcEtTNncyRHJ0akRfVGh1QjhhTG1yQklENUxlbk9mWFhrMjhnM2tGN0hyYWU1ejRRVFdvcGd3T3pxUHdoY1BmN24yOUNSVnpXQzEwWDduaFA5eU1tcG1aMUl4SVVidjBtTW0wZ2I3N1lCc2xkdTktQkhmd1E?oc=5"
      }
     ]
    },
@@ -1643,7 +1668,7 @@
     ]
    }
   ],
-  "summary": "US-Cuba tensions dominate as Washington convenes regional allies, while Sudan-Ethiopia border clashes escalate and Turkey removes Russian S-400s."
+  "summary": "Updated relations for India–Maldives, Panama–US, and Serbia–Kosovo amid diplomatic disputes, refreshed Eastern DR Congo flashpoint status, and recorded Serbia's presidential election."
  },
  "relations": {
   "DNK-USA": {
@@ -2698,9 +2723,9 @@
    "a": "IND",
    "b": "MDV",
    "s": "T",
-   "note": "Tensions resurface as the Maldives orders government ministries to halt direct contact with the Indian High Commission.",
-   "updated": "2026-12-29",
-   "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNb245bzkxZUx5UEZOSGJhN1FEREhpM0EtWV9KYW1fTnRkcl9LVTY0MU15czFzVDFPR3hvSHhocWxzV19hZmRmakNMYWd3MUdPb0F1aVluWnk3dXRXUUp3VElucG94dnVlRDh6d01SYTI0eXVmVnVzSzREeGJ3TlByYnBIN2xVX2dReUVIVURzSUlUNUJHNmpCV0VTUXYxOUljSnJuMjFNaGlYQjRjWkZ4djRoMUh6YmxPYk9hQ1BSZlJWeExabkJfSkRYRTVlSnJ1S1kyaG1nT19tSlNIM083OQ?oc=5"
+   "note": "Ties face fresh strain after India denies entry to a senior aide of President Mohamed Muizzu amid restrictions on diplomatic contact.",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVFBOdms2M3RjdUpMYlpoOUhBSUNUX1NDM2ZLb0J3NE5RdjZ2V1RKVUxJSFZxMXpsWkJEM3VreTNYUWFnVDJCWG5rVEd6Z2U2N3cxSlVrbTBLSmdzS0wzeThkeksxbXh3RUU5TFBwSzhlMGlIbDluaWFwbk8zNXRDaUZ1MkgxdnZSRTgtUkZ3MFV3UTF6LUtRdEpxY0JaV3haWElZRVFEeUM3ZmJ6dDY3QkkycVR2LXpyMlU3ZElIR0VlSlNtRFNtd2MyQjhIbzc1aWFvdkZTRi1sbVnSAeABQVVfeXFMT0t4bERmSGgwR3pvZWdiYU1ZQ0k3QWt5Tm5MZUV6c1pOQUM0SHJNYWktdUhVNjhCZ2I4MXZHUldGMlp4VUNybTVOVVpPLWxuMy1HZlZDWEZyR3h6VVNTSy1oNEZyTUY5SUktZHZPWDd4QjZVMUN3WDUyZ0FWMm5QeFBjdWNpYUo2NU9IUk5MOEo1aWMwZjBMTTEyQlhYVlhhQzZKMjllbmpfeko1d3ltTnFjdUZBbnZxcUNrYjZLRXVnNW5Nc25OOG9uQmtqSG1YNVdUN3hOUzhhdGZqLXk2V2w?oc=5"
   },
   "IRN-LBN": {
    "a": "IRN",
@@ -3202,9 +3227,9 @@
    "a": "SRB",
    "b": "XKX",
    "s": "H",
-   "note": "Tensions persist as the Student List movement prepares to form a new government in Belgrade.",
-   "updated": "2026-11-06",
-   "source": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcjNNNlIzY0ctRUxfV3hoVDBHYkUyUkFGU3hUWVc3MWpjOVRkNkpZSHVTZU9mMjFpcEsyeEtBVWotZ1ZNbUN6eEFCalJGYVVPOFd1cHQ3NmZrUWFzcFRGZ2pDNTVlVE1ZN1k2OVlfZER0dXZ0RkRvRzFaQ2I2YU1hRENpcTBOaFlDVDl6THMtakJIVzJkUEMwUjRUSk5LQldyQXBCaXpqRGtFZUlna2hTa1YxS05Qa0NNLWdkdnJLOFlnLTZKN2xYekNwRWlvdHVDdXR2ZHpiWjZ5dw?oc=5"
+   "note": "Tensions persist as Serbia's president-elect Radomir Saičić asserts historical claims over Kosovo, drawing rebuke from Pristina.",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUWZpN0xJQjlKZGVCQV9icUk2TWEzQlRENXFQeTA1a21XMEsyakpGbmF3T09XeGxLaFlReDI2X3RZWXNRQ2hkbk80NjVNRkVkdlhLaDVZaE9RSXd6UTJCRkIxMjJWU2pVRk1NZ3pubTBfOEZmbEZFeWptX1BSTkxjczJvT1lnOW9nRlQtTktBbw?oc=5"
   },
   "PRY-TWN": {
    "a": "PRY",
@@ -4381,6 +4406,14 @@
    "note": "Kyrgyzstan liquidates nearly 100 companies suspected of circumventing international sanctions against Russia to mitigate economic risk.",
    "updated": "2026-12-30",
    "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SDM4U0daXzhHQjhvb3A0bVVkOTRqc09qRjNaS1pvOGREdkNRc0VtZ1NVVUlRQ1AxMXVTNEc0Y01ac3QtNnp2b2x2ZHFRTmtxTlo1b2s3TmQyaVpaOGVUWXVLZUfSAXBBVV95cUxNdThLVUp6RFh4ZW9iZUZOVmdLVWhCVE5QamNPV3ZPZTJpTTRCUFQ0SjZVTzdVS1haRnNWdnBndGU2Z0JtMUxsZk9Qc0UzSTFrSzJ4YXp4LUVjU3lnUEpVeHRZa3FWRGlpQzlYLUxOcXp5?oc=5"
+  },
+  "PAN-USA": {
+   "a": "PAN",
+   "b": "USA",
+   "s": "N",
+   "note": "President José Raúl Mulino rejects US (United States) President Donald Trump's rhetoric regarding the Panama Canal during regional talks.",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3hna3ZQOS1kbjVCS1JqWGZFNkFMVmFkblR0QnQ3c2J6d193SHFPeVZic1VEQkh6Z3d2VjZwWWxualBwSVFIRWNVb1dPNWZIakQ3di1CU2l5MVNtVEYzMDRIYkZRNGhEaDJDM21fWVp0S2NfeW9hREowZGl1bGQ4Z2pxREtpd3BaejRzZtIBkgFBVV95cUxNVm1kOU1xdHJZOVVPakxWdVJic2FoMzBpeV95VlI5UUFKd3pkamJuTWQzU1dJWjhJNFFNd0NxWDNDaU84M05SWWg0VDN6SHM4ekVGNzN6Y1dyWlBJRFlwVWxGeFlrcGQzcnQ5M0g5NGtvNktfUWRXcll3Xy1ydGZReFBLZnMxMDVnWURRVlh0eHV1dw?oc=5"
   }
  },
  "threads": {
@@ -4812,10 +4845,10 @@
   },
   "eastern-dr-congo": {
    "n": "Eastern DR Congo",
-   "s": "Rebels capture Sange in South Kivu",
-   "d": "Rebel forces capture the town of Sange in eastern Democratic Republic of the Congo (DRC) and advance toward Uvira, heightening insecurity.",
-   "updated": "2026-12-21",
-   "source": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5NSi1QVi1fV184eVlYbE91UV82eGxpcjdqYkdwaFhmeFBicWVvSWVZaDJrZTVSNUNQcW5KWUxpUm5aY095c0RRMkVzQm14Z0NzaUJhd0FXbjg4bUxHNUJxeGZHS0pnWXZTT0E?oc=5",
+   "s": "Rebels advance towards Uvira",
+   "d": "Rebels push towards Uvira and capture settlements in Masisi as Burundi reports willingness for talks amid eastern DRC (Democratic Republic of the Congo) conflict.",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT04wYjZLaG9LT2RWTlhzbGRPY3RlM09xNWIwdnd1WlBIS0h2ZDRhRUhhMmlOel85dFJKdktGLWNCY3RvQ3puMmRBNE5OdWlMUFl4MHJtX3c3d0NLQUZUVjB5bjgyTEJqNm1ZTXJhM18wb0pJb01sZjhZNllXSG4tYi0wdkNmbW9yOEtEZw?oc=5",
    "t": "flash",
    "lat": -1.68,
    "lng": 29.22,
@@ -5046,8 +5079,8 @@
   "SRB": {
    "nextelec": "presidential 27 December 2026",
    "updated": "2026-12-30",
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRlNYTkhrUHRTLWlHQlVWTnlUckgyNGVMam1HOWlESy00cFJfLTBVa0pDSzdwcXA4Wk9Yc2l6c0JXOHIwU1pjZUxzUmlzel9RRHUwbEc0Y2pScEJMWTJ0TjhrckctQkp3dUJZc1p6eG5MR0F6Wlp4WWcwVGV6Z05nRXlsdjlzVVdJSDg0RHhuVzFnVHJWRzRuWEcxTkRySFlCdG1JU1o4dVVIN1dranQyT00zMA?oc=5",
-   "lastelec": "presidential, Dec 2026, Radomir Saičić (non-partisan)"
+   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUElGbzNmQVVhZk52ZkZpU3lLZXNxOS00S05vRXpibHdZZXBEZ1gwV0pza3VaVkhTSVBUSE5oaTlYMk5qYWo1SVBtbk1wQ0tTTnowcEtTNncyRHJ0akRfVGh1QjhhTG1yQklENUxlbk9mWFhrMjhnM2tGN0hyYWU1ejRRVFdvcGd3T3pxUHdoY1BmN24yOUNSVnpXQzEwWDduaFA5eU1tcG1aMUl4SVVidjBtTW0wZ2I3N1lCc2xkdTktQkhmd1E?oc=5",
+   "lastelec": "presidential, December 2026, Radomir Saičić"
   },
   "CHE": {
    "lastelec": "referendum, Sep 2026, rejected stricter neutrality",
