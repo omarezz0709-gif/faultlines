@@ -1,13 +1,5 @@
 {
- "generated": "2026-12-29T22:00:56Z",
- "checked": 107,
- "items": [
-  {
-   "where": "ticker",
-   "lang": "fr",
-   "k": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261229-bousculade-au-concert-de-tiakola-le-cameroun-sous-le-choc-les-familles-en-deuil",
-   "t": "Bousculade au concert de Tiakola : le Cameroun sous le choc, les familles en deuil",
-   "why": "off-topic word: concert"
-  }
- ]
+ "generated": "2026-12-30T12:44:54Z",
+ "checked": 103,
+ "items": []
 }

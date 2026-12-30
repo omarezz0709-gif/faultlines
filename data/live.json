@@ -1,7 +1,37 @@
 {
  "meta": {
-  "lastRun": "2026-12-29T21:57:25Z",
+  "lastRun": "2026-12-30T12:39:16Z",
   "log": [
+   {
+    "date": "2026-12-30",
+    "items": [
+     {
+      "label": "Sudan–Ethiopia",
+      "change": "Note updated: Gedaref offensive",
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEdVX1QycEdYbk5oSVVKSkxlbkZnd2txcGhDTXRjMklXdnF4Y2MxV2VFejJWVENoUVhhT2RlSEN1MEl5LU8xeUs2cHV1MWFUWjJldERZSXBBQjJsb1d0TnkzdjBYWlNhTVV4dU1XRlFobnpnZnd5MkdkQWF1b05Ya1JOSFBONUduUEhIeC1DZ29KNXI4VXZrLXEtNmVQcVJsa1FSYXdaQnh4N0VfUTRUaV84eGJwT3drVDdxS3ZYN1Q4OHV0M3hMYQ?oc=5"
+     },
+     {
+      "label": "Turkey–USA",
+      "change": "Note updated: S-400 removal",
+      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQnlfb00ta0xTU0dkYVJUZmM5OXBDNVprRFJRcC1sb19qZ2NnZ2JtMzN3QVgtbHlUODIwLUpBMDdsY1NIN0pqY1p0QzFDNFpCU3lhSjRfT19ncHFfeUdEbHdjXzNHLXRoTUVsTzIxTEVwZlhzMDd3WTRHX0ZPaDY3dG12b1lVMVJudHJRYXd5a2EyZUF0RWhVUmdKbXVlLWFGYkVIVlh6LXRMVkwzSmlXREIzTldvaDNXbWw2VlRYR21URThTV0xLN3dtUEc0YU3SAdQBQVVfeXFMUGttR1ZES0VPbU5TTXI3S01oaGgwLW5kQ2Fpa1lpOUFWY01McTRTT2Z5bzZvNURCYjZCOGdIblZnTVdCMlJpb2RXd3hfUzFVckZlRXlwY00tSEJIdUQ1NEhUcllEVkItVGJQZUpuVXRmbmp6Q1BvNUQxR1RyVGhpSXhJNU8wS1RPSHN1c3d4MVA0OGxYbG9OVUFrVkxCOWp1T3lJM25LQXp3QWE3cDJaOUFiWjdWbHgyS3Y2MXUwMmtnRXJVMzRXS3lfalJoOG1OMkNFdmU?oc=5"
+     },
+     {
+      "label": "Cuba–USA",
+      "change": "Note updated: Shield of the Americas summit",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMTlKRmZPczltUFdscUhGOG8tT3V4QnpvWEFJblJNb3lxa2x0ZnBwN2xXZXNuM2MyVEVyU0FjanBlX3JvS0prWmx3ZjNKUmZJY05lVkJlVnFaQlZjVkxuQnkxTUdscWJSbEF2QXZidE1FdGs1cWIzckRyVXZaVUZvMVVfX2tNcTBQMGZmQS1ZRTF6ZVd1V2FoZ2oyNmRPWlFmdFc0?oc=5"
+     },
+     {
+      "label": "Israel–Syria",
+      "change": "Note updated: IDF entry into Tal Krum",
+      "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdTVhZ3I2TjF5QkhKZkZMMEU5ejU0bXRjeFZuTjJvMm5vQzM1a2NBNVkxNkFlQ2pmbnNta3h0YVJUR3pvdV9LRUZNTWtHbFVBenNUSk1xQTAxM3pucHhWY0pfd1dWXzBENUNFSVZTdnRSMWZTSkFLYjcteURsbnkxSVlXbjJWVFByVmpfRXRvaDl1NHB3bFhtMkgwaUI2c0xJbHNQLWY2dkRKUVAtQ29BQkVNNEZ6UWRRYmVRcFp5VVlPbTQtdF9zYlU2OVMzQmJPcC1QZQ?oc=5"
+     },
+     {
+      "label": "Kyrgyzstan–Russia",
+      "change": "Note updated: Sanctions evasion crackdown",
+      "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SDM4U0daXzhHQjhvb3A0bVVkOTRqc09qRjNaS1pvOGREdkNRc0VtZ1NVVUlRQ1AxMXVTNEc0Y01ac3QtNnp2b2x2ZHFRTmtxTlo1b2s3TmQyaVpaOGVUWXVLZUfSAXBBVV95cUxNdThLVUp6RFh4ZW9iZUZOVmdLVWhCVE5QamNPV3ZPZTJpTTRCUFQ0SjZVTzdVS1haRnNWdnBndGU2Z0JtMUxsZk9Qc0UzSTFrSzJ4YXp4LUVjU3lnUEpVeHRZa3FWRGlpQzlYLUxOcXp5?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-29",
     "items": [
@@ -1611,59 +1641,9 @@
       "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tc3VZTjY4VFZQd1hTWkF0MzI3SzZzT0lCbER5TGZlVDYxb09sbWd0LWZmT3daSEowNW5KdFZMQXFQbEh2OWU0Z2QwOUF1MmF6blUwSlp1LU0zY1FiTlhISXB2SWcwVXltMjZxcHBmdmk4OFp2QUtWVjlsSzNiQQ?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-11-30",
-    "items": [
-     {
-      "label": "Pakistan–Saudi Arabia",
-      "change": "Alliance refreshed: Pakistan deploys troops under Makkah pact amid Houthi attacks",
-      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONzhaZm41a1FEeEVSdHhfX2RDenNET2RiSHJsS01KMXJyTThYTWJ6NktrQWY2VENqTnFZVklqX2N3VUhRMF9PbklZTkpiZ0JLUkdFazRmclp1RjN3czdIazZDalhncEE1dUFjQzZpajlDb2lJdkUwd3Y1S3BlRUx4UmxmRmVGRjR0WDh6RktCRlpIdTZoZVhUWklRLTc0SF9XVVI4QjlMdXpYZFpwek9BOVZrbi1JNGlwQnhwVlpoenhSVWJjcUVCQk9zSQ?oc=5"
-     },
-     {
-      "label": "Myanmar–Thailand",
-      "change": "Normal refreshed: Thailand bans chemical exports over rare earth mine river pollution",
-      "source": "https://news.google.com/rss/articles/CBMifEFVX3lxTE40V2FJSTRCUjFwWlBGNGxRMzVNeS1GX3p2bTdOZThUTW5sZXN1Wm9Hd01HY3h2cElqTHhzckEtX1QzNkZEYmtDU2tJNEdFdl9YSzEwN0IyYTM5WjRDNVoxem56RmdQcnl3S3pneDFlNFNXZ3JnanRUN2ZMSkQ?oc=5"
-     },
-     {
-      "label": "Bangladesh–Pakistan",
-      "change": "Partner refreshed: Five-year trade agreement signed for essential goods",
-      "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNk9zU25vRTlEeU5vY1NXUm9qazhzclB0azQ0UHJYVFUtNHVSNEgyTEFtX0ZmWkxYN3VYWlVvV0VyM1lTdWdWTU5GOFE0NWZMMFdLeXF5c2RIYlVPQTZwcjVxdE14dFBMblYzaHZlNHdPMGxMMXo1Z2VjZmQ5R0FDOERHWmlmcU1LOGpzaEFxOWtXSnRWcS1icUJEdEJnUklTaUlIZ0Yta19ia3R2eHZwTVJmUQ?oc=5"
-     },
-     {
-      "label": "New Zealand",
-      "change": "Election recorded: Parliamentary election results in deadlock",
-      "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQWcxNjM3Z1ExTUNsbFctY1Fuemstb1MxUERDUlZpWUE2RlE1RUtNTFRlU3Jib2RTeUNSclE0NnJWX19nOFdzT2FpMGFQX2ExTmVfNlhya18zLWRSQURvYUkwQVZ2cW9SWldYVW53Zy10dlB4elZXRVRBMnJKclJJd3Z1NDVNMnZiSi0zc3BTM2dWVThiYlpjMG1jYw?oc=5"
-     },
-     {
-      "label": "Estonia–Russia",
-      "change": "Normal → Hostile: Border closure over sabotage allegations",
-      "source": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcV9WSTh5MFQ0WUVSUWo3Zk5rN2ZSc1BRRUJDN1hqNUIzZ1ZPeW1ISUlYUTNrV19teEVyX3BDcGVpbFN1VE9KaDZKdTRoaldKMkI2b21vanNRSk1mcUhrOUpqcHpGR1p2Z0VGZ09mSHFBYW1Kd0hrc3p5a1FVX0ZnQXg5bVpISmMwMk9ldjJ5QTduYUQ1RlFwRUF5eWFfVDZvVnc?oc=5"
-     },
-     {
-      "label": "Papua New Guinea–Taiwan",
-      "change": "Tense → Removed: PNG closes Taiwan representative office under Chinese pressure",
-      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBMWlMWVVJS193akhyV1VZZ3dCUFA0ZjhEcEFUNWczY0VzRTQ2TzhOcFVqUFdQRVBNVFFia1N4T2JQODZXazA2T191UjlNQ21Rb3BUQzA5aF84ZDJHS2ZfVHlGQ3VLdHgtZHdPOGRJNF9GVHNFbTctVg?oc=5"
-     },
-     {
-      "label": "China–Niger",
-      "change": "Normal → Tense: Niger revokes CNPC oilfield rights",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbERvWXNXU1pybXFKTm5NbDYtVEFCOVlPcUg4XzFhWUlHRGw5clM3eDZ2eDFvYmZjLXN5elhVSFc0Y1EtYWt3eTUxSEUxS3Q2Z0RFUjI2WUpJMjA2SkN3bUdPcHA5SkdpSWN2NEpkdGxycERBR1pHNjEySDQyS2dxelBYdHlzRUhwZFlrRk1tbVBpREtfNkxhZ2loOGtVUWsxQ2t2TnMwZkpFVWZLaDE2a1N1RHMzWENGY0FrekpVbmpMdw?oc=5"
-     },
-     {
-      "label": "Armenia–Russia",
-      "change": "Tense: Pashinyan states Russian military base is no longer needed",
-      "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGQxUW5hX1FUQ3h5UkZuNFZJcmFUSXFTLWlvZE5tcmRudzMwVEJjTTRBenFQbTl3THRPU3VIdkEwc2VKVUo4OFpqamNydlVJVXM5c0hzUV9pOC1ualNuM05ram5BaEFSZGRtVlMxSXBUMXN5VXdHa1B5NUh0QkxFa2lhaTc0TURsbEpzV0FGVUd0dmtNWUs4MEU3NzVKT1dwZUJ3bGZFbmpCSTlqWG04ZkJ3OGY0b3l0eEFDWXdKMFo?oc=5"
-     },
-     {
-      "label": "Spain",
-      "change": "General election: Conservative People's Party wins vote as Sánchez concedes defeat",
-      "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUFZJT0ExX0FLbENDQk1rWWl0aVNBdV9zak82RzdlSGRzU1RmN3F2eHJRUDJwcEw5WE1seF84VXQyRDZkRVpWazVvR2pBckk3eHZ5YkdjeXQwWTl1VTdCRThVX05BTmtDNWtZUE0xSGl1STR0cjRhTDRNWHh3dUYyb2VJNXlhQjVEckU0eE4tTERYZlA2dXh0d2pmNU5ZWWQxaFZvdDVqTHpxS1g3c2VTNHduMWpwdFNhTE5ESDdRd3dQNEdnaFZPSnNqOGRwNmt1Y1BOQmxFVXFnWm5sMXNYRGt0NF95RWhqby1OeTlHX3R2VEw2dGhPOA?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Spain's king nominates Alberto Núñez Feijóo for prime minister after far-right backing, while international reactions mount following US strikes on Cuba."
+  "summary": "US-Cuba tensions dominate as Washington convenes regional allies, while Sudan-Ethiopia border clashes escalate and Turkey removes Russian S-400s."
  },
  "relations": {
   "DNK-USA": {
@@ -1918,9 +1898,9 @@
    "a": "ETH",
    "b": "SDN",
    "s": "H",
-   "note": "Sudan recalls its envoy, closes border crossings, and declares Ethiopia an aggressor state over Rapid Support Forces (RSF) attacks.",
-   "updated": "2026-12-28",
-   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS3dkNlBwOGxXdkJGSGRVWEpGTGd6QUpGU1VfWFJYSzFaWEJQSnpRZEpSU3NhNnBaVExnaUZzSGpUc1gta1pYY0FTYVBEQk5iLTZoaGpkbUh4b1ZrcF95amdEUEVybHFXV2xLNzI0Z1lYR09DWk5vVGNxZjZpSGNGLQ?oc=5"
+   "note": "Sudan declares Ethiopia an aggressor state after RSF (Rapid Support Forces) launch an offensive from Ethiopian territory into Gedaref.",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEdVX1QycEdYbk5oSVVKSkxlbkZnd2txcGhDTXRjMklXdnF4Y2MxV2VFejJWVENoUVhhT2RlSEN1MEl5LU8xeUs2cHV1MWFUWjJldERZSXBBQjJsb1d0TnkzdjBYWlNhTVV4dU1XRlFobnpnZnd5MkdkQWF1b05Ya1JOSFBONUduUEhIeC1DZ29KNXI4VXZrLXEtNmVQcVJsa1FSYXdaQnh4N0VfUTRUaV84eGJwT3drVDdxS3ZYN1Q4OHV0M3hMYQ?oc=5"
   },
   "ARE-ISR": {
    "a": "ARE",
@@ -2046,9 +2026,9 @@
    "a": "CUB",
    "b": "USA",
    "s": "W",
-   "note": "Cuba severs diplomatic ties and faces ongoing tensions with the United States after US military airstrikes hit Havana.",
-   "updated": "2026-12-29",
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWEViOVppaGxZeDRmbnBvMW9NNWhYTmNUdmw3OEpkdlV0c3MtLUYyQlR6Y1VSMEI2S1RIWmQyRVZPR0tnaXRCSUtKZnowUWU5clVqTXBTNnlSR21rMkQ5S2ZVSzNfTnRRQkJHWkdWS2VlRHduRTdBNW1hNlluSFNaVnlWUW1DX21LOUUzU0VNUWZ6TEFjV1E?oc=5"
+   "note": "Cuba severs ties after US strikes; Washington hosts the Shield of the Americas summit as allies split over the legality of the attack.",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMTlKRmZPczltUFdscUhGOG8tT3V4QnpvWEFJblJNb3lxa2x0ZnBwN2xXZXNuM2MyVEVyU0FjanBlX3JvS0prWmx3ZjNKUmZJY05lVkJlVnFaQlZjVkxuQnkxTUdscWJSbEF2QXZidE1FdGs1cWIzckRyVXZaVUZvMVVfX2tNcTBQMGZmQS1ZRTF6ZVd1V2FoZ2oyNmRPWlFmdFc0?oc=5"
   },
   "BDI-USA": {
    "a": "BDI",
@@ -2406,9 +2386,9 @@
    "a": "ISR",
    "b": "SYR",
    "s": "T",
-   "note": "Israel agrees to dialogue with Syria following talks between Prime Minister Gadi Eisenkot and United States (US) President Donald Trump.",
-   "updated": "2026-12-23",
-   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUlJaMlFIRmFXczNDcGpRUGY5Z2dHdHJNZkEzZFpTOGVaNlE3VGlIbVFzbjlFNGJOeXFiSUdFelg1WkxyYjRETUptUG9jY3ZhMEpvb3gxc0FPUlBqWWo5SVBhaFFsNlhERkVnSk1IM2F5cEUwb2FDcHRYNUdvc1ZnZF9GNHBOdEtkWGdCb09QRmh3TTZ3bnBpMzctUDZBN3lJRlRBMXM2QkZ4RVl6Q3ljaQ?oc=5"
+   "note": "Tensions persist as IDF (Israel Defense Forces) units enter Tal Krum in Syria while the US (United States) prepares to join security talks.",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdTVhZ3I2TjF5QkhKZkZMMEU5ejU0bXRjeFZuTjJvMm5vQzM1a2NBNVkxNkFlQ2pmbnNta3h0YVJUR3pvdV9LRUZNTWtHbFVBenNUSk1xQTAxM3pucHhWY0pfd1dWXzBENUNFSVZTdnRSMWZTSkFLYjcteURsbnkxSVlXbjJWVFByVmpfRXRvaDl1NHB3bFhtMkgwaUI2c0xJbHNQLWY2dkRKUVAtQ29BQkVNNEZ6UWRRYmVRcFp5VVlPbTQtdF9zYlU2OVMzQmJPcC1QZQ?oc=5"
   },
   "JPN-RUS": {
    "a": "JPN",
@@ -3806,9 +3786,9 @@
    "a": "TUR",
    "b": "USA",
    "s": "A",
-   "note": "NATO allies; President Trump approves F-35 jet sales to Türkiye after Ankara agrees to relinquish Russian S-400 systems.",
-   "updated": "2026-12-01",
-   "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOelprUFV0UmFncG8ycDNUWDhtazNfRzZxUDg3T3Rzb095R1c0djlkRkhSSEhVT0dNeWhQV1RxeTdRVnVmdXR6VFN2LUZRS1RKOFI5WnRhRmtvaEtXbmJ5ZnhrSWlQZ0s4c1Z5QzI2bFB1SVh4S2RUWW9nYWtPZngtLUZGdElaamtyc2pOZUZ2MDJJZVU?oc=5"
+   "note": "NATO allies; Turkey confirms the removal of Russian S-400 systems, clearing a hurdle for the acquisition of F-35 fighter jets.",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNQnlfb00ta0xTU0dkYVJUZmM5OXBDNVprRFJRcC1sb19qZ2NnZ2JtMzN3QVgtbHlUODIwLUpBMDdsY1NIN0pqY1p0QzFDNFpCU3lhSjRfT19ncHFfeUdEbHdjXzNHLXRoTUVsTzIxTEVwZlhzMDd3WTRHX0ZPaDY3dG12b1lVMVJudHJRYXd5a2EyZUF0RWhVUmdKbXVlLWFGYkVIVlh6LXRMVkwzSmlXREIzTldvaDNXbWw2VlRYR21URThTV0xLN3dtUEc0YU3SAdQBQVVfeXFMUGttR1ZES0VPbU5TTXI3S01oaGgwLW5kQ2Fpa1lpOUFWY01McTRTT2Z5bzZvNURCYjZCOGdIblZnTVdCMlJpb2RXd3hfUzFVckZlRXlwY00tSEJIdUQ1NEhUcllEVkItVGJQZUpuVXRmbmp6Q1BvNUQxR1RyVGhpSXhJNU8wS1RPSHN1c3d4MVA0OGxYbG9OVUFrVkxCOWp1T3lJM25LQXp3QWE3cDJaOUFiWjdWbHgyS3Y2MXUwMmtnRXJVMzRXS3lfalJoOG1OMkNFdmU?oc=5"
   },
   "PAK-RUS": {
    "a": "PAK",
@@ -4393,6 +4373,14 @@
    "note": "Ivory Coast deploys 750 troops to Haiti as part of an international security support mission.",
    "updated": "2026-12-29",
    "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUVFhYTlHblY4Z1NjLTRwVVJWSWgtU3dNWFAtSUJ6NFg3MnFzMmpxX3BWSksyLVNuNFlWcV9NLWlCNEdkVHlrc3FHTFpyY2xGSl8zZ283SjZyOUc1cW9ONmgtOHB6ZlBHQWtEbjI5QUlpZW1uUFg4OWpoaDFGV1BHOHp0STNOajlERUQzMU9QeDFURk40ZTNjRg?oc=5"
+  },
+  "KGZ-RUS": {
+   "a": "KGZ",
+   "b": "RUS",
+   "s": "A",
+   "note": "Kyrgyzstan liquidates nearly 100 companies suspected of circumventing international sanctions against Russia to mitigate economic risk.",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE02SDM4U0daXzhHQjhvb3A0bVVkOTRqc09qRjNaS1pvOGREdkNRc0VtZ1NVVUlRQ1AxMXVTNEc0Y01ac3QtNnp2b2x2ZHFRTmtxTlo1b2s3TmQyaVpaOGVUWXVLZUfSAXBBVV95cUxNdThLVUp6RFh4ZW9iZUZOVmdLVWhCVE5QamNPV3ZPZTJpTTRCUFQ0SjZVTzdVS1haRnNWdnBndGU2Z0JtMUxsZk9Qc0UzSTFrSzJ4YXp4LUVjU3lnUEpVeHRZa3FWRGlpQzlYLUxOcXp5?oc=5"
   }
  },
  "threads": {
@@ -4457,7 +4445,7 @@
   "sudan-war": {
    "t": "proxy",
    "n": "Sudan's war and its outside backers",
-   "d": "Sudan's war risks regional conflict as RSF (Rapid Support Forces) staging from Ethiopia prompts Khartoum to recall its envoy and declare an aggressor state.",
+   "d": "Sudan's civil war risks regional escalation as the RSF (Rapid Support Forces) launches offensives from Ethiopian territory into Gedaref.",
    "c": [
     "SDN",
     "ARE",
@@ -4476,8 +4464,8 @@
     "KWT",
     "PAK"
    ],
-   "updated": "2026-12-27",
-   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNY0V0QXpIcjc5Y0xDZTJWeFBMZmp0RGk1SWN2akJzcVRTY1dfU28ySEt3ZWlXcU9JUl9LeFBfSm1OZGc3V1k5R1J4dHhEZk9VeDZsbjNSV0E3a25OWmNVR0drcmpHTlRnLU9EcmRzQTktcGhBV0ZVMGxVbnExYm5ONkI4WE1hMDdhUms2RU1qS2gxZkJUb19QTUJqY3l6bmpUSWFXVDI3ZndPTTZnWXVRZldfazNnZw?oc=5"
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEdVX1QycEdYbk5oSVVKSkxlbkZnd2txcGhDTXRjMklXdnF4Y2MxV2VFejJWVENoUVhhT2RlSEN1MEl5LU8xeUs2cHV1MWFUWjJldERZSXBBQjJsb1d0TnkzdjBYWlNhTVV4dU1XRlFobnpnZnd5MkdkQWF1b05Ya1JOSFBONUduUEhIeC1DZ29KNXI4VXZrLXEtNmVQcVJsa1FSYXdaQnh4N0VfUTRUaV84eGJwT3drVDdxS3ZYN1Q4OHV0M3hMYQ?oc=5"
   },
   "cocaine-europe": {
    "t": "trafficking",
@@ -4722,20 +4710,20 @@
   "lake-chad": {
    "t": "security",
    "n": "Lake Chad jihadism (Boko Haram, ISWAP)",
-   "d": "Boko Haram and ISWAP (Islamic State West Africa Province) attack regional forces, killing 56 Chadian soldiers near the Niger border.",
+   "d": "Boko Haram and ISWAP (Islamic State West Africa Province) militants launch deadly ambushes on regional forces near the Nigeria-Cameroon border.",
    "c": [
     "NGA",
     "NER",
     "TCD",
     "CMR"
    ],
-   "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yMTIzRzl3b25HM3NNQU5ET1NzSU1rc0ZnTmFoZW9IVnB0WXZZTElPZE1UTTFNVEF6NnFQc1NXSUEwbTUwYXI3R2Fic0IyYW50YzlSeVVvMk1KY0U?oc=5"
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjBBbkMxdzI1OExXMUxtTFhUSF9PM3Y1M0lBS2gzRDJpUEZtamlseUE2cGxzTm9QbHJ4Ykt2a0FkMUlGUlhCdmRQaWNQQ1hjNzYxS2VZNThBY21RdzhFZXV5VU0ycFNLc04yMGFnaC1CS1F2Ym9HTldERWhoeVRCYkdpUGEzeG8wSEdhQUZwcWh4ajhlTDZGLdIBlwFBVV95cUxNbW1aUlA0WEhsY0RETWx0SHFZV1pFbjZSdUFjSGdiRXkxX1pnNkVyMWJKZExSU04zUllnSTRnZDYwVThKa21TVlNqazBUajRORVMxY01kS0lhMnlCVTlRdUQwVXNYcm12WVdYc3I3OUZPbHdDcWhjV0llZkd1UEhuX2k2eXFqTGt5blgwY0YybWFCTklCWmo4?oc=5"
   },
   "iscap": {
    "t": "security",
    "n": "Islamic State in Central & Southern Africa",
-   "d": "ISCAP (Islamic State Central Africa Province) militants execute chapel raids in Cabo Delgado, terrorizing northern Mozambique while multinational forces protect energy projects.",
+   "d": "ISCAP (Islamic State Central Africa Province) beheads 34 people in a Niassa church attack as regional security forces respond.",
    "c": [
     "MOZ",
     "COD",
@@ -4744,8 +4732,8 @@
     "TZA",
     "ZAF"
    ],
-   "updated": "2026-12-28",
-   "source": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS1MtMzBjODZ5SFhNRG9SR0FMNlB3TGRrb3R1QXo4NUNBbnltMUZVODVtRnE4V0tyLWJ0UFVSM25sdU9FdmpjZTNrdVc4OWdzUkVEdEVlMU9KbS1GaWhST3dDdUNkUTlmYUR5MTBEbXVkQVRPTVVUYWh3bkRLcEFrUw?oc=5"
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTGxFUUw5QldCYVBZaUJ0QUtPYlZRUE1QbXdMQUJTbnF3a0R0TmxGdFNkUDhRaG1fNjB5SEhRcUY0d0tpQjZxRThjWXYxLWEybDM2TjJVYUlWVGd1aDljd3NhZWlvZ2N5enlxWURnVDZvTmF6b0VNa002MURQUmt1RW5MY2tHZFdrOVhmbTJKcktnam9k0gHoAkFVX3lxTE5KU3hSX0k5cGlSZF9VQnltMlNXQ04wRlFyN2E4UWtCbTUxVzY5TjhKMjhCSjRab2ZxRjZ1V0hMaDQ4dTM2VEp0TjNqSnI0NkRkX0NaUk5adkpHOFJXLXhCLTJoUlJfdDZXSjNFX2lfUV9UdEpLSXRzRkxpaDkxUTNCbDNUZ2EtRFFnN0tmakxaX3FOWDBQZi1qQUpLTTByY1d0TXY5cWFUOU5WUWdVbkJ2S0J0R1dvWFg1SGpVQ1VPZE14Z18tLVFvX3ZpcExKalhObEpaR21vRkx1OFhtTkI3dU9DbVR3b3B1UDZhQnhESVZLY0w1aGgtTXBsbkpHdFBwbXNzLUJWOEk0czdtRjRCWjk5dG9IX2pia294dFJSd0xKZ052VDhGcXBpeC0tUXJXWWVNaFljR3RoNmZxY1l2U045UWhfbXZOYkVaZ2ZhYXFzdktKVVE0MkJiNUxYX01vVW14M2VEXw?oc=5"
   }
  },
  "pois": {
@@ -5057,9 +5045,9 @@
   },
   "SRB": {
    "nextelec": "presidential 27 December 2026",
-   "updated": "2026-12-29",
-   "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZmlmeVJiNzkzZnpfcVhYa3Y3cVBvXzd0U1ZpUkR4eTBxU2thdXJObHVkMmo4cGQyUHczUEROazViUDVFRjRUVlFkLTFUTDkzcEc1TVEwWHlpcXFaSnRJM2JuSE9oT0dGeVpSV2JMTHlDNk1LdHVhTlVNbXV6SlBBMHQtQnVTR0ItanlIbDl6UGpybEFvZHY4bGJPSkt2SDRl0gGgAUFVX3lxTE1nVGR5a0FRMmlYdVZIX2xlcVBJbWs1bW5IM2NuZFducXR0ZU1wYXdUbDc4U1lRZDZCXy16ZmRHdTZpU3gwd0ZCZGpfV01ZbWI2NTJXN2NiWVFWaEdValB3LXdPWUVCVTFodXh0dnM1dkh0MF9ydkpORXpnMEllb0FZYmEybEtfRmlUb0hwNGtUMllsbzYzNTJ5RkJmX0I4UUY?oc=5",
-   "lastelec": "presidential, December 2026, Radomir Saicic"
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRlNYTkhrUHRTLWlHQlVWTnlUckgyNGVMam1HOWlESy00cFJfLTBVa0pDSzdwcXA4Wk9Yc2l6c0JXOHIwU1pjZUxzUmlzel9RRHUwbEc0Y2pScEJMWTJ0TjhrckctQkp3dUJZc1p6eG5MR0F6Wlp4WWcwVGV6Z05nRXlsdjlzVVdJSDg0RHhuVzFnVHJWRzRuWEcxTkRySFlCdG1JU1o4dVVIN1dranQyT00zMA?oc=5",
+   "lastelec": "presidential, Dec 2026, Radomir Saičić (non-partisan)"
   },
   "CHE": {
    "lastelec": "referendum, Sep 2026, rejected stricter neutrality",
@@ -5205,10 +5193,10 @@
    "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOR25yLWY4dEVOV09WQ2xCYzdUcW1QZFFTeGtSVnhQTHg4aW04Z1dpTTRER0JGMVU0dE0yTDVXd2d5Tmp6TGF2a3JBWmtvTlpJWWxWMEpVbjFaXzAtaG5ZOGN3cWpJSTJyYmFTZTQtOHFDN1Z2aXBVS1dULVhMaUZ5Mk02bnE0ZDBQVE43MGtjSUVaX0h3OG9XamdXMWRkckxoRmc3eDM2emFoTWpKSk9pZEpUYnRhMHBIU2pDWUtR?oc=5"
   },
   "GMB": {
-   "lastelec": "presidential election, December 2026, Adama Barrow",
+   "lastelec": "presidential, Dec 2026, Adama Barrow",
    "nextelec": "presidential, December 2026",
-   "updated": "2026-12-21",
-   "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1JN0czMlB0eDlOam9Xd3h0R3lJaEJIYkZfSXpRbE5ObXlKYWl4OFB2QmpqeTBJXzM1b0lVN0xkSVQ4WGVOX0NmZWhrVQ?oc=5"
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVXZxX2VYR1FDT3VNWmxZbzFtcC1jcURuNWw5WmtnVm5abVlvZktVajgyUzBNMDBrQjIyVW1KODVGVzlsaWNwV2w5bVg0d3FBSWNSUmVuVG8zY3lQR2tvRnRsQ3NBVHFNb1NvazFuSXZteE12bXk0Q1I1ZWJuQkxuc0ZUQ2I1djdCUlpCWVJHWkhzSTBFaEYxWWRoM09Jc0ptbnFiQTh3?oc=5"
   },
   "COD": {
    "lastelec": "presidential, Dec 2023, Félix Tshisekedi",
@@ -5224,9 +5212,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CNjFBWmdqWDlCVGQ4ZG9jUThBWlBJV2UyMnI4T1FWNUF0Wkx0LWtrcGk0dmR6UDJNVno5MTdHWkpzb2JEOC1fYTd2akVJM3U1eUNjR1FPQTg0NVBMOENJa05qTE5rVksyQjdRbkpYWjkyd3hZR3A3enkwaWpRQQ?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit"
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3JfUkhEMURDc0RjaDM4azI4cTAwb3dRZUt1VjVoYlFXYTBsWmlfblN5NmpYQThNeXppN3luT1Y1WnpxYl9vUGV2VU84UUx6ZHV2dGlVUGh2RjdfOV9BWGs4Z2pXNHlYLXA2a3RNR2R2UVlvZjVsSW0tY3lWT2ozTFRjZHBuX3I2eER3MlZmNElPcEtFR2c?oc=5",
+   "lastelec": "general, Dec 2026, Roosevelt Skerrit (Dominica Labour Party)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
@@ -5271,9 +5259,9 @@
    "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
   },
   "NCY": {
-   "lastelec": "parliamentary, Dec 2026, CTP (Republican Turkish Party)",
-   "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGNteVZicnhNNVMtbFctc3c2eVJmVUpjU2VxTjFPT2lWVVMwZzkyclI3ZHJUTnhmelpnX1NreV81TEV1ajFTTTk1VFJ4akQ1Vzkwbk1NUElWNXRkcW9pOEFMLXQ0ek1DSDFQZzd3MUZVRzAxbUNIZnMxdlU3cjQ2Z3dobzNrWm5LczVCN2NtZkM1dHIxVWU2czIwcmtyblFoNXRNU25yY3FLd0oxNXBWcU8xOURXWTA?oc=5",
+   "lastelec": "parliamentary, Dec 2026, Republican Turkish Party",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUmx4eVU0b2RSMFFpQ19xZXFyVGZ6UUoybmZBWENZRFdvMFV4OUEybmIzdzZKYTJHRjQ4QXdJczEtSDNHaUFZNzUxWlRHcVo5R1F6WFpwM2FTcTRhMzk5c3pZQ3dHSUpiVjRHVVA0aXExalZiLWVUbUFrbHNFRE5yWkotUW43bld4VUtMbFJmVW8?oc=5",
    "nextelec": "presidential, October 2030"
   },
   "AGO": {
@@ -5297,9 +5285,19 @@
    "source": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkx6XzlYZDVFajl4am5kLWtkQ1djMmZEaG1lOUN5T1pUeERSVGNRclg0Vk1jV0FYaDI0SHhwakFWTEFOeU8tenlDR2xaamx2Q2djUXJ2TWlpeDBYQzZ3dzBtTksyMzJ0Ym9uT1V1UUY3T2dHX1dDMUtrQVB5UFBrMWdiNnBueVEyS3I2V1piMm9jcDVhWEFpRnl2VzBrVHZX?oc=5"
   },
   "FJI": {
-   "nextelec": "general and referendum, February 2027",
-   "updated": "2026-12-24",
-   "source": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZjV3Q3lkOXNSVXJvME1vRDQxWGdIaTZNS0NPY2c2UE91WWJVVnFheV9fQlFBamJFdHQxVTY3c1lETThNZU9LWjBDdzJlYVVtRVFRd3J2Q3NObGdrbHJPQjR6MnpsVHpzVkhxM25ybVhpS2xXUEczcV9fVERsZXl5Q0ZaSEJxOTZ3WFdUaWxZM3lncWxsdWhNQg?oc=5"
+   "nextelec": "general, 2027",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qZ2E5Z2VoTUhfYWlicFpIY2VIV2NqdTdHbWoyc3BXTFZ4MldxLVFSWUFYNWMyYVF4Z1d5UUx3TDJMb0NZenI2N29SRQ?oc=5"
+  },
+  "KAZ": {
+   "nextelec": "presidential, 2027",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1ZS3djUHJfMEpaTFV1S0ZSRWxxcGN6cFEySFdXeTcxa05uSnJBdXFCUEdQcTdQU2kzbVVjQnI2Q0wxVm5pT0pMTTgyZzJsUkxxeU1ZUHVLeDA3YXRwV1hWd0RwcHdhcXBKQVlqZzBlbmhmREVDa2dsd1JGTGZUdw?oc=5"
+  },
+  "COG": {
+   "nextelec": "presidential, March 2027",
+   "updated": "2026-12-30",
+   "source": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdk5Wd0lXVGZmQS1KUkpmVGlSbU1uQ0VCX29sUVlsSTg2R3F3T2l4d1N0TzBPZkpVd2c3aFJxcmtIT2JYUzJSRGhaOGJsZHFaVDQ2TlVTOVV6azBhdWhTUHRfTFdyblh3cnBCVmNJbktobkZQM1pOV3JDSXBRcVFyWEl0UVRwWkZfN1hScUhRZlduVzgza25JdXd3SUNya1JTbWVPaWVrcUl3eWw4SnhXNmdXcWZSYndjT0xTUzJkU1BZakhuNmlyb3hVZ0h2WUQ5YmI4dXdR?oc=5"
   }
  }
 }
