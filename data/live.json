@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2026-12-31T12:57:07Z",
+  "lastRun": "2026-12-31T17:48:55Z",
   "log": [
    {
     "date": "2026-12-31",
@@ -24,6 +24,16 @@
       "label": "Russia–Ukraine",
       "change": "Note updated: POW exchange conducted under New Year truce",
       "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYWhhUEpIWWtNa0VNV2xrbVBDaDh4TVJKcDN3dFl1dkJzQ2EyLVJSNUUxaDRuUlBnUXB3X0VtSTdIVUVCQWFhMlJtQ0JlTE5Qa1NBZ3VQTERlcC1RM3R1MUpVazd3TFdyN3lpUURTODhGOXBOb045UFlyYVprLXhJd09Vb3hFeXRMdDdpNVRBbThaT25SempnNmVSUE8yNi13RmtIcEVzTWgyd0NzRjlfYTZoWm9XWE9LbW5rSzNENHdyYkM5SkZEdUQyVldGTVBwNVh3dmNiM3ZtZTdOTFpadDBn?oc=5"
+     },
+     {
+      "label": "Israel–United Arab Emirates",
+      "change": "Partner → Tense: Israel recalls ambassador following breakdown of trust",
+      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUHhPRTUxU0NMakczR29vTXVQZi1kTWdEN1FGaXdsSlVveVdHMTFMcG5PM0hGQklITW85S0VMSUM0UTZMUGFCUUJvcmw2di01ZW9aVGFGakI0SXFhN1FWcHByS1M5bkszeWNYUlI3R3ZQMW03a09yeGJPdDZxOC1RV0RCclRMNDjSAYwBQVVfeXFMTWloS0lUWTFObzUxdzNBQmQ4MndKNF9UQjE2bE5peDRnZnFHUVJrUTFCdjZRQU1jRnJOVWI5Zm5UV0l1SnMtUnVaX1ZvNEo3T1k4bmhKZmoxcXU2czMtM0FfRTNmbzNESGdyTXRtRTJ1eEVXaUhoNVdsdzBsQjlLRWVvcFA1dmsxV0JxTFo?oc=5"
+     },
+     {
+      "label": "Democratic Republic of the Congo–Rwanda",
+      "change": "Updated note: UN experts report Rwandan troop reinforcements in eastern Congo",
+      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkVjaUJ5aW1TZXoxWVU5MDg2a2p2OWhSQzdjeVZjMVYwcGJyR1hlRkthalEydGpVbms0WHdnMTQ5NkgxbkRmNnh6bW9KUTVVczlKUE1VM3pvTVBSbDM3b2lzZXdmUENBVnlTWGFha3ViR0hOZkYtUU1UNkdLdndZZXV0c1VUS1BUZnRtWjNJYUdtUEt0dnQzREFDUjJaRG9icmRieWZUNjIzX3Njd0YycHBkY2g?oc=5"
      }
     ]
    },
@@ -1633,7 +1643,7 @@
     ]
    }
   ],
-  "summary": "United States bans remittances to Somalia, Ethiopia accuses Sudan of border shelling, and Russia and Ukraine complete prisoner exchanges during a New Year ceasefire."
+  "summary": "Israel recalls its ambassador to the UAE following a breakdown of trust, while UN experts confirm Rwanda reinforced troops in eastern Congo."
  },
  "relations": {
   "DNK-USA": {
@@ -1895,10 +1905,10 @@
   "ARE-ISR": {
    "a": "ARE",
    "b": "ISR",
-   "s": "F",
-   "note": "Relations warm as Israeli Prime Minister Gadi Eisenkot and United Arab Emirates (UAE) President Mohamed bin Zayed discuss cooperation.",
-   "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUU5ldW9tMFp1Z05RX3l3NDVEd2M2WVpIbmh5cFdpV2J1RmdOajk0V1RMSXRDUWdEU1UwZTVvSjJYSjBrMGs0bUNISlJDSnlnZFM2ekxISnhrRTFPNDlILVdfdEpnWlRFT1RpQ2RqempMRUIxTFFUZGZ5TWVtOWRZWGx3VEdzTmhST1Y0Yzhwa0VkRjRMVnJTSEhoWS1NMzhLRHBrLWJMSDJwd3p6ZTlV0gG0AUFVX3lxTE0yMUNMeHc4THkydEQzSHdWbXJ4TmdSVEpoV1M3LXRJekZ6Zk4teHhMNU9PYTZWa3lGdWp6RFFHZDBmR09FS0tmR25BODZVREZacEJ2SWtVcUZwSVBrQ1BseERlaFRwUUR0ZXZ2LW1kYjBUdVBYRmdSbnlOTUU3M2IxU2g4cnd0cWgyLVM5UDNwM01WWV9PVktnWjdxbVl0WVoyZUw1eGdXMzBRZTV1aUZPUzU5dg?oc=5"
+   "s": "T",
+   "note": "Tensions flare as Israel recalls its ambassador to the United Arab Emirates (UAE) following a breakdown of trust.",
+   "updated": "2026-12-31",
+   "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUHhPRTUxU0NMakczR29vTXVQZi1kTWdEN1FGaXdsSlVveVdHMTFMcG5PM0hGQklITW85S0VMSUM0UTZMUGFCUUJvcmw2di01ZW9aVGFGakI0SXFhN1FWcHByS1M5bkszeWNYUlI3R3ZQMW03a09yeGJPdDZxOC1RV0RCclRMNDjSAYwBQVVfeXFMTWloS0lUWTFObzUxdzNBQmQ4MndKNF9UQjE2bE5peDRnZnFHUVJrUTFCdjZRQU1jRnJOVWI5Zm5UV0l1SnMtUnVaX1ZvNEo3T1k4bmhKZmoxcXU2czMtM0FfRTNmbzNESGdyTXRtRTJ1eEVXaUhoNVdsdzBsQjlLRWVvcFA1dmsxV0JxTFo?oc=5"
   },
   "ISR-MAR": {
    "a": "ISR",
@@ -3416,9 +3426,9 @@
    "a": "COD",
    "b": "RWA",
    "s": "H",
-   "note": "Tensions between DR Congo and Rwanda disrupt leadership voting at the OIF (Organisation internationale de la Francophonie) summit.",
-   "updated": "2026-11-16",
-   "source": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMFlERG9Gem5WcDJQbGdLZXdiNUN4RHN6c3JiM01DclFscVRrQ2Vhc3RydkxmN2NFYXB5STNCYnl6YWp6ZWVYQ1otSUJXZzJyNnlBT201emhFMzdKRXRRbHZma0FKTzgtZVdhYkh2aDMyMlRuTWRHV3k5dmVQMF9JTHlWZ2xRaEliR1VMbF9MekxoY2dUejRfM0VoUHZXV0JtS1RCaFNNWUVBOGUtT1ZCM2h0Sng5RXpCS0xQWjRhQlM1Wms?oc=5"
+   "note": "Tensions escalate after United Nations (UN) experts report Rwanda reinforced troops in the Democratic Republic of the Congo (DRC).",
+   "updated": "2026-12-31",
+   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMkVjaUJ5aW1TZXoxWVU5MDg2a2p2OWhSQzdjeVZjMVYwcGJyR1hlRkthalEydGpVbms0WHdnMTQ5NkgxbkRmNnh6bW9KUTVVczlKUE1VM3pvTVBSbDM3b2lzZXdmUENBVnlTWGFha3ViR0hOZkYtUU1UNkdLdndZZXV0c1VUS1BUZnRtWjNJYUdtUEt0dnQzREFDUjJaRG9icmRieWZUNjIzX3Njd0YycHBkY2g?oc=5"
   },
   "FRA-UKR": {
    "a": "FRA",
@@ -5211,8 +5221,8 @@
   "DMA": {
    "nextelec": "general, December 2026",
    "updated": "2026-12-31",
-   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3JfUkhEMURDc0RjaDM4azI4cTAwb3dRZUt1VjVoYlFXYTBsWmlfblN5NmpYQThNeXppN3luT1Y1WnpxYl9vUGV2VU84UUx6ZHV2dGlVUGh2RjdfOV9BWGs4Z2pXNHlYLXA2a3RNR2R2UVlvZjVsSW0tY3lWT2ozTFRjZHBuX3I2eER3MlZmNElPcEtFR2c?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit"
+   "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5",
+   "lastelec": "general, December 2026, Roosevelt Skerrit (Dominica Labour Party)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
