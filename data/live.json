@@ -1,7 +1,22 @@
 {
  "meta": {
-  "lastRun": "2026-12-30T17:34:30Z",
+  "lastRun": "2026-12-31T02:07:53Z",
   "log": [
+   {
+    "date": "2026-12-31",
+    "items": [
+     {
+      "label": "Russia–Ukraine",
+      "change": "Updated note: major prisoner swap in Belarus and 48-hour New Year truce",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHllRndGQWwybXRDcTRpejJVUGZnbUhjSm9VaHlWa0owTDdDM3BVbnhiM24wLUROT2VIZXhYRjNsanhrbUd6blNRaFZKZXIxN2JQM3FBZ0ZLZGMwSFNhemhYUlFOcTJ5TG5IRGw0LVMxZ3drWFQ5dDloWkM2WlNxelBDQ0VDZG5pQ2lJaXI3cklUQnhjYzdsSFF2UlpVZw?oc=5"
+     },
+     {
+      "label": "Israel–Lebanon",
+      "change": "Updated note: Israeli airstrike hits bus near Tripoli in northern Lebanon",
+      "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tNFpJUUZkMF91ZWlSbTBkMk5VcnIxcURwblFwSTJiVjNyYnlEWEQ4aF9ZMUluQTlsWGx4Z09uUFVQc09qYVFaQlN6NmFMSEF4dW51Rll2Wm10MTVVYi1zelNkY3dEcnPSAVxBVV95cUxOancwaHdqN18wa1pHNkRSX3VyTWtMWlQybnhocTJaVnJMWGMwQUhvMG9XNWo5OWtBZklXVHRKcXVldFZJcDE3dVdOLUxnYXp6bXBYZlk0ZDBQa253eg?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-30",
     "items": [
@@ -1606,69 +1621,9 @@
       "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGRSOHFUNjBDXzcxSnRNdy1uVWs2Q3ZqYlQtT3p2MlJOWUNPckVXNHRFd042UjlRekVLcFVLd05aa3hQNFBZMFRoU0c5eThQdlF2VEZMcWJZN2JKSEpXemlRQldBTEZ2S0tQeWpuSGtuWkM2RmJjZHpickE2NXhNd0V6OXNieHFhbldqbHhuTWpid9IBlwFBVV95cUxONHJKRTMyZGtTa0ZCTkJSeUd0dm1lS3JUX1VqYVRyZEZ6MUtDWElHR1ZkSmJ1eW14ZGtRMThuQUhwRFRRblhWOERacUF4cERRTy1mZy1tVjRwLTBvTi00SXpPM1EwLTY1Wm1Nd0tJZkRSNU1YWjJtN0phNGNldlFtSWhsWlVHSnp4bm1LV1FvVjdweXNqRm9V?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-12-01",
-    "items": [
-     {
-      "label": "Brazil–Venezuela",
-      "change": "Normal → Partner: Agree to resume political dialogue and trade talks",
-      "source": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQelRKTXd6Nk1OVTRkaXZWNXFDcEVwcFBsTGwwb2NsRlBrVWtyTHVHeWZiWjFlTDNDMl9nb09kYW1HQjdERFpmeElyYS1SS1plZ0FZQy1LajZ0cFl4YzRVWF8tUm1xbm5CNXpUUjJCWEFWMW5rNGs1TGIwYkJoQVZxaXdYZEJocFFSbTlUa1BudWdNd04wWkx4OU11ZkZsNE5HakY5NDlVYWJ6MGJ5cTJ3MjJ3?oc=5"
-     },
-     {
-      "label": "India–Nepal",
-      "change": "Note updated: Corrected Prime Minister leadership details",
-      "source": "https://www.wikidata.org/wiki/Q837"
-     },
-     {
-      "label": "Qatar–Saudi Arabia",
-      "change": "Partner → Ally: bilateral defense cooperation agreement signed",
-      "source": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04S0wxckNJSm1ZTjhPWnBRLXgzUTJHQ2VCSmUzZi1TRUpZVXg1SjNjcjdUVk93UmJVTXFoSDdRYnBsX0lLWUZEV211Sjhld3BMUGFPb1pnWklNcFV2?oc=5"
-     },
-     {
-      "label": "Turkey–United States",
-      "change": "Note updated: Trump approves F-35 deal as Turkey agrees to relinquish Russian S-400s",
-      "source": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOelprUFV0UmFncG8ycDNUWDhtazNfRzZxUDg3T3Rzb095R1c0djlkRkhSSEhVT0dNeWhQV1RxeTdRVnVmdXR6VFN2LUZRS1RKOFI5WnRhRmtvaEtXbmJ5ZnhrSWlQZ0s4c1Z5QzI2bFB1SVh4S2RUWW9nYWtPZngtLUZGdElaamtyc2pOZUZ2MDJJZVU?oc=5"
-     },
-     {
-      "label": "Azerbaijan–United States",
-      "change": "Note updated: strategic partnership signed and 1992 defense aid curbs permanently lifted",
-      "source": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPaUJoNGJyaGhVdFVmdkwyVFVRX2RJS2NsSGJnRjctSWYxamZITHZ5TXVXOFpxNkVoNkZYb3ZWRXVaNDdsV1pVTTJ6d1R4R0JQeFNaaHFSSjNMOW85SHNLTGJFVm1idHhjdjQtQng1T0hQTkNfQldsYUYzaGQxd2N1aFJXOE91OVhaMDhhYjFMbngwQmtBZk02MzBOQk1sTE1lZ1NFMlNidXpCcGpkVjRTbGlkX0NGRGc?oc=5"
-     },
-     {
-      "label": "Denmark–Russia",
-      "change": "Note updated: Moscow expels Danish defense attaché in tit-for-tat move",
-      "source": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNZ05JMlR0VVc4MDlZbmhSLURGMENDbmNMMGtVdWtGc3FTWlpNZHdfX0J3OFhKNnFNdXhUQjl5SHY4eFBvQ28xMjQ5a3E2X1QzY2x4UXo5NFZhbHYtb0JCcmM3aVRqZzB3WTVPRGNMR3lEblBHU0V4Y2k5dU9xWi1CRjNNY1YyZTFvTUlHT0l6dEM1d092OWMwbWZQZ3I0YlJmNUNOa2tzNlVPOVNjSHc?oc=5"
-     },
-     {
-      "label": "Atlantic route to the Canary Islands",
-      "change": "Thread updated: boat capsizes off Mauritania with over 100 dead",
-      "source": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVjBXWGxTRTNHYjg2czA4VDIzaXJtQ19KRWt6RUVVaHR5ZEthWFNVcEMyZVZZRktuZnVTdkkxbW9tNE02WmlTd2g4OHpWOUdJLWRkSHhqVV9qaDhVMHg1blhCZnNuUEY5bHpZal9ER3lrcnJ3czZQMjNxdVNpTmJlOXhGdkNEMmJrYzZjOGRtS2o5aEJBTXJCVVJQS3l2NFowcHk0VlFyMnlRWlcyWklMS1FGZlpSR2pjcTRpNzhrMmJLRXFVRGZvdWJuSGZxdDDSAdMBQVVfeXFMUGdvWTRITmNnZDFVb1FPb2xjT2ttNVdlLXc1VzljeV9UZDh4ZmFRX0lTMFBUcHpRdVNRUk1STjdQNWhBMmQ2RnppMFNCUmMtZW5zaHIwdl84T3podmQ1Tlp0eWV1a2dwLWdUR0sxUmpiOWp4WHM0ZWlCWFRoSVY1TzF3YkxiSGpwM2F5eDdEYVZKN3B3WWV6c2xBWDdZdkhhelVIRGVzaHlPSEFHTlBSNWtmekVXdjNUdFNHa1ctTThSOGxOZFNhdW9YcktwNE5MN0piQQ?oc=5"
-     },
-     {
-      "label": "Eastern DR Congo",
-      "change": "Location updated: rebels capture towns near Uvira, displacing thousands to Burundi",
-      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUlAzMnNTUUc1WXFxZjlrMFZXSkwwVEplbVhwUTlRSDFXUXVtY2h2VWRtMTJfUHZsVXFVMjhjandGQW0yblo1a3YzSWtRRld3eURKSVNKNE9KTXdDZFZpZ1R0TElkRE1KOXhKVk9QdEhoVlpsLXJCS2plbVdWZTVIUVl2TWdBc3Rtc0RWTU0xR252NGcycVk3UjNVZVJIbmhQY1lR0gGrAUFVX3lxTE9Qakp3RGhZbWxnRkd2RThGWmd0eUZ0YllFanAwd0w5RmExaVBWRUVNcjY1R0dMY1RnMlEyMTNMVFI4WkowbkEwOXM5YUp1TjExdmdxRkRYMTZiY0k1VzlnOTFpNTgzNHVFcjhOQm5RajBmSDdYa3UzdzYxejdqNmc5ZmdRTFZnekw4NkhNNXJVR3dSYnFxczdXMElVdGp0M0ttb1VaQWdMUWo0NA?oc=5"
-     },
-     {
-      "label": "Spain",
-      "change": "Election logged: PP wins general election, Sánchez resigns",
-      "source": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQUFZJT0ExX0FLbENDQk1rWWl0aVNBdV9zak82RzdlSGRzU1RmN3F2eHJRUDJwcEw5WE1seF84VXQyRDZkRVpWazVvR2pBckk3eHZ5YkdjeXQwWTl1VTdCRThVX05BTmtDNWtZUE0xSGl1STR0cjRhTDRNWHh3dUYyb2VJNXlhQjVEckU0eE4tTERYZlA2dXh0d2pmNU5ZWWQxaFZvdDVqTHpxS1g3c2VTNHduMWpwdFNhTE5ESDdRd3dQNEdnaFZPSnNqOGRwNmt1Y1BOQmxFVXFnWm5sMXNYRGt0NF95RWhqby1OeTlHX3R2VEw2dGhPOA?oc=5"
-     },
-     {
-      "label": "The Gambia",
-      "change": "Election scheduled: presidential election on 5 Dec 2026",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbk9IeUZPX0lUbE9DQnhjcmFPWms5LUJ5T3EtSGNmaWFnU1hfY0J3M0c2REhIdHp4bTFsdzJha1pzWV92TUlmM2VrQUZzVXcxcmt4TTlkbU42cHY4SzJJRldMVGsyVjBvTElJanZVYi1Ra25JM0pqekh4VjVVU19veE5BRmNSZGdzUEFjYVg4N3c3RDBmRTFPUVU0aHlEdw?oc=5"
-     },
-     {
-      "label": "Dominica",
-      "change": "Election scheduled: general election on 16 Dec 2026",
-      "source": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tc3VZTjY4VFZQd1hTWkF0MzI3SzZzT0lCbER5TGZlVDYxb09sbWd0LWZmT3daSEowNW5KdFZMQXFQbEh2OWU0Z2QwOUF1MmF6blUwSlp1LU0zY1FiTlhISXB2SWcwVXltMjZxcHBmdmk4OFp2QUtWVjlsSzNiQQ?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Updated relations for India–Maldives, Panama–US, and Serbia–Kosovo amid diplomatic disputes, refreshed Eastern DR Congo flashpoint status, and recorded Serbia's presidential election."
+  "summary": "Russia and Ukraine execute a major prisoner exchange alongside a temporary New Year ceasefire, while Israel conducts a rare airstrike in northern Lebanon."
  },
  "relations": {
   "DNK-USA": {
@@ -2659,9 +2614,9 @@
    "a": "ISR",
    "b": "LBN",
    "s": "T",
-   "note": "Tensions surge after an Israeli airstrike near Beirut kills Hezbollah's top military commander and triggers heavy Bekaa Valley strikes.",
-   "updated": "2026-12-27",
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaVpROTdfMm00cHJIdzQwb3VIaGpkdjdqZ2RsRnN1eU1TX0FqaG5BR0xDaFBJWXV5cW5nWW9sOERxZlBCaGpxRVhPSXFmMXg0YmRCZWJ4ZHVKS1p0MXQxN2tTU0JtWXBtMl9BTmJSOWtYdXM2RXJwOFplSWJ4dlpEVEk3Nk9RTkg1UHRuUmE0enczd0JBZDJjZFhEcXRLbEZyM05YMUw2eXFJZHpDWVVSOElQWQ?oc=5"
+   "note": "Israel strikes a bus near Tripoli in its first attack in northern Lebanon in months, alleging it carried Hezbollah weapons.",
+   "updated": "2026-12-31",
+   "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tNFpJUUZkMF91ZWlSbTBkMk5VcnIxcURwblFwSTJiVjNyYnlEWEQ4aF9ZMUluQTlsWGx4Z09uUFVQc09qYVFaQlN6NmFMSEF4dW51Rll2Wm10MTVVYi1zelNkY3dEcnPSAVxBVV95cUxOancwaHdqN18wa1pHNkRSX3VyTWtMWlQybnhocTJaVnJMWGMwQUhvMG9XNWo5OWtBZklXVHRKcXVldFZJcDE3dVdOLUxnYXp6bXBYZlk0ZDBQa253eg?oc=5"
   },
   "RUS-SYR": {
    "a": "RUS",
@@ -2979,9 +2934,9 @@
    "a": "RUS",
    "b": "UKR",
    "s": "W",
-   "note": "Russia resumes heavy missile attacks on Kyiv as the 48-hour Christmas ceasefire expires.",
-   "updated": "2026-12-26",
-   "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdlVrZWRrNkdHNklsa3lwb1pGdzZValJNb1YycEVZNzdLMDJCNTZUYmVVLWVITXNlZ0RtY1VrczE0VjJka2pKZ09QMDFnOG1MVHloZ0kzS0o4X0RqNFRwVXJ6dGJDWlBGVzQ5d1hIR3c2T28xekJuUUVTTEQ3ZzEwVW50RQ?oc=5"
+   "note": "Russia and Ukraine complete a major prisoner exchange in Belarus as a temporary 48-hour New Year truce takes effect.",
+   "updated": "2026-12-31",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHllRndGQWwybXRDcTRpejJVUGZnbUhjSm9VaHlWa0owTDdDM3BVbnhiM24wLUROT2VIZXhYRjNsanhrbUd6blNRaFZKZXIxN2JQM3FBZ0ZLZGMwSFNhemhYUlFOcTJ5TG5IRGw0LVMxZ3drWFQ5dDloWkM2WlNxelBDQ0VDZG5pQ2lJaXI3cklUQnhjYzdsSFF2UlpVZw?oc=5"
   },
   "CAN-TUR": {
    "a": "CAN",
@@ -5245,9 +5200,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-30",
+   "updated": "2026-12-31",
    "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPT3JfUkhEMURDc0RjaDM4azI4cTAwb3dRZUt1VjVoYlFXYTBsWmlfblN5NmpYQThNeXppN3luT1Y1WnpxYl9vUGV2VU84UUx6ZHV2dGlVUGh2RjdfOV9BWGs4Z2pXNHlYLXA2a3RNR2R2UVlvZjVsSW0tY3lWT2ozTFRjZHBuX3I2eER3MlZmNElPcEtFR2c?oc=5",
-   "lastelec": "general, Dec 2026, Roosevelt Skerrit (Dominica Labour Party)"
+   "lastelec": "general, December 2026, Roosevelt Skerrit"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
