@@ -1,19 +1,29 @@
 {
  "meta": {
-  "lastRun": "2026-12-31T02:07:53Z",
+  "lastRun": "2026-12-31T12:57:07Z",
   "log": [
    {
     "date": "2026-12-31",
     "items": [
      {
-      "label": "Russia–Ukraine",
-      "change": "Updated note: major prisoner swap in Belarus and 48-hour New Year truce",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHllRndGQWwybXRDcTRpejJVUGZnbUhjSm9VaHlWa0owTDdDM3BVbnhiM24wLUROT2VIZXhYRjNsanhrbUd6blNRaFZKZXIxN2JQM3FBZ0ZLZGMwSFNhemhYUlFOcTJ5TG5IRGw0LVMxZ3drWFQ5dDloWkM2WlNxelBDQ0VDZG5pQ2lJaXI3cklUQnhjYzdsSFF2UlpVZw?oc=5"
-     },
-     {
       "label": "Israel–Lebanon",
       "change": "Updated note: Israeli airstrike hits bus near Tripoli in northern Lebanon",
       "source": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tNFpJUUZkMF91ZWlSbTBkMk5VcnIxcURwblFwSTJiVjNyYnlEWEQ4aF9ZMUluQTlsWGx4Z09uUFVQc09qYVFaQlN6NmFMSEF4dW51Rll2Wm10MTVVYi1zelNkY3dEcnPSAVxBVV95cUxOancwaHdqN18wa1pHNkRSX3VyTWtMWlQybnhocTJaVnJMWGMwQUhvMG9XNWo5OWtBZklXVHRKcXVldFZJcDE3dVdOLUxnYXp6bXBYZlk0ZDBQa253eg?oc=5"
+     },
+     {
+      "label": "Somalia–United States",
+      "change": "Note updated: US bans money transfers to Somalia",
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUhCS29vYllETVM0ZFEyd2U3RmZnSkxQc19tMW1KTWRTQl9uMkpGMk42WXVsTU1qVk42Q1cyb3FrME85OWk2cUZTZ0h4ZE5FYVpsVm9zLUNUOE9rYnotUjgxLVZRX29aLTNvWjZFaE9TZDl6RWxheGpnRHUtMFRIanladkRCNERPT2ozVHVhWkY3Y1FLOWxjQzFJOFNJT0gwUW9oZ3g4Q1dnd1V3QjJyZHZ2NC0yUXVKUzF2dFlIblBMWWZvLUdUVw?oc=5"
+     },
+     {
+      "label": "Ethiopia–Sudan",
+      "change": "Note updated: Ethiopia accuses Sudan of civilian deaths in border shelling",
+      "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcGpWRkpMRE8xeFhfNmVxa05sZkF3MVJnRHlmWkJkOGQ2UWNJTDdyQy01ZTZ3dElsdm9oV2I1b2ZBckQzc3F2TUV6akJVNGM3TURBMHVyanUxOUZtdGRWOV9nT0pMYjAtX0FOVVBaTk1yMFRETzE2R2lxZVZIZDZ6eW5WQUdiMndvRGo5czZma093OGkzbEpEZVpWR3BrcGZLbjlTQXl0TDZPZlkycHY1THVkSmFVLUp5c1MxU3JTaXJweUc4eXJRcXpOT3lGRlhibFc0RU5TbEI1enZWQzE0VQ?oc=5"
+     },
+     {
+      "label": "Russia–Ukraine",
+      "change": "Note updated: POW exchange conducted under New Year truce",
+      "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYWhhUEpIWWtNa0VNV2xrbVBDaDh4TVJKcDN3dFl1dkJzQ2EyLVJSNUUxaDRuUlBnUXB3X0VtSTdIVUVCQWFhMlJtQ0JlTE5Qa1NBZ3VQTERlcC1RM3R1MUpVazd3TFdyN3lpUURTODhGOXBOb045UFlyYVprLXhJd09Vb3hFeXRMdDdpNVRBbThaT25SempnNmVSUE8yNi13RmtIcEVzTWgyd0NzRjlfYTZoWm9XWE9LbW5rSzNENHdyYkM5SkZEdUQyVldGTVBwNVh3dmNiM3ZtZTdOTFpadDBn?oc=5"
      }
     ]
    },
@@ -1623,7 +1633,7 @@
     ]
    }
   ],
-  "summary": "Russia and Ukraine execute a major prisoner exchange alongside a temporary New Year ceasefire, while Israel conducts a rare airstrike in northern Lebanon."
+  "summary": "United States bans remittances to Somalia, Ethiopia accuses Sudan of border shelling, and Russia and Ukraine complete prisoner exchanges during a New Year ceasefire."
  },
  "relations": {
   "DNK-USA": {
@@ -1878,9 +1888,9 @@
    "a": "ETH",
    "b": "SDN",
    "s": "H",
-   "note": "Sudan declares Ethiopia an aggressor state after RSF (Rapid Support Forces) launch an offensive from Ethiopian territory into Gedaref.",
-   "updated": "2026-12-30",
-   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcEdVX1QycEdYbk5oSVVKSkxlbkZnd2txcGhDTXRjMklXdnF4Y2MxV2VFejJWVENoUVhhT2RlSEN1MEl5LU8xeUs2cHV1MWFUWjJldERZSXBBQjJsb1d0TnkzdjBYWlNhTVV4dU1XRlFobnpnZnd5MkdkQWF1b05Ya1JOSFBONUduUEhIeC1DZ29KNXI4VXZrLXEtNmVQcVJsa1FSYXdaQnh4N0VfUTRUaV84eGJwT3drVDdxS3ZYN1Q4OHV0M3hMYQ?oc=5"
+   "note": "Tensions flare as Ethiopia accuses the Sudanese army of killing scores of civilians during shelling near the border town of Metema.",
+   "updated": "2026-12-31",
+   "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcGpWRkpMRE8xeFhfNmVxa05sZkF3MVJnRHlmWkJkOGQ2UWNJTDdyQy01ZTZ3dElsdm9oV2I1b2ZBckQzc3F2TUV6akJVNGM3TURBMHVyanUxOUZtdGRWOV9nT0pMYjAtX0FOVVBaTk1yMFRETzE2R2lxZVZIZDZ6eW5WQUdiMndvRGo5czZma093OGkzbEpEZVpWR3BrcGZLbjlTQXl0TDZPZlkycHY1THVkSmFVLUp5c1MxU3JTaXJweUc4eXJRcXpOT3lGRlhibFc0RU5TbEI1enZWQzE0VQ?oc=5"
   },
   "ARE-ISR": {
    "a": "ARE",
@@ -2934,9 +2944,9 @@
    "a": "RUS",
    "b": "UKR",
    "s": "W",
-   "note": "Russia and Ukraine complete a major prisoner exchange in Belarus as a temporary 48-hour New Year truce takes effect.",
+   "note": "Russia and Ukraine exchange hundreds of prisoners of war under a United States (US)-brokered 48-hour New Year ceasefire deal.",
    "updated": "2026-12-31",
-   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHllRndGQWwybXRDcTRpejJVUGZnbUhjSm9VaHlWa0owTDdDM3BVbnhiM24wLUROT2VIZXhYRjNsanhrbUd6blNRaFZKZXIxN2JQM3FBZ0ZLZGMwSFNhemhYUlFOcTJ5TG5IRGw0LVMxZ3drWFQ5dDloWkM2WlNxelBDQ0VDZG5pQ2lJaXI3cklUQnhjYzdsSFF2UlpVZw?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNYWhhUEpIWWtNa0VNV2xrbVBDaDh4TVJKcDN3dFl1dkJzQ2EyLVJSNUUxaDRuUlBnUXB3X0VtSTdIVUVCQWFhMlJtQ0JlTE5Qa1NBZ3VQTERlcC1RM3R1MUpVazd3TFdyN3lpUURTODhGOXBOb045UFlyYVprLXhJd09Vb3hFeXRMdDdpNVRBbThaT25SempnNmVSUE8yNi13RmtIcEVzTWgyd0NzRjlfYTZoWm9XWE9LbW5rSzNENHdyYkM5SkZEdUQyVldGTVBwNVh3dmNiM3ZtZTdOTFpadDBn?oc=5"
   },
   "CAN-TUR": {
    "a": "CAN",
@@ -3334,9 +3344,9 @@
    "a": "SOM",
    "b": "USA",
    "s": "T",
-   "note": "Relations sour as the United States (US) prepares an executive order banning remittances to Somalia over security concerns.",
-   "updated": "2026-12-27",
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbTk1ek1qcmhYR05fV00zalo4V2RISVRMSFJtNzgydHNwQ2U1bjdEaHM1cUI2Z3BNVmZ2RGJtRTNTNjlVLXg0YnBFS1lNSGFfZTYwYUh4SUhCNmg4bmt2ZGFVeXB3R1ppdFUwWWQwdk0yd1dCbzJwNGxfa2pLTlp1YkFCUEtnbWE0SXd5Q1IxUG1RZTJ4Ukl4Y1VraU1RZ21iQV9IMl9STXhueUpZR3lsU1BFMA?oc=5"
+   "note": "United States (US) President Donald Trump signs an executive order banning all financial transfers and remittances to Somalia.",
+   "updated": "2026-12-31",
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTUhCS29vYllETVM0ZFEyd2U3RmZnSkxQc19tMW1KTWRTQl9uMkpGMk42WXVsTU1qVk42Q1cyb3FrME85OWk2cUZTZ0h4ZE5FYVpsVm9zLUNUOE9rYnotUjgxLVZRX29aLTNvWjZFaE9TZDl6RWxheGpnRHUtMFRIanladkRCNERPT2ozVHVhWkY3Y1FLOWxjQzFJOFNJT0gwUW9oZ3g4Q1dnd1V3QjJyZHZ2NC0yUXVKUzF2dFlIblBMWWZvLUdUVw?oc=5"
   },
   "POL-USA": {
    "a": "POL",
