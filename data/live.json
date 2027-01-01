@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2027-01-01T02:23:46Z",
+  "lastRun": "2027-01-01T13:29:43Z",
   "log": [
    {
     "date": "2027-01-01",
@@ -29,6 +29,21 @@
       "label": "Dominica",
       "change": "Recorded December 2026 general election win for Roosevelt Skerrit",
       "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5"
+     },
+     {
+      "label": "Bangladesh–India",
+      "change": "Note refreshed: PM Rahman seeks reset in ties with India",
+      "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSlZMdkdpYnRzNFhMczVtTjUwbGJaU3ZkSl93Zjl0Zk5JMW5YUG1zanUzb2tnSm9hQUlzWHNKY2d3Sk9pLTVhMWxKZVVMeEhzU3lSOFl5SE5NT2YweHhmU3d6dVJUTWNXNDRudmJHblpCS0RneVlmZmtMZkFyd1pwTTlsZ3p0QUl0ZXhKbFNjNlF3bjE4RUlFMkVsUEwxTkRkc2kzQllqM1NUOTdCTkR2cUhtWHZSOVYtaXQ3WnJ4TGV3VXZqU1BtY2tWcU1Ma1ZaTGpvci1qb2pkZk9CUHNiVGI2RzNWZHpGRVFLV2xFYkNzT3RzT1paeGprVELSAYMCQVVfeXFMT0NjeFE1STdGeUo5WkI5RWRpVVN1ZGNnX3p0YkUwZXVwdjJGUmIzV3pfVm5YWnpobkRNZFVDeUZmMlBueFFoek04LThGazFrbTE2cGFEU1hScy1iRTlkRGNtNjR3dlBpWXFXQ1l5QWNHSThGc1JrNDdFS1VFLUxSbWp2ZmNqUW1GVTdFaWYwVmlmanV4bElnemdJVGdnT1ZDZGYxLXlTQ18zclA4VGpXblNSTHNBaExxMVAzd2RweFBxQUJxMTk5d3lkY05kZGJMN0FXdkd3SGVKWUVGY25rQkY5VHdRdHhVSk12UzBwbXgyT2huNW1rR3JaMzZUS19lMU5RYw?oc=5"
+     },
+     {
+      "label": "Afghanistan–Pakistan",
+      "change": "Note refreshed: Pakistan military vows continued cross-border strikes",
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXhjM2tnRnkzRW90cktEcUxUaXpLeW1ZZGRNcTcxQWZJWVpLQkRLaEVTdlJkUFFKLXM3RGFRV0pLSHhrR0VrNUdzNWl0dWY5V28wQXIxRTBjaFpidzI3RWd2c2R0cTc2ZV9IYjQ3RlJhMDZNZFNxWjFsNnNCUUpBTHlGbmZ6Zmt3WTNUUjlyUGtVeENuUzRtcXVEdDVXWXcxZ3l6aXlNN2NrTlZpQlo0emZNNjlaeEtUVzVXRkNlSDkyaHlOZW9YLQ?oc=5"
+     },
+     {
+      "label": "France",
+      "change": "Next election set: presidential, April 2027",
+      "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVVyWWVRWlA3ZkZuX2p1YXhtWVJIa2pNRkt3Ulltc0xGWTRnejZaTVVxbE10QlIwZE1lc1lET19nTnZQWE9BY2N1Y3FhZUxlZFZuT3RSVXgyTWw0Y3hlS1FjTWdRTlh3RlhfRU1pVEZZSkpRY3N3U0FmVEVaUU1BTDZlaWdEYkpZd0hOTC1FWQ?oc=5"
      }
     ]
    },
@@ -1613,7 +1628,7 @@
     ]
    }
   ],
-  "summary": "The United States escalates trade tensions with Canada by raising auto tariffs to 35 percent, while the Congolese government and rebel groups agree to a one-month humanitarian pause in eastern Democratic Republic of the Congo."
+  "summary": "Refreshed diplomatic relation notes for Bangladesh–India and Afghanistan–Pakistan following border developments and leadership statements, and recorded newly scheduled presidential election dates for France."
  },
  "relations": {
   "DNK-USA": {
@@ -1804,17 +1819,17 @@
    "a": "AFG",
    "b": "PAK",
    "s": "W",
-   "note": "Cross-border conflict escalates as Pakistan strikes targets in Paktika and Afghanistan retaliates with airstrikes on Pakistani sites.",
-   "updated": "2026-12-24",
-   "source": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPM2lZcEdtajZjWDVBdUJCRnJiNUpkVFdHNmtjaUVDcTVwcGVhN0RnN1czekt0Ml9lMjh1NWxvdEpsQzRzeGxZVHlwaDRxOEE2MmNvMmtjLXRBbWJFNS0yZ3F4RUlpSkoxVmp0NS1CVWFRam1ncWhDTkhqamk5QW1DU3pfV044dVJnazEySlpTSkNubUVvS3IteURRaDkwSWVmSWVyTWc1Zl9fckllSjlqdmJNem9fQkdySkdicXFRcTBfSWZGeGJHZjFkaFhSLVR2aEI5TU9PVEZValdiSUxWZmN3U3RudDM5QzNyN1dWN2R3alhIM3hNTi1jckFDRzBi0gGGAkFVX3lxTE9iUzNHOVdPZjVNUHkwNjhhanFzY3p3U1VxOWp0SHA5SVhrUkRhRXlNOW5OX09nR0N4S1VzcHJyd2FWclFRQ3pvdFpiR3U4TUVpN0pFVjR1U0pUN1VvZlBMLTVkVHJ0Mi1FM2RPZUNVVFdnX096NG1vSDZUVzRWZkhfR3ljY2JhNXFWd01aZjk2RU04elR0YlQ0U1hMeDl6UUNfMTB5ZHNWdFlmTXBZSWdyZkpVWjVNVGNOcVl5LTdTUlJWQlBETzg4MHZJdUMxR3QtQmhXM1RFcnlpOWNvZmVKaVl4Y3ZXbEVacW1QeWxKZzF2VTZSUDVLU3dac0E1UGVLTFBNX3c?oc=5"
+   "note": "Pakistan military vows to continue cross-border strikes in Afghanistan after clashes leave 23 soldiers and 45 militants dead.",
+   "updated": "2027-01-01",
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXhjM2tnRnkzRW90cktEcUxUaXpLeW1ZZGRNcTcxQWZJWVpLQkRLaEVTdlJkUFFKLXM3RGFRV0pLSHhrR0VrNUdzNWl0dWY5V28wQXIxRTBjaFpidzI3RWd2c2R0cTc2ZV9IYjQ3RlJhMDZNZFNxWjFsNnNCUUpBTHlGbmZ6Zmt3WTNUUjlyUGtVeENuUzRtcXVEdDVXWXcxZ3l6aXlNN2NrTlZpQlo0emZNNjlaeEtUVzVXRkNlSDkyaHlOZW9YLQ?oc=5"
   },
   "BGD-IND": {
    "a": "BGD",
    "b": "IND",
    "s": "T",
-   "note": "Border tensions escalate after Bangladesh denies entry to ousted prime minister Sheikh Hasina, sparking clashes that killed seven.",
-   "updated": "2026-12-29",
-   "source": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5"
+   "note": "Bangladesh Prime Minister Tarique Rahman calls for a reset in ties with India amid ongoing tensions over Sheikh Hasina's return.",
+   "updated": "2027-01-01",
+   "source": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSlZMdkdpYnRzNFhMczVtTjUwbGJaU3ZkSl93Zjl0Zk5JMW5YUG1zanUzb2tnSm9hQUlzWHNKY2d3Sk9pLTVhMWxKZVVMeEhzU3lSOFl5SE5NT2YweHhmU3d6dVJUTWNXNDRudmJHblpCS0RneVlmZmtMZkFyd1pwTTlsZ3p0QUl0ZXhKbFNjNlF3bjE4RUlFMkVsUEwxTkRkc2kzQllqM1NUOTdCTkR2cUhtWHZSOVYtaXQ3WnJ4TGV3VXZqU1BtY2tWcU1Ma1ZaTGpvci1qb2pkZk9CUHNiVGI2RzNWZHpGRVFLV2xFYkNzT3RzT1paeGprVELSAYMCQVVfeXFMT0NjeFE1STdGeUo5WkI5RWRpVVN1ZGNnX3p0YkUwZXVwdjJGUmIzV3pfVm5YWnpobkRNZFVDeUZmMlBueFFoek04LThGazFrbTE2cGFEU1hScy1iRTlkRGNtNjR3dlBpWXFXQ1l5QWNHSThGc1JrNDdFS1VFLUxSbWp2ZmNqUW1GVTdFaWYwVmlmanV4bElnemdJVGdnT1ZDZGYxLXlTQ18zclA4VGpXblNSTHNBaExxMVAzd2RweFBxQUJxMTk5d3lkY05kZGJMN0FXdkd3SGVKWUVGY25rQkY5VHdRdHhVSk12UzBwbXgyT2huNW1rR3JaMzZUS19lMU5RYw?oc=5"
   },
   "MAR-SAU": {
    "a": "MAR",
@@ -4948,11 +4963,11 @@
    "hog": "Sébastien Lecornu, Prime Minister",
    "hos": "Emmanuel Macron, President",
    "lastelec": "Snap legislative election, June–July 2024, hung parliament (left NFP largest bloc)",
-   "nextelec": "presidential, 11 April 2027",
+   "nextelec": "presidential, April 2027",
    "ruling": "Minority government led by Macron's centrist bloc (Ensemble) with centre-right support",
-   "source": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4wZGpSM1k1a2VBS0pHdzAwV0RiWGtiOVBqZE9VejdoWG9TakNzZTJwci1ESkVBNEl3Mm1hZ2ViNXBNSW1ia2tvUEk3M3BscklJWkVfS3JXbFM?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVVyWWVRWlA3ZkZuX2p1YXhtWVJIa2pNRkt3Ulltc0xGWTRnejZaTVVxbE10QlIwZE1lc1lET19nTnZQWE9BY2N1Y3FhZUxlZFZuT3RSVXgyTWw0Y3hlS1FjTWdRTlh3RlhfRU1pVEZZSkpRY3N3U0FmVEVaUU1BTDZlaWdEYkpZd0hOTC1FWQ?oc=5",
    "system": "Semi-presidential republic",
-   "updated": "2026-12-24"
+   "updated": "2027-01-01"
   },
   "GBR": {
    "hog": "Andy Burnham, Prime Minister (since 20 July 2026)",
