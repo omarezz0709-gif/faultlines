@@ -1,7 +1,37 @@
 {
  "meta": {
-  "lastRun": "2026-12-31T17:48:55Z",
+  "lastRun": "2027-01-01T02:23:46Z",
   "log": [
+   {
+    "date": "2027-01-01",
+    "items": [
+     {
+      "label": "Canada–United States",
+      "change": "Refreshed relation note: US escalates trade war by raising tariffs on Canadian vehicles to 35%",
+      "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVrSAaIBQVVfeXFMTkdLU3lENFZlNGlrUDBYVFhCbThQTVdVa3VlaW9aY2FIMVR3eTh2ZXdWZ0ZVQzVsXzlEcW9BTXp5dmk5R0N2Zlp2OUp3NGRrNmhNbU5NTkVYd25QRWhMNVNtcTFSNWpESmZ0Wm5oQzVNVDkzRnJkQ1VWN1dWSjRGVjl3TDZIN1NvSC1DZEhFa0tsTFFwODhma2trd2NTUnQ4REdn?oc=5"
+     },
+     {
+      "label": "Baloch insurgency",
+      "change": "Updated thread description: Clashes between militants and army kill 23 soldiers and 45 insurgents",
+      "source": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMDVuSHUyVlJyc25DNDFvbUJuNWM1ZWt0MmY3UVQ1dW16ZVM4STJtZGdFRlo1cWJYajlBdDB1S0JLRl9Mb3VNZGVRZ0xDeDA4Ti1YaXNLYnFiZ2E3bE9VN3AwcWNzTWFoR21jVW0zb1FXbTFHR2dxNXZ5Q3hsVFVUNEs4WU1YazZObVczQjNhY1BLRG9GeXJJMDlaTjRjMlpaeHljU1VuMVVZRTJsQTJzcjhYWllVYWw4dy1DYTlmejVZb3lmMU8xSXM3NVg0eGR2LVM2TVdqVS1kdXBfblZEUEl0amtMMmpfWVVZTXA4MXo1MzE1THZqU0k2b0N5Ymx1YktCUzMxelNQT2dRZGNMUFZ1akdhUjQ?oc=5"
+     },
+     {
+      "label": "Strait of Hormuz",
+      "change": "Updated location status: Tanker hit by projectile near Hormuz leaving crew members missing",
+      "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMlpOdXpUSzA0OWhETDlTYkpJYXBabmJlRFZaZUNxbzl6cmI1YjJLeXZiVlBON3FjWXpVSDlRdVNUMDZsYThjWlRkSERsMnpPcU9nb05CcXAtUjg3Mld1dmF2T01SVVZWelNfS3BhdHdoUTlXY2RpZGJHY1kydlM4SHJxa285bkRDUi1pNnpzbWxnb0p5NVBKS21sckFJM2Y0eW9jMXpzQjZxMGdJQ3FhMExacXp0TU5iVzVGVFN3RG9ZamZDMjY2Z3RpeW1lXzdySXpGd1E5ZVQ2aHJOelZMQzcyLTZBdmxU0gHvAUFVX3lxTE5TV0NjUGVDVkZqWWFtdTVMTFRsNE0tdnJzMHFmSXhESEFkb1EyWWxOSmZqNEN1bzJYUE15U2lQdTJ0NG5VeDNuWDI4cVhmY1k5VFZlNDlRU1BIdElqQ2o0RzdoQ0hKYTc0eUtfal85U2FYRm9rZTAwQjhJQ0VCNEJmVUxRNkxkUUU0UHZOVWZyS2tYTG9fYW8tOEJvMDBCTlhrM3NJMzFiOTY2dXk0aDNPSGZMRmJWa0JYN2REVnFQeWV2aDlfZldtLUF0Z1F5aWZRa2hXeVpVNTFDVE8xdFBBN3E2TlZ6Z2RFOXV0eFZB?oc=5"
+     },
+     {
+      "label": "Eastern DR Congo",
+      "change": "Updated location status: Congo government and rebel groups agree to 30-day humanitarian truce",
+      "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQml6RGphM1pWcDhxZ3FUbHFkaGFOME1nUUszTHlPN0pwNUowekxscWt0WTJJbnhDLWcyek0weXlOb0dzZUpYbXEySnhCeXA5eEZUVlN0bXJ2TGVFRmhyZDl3YVBRcVk1by1CNVRPdTVTcUk1X2NwTG93WmpMMkd4bE1UWmJKaXNHZnBEa19zX01sbW52YkMyVHZPLUgxaVNGcUJQeE0tZEUyTTA4WDZTT3ZZcHdtQ2hHUVHSAboBQVVfeXFMT0JpekRqYTNaVnA4cWdxVGxxZGhhTjBNZ1FLM0x5TzdKcDVKMHpMbHFrdFkySW54Qy1nMnpNMHl5Tm9Hc2VKWG1xMkp4QnlwOXhGVFZTdG1ydkxlRUZocmQ5d2FQUXFZNW8tQjVUT3U1U3FJNV9jcExvd1pqTDJHeGxNVFpiSmlzR2ZwRGtfc19NbG1udmJDMlR2Ty1IMWlTRnFCUHhNLWRFMk0wOFg2U092WXB3bUNoR1FR?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Recorded December 2026 general election win for Roosevelt Skerrit",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5"
+     }
+    ]
+   },
    {
     "date": "2026-12-31",
     "items": [
@@ -1581,69 +1611,9 @@
       "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzQwMDExRkZXNmFualB2TGdyV3RkcWhwTWJpbDVhcFhPaDQ5TzFPQnJtX2ZhZUl5X0M2M0FQMW8weE43WkxHMThvdF9SeGdEREdqemQ0UTVNZHRXd2FGSkZ2ZG9rTW53Y0NDUGdFWERKeGxJa2NrdkRRRGRuZmRyV25TWE5pRGY2aHFuOFVndmYtRm1ibTdyY2k3eWY4UQ?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-12-02",
-    "items": [
-     {
-      "label": "Pakistan–Russia",
-      "change": "Normal/mixed → Partner: Shehbaz Sharif and Vladimir Putin agree to expand defence and economic ties in Moscow",
-      "source": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBEVTlXRE5DcmYwT3JxT1FmRUdHUFZZeVQwVXQ2eTJaQkJQQVBYb1Y0Yl9ldjNkemd6ZTNfYVJwcHFCdkVQWWdXWk5B?oc=5"
-     },
-     {
-      "label": "Benin–Algeria",
-      "change": "Normal/mixed → Partner: sign nine bilateral cooperation agreements in Algiers",
-      "source": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTy1reTFVVmpnUE14Z0swSE1FRFdfTkNOTmk2MDlCYVBIRExGa2lKdXVNNEJyMFBYRzYxZFlWaGRVVHk4ZHZOZ0ZwdlNRdEU5SEZfOVZ6Sk5NbUMwUkc1VXd2aksySUdYa3VpTDdwS3Vyd0FsU3E1Z0h3ZUoxazNwcGtVV0tEdnlBWTFGNVhR?oc=5"
-     },
-     {
-      "label": "Strait of Hormuz",
-      "change": "Updated status note: two oil tankers explode after hitting naval mines",
-      "source": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQ1pmM0VwU090YUNHX2lnTDZMUFBjS3pIZlI3N0lJREVMZ0tBcDBwWS1KTklrSEtJeG81LTNFTjFYRVo1OWE4eXNhdEN1UGZVX1VQUlNOMkhibG1SNmhjNXhIdHVKTE1RSTl6dXBNTTBLcTZtS1lORWVmd2RJQkh0WjVNcUUyMnFRbFpuWWl1c3BPMk44ZXg4WlJpQU55OEF1N0p2TThMbWQ0ZmtMTFZZdVMtcXAzRVNqYkxzZnk3ZGtJZw?oc=5"
-     },
-     {
-      "label": "The Gambia",
-      "change": "Added next presidential election date (December 2026)",
-      "source": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hQUVBa3FNWGRjcHpKRXdJd1ZqUFNIdk5WRDhNa0dsOFE5OG9CZnNWOFMyVTAyQ3pwQ3htVkpJaVNMakRhNDdiYVZiLXl2OVlweHNvNjVidE9PUDZYbGUzR1FZZjJNWmRGcVI5XzZvcHFTX09ocXRSSQ?oc=5"
-     },
-     {
-      "label": "Italy–Israel",
-      "change": "Normal → Tense: Italy warns of sanctions over settler attacks",
-      "source": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZklDd1ZGUHhWc1Jnc0I3Y09oN0l0N3lzSTR4RWNfNUFlOUpfTWFSMVpQYUgtY2d3NDZjRWd0RGNLdjk3UGpjdm15QThlQ3FwOGNPMDB6OTBvbGRVS1VpcEJYVHlURm9YNE5wQ1E3UjZtSEU3R2owTUpqeEF0MjhGY2laNHl4T0VSRFI0RllPRzNyaVdF?oc=5"
-     },
-     {
-      "label": "Morocco–Palestine",
-      "change": "Normal → Partner: Morocco agrees to send troops to Gaza stabilization force",
-      "source": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMXdyNGhsdTBuQkRaQmwzMi1ZdGZub2VUbW1XYk9nd2l0cjdfdmlELUp5a3Z5MEhwNnpIdWw5MGF0bUllNUI5UFBybm9NajNNNlJidGRGNXpMZnIwc1dENzZvenNOdnh1VG8zTHM0S1Mxd0VpSXZaUFhVY2UwOXdiYWdTT1VFVm8?oc=5"
-     },
-     {
-      "label": "UAE–Sudan",
-      "change": "Note update: UAE withdraws from Sudan Quad mechanism",
-      "source": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1TdXdScEFtNGw2T0lFbUxOYUdQNTAxVmNSdEJrcUFmMDBjVHR0TGZVU1pPSkxxamlkRURNZ2J3aXdnRTlLQmIwLTBwZ0RoclVhT0w3d09keWlWYnk0MWFoN2RkQ3U1QjlMV3pHb3A5ZWVZUGNaamc?oc=5"
-     },
-     {
-      "label": "Spain",
-      "change": "Election: Alberto Núñez Feijóo wins general election",
-      "source": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOU1BWbmZCbE9aRm1JelhXd3ZHU2ZHWnFBM3JLa0x1U3dBeDU5c0ttTkxsUEdXQlA1VHoyaHVzd2ZFbDdOTDhCbk0yWktBdDVRd2JFZGJQNVREeGhMdjVKYVd2V3p6aTVFRDJqaExEVU1FME45cm0xcnJMTVhlS3ZESVhrMjhkLUtWdTd4SHdvR19uc2R5VzFvdDYxZFAwMU9TTm41TUlQY2Y3U1FsYXBqWDhFUGlxV2YtMWM2NFhsRjUzX21iNW1Kb2V1c0J4OVpWQ09HX055cGVibzExVVZNTGhpS3cwTUJVQmpmbVkxMlFPN1lSMkJfWEo3eDJUQQ?oc=5"
-     },
-     {
-      "label": "Sweden",
-      "change": "Election: Ulf Kristersson re-elected as Prime Minister",
-      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRHJaa1lSem5GNVMyNnFWcUxYSVJ3b0xjdjJsNnR4Q0wwSzQ5RFV5ZkNUbzE3OHhTQTdkejRUS0NITHlGd3lOY2RjUjlZZmU0NHF3SEhrVDBYV2g1M3NheEotMDJ5VnY5UHVsNVRDamduY1N0Ty1xOHF6cjBrT2ZzRGtzTE1Hc0ZJZkkxWGVfRUYxU3RQZGxqb0w4R2pfV1NkS1dlR1hsMUs0RjlFa3JIbXp4MDFEd9IBuwFBVV95cUxOWGxpZ2ZwZEQycUJiUzB1dWgwSm9hNllYa2RNX25BR2pqTWJVNm9ub0RPT1h6aktjR05uR1l2ZW5NODNaaUJnbjlHQzFlQzFDdzV2bUZXTVIxcDh5SDI5QTl3WXFzMkQwWllZUXZha0NGdEw4UTduQkN0azdqR0xSYmJ0blpKMGpGRzItcVBfNEkxanFYQnplby1qRDFMT2dJTjdyT3U1dmtfQl8wRGQxM2Y1NFA4enJ0cTNj?oc=5"
-     },
-     {
-      "label": "United Arab Emirates–Sudan",
-      "change": "Partner → Hostile: UAE withdraws from Sudan Quad peace initiative",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWk5dlFxYy1iZnNDRmxFZlF2N2ZkMWFTLU03V3BXT3pMZ0JDdzRqVzVQYXRVNUk5bnJoU3A2SDExeUdROU5PRXpFWlgwUVdONnVBYmRLVENBdjFHbURUQy1DdTlTMm9VVDg5VGJhZXdkRmtNV2diblhDZWRKTHJBREhPejdGZnZtWHBPSjQyMVNmYTF2OGhfVmxJVUk4UQ?oc=5"
-     },
-     {
-      "label": "Syria–Türkiye",
-      "change": "Normal → Partner: Syria reopens embassy in Ankara after 14 years",
-      "source": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSGRSOHFUNjBDXzcxSnRNdy1uVWs2Q3ZqYlQtT3p2MlJOWUNPckVXNHRFd042UjlRekVLcFVLd05aa3hQNFBZMFRoU0c5eThQdlF2VEZMcWJZN2JKSEpXemlRQldBTEZ2S0tQeWpuSGtuWkM2RmJjZHpickE2NXhNd0V6OXNieHFhbldqbHhuTWpid9IBlwFBVV95cUxONHJKRTMyZGtTa0ZCTkJSeUd0dm1lS3JUX1VqYVRyZEZ6MUtDWElHR1ZkSmJ1eW14ZGtRMThuQUhwRFRRblhWOERacUF4cERRTy1mZy1tVjRwLTBvTi00SXpPM1EwLTY1Wm1Nd0tJZkRSNU1YWjJtN0phNGNldlFtSWhsWlVHSnp4bm1LV1FvVjdweXNqRm9V?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Israel recalls its ambassador to the UAE following a breakdown of trust, while UN experts confirm Rwanda reinforced troops in eastern Congo."
+  "summary": "The United States escalates trade tensions with Canada by raising auto tariffs to 35 percent, while the Congolese government and rebel groups agree to a one-month humanitarian pause in eastern Democratic Republic of the Congo."
  },
  "relations": {
   "DNK-USA": {
@@ -1994,9 +1964,9 @@
    "a": "CAN",
    "b": "USA",
    "s": "T",
-   "note": "Tensions escalate as steep United States (US) tariffs take effect on Canada and Prime Minister Mark Carney vows retaliation.",
-   "updated": "2026-12-20",
-   "source": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDdPQV9hVEo4eEFTSlhrVkowRE9mVVlJQzJkZTJnOG1TTUl1ZWYtNG1CcWk2MWlmZG51eVd2S0NJT0pWeHphblVQWThQMTc2OVhDd3VQQXZRU0gteVYtQlkxa29fcVpVV3VKSkl6NVdRTWhvT0E5X3VfVVI0UlVVdnhoUERGMFpxWVR1YXFiSENWQ2lTUTFNLTBEcU1ObHlfTW9OZ01VcmLSAa4BQVVfeXFMT0NxQThhZzl5Q29YNEt0Nl9FV3NrYzRMa1JXX0Vmd2pROGhvVHM3TFJ5NGRrOWVnY0FCOS1LM25MdVdINW8tNjZSS2NDSmhZbUZ4cFdOMWU4N1RObVVpNG43YTJRelY2R21VRDVjcm51cVk0b0ZISVdmNWFFcTdVOFJRdEZLamtrZXg0eER4cW9RbEt2R0lONGxjSXpYZ3RZbXRxbk9iaWdmREw0YVZB?oc=5"
+   "note": "Tensions deepen as the United States (US) raises tariffs on Canadian passenger vehicles and auto parts to 35 percent.",
+   "updated": "2027-01-01",
+   "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVrSAaIBQVVfeXFMTkdLU3lENFZlNGlrUDBYVFhCbThQTVdVa3VlaW9aY2FIMVR3eTh2ZXdWZ0ZVQzVsXzlEcW9BTXp5dmk5R0N2Zlp2OUp3NGRrNmhNbU5NTkVYd25QRWhMNVNtcTFSNWpESmZ0Wm5oQzVNVDkzRnJkQ1VWN1dWSjRGVjl3TDZIN1NvSC1DZEhFa0tsTFFwODhma2trd2NTUnQ4REdn?oc=5"
   },
   "IRQ-USA": {
    "a": "IRQ",
@@ -4624,7 +4594,7 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "Baloch separatists target foreign-backed mining infrastructure in Balochistan, as Pakistan blames Indian and Afghan intelligence networks for facilitating attacks such as the deadly strike at Reko Diq.",
+   "d": "Baloch separatists and militants clash with Pakistani forces, leaving dozens of soldiers and insurgents dead across flashpoint provinces.",
    "c": [
     "PAK",
     "IRN",
@@ -4635,8 +4605,8 @@
     "ZAF",
     "IND"
    ],
-   "updated": "2026-12-22",
-   "source": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFByLXphWHV1dGJQYWp6Vm9wdTVOa0lpZU05bjN0dDJjeGFzVFBBaXczNlVxamJMaElDeTdpTTBhdDhUY0JkalRIRnlYOXgtRXM3S085SjN3aUE3WDdpbXlxUFE0UVI4QVJaVzFRMDk0ZzRuRGVrX0I2Y2VYMkQzbFJSeHR3SVFHc3RNRGhXd1cxcGJVWUU3cmhoRnVKWUZuTTVxM0lR?oc=5"
+   "updated": "2027-01-01",
+   "source": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMDVuSHUyVlJyc25DNDFvbUJuNWM1ZWt0MmY3UVQ1dW16ZVM4STJtZGdFRlo1cWJYajlBdDB1S0JLRl9Mb3VNZGVRZ0xDeDA4Ti1YaXNLYnFiZ2E3bE9VN3AwcWNzTWFoR21jVW0zb1FXbTFHR2dxNXZ5Q3hsVFVUNEs4WU1YazZObVczQjNhY1BLRG9GeXJJMDlaTjRjMlpaeHljU1VuMVVZRTJsQTJzcjhYWllVYWw4dy1DYTlmejVZb3lmMU8xSXM3NVg0eGR2LVM2TVdqVS1kdXBfblZEUEl0amtMMmpfWVVZTXA4MXo1MzE1THZqU0k2b0N5Ymx1YktCUzMxelNQT2dRZGNMUFZ1akdhUjQ?oc=5"
   },
   "al-shabaab": {
    "t": "security",
@@ -4775,11 +4745,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "Projectiles strike the tanker Al Tarf off Oman's Musandam Peninsula near the Strait of Hormuz, killing two crew and escalating shipping risks.",
+   "d": "A Liberia-flagged oil tanker is hit by a projectile near the Strait of Hormuz, leaving two crew members missing.",
    "n": "Strait of Hormuz",
-   "s": "Tanker Al Tarf struck off Khasab",
-   "source": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS3RSWktrTEJqTkRMQnhyYWYzX3FQUFI1R2xIMnJUbk5YekhiY1pHLW5NVzN4RzY0OXowSDI0V1dQSTZkaV83WkZzZ3UyRVJUT0dSZUI0bmVnOFBLYUlZY29obGl6ME5zV215NlpMY1ZwVHFoZ09fVTRhbUk3TzlpTVBYU3czS09MUXYtUHdxamtBRmhpcFNRenZMQ2UwSF9DVlhvZnphR2J2Tm9pUWRBUVJKLWh6N0hMdnlfdQ?oc=5",
-   "updated": "2026-12-28",
+   "s": "Liberia-flagged tanker hit near strait",
+   "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMlpOdXpUSzA0OWhETDlTYkpJYXBabmJlRFZaZUNxbzl6cmI1YjJLeXZiVlBON3FjWXpVSDlRdVNUMDZsYThjWlRkSERsMnpPcU9nb05CcXAtUjg3Mld1dmF2T01SVVZWelNfS3BhdHdoUTlXY2RpZGJHY1kydlM4SHJxa285bkRDUi1pNnpzbWxnb0p5NVBKS21sckFJM2Y0eW9jMXpzQjZxMGdJQ3FhMExacXp0TU5iVzVGVFN3RG9ZamZDMjY2Z3RpeW1lXzdySXpGd1E5ZVQ2aHJOelZMQzcyLTZBdmxU0gHvAUFVX3lxTE5TV0NjUGVDVkZqWWFtdTVMTFRsNE0tdnJzMHFmSXhESEFkb1EyWWxOSmZqNEN1bzJYUE15U2lQdTJ0NG5VeDNuWDI4cVhmY1k5VFZlNDlRU1BIdElqQ2o0RzdoQ0hKYTc0eUtfal85U2FYRm9rZTAwQjhJQ0VCNEJmVUxRNkxkUUU0UHZOVWZyS2tYTG9fYW8tOEJvMDBCTlhrM3NJMzFiOTY2dXk0aDNPSGZMRmJWa0JYN2REVnFQeWV2aDlfZldtLUF0Z1F5aWZRa2hXeVpVNTFDVE8xdFBBN3E2TlZ6Z2RFOXV0eFZB?oc=5",
+   "updated": "2027-01-01",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
@@ -4820,10 +4790,10 @@
   },
   "eastern-dr-congo": {
    "n": "Eastern DR Congo",
-   "s": "Rebels advance towards Uvira",
-   "d": "Rebels push towards Uvira and capture settlements in Masisi as Burundi reports willingness for talks amid eastern DRC (Democratic Republic of the Congo) conflict.",
-   "updated": "2026-12-30",
-   "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOT04wYjZLaG9LT2RWTlhzbGRPY3RlM09xNWIwdnd1WlBIS0h2ZDRhRUhhMmlOel85dFJKdktGLWNCY3RvQ3puMmRBNE5OdWlMUFl4MHJtX3c3d0NLQUZUVjB5bjgyTEJqNm1ZTXJhM18wb0pJb01sZjhZNllXSG4tYi0wdkNmbW9yOEtEZw?oc=5",
+   "s": "One-month humanitarian pause agreed",
+   "d": "The Democratic Republic of the Congo (DRC) government and rebel groups agree to a one-month humanitarian pause in eastern DRC.",
+   "updated": "2027-01-01",
+   "source": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQml6RGphM1pWcDhxZ3FUbHFkaGFOME1nUUszTHlPN0pwNUowekxscWt0WTJJbnhDLWcyek0weXlOb0dzZUpYbXEySnhCeXA5eEZUVlN0bXJ2TGVFRmhyZDl3YVBRcVk1by1CNVRPdTVTcUk1X2NwTG93WmpMMkd4bE1UWmJKaXNHZnBEa19zX01sbW52YkMyVHZPLUgxaVNGcUJQeE0tZEUyTTA4WDZTT3ZZcHdtQ2hHUVHSAboBQVVfeXFMT0JpekRqYTNaVnA4cWdxVGxxZGhhTjBNZ1FLM0x5TzdKcDVKMHpMbHFrdFkySW54Qy1nMnpNMHl5Tm9Hc2VKWG1xMkp4QnlwOXhGVFZTdG1ydkxlRUZocmQ5d2FQUXFZNW8tQjVUT3U1U3FJNV9jcExvd1pqTDJHeGxNVFpiSmlzR2ZwRGtfc19NbG1udmJDMlR2Ty1IMWlTRnFCUHhNLWRFMk0wOFg2U092WXB3bUNoR1FR?oc=5",
    "t": "flash",
    "lat": -1.68,
    "lng": 29.22,
@@ -5220,9 +5190,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2026-12-31",
+   "updated": "2027-01-01",
    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit (Dominica Labour Party)"
+   "lastelec": "general, December 2026, Roosevelt Skerrit"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
