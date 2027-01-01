@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2027-01-01T13:29:43Z",
+  "lastRun": "2027-01-01T18:02:43Z",
   "log": [
    {
     "date": "2027-01-01",
@@ -9,11 +9,6 @@
       "label": "Canada–United States",
       "change": "Refreshed relation note: US escalates trade war by raising tariffs on Canadian vehicles to 35%",
       "source": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVrSAaIBQVVfeXFMTkdLU3lENFZlNGlrUDBYVFhCbThQTVdVa3VlaW9aY2FIMVR3eTh2ZXdWZ0ZVQzVsXzlEcW9BTXp5dmk5R0N2Zlp2OUp3NGRrNmhNbU5NTkVYd25QRWhMNVNtcTFSNWpESmZ0Wm5oQzVNVDkzRnJkQ1VWN1dWSjRGVjl3TDZIN1NvSC1DZEhFa0tsTFFwODhma2trd2NTUnQ4REdn?oc=5"
-     },
-     {
-      "label": "Baloch insurgency",
-      "change": "Updated thread description: Clashes between militants and army kill 23 soldiers and 45 insurgents",
-      "source": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMDVuSHUyVlJyc25DNDFvbUJuNWM1ZWt0MmY3UVQ1dW16ZVM4STJtZGdFRlo1cWJYajlBdDB1S0JLRl9Mb3VNZGVRZ0xDeDA4Ti1YaXNLYnFiZ2E3bE9VN3AwcWNzTWFoR21jVW0zb1FXbTFHR2dxNXZ5Q3hsVFVUNEs4WU1YazZObVczQjNhY1BLRG9GeXJJMDlaTjRjMlpaeHljU1VuMVVZRTJsQTJzcjhYWllVYWw4dy1DYTlmejVZb3lmMU8xSXM3NVg0eGR2LVM2TVdqVS1kdXBfblZEUEl0amtMMmpfWVVZTXA4MXo1MzE1THZqU0k2b0N5Ymx1YktCUzMxelNQT2dRZGNMUFZ1akdhUjQ?oc=5"
      },
      {
       "label": "Strait of Hormuz",
@@ -41,8 +36,23 @@
       "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaXhjM2tnRnkzRW90cktEcUxUaXpLeW1ZZGRNcTcxQWZJWVpLQkRLaEVTdlJkUFFKLXM3RGFRV0pLSHhrR0VrNUdzNWl0dWY5V28wQXIxRTBjaFpidzI3RWd2c2R0cTc2ZV9IYjQ3RlJhMDZNZFNxWjFsNnNCUUpBTHlGbmZ6Zmt3WTNUUjlyUGtVeENuUzRtcXVEdDVXWXcxZ3l6aXlNN2NrTlZpQlo0emZNNjlaeEtUVzVXRkNlSDkyaHlOZW9YLQ?oc=5"
      },
      {
+      "label": "Ethiopia–Sudan",
+      "change": "Hostile: Sudan accuses Ethiopia of launching border attacks",
+      "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1RXQmJYQUdXSUlqSEM5ZE5EV2J5VkswRFV6MjYwVDBsb242VFA0WVpCQ0k5Y3E2Y19GcGwyWEY4dTNpQUtSc0FwcjdtRGRTQzAzRGJCWjhJdE9PZ0MtZDdyaWRXU1lvWnE5X0U2NGl1NlBJYzJUMG1ieVhRZk4tMjFHSmxkMVB1SmxvVGs2QmZNbG15eVhlWEZVby1ESE5wT29ucDY3NktXR2Ywd2hIbWx6ZmgwUQ?oc=5"
+     },
+     {
+      "label": "United Kingdom–Iran",
+      "change": "Hostile: UK evacuates embassy staff from Tehran",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ya2VJYWpTazBlSnBUSXhWbzg2WWJnYWR3cXRRNkRqM2I4LW9yZ0k4bTE1dVpNVF96V2tIUTdPRUhJSm1VLWhvYWJPZjgyODFOa0tHaXd3?oc=5"
+     },
+     {
+      "label": "Baloch insurgency",
+      "change": "Security thread updated: 18 Pakistani soldiers killed in Balochistan",
+      "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWUNoUFFvVGdoV19nUE5DN3NjMTBRZGVOUjdnZzlwWjVZZGZvMDIzMlFsN2hJSjAtT0p5T1QybXl3eHc1bFBHSzdvZXJBaGRJbEpYVHM1YkQtQ3gycHoyTUVfRFAzZmpWWTFPV1MzMEp3Zl9EaTgtOWphVUNfcG9SMEt4OVNqUGRwU3dGdVV2SDVTMGN4a1dhd1FQd0lidnJTQ2JOYkRmZ1Nfc1hKTFNr?oc=5"
+     },
+     {
       "label": "France",
-      "change": "Next election set: presidential, April 2027",
+      "change": "Politics updated: presidential election scheduled for April 2027",
       "source": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONVVyWWVRWlA3ZkZuX2p1YXhtWVJIa2pNRkt3Ulltc0xGWTRnejZaTVVxbE10QlIwZE1lc1lET19nTnZQWE9BY2N1Y3FhZUxlZFZuT3RSVXgyTWw0Y3hlS1FjTWdRTlh3RlhfRU1pVEZZSkpRY3N3U0FmVEVaUU1BTDZlaWdEYkpZd0hOTC1FWQ?oc=5"
      }
     ]
@@ -1628,7 +1638,7 @@
     ]
    }
   ],
-  "summary": "Refreshed diplomatic relation notes for Bangladesh–India and Afghanistan–Pakistan following border developments and leadership statements, and recorded newly scheduled presidential election dates for France."
+  "summary": "Updated United Kingdom–Iran and Ethiopia–Sudan relationship notes following embassy evacuations and border clash accusations, refreshed the Baloch insurgency thread, and recorded France's 2027 presidential election schedule."
  },
  "relations": {
   "DNK-USA": {
@@ -1883,9 +1893,9 @@
    "a": "ETH",
    "b": "SDN",
    "s": "H",
-   "note": "Tensions flare as Ethiopia accuses the Sudanese army of killing scores of civilians during shelling near the border town of Metema.",
-   "updated": "2026-12-31",
-   "source": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcGpWRkpMRE8xeFhfNmVxa05sZkF3MVJnRHlmWkJkOGQ2UWNJTDdyQy01ZTZ3dElsdm9oV2I1b2ZBckQzc3F2TUV6akJVNGM3TURBMHVyanUxOUZtdGRWOV9nT0pMYjAtX0FOVVBaTk1yMFRETzE2R2lxZVZIZDZ6eW5WQUdiMndvRGo5czZma093OGkzbEpEZVpWR3BrcGZLbjlTQXl0TDZPZlkycHY1THVkSmFVLUp5c1MxU3JTaXJweUc4eXJRcXpOT3lGRlhibFc0RU5TbEI1enZWQzE0VQ?oc=5"
+   "note": "Tensions escalate as Sudan accuses Ethiopia of launching military attacks across their shared eastern border.",
+   "updated": "2027-01-01",
+   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1RXQmJYQUdXSUlqSEM5ZE5EV2J5VkswRFV6MjYwVDBsb242VFA0WVpCQ0k5Y3E2Y19GcGwyWEY4dTNpQUtSc0FwcjdtRGRTQzAzRGJCWjhJdE9PZ0MtZDdyaWRXU1lvWnE5X0U2NGl1NlBJYzJUMG1ieVhRZk4tMjFHSmxkMVB1SmxvVGs2QmZNbG15eVhlWEZVby1ESE5wT29ucDY3NktXR2Ywd2hIbWx6ZmgwUQ?oc=5"
   },
   "ARE-ISR": {
    "a": "ARE",
@@ -2507,9 +2517,9 @@
    "a": "GBR",
    "b": "IRN",
    "s": "H",
-   "note": "Iran designates Britain's Royal Air Force (RAF), Royal Navy, and Secret Intelligence Service (MI6) as terrorist and hostile entities.",
-   "updated": "2026-11-01",
-   "source": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNQU03cEViUlBtOW1GX09UNGZLbDVNRVFiTW5VNnU5TGlTemh1NnpqdHhwT0N1UXFMQUxpRktta0ZMZ1VIc09Da0tyTHhEVVdKaEdsWjlZM1M1cXNxdGwwWEhiVGNsYm1JanI4dV94OVdxQmRScVEzcE8ydjBuajNQdUVyZkVUWkMxRHIxMzN4OTZxa3NKNkxtTzhNVUdXRGxLN1VsRGk3N0twQlZ6c05ldTdkeV9rSXB5R21HREdjaDNXZlZFREhwaDdUWWNSZjJFOVRmUVRFRjROSXlVQUNYVlVCdm1jcXYzdDNsYURn0gHuAUFVX3lxTE1BTTdwRWJSUG05bUZfT1Q0ZktsNU1FUWJNblU2dTlMaVN6aHU2emp0eHBPQ3VRcUxBTGlGS21rRkxnVUhzT0NrS3JMeERVV0poR2xaOVkzUzVxc3F0bDBYSGJUY2xibUlqcjh1X3g5V3FCZFJxUTNwTzJ2MG5qM1B1RXJmRVRaQzFEcjEzM3g5NnFrc0o2TG1POE1VR1dEbEs3VWxEaTc3S3BCVnpzTmV1N2R5X2tJcHlHbUdER2NoM1dmVkVESHBoN1RZY1JmMkU5VGZRVEVGNE5JeVVBQ1hWVUJ2bWNxdjN0M2xhRGc?oc=5"
+   "note": "The United Kingdom (UK) evacuates embassy staff from Iran amid escalating regional tensions and fears of renewed conflict.",
+   "updated": "2027-01-01",
+   "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ya2VJYWpTazBlSnBUSXhWbzg2WWJnYWR3cXRRNkRqM2I4LW9yZ0k4bTE1dVpNVF96V2tIUTdPRUhJSm1VLWhvYWJPZjgyODFOa0tHaXd3?oc=5"
   },
   "CHN-PRY": {
    "a": "CHN",
@@ -4609,7 +4619,7 @@
   "baloch": {
    "t": "security",
    "n": "Baloch insurgency",
-   "d": "Baloch separatists and militants clash with Pakistani forces, leaving dozens of soldiers and insurgents dead across flashpoint provinces.",
+   "d": "Baloch separatists and militants intensify attacks against Pakistani forces, leaving 18 soldiers dead in Balochistan amid escalating violence.",
    "c": [
     "PAK",
     "IRN",
@@ -4621,7 +4631,7 @@
     "IND"
    ],
    "updated": "2027-01-01",
-   "source": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMDVuSHUyVlJyc25DNDFvbUJuNWM1ZWt0MmY3UVQ1dW16ZVM4STJtZGdFRlo1cWJYajlBdDB1S0JLRl9Mb3VNZGVRZ0xDeDA4Ti1YaXNLYnFiZ2E3bE9VN3AwcWNzTWFoR21jVW0zb1FXbTFHR2dxNXZ5Q3hsVFVUNEs4WU1YazZObVczQjNhY1BLRG9GeXJJMDlaTjRjMlpaeHljU1VuMVVZRTJsQTJzcjhYWllVYWw4dy1DYTlmejVZb3lmMU8xSXM3NVg0eGR2LVM2TVdqVS1kdXBfblZEUEl0amtMMmpfWVVZTXA4MXo1MzE1THZqU0k2b0N5Ymx1YktCUzMxelNQT2dRZGNMUFZ1akdhUjQ?oc=5"
+   "source": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWUNoUFFvVGdoV19nUE5DN3NjMTBRZGVOUjdnZzlwWjVZZGZvMDIzMlFsN2hJSjAtT0p5T1QybXl3eHc1bFBHSzdvZXJBaGRJbEpYVHM1YkQtQ3gycHoyTUVfRFAzZmpWWTFPV1MzMEp3Zl9EaTgtOWphVUNfcG9SMEt4OVNqUGRwU3dGdVV2SDVTMGN4a1dhd1FQd0lidnJTQ2JOYkRmZ1Nfc1hKTFNr?oc=5"
   },
   "al-shabaab": {
    "t": "security",
