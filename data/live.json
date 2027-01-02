@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2027-01-02T12:01:35Z",
+  "lastRun": "2027-01-02T20:25:28Z",
   "log": [
    {
     "date": "2027-01-02",
@@ -39,6 +39,31 @@
       "label": "Iran–Qatar",
       "change": "Tense → Armed conflict: Iran strikes the US Embassy in Doha and military sites in Qatar.",
       "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOVk5U3UxVWowTVFiOTBKc0R4ckVIQy1pakdaaFBmdW1ZYlR4aVA1VkFKck9tSVdjVWNwZjRMNzMxVGU2U20ydWh0WXlYR1pKWVdDa2Yza0xXUlhZVVVkdE9Pem5uS3JSVVM0WGY4a1AtUHZvWVVkTElBemJ1VGU4NmtuemNFV3pIc1U5RUtfNFlJODNqX0JsN3AwV1JsWXhuRDhMbFRUck1MNXM2Vks5RVlYdHpUV1M2Ym1lR2huTQ?oc=5"
+     },
+     {
+      "label": "Azerbaijan–Iran",
+      "change": "Tense → Hostile: Azerbaijan downs Iranian drones and warns of military retaliation",
+      "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94d1FDeVRfYTI2OTg1T0pnWnpUejd4X3F3QktWVVBHSUFrT2x3NlgtTTFlNXhSVmk1UC1oaXF4aHFuN3p1djRsdUVYVjRPLU5UazY1UVp3?oc=5"
+     },
+     {
+      "label": "Ethiopia–Sudan",
+      "change": "Note updated: Sudan designates Ethiopia an aggressor state over RSF offensive",
+      "source": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNNk9WVVRpSTBrdXhlZ0c0MzY2clREdXZGTEMtNUI2U0d3ZXp4NXNQbEZNLW1jX0o1dnp3aGN4Rll3eEpLLUlHWjZnYnRQVEFzMFFiQ0ZxcmYyTllPM1RnMmFibUtjb1N3UnY1MmxuLS1xSWZaanlRdkcyZlJycEtncVdJSVJocVZ1SF9EV0RteU15R3owTXU3alJPX1JuaDdZMVFYVFpiQmxXRzRqZUNZZ1ZkSUdmV05HWFJHbVZNd0NYQmNlY2pSZFdFRDlsQ05FOG5XZnA0WUxGRnVpalFkZ2cyR2pGXzdrcE81dmdMSFprNFNrZWtOXzRQNDBXMzZNbWJKcU5rUzF1LWhyNGthWW9uVTFlaDRCYml4dGdJU3Z2UXFyY0pJb2FzSXNRSnB3YmdoVERyMHNjV2VHSVlva2p2R1V2Zw?oc=5"
+     },
+     {
+      "label": "Iran–United Kingdom",
+      "change": "Note updated: Iranian missiles target UK RAF Akrotiri base in Cyprus",
+      "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHM0SC1KNDI5Y1ZsN2N3RDhsaktjZDA2NlhMTjFFVWVWMlFBRVNJWE92bm9VYmY1Qkw3d3RhZlZuNDZ0SDJXU19aYnFLTDNaRkZET1JKR25nZ3BhVGFGN1dQU3B0NHk4OUVtcUdLY2xHYUU4eFl5a0lHcUs3eEFYd0F6dzlMM2djdVBydnBfaGIyRzB1dHdMR3k1dmg2RmhrYWtMLUd5b0pQalBWVHEzaS1zUXU?oc=5"
+     },
+     {
+      "label": "Serbia",
+      "change": "Radomir Saičić wins presidential election with 84.75% of the vote",
+      "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX3d6MXZocml2ZHBmUjFKOGxsMTRMamlRUGMwaEo2N2EzR2hCazdfUjRIZkNORHpjZ1BUMm51aTJuWU1EQkk1WW9GWlNLdTU1SmRvLVNOM0dMZVVpU2ZRWGFJcHlmbGpkNFg0NklYTHRuTFpTVWJBYnQ2N0JRcXNHTi01VFBOVTVQak40U2FOdGQxN2lqWVlFZmkzbW83UUhHT2Mweml0WEdFU3B2QXQwaFF6dlJ3QnNsWHpIekl4eXBCUFI3VTlWRGt1NA?oc=5"
+     },
+     {
+      "label": "Dominica",
+      "change": "Prime Minister Roosevelt Skerrit's DLP secures re-election",
+      "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5"
      }
     ]
    },
@@ -1663,7 +1688,7 @@
     ]
    }
   ],
-  "summary": "Iran launches retaliatory missile and drone strikes targeting United States military facilities and embassies across the United Arab Emirates, Qatar, Saudi Arabia, Kuwait, and Iraq following renewed US-Israeli attacks."
+  "summary": "Updated Azerbaijan–Iran relations to Hostile following cross-border drone incursions, refreshed Sudan–Ethiopia and UK–Iran relations amid widening conflict, and recorded election results for Serbia and Dominica."
  },
  "relations": {
   "DNK-USA": {
@@ -1918,9 +1943,9 @@
    "a": "ETH",
    "b": "SDN",
    "s": "H",
-   "note": "Tensions escalate as Sudan accuses Ethiopia of launching military attacks across their shared eastern border.",
-   "updated": "2027-01-01",
-   "source": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ1RXQmJYQUdXSUlqSEM5ZE5EV2J5VkswRFV6MjYwVDBsb242VFA0WVpCQ0k5Y3E2Y19GcGwyWEY4dTNpQUtSc0FwcjdtRGRTQzAzRGJCWjhJdE9PZ0MtZDdyaWRXU1lvWnE5X0U2NGl1NlBJYzJUMG1ieVhRZk4tMjFHSmxkMVB1SmxvVGs2QmZNbG15eVhlWEZVby1ESE5wT29ucDY3NktXR2Ywd2hIbWx6ZmgwUQ?oc=5"
+   "note": "Sudan designates Ethiopia an aggressor state after Rapid Support Forces (RSF) launch an offensive from Ethiopian territory.",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMixgJBVV95cUxNNk9WVVRpSTBrdXhlZ0c0MzY2clREdXZGTEMtNUI2U0d3ZXp4NXNQbEZNLW1jX0o1dnp3aGN4Rll3eEpLLUlHWjZnYnRQVEFzMFFiQ0ZxcmYyTllPM1RnMmFibUtjb1N3UnY1MmxuLS1xSWZaanlRdkcyZlJycEtncVdJSVJocVZ1SF9EV0RteU15R3owTXU3alJPX1JuaDdZMVFYVFpiQmxXRzRqZUNZZ1ZkSUdmV05HWFJHbVZNd0NYQmNlY2pSZFdFRDlsQ05FOG5XZnA0WUxGRnVpalFkZ2cyR2pGXzdrcE81dmdMSFprNFNrZWtOXzRQNDBXMzZNbWJKcU5rUzF1LWhyNGthWW9uVTFlaDRCYml4dGdJU3Z2UXFyY0pJb2FzSXNRSnB3YmdoVERyMHNjV2VHSVlva2p2R1V2Zw?oc=5"
   },
   "ARE-ISR": {
    "a": "ARE",
@@ -2542,9 +2567,9 @@
    "a": "GBR",
    "b": "IRN",
    "s": "H",
-   "note": "The United Kingdom (UK) evacuates embassy staff from Iran amid escalating regional tensions and fears of renewed conflict.",
-   "updated": "2027-01-01",
-   "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ya2VJYWpTazBlSnBUSXhWbzg2WWJnYWR3cXRRNkRqM2I4LW9yZ0k4bTE1dVpNVF96V2tIUTdPRUhJSm1VLWhvYWJPZjgyODFOa0tHaXd3?oc=5"
+   "note": "Tensions soar as Iranian missiles target the United Kingdom's (UK) RAF Akrotiri base in Cyprus during regional strikes.",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQaHM0SC1KNDI5Y1ZsN2N3RDhsaktjZDA2NlhMTjFFVWVWMlFBRVNJWE92bm9VYmY1Qkw3d3RhZlZuNDZ0SDJXU19aYnFLTDNaRkZET1JKR25nZ3BhVGFGN1dQU3B0NHk4OUVtcUdLY2xHYUU4eFl5a0lHcUs3eEFYd0F6dzlMM2djdVBydnBfaGIyRzB1dHdMR3k1dmg2RmhrYWtMLUd5b0pQalBWVHEzaS1zUXU?oc=5"
   },
   "CHN-PRY": {
    "a": "CHN",
@@ -4417,6 +4442,14 @@
    "note": "Iran launches drone and missile strikes targeting United States (US) bases and facilities in the United Arab Emirates (UAE).",
    "updated": "2027-01-02",
    "source": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVNzdHam1KeHg3OTZTNlpiN0hGTVktLVB2S1pNUmVGNmcxcnlVemlwX3Qwb1NJNF9aU3hCeDhPNjkxU2p3RXc?oc=5"
+  },
+  "AZE-IRN": {
+   "a": "AZE",
+   "b": "IRN",
+   "s": "H",
+   "note": "Azerbaijan intercepts Iranian drones in its airspace and threatens military retaliation amid strikes near the border.",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94d1FDeVRfYTI2OTg1T0pnWnpUejd4X3F3QktWVVBHSUFrT2x3NlgtTTFlNXhSVmk1UC1oaXF4aHFuN3p1djRsdUVYVjRPLU5UazY1UVp3?oc=5"
   }
  },
  "threads": {
@@ -5082,8 +5115,8 @@
   "SRB": {
    "nextelec": "presidential 27 December 2026",
    "updated": "2027-01-02",
-   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGF0LUZ4TEVQNDNGYlI5dXZMLW9UQkN3NFB0Tk10aW94d1R0Sk52NlVxWFRPSHdSQXlUT0pZRS1ISGdEMEZsNHgyYXVudUlTR2lsaXlMc0NTaTRHMlBuZlZESkdFWXVUcEFhZUtSOGlzYmdfSVlQVE1VUjlTQ29yakZvdmxVcHpCS0hRWTZaSDRfeWJQSVFYSVVsZw?oc=5",
-   "lastelec": "presidential, Jan 2027"
+   "source": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX3d6MXZocml2ZHBmUjFKOGxsMTRMamlRUGMwaEo2N2EzR2hCazdfUjRIZkNORHpjZ1BUMm51aTJuWU1EQkk1WW9GWlNLdTU1SmRvLVNOM0dMZVVpU2ZRWGFJcHlmbGpkNFg0NklYTHRuTFpTVWJBYnQ2N0JRcXNHTi01VFBOVTVQak40U2FOdGQxN2lqWVlFZmkzbW83UUhHT2Mweml0WEdFU3B2QXQwaFF6dlJ3QnNsWHpIekl4eXBCUFI3VTlWRGt1NA?oc=5",
+   "lastelec": "presidential, Jan 2027, Radomir Saičić"
   },
   "CHE": {
    "lastelec": "referendum, Sep 2026, rejected stricter neutrality",
@@ -5248,9 +5281,9 @@
   },
   "DMA": {
    "nextelec": "general, December 2026",
-   "updated": "2027-01-01",
+   "updated": "2027-01-02",
    "source": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRlhNRGljUTB0S09lQkRuaDdyTXREZmVwUmVsVjZPdkR5ZFNjUmFvSmk4NGVxWllQNlR4WXYyeTFaVHByRDVHdDVqcnVhdjk3TGFkRkhOTnA3WTc0QmFHc2VNelI5Y1RXcWFjR1dQTkR6YkZIWGRzbkhlX1pfdV9nODRWZGNzZDNad2g1TXpCMGNoVVpBUFJFcmVnQkFLeVFDV0o2NUVVT1g1OFNoSEFsSQ?oc=5",
-   "lastelec": "general, December 2026, Roosevelt Skerrit"
+   "lastelec": "general, Dec 2026, Roosevelt Skerrit (DLP)"
   },
   "PHL": {
    "lastelec": "parliamentary, November 2026",
