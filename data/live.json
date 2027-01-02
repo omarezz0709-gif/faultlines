@@ -1,6 +1,6 @@
 {
  "meta": {
-  "lastRun": "2027-01-02T02:24:19Z",
+  "lastRun": "2027-01-02T12:01:35Z",
   "log": [
    {
     "date": "2027-01-02",
@@ -29,6 +29,16 @@
       "label": "Estonia–Russia",
       "change": "Updated note: Estonia permanently stations troops in Narva on Russian border",
       "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaVdkMUY2VzVYT0VNRmpIanhEUzB3eHI4bk9UYnFoaUlUVHBhcklnVTlYeE1naU5yc0YtV3I4YjQ0M1pkUjdqVE9mTzRXTndwZ04xQUxpSEJVSTdsRU9KRC1GS1diaVRlSEVDRTV3UXUwY05ZQ1NEaXQ4eTdGTE9ZTEVQVTJJMmV1bnlRS2hWeHJ4VUZpYi10RENqOXBKLWptaVpj?oc=5"
+     },
+     {
+      "label": "Iran–United Arab Emirates",
+      "change": "Normal/mixed → Armed conflict: Iran launches drone and missile strikes on US military facilities in the UAE.",
+      "source": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVNzdHam1KeHg3OTZTNlpiN0hGTVktLVB2S1pNUmVGNmcxcnlVemlwX3Qwb1NJNF9aU3hCeDhPNjkxU2p3RXc?oc=5"
+     },
+     {
+      "label": "Iran–Qatar",
+      "change": "Tense → Armed conflict: Iran strikes the US Embassy in Doha and military sites in Qatar.",
+      "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOVk5U3UxVWowTVFiOTBKc0R4ckVIQy1pakdaaFBmdW1ZYlR4aVA1VkFKck9tSVdjVWNwZjRMNzMxVGU2U20ydWh0WXlYR1pKWVdDa2Yza0xXUlhZVVVkdE9Pem5uS3JSVVM0WGY4a1AtUHZvWVVkTElBemJ1VGU4NmtuemNFV3pIc1U5RUtfNFlJODNqX0JsN3AwV1JsWXhuRDhMbFRUck1MNXM2Vks5RVlYdHpUV1M2Ym1lR2huTQ?oc=5"
      }
     ]
    },
@@ -1653,7 +1663,7 @@
     ]
    }
   ],
-  "summary": "The United States and Israel launch Operation True Alliance airstrikes on Iran, prompting Iranian ballistic missile counter-attacks against Israel, Saudi Arabia, and Kuwait."
+  "summary": "Iran launches retaliatory missile and drone strikes targeting United States military facilities and embassies across the United Arab Emirates, Qatar, Saudi Arabia, Kuwait, and Iraq following renewed US-Israeli attacks."
  },
  "relations": {
   "DNK-USA": {
@@ -3979,10 +3989,10 @@
   "IRN-QAT": {
    "a": "IRN",
    "b": "QAT",
-   "s": "T",
-   "note": "Qatar accuses Iran of a hostile act after an Iranian attack strikes the Qatari LNG (Liquefied Natural Gas) tanker Al Shamal.",
-   "updated": "2026-12-24",
-   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZV0d3SVg4Mk1kSnVrV2FuaFhsUGp3YUxNS2pGRGpQUGJSc1lidEwzczF6cHN4bnl4V2I0MzdmSmJBMDlyRUw0dm9rdFQ3czBVdWhzeFh5bXdrYzBiNnNCQmIyRWRaV3VfR3NOVU13?oc=5"
+   "s": "W",
+   "note": "Iran launches drone and missile strikes targeting the United States (US) Embassy in Doha and military sites in Qatar.",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOVk5U3UxVWowTVFiOTBKc0R4ckVIQy1pakdaaFBmdW1ZYlR4aVA1VkFKck9tSVdjVWNwZjRMNzMxVGU2U20ydWh0WXlYR1pKWVdDa2Yza0xXUlhZVVVkdE9Pem5uS3JSVVM0WGY4a1AtUHZvWVVkTElBemJ1VGU4NmtuemNFV3pIc1U5RUtfNFlJODNqX0JsN3AwV1JsWXhuRDhMbFRUck1MNXM2Vks5RVlYdHpUV1M2Ym1lR2huTQ?oc=5"
   },
   "AZE-KGZ": {
    "a": "AZE",
@@ -4399,6 +4409,14 @@
    "note": "President José Raúl Mulino rejects US (United States) President Donald Trump's rhetoric regarding the Panama Canal during regional talks.",
    "updated": "2026-12-30",
    "source": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQT3hna3ZQOS1kbjVCS1JqWGZFNkFMVmFkblR0QnQ3c2J6d193SHFPeVZic1VEQkh6Z3d2VjZwWWxualBwSVFIRWNVb1dPNWZIakQ3di1CU2l5MVNtVEYzMDRIYkZRNGhEaDJDM21fWVp0S2NfeW9hREowZGl1bGQ4Z2pxREtpd3BaejRzZtIBkgFBVV95cUxNVm1kOU1xdHJZOVVPakxWdVJic2FoMzBpeV95VlI5UUFKd3pkamJuTWQzU1dJWjhJNFFNd0NxWDNDaU84M05SWWg0VDN6SHM4ekVGNzN6Y1dyWlBJRFlwVWxGeFlrcGQzcnQ5M0g5NGtvNktfUWRXcll3Xy1ydGZReFBLZnMxMDVnWURRVlh0eHV1dw?oc=5"
+  },
+  "ARE-IRN": {
+   "a": "ARE",
+   "b": "IRN",
+   "s": "W",
+   "note": "Iran launches drone and missile strikes targeting United States (US) bases and facilities in the United Arab Emirates (UAE).",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBVNzdHam1KeHg3OTZTNlpiN0hGTVktLVB2S1pNUmVGNmcxcnlVemlwX3Qwb1NJNF9aU3hCeDhPNjkxU2p3RXc?oc=5"
   }
  },
  "threads": {
@@ -4424,11 +4442,11 @@
     "OMN",
     "IND"
    ],
-   "d": "Houthi and Iranian maritime strikes expand across the Gulf of Oman and Red Sea, hitting commercial tankers and leaving Indian crew missing.",
+   "d": "Regional maritime and airspace disruption spreads as Iran fires missiles across Gulf nations and threatens oil shipping routes.",
    "n": "Houthi Red Sea campaign",
-   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQTXZsNDlaaHZ3TEgtN2N3N2VjQXZLTFY4UlV1ekRQNFhzQlNGM2V3ZVhGanZ2anRPUlYzQThwdVhYU0hmVTd1a2VtSkZMUlV5Q1lFREdYTnhtbzJEWWxUc1NiQnRWdlFOSEtLOTJZcVducjBYX1NhMkoyWVQ1RkoxeUpwU2JZVDYybzlSNjh0OU9rbVBXalB5UEJ5MGFZWHQ2Q1RR0gGoAUFVX3lxTE9KbDZLVlNXZktyYzdRVU1YTzYwLXNvc2c3Nk5FWmN6TE9LZGRDeDVLY1FSVnQtMHFScDA5bjZYRlU0QURyUWpjemJMcDVPYTFfSkNacXZYTFpjMjNjM1N6d2NYZ3cwT2lFdTFEUDJFbUNzU2VfZ1RIeDVLYmpDS1JPNnN1OEJIUnRGaUpVejlOazF0MXp3bkxleHY1THVhV1Bjb2tvQVAxWQ?oc=5",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTQ0ZGN1ZXNXWjhwWU1YRkp4MTdOVGNLQThyYnNZcGhJT2hLc2tLV1gzSV9wT0RoNmFJUVUwYnoybVJkNFozWHJUX0JmdGR3eWtDNllRZ0s1enRSUExxVEo4SmlCTTduclY5N3dEZE1WSjdGQWRsLTB5Sjl1NDl2RnZoWEdlYW95ZUcyTmhxNkdkTWUtSUE?oc=5",
    "t": "security",
-   "updated": "2026-12-24"
+   "updated": "2027-01-02"
   },
   "afpak-jihad": {
    "t": "security",
@@ -4785,11 +4803,11 @@
    "updated": "2026-11-19"
   },
   "strait-of-hormuz": {
-   "d": "A Liberia-flagged oil tanker is hit by a projectile near the Strait of Hormuz, leaving two crew members missing.",
+   "d": "Iran threatens strikes and bans tankers from entering the Strait of Hormuz as regional hostilities widen and energy ports close.",
    "n": "Strait of Hormuz",
-   "s": "Liberia-flagged tanker hit near strait",
-   "source": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOMlpOdXpUSzA0OWhETDlTYkpJYXBabmJlRFZaZUNxbzl6cmI1YjJLeXZiVlBON3FjWXpVSDlRdVNUMDZsYThjWlRkSERsMnpPcU9nb05CcXAtUjg3Mld1dmF2T01SVVZWelNfS3BhdHdoUTlXY2RpZGJHY1kydlM4SHJxa285bkRDUi1pNnpzbWxnb0p5NVBKS21sckFJM2Y0eW9jMXpzQjZxMGdJQ3FhMExacXp0TU5iVzVGVFN3RG9ZamZDMjY2Z3RpeW1lXzdySXpGd1E5ZVQ2aHJOelZMQzcyLTZBdmxU0gHvAUFVX3lxTE5TV0NjUGVDVkZqWWFtdTVMTFRsNE0tdnJzMHFmSXhESEFkb1EyWWxOSmZqNEN1bzJYUE15U2lQdTJ0NG5VeDNuWDI4cVhmY1k5VFZlNDlRU1BIdElqQ2o0RzdoQ0hKYTc0eUtfal85U2FYRm9rZTAwQjhJQ0VCNEJmVUxRNkxkUUU0UHZOVWZyS2tYTG9fYW8tOEJvMDBCTlhrM3NJMzFiOTY2dXk0aDNPSGZMRmJWa0JYN2REVnFQeWV2aDlfZldtLUF0Z1F5aWZRa2hXeVpVNTFDVE8xdFBBN3E2TlZ6Z2RFOXV0eFZB?oc=5",
-   "updated": "2027-01-01",
+   "s": "Iran bans tankers amid strikes",
+   "source": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeTQ0ZGN1ZXNXWjhwWU1YRkp4MTdOVGNLQThyYnNZcGhJT2hLc2tLV1gzSV9wT0RoNmFJUVUwYnoybVJkNFozWHJUX0JmdGR3eWtDNllRZ0s1enRSUExxVEo4SmlCTTduclY5N3dEZE1WSjdGQWRsLTB5Sjl1NDl2RnZoWEdlYW95ZUcyTmhxNkdkTWUtSUE?oc=5",
+   "updated": "2027-01-02",
    "t": "strait",
    "lat": 26.57,
    "lng": 56.25,
@@ -5057,9 +5075,9 @@
    "lastelec": "presidential, November 2026, Iliana Iotova"
   },
   "SSD": {
-   "nextelec": "general election, 2026",
-   "updated": "2026-12-29",
-   "source": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcXJpRWF5WWV5dHVPYjdxR2VWMlVVYVNHRlFfSFlCdG5zR28xbGgyOGhwaHdhWF80MmN1MlI0Tm9nUmRGaDhVMWlWd3ZjT3NuaThicG9ybzhIZS1oZmNURElwcU9ONjdUcjNMM01PWDB3MVBTelo3cmpsUGtmQjl1YnU2UDhkdHNKNm9YWU1rbXVzdUVFOE5pTHpCYTREMEIwY0FCVkpLVWhYbjFBNXRzSEFYV3hFcUFWLW9MQ04yU23SAcYBQVVfeXFMTzZpSE5JYVBxMWFPS3Y4ejBYbjRWWDJianllVFZlOUlPazAzZldDRnFXcTdybjBWUTVmNE5xTS1tVjRiNE10MmhpQUhrZ0dCTEZwdGF4TEhQZF9WTVBmaHFNS3Azbm4xQ1BSMThNUnFBZGhoSjcwYjd4Q24tTzFDQ2RYN3RzcGR3dmc0YXYwR3p3S1BWQ3VnN1U2aDFQMFQwbEZZdTM1YjNYcUZKcFZhQ1pCNnlsbzd3LTlPa3Q1MXFFaUFxejJB?oc=5"
+   "nextelec": "presidential February 2027",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPeW13OHlydjhLc0ZaWFk4SkhJd0JPemQ4ajRqLXVQb2F0Ym5oSWN5cktYLUFiRldYUDMxYi1OZEJVdmRiNzZuWVdEUkx2aV8yOThTRWM1bUpWUlVKZHhQYlMtVEt2VWJJVlZBUnpOQlJZSGkwQW93UGQ1VmVFVWdiVldmTUgxdWo0ZDhPOWVyN09rVERPVC1xdFRWNTExZGFuQ0tUNA?oc=5"
   },
   "SRB": {
    "nextelec": "presidential 27 December 2026",
