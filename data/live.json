@@ -1,7 +1,37 @@
 {
  "meta": {
-  "lastRun": "2027-01-01T18:02:43Z",
+  "lastRun": "2027-01-02T02:24:19Z",
   "log": [
+   {
+    "date": "2027-01-02",
+    "items": [
+     {
+      "label": "Iran–Kuwait",
+      "change": "Hostile → Armed conflict: Kuwait air defenses respond to direct Iranian ballistic missile strikes",
+      "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW1UZ2t6WkxLTlAzdTlCSDRPSDZPME5QSVowTENoLWVudy1xTFFsenZzb2gxTm1ZRDRWeWM1aXVQei1TZUVDLTlWaFpTbWNuaUlJSFpxcmlSLVFkZ2dET0FPQjB6VnRyZWdYUGF6MVBuQ1l0ZE92dERVQzZ3VHpnZTFjRXJidEJwTHJDbmoxNGlKSEpUNHJNQ3YxblM1YWxiNUVlLWRHQ1NvVjZRbElORk9tZEZERlFpRWdkSlRRQzlZc1RVdTUxWdIBzgFBVV95cUxOZ0hkaFlKLTU2dUlJZ3prZFYzVlpGNGh3OWh6ZjVwbWVsM29tX0xockl6UENqMjcwdDVuVGdpZzg0TjNhUHR5VGVSNElQb091WU4wYjhocXdmUkFCcDgwMlJDTlVXTWNwNU1yc3E0ZThTd0hvSDJNZ05zVVFuLUM0NVZxYVNENTdGdzNubGl5WjZaNnVodG81Tm00aHBndWZEVTNNSzN5dzh2Wi1ndTc0RGY5NWtCTnhvdHRRS2N3UHJaeUhPdWh1UXg3bF9RZw?oc=5"
+     },
+     {
+      "label": "Iran–Israel",
+      "change": "Updated note: Operation True Alliance joint strikes launched against Iran",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZ0JqNWlkYlZsUHVwSS15Nm1UUTRaOHpENlhxNnNRV05TRWVwLTdkZlhuTUlweXFyY3AzdjlmM3RyMkxjcExkU3dlRUJHTVk1OG9rS0dIZXNhLTJQYzhhWThaVl9JTGQzSGZORlFn?oc=5"
+     },
+     {
+      "label": "Iran–United States",
+      "change": "Updated note: US and Israel launch joint Operation True Alliance bombardment",
+      "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZ0JqNWlkYlZsUHVwSS15Nm1UUTRaOHpENlhxNnNRV05TRWVwLTdkZlhuTUlweXFyY3AzdjlmM3RyMkxjcExkU3dlRUJHTVk1OG9rS0dIZXNhLTJQYzhhWThaVl9JTGQzSGZORlFn?oc=5"
+     },
+     {
+      "label": "Iran–Saudi Arabia",
+      "change": "Updated note: Saudi Arabia intercepts Iranian ballistic missiles over Al-Kharj",
+      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1I2VHNrVFJRdV9EX2NZMFhUdkl1RmI2RzBtLWpXUnlSQk9iazNEdHZSR3pFaDN3eHJQdGVTai1oN1VTTG5RdnE1THBRSEZNbXJhcEFBazdSQXVpcE0tY09GTDEyQkVhZm1ZcTliODZMdjFhSm1pdWEwZEJhM3htX1Z1UDNkNEdSaURMZUV0M1ZfOFptUWVwYUk5RE9NQQ?oc=5"
+     },
+     {
+      "label": "Estonia–Russia",
+      "change": "Updated note: Estonia permanently stations troops in Narva on Russian border",
+      "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaVdkMUY2VzVYT0VNRmpIanhEUzB3eHI4bk9UYnFoaUlUVHBhcklnVTlYeE1naU5yc0YtV3I4YjQ0M1pkUjdqVE9mTzRXTndwZ04xQUxpSEJVSTdsRU9KRC1GS1diaVRlSEVDRTV3UXUwY05ZQ1NEaXQ4eTdGTE9ZTEVQVTJJMmV1bnlRS2hWeHJ4VUZpYi10RENqOXBKLWptaVpj?oc=5"
+     }
+    ]
+   },
    {
     "date": "2027-01-01",
     "items": [
@@ -1621,24 +1651,9 @@
       "source": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPMU1iSlBvZXRYbTBVd0JGanRBcEQwZ1kzeEEwdmlaZWhReXRMVGVDdFBlS0VJZHJpVlQ4T01GQ3BMLTFjTlg1TG45WkNLaDFLLVJMR2EzdHUtVlVtN3JXcVlqZ09DakxKWmswOG02Vjd4SEtuc2k4UGk1d3FnWWpFQ3drNA?oc=5"
      }
     ]
-   },
-   {
-    "date": "2026-12-03",
-    "items": [
-     {
-      "label": "Armenia–Russia",
-      "change": "Normal/mixed → Tense: Pashinyan confirms Russian border guard withdrawal by 2029",
-      "source": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMVBqT0Nkd255c1JRdGdiYVhOQ19NdzB3ckcwek5YenpCLVROcU5PaXBCbjFzRzZRTTF3eFVfVVFKZC1vam1UWlRTTW5aTUtCTzBrdC0tVlV4cEZXdWZtaUxRY2dQREZtdmgzaDJBOUhyUTVPMlNqUG1zOHRyeGFsQ2Q1WENLNGxxSzdIa29fcjdFM185aDRKVmQ4dXBaOXdhUXlhbDNiQlhKOTdpc2JwLTZDTkUzOUNjVHhWUTJfU3VETVQyaW1SR1h2N2daY1RR?oc=5"
-     },
-     {
-      "label": "Denmark–France",
-      "change": "Partner → Ally: Denmark joins French nuclear deterrence scheme",
-      "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTzQwMDExRkZXNmFualB2TGdyV3RkcWhwTWJpbDVhcFhPaDQ5TzFPQnJtX2ZhZUl5X0M2M0FQMW8weE43WkxHMThvdF9SeGdEREdqemQ0UTVNZHRXd2FGSkZ2ZG9rTW53Y0NDUGdFWERKeGxJa2NrdkRRRGRuZmRyV25TWE5pRGY2aHFuOFVndmYtRm1ibTdyY2k3eWY4UQ?oc=5"
-     }
-    ]
    }
   ],
-  "summary": "Updated United Kingdom–Iran and Ethiopia–Sudan relationship notes following embassy evacuations and border clash accusations, refreshed the Baloch insurgency thread, and recorded France's 2027 presidential election schedule."
+  "summary": "The United States and Israel launch Operation True Alliance airstrikes on Iran, prompting Iranian ballistic missile counter-attacks against Israel, Saudi Arabia, and Kuwait."
  },
  "relations": {
   "DNK-USA": {
@@ -1652,26 +1667,26 @@
   "IRN-ISR": {
    "a": "IRN",
    "b": "ISR",
-   "note": "Open war since Feb 2026 strikes that killed Ali Khamenei; June truce collapsed in July",
    "s": "W",
-   "source": "https://www.britannica.com/event/2026-Iran-war",
-   "updated": "2026-09-23"
+   "note": "Israel and the United States (US) launch Operation True Alliance strikes on Iran, triggering retaliatory Iranian missile volleys.",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZ0JqNWlkYlZsUHVwSS15Nm1UUTRaOHpENlhxNnNRV05TRWVwLTdkZlhuTUlweXFyY3AzdjlmM3RyMkxjcExkU3dlRUJHTVk1OG9rS0dIZXNhLTJQYzhhWThaVl9JTGQzSGZORlFn?oc=5"
   },
   "IRN-SAU": {
    "a": "IRN",
    "b": "SAU",
    "s": "W",
-   "note": "Conflict deepens as Iranian-backed Houthi forces launch continuous missile and drone strikes targeting Saudi infrastructure.",
-   "updated": "2026-10-15",
-   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQODZXb0UtbHJiTHdmLTZhUENYcXNNeVptZDFGV1pUUEpuS3A0RzROVlBWSGw2V2tvdjNabmlnX1llVmh1Tno5TW5jUjhLWm5BY3VOREdYTnd5Q2RpdmdyVnVzR0lFTlp4SDV4a3JzNWo0US1xdER1eUkybkRtOHlBT2U4RE43NFI2dGVnb29fSmdPVmVPaDY3NG5fNXRabFR5dkJBU0pwNDFZSkN0NkxaU2lEd2c1Mk9HbUNUYTROV3BJUnh3TEE?oc=5"
+   "note": "Saudi Arabia intercepts five Iranian ballistic missiles targeting Al-Kharj as direct missile exchanges escalate across the region.",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMingFBVV95cUxQR1I2VHNrVFJRdV9EX2NZMFhUdkl1RmI2RzBtLWpXUnlSQk9iazNEdHZSR3pFaDN3eHJQdGVTai1oN1VTTG5RdnE1THBRSEZNbXJhcEFBazdSQXVpcE0tY09GTDEyQkVhZm1ZcTliODZMdjFhSm1pdWEwZEJhM3htX1Z1UDNkNEdSaURMZUV0M1ZfOFptUWVwYUk5RE9NQQ?oc=5"
   },
   "IRN-USA": {
    "a": "IRN",
    "b": "USA",
    "s": "W",
-   "note": "Iran vows revenge against the United States (US) following a US drone strike in Iraq that killed IRGC members.",
-   "updated": "2026-12-22",
-   "source": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNEdsdmRRdE16ZldUU1FNaW5xX0dYNVNkSC1ETkpQNEZMQzJjQlE3MER4elhlcHhTOW83TFRydEhTVzRGalpfdlpVZkZnNkpwZjJqdlBmN25ielN4RU9MZHgxVVFiT1I5d01aUWZCLXFqalFTXzE0X05NQkV2a25mcExfV25MWFc2THplaFVZa0lDUzZlaVNLX1dDaFVkaElYbXdrdDN3Y2hLQWlOWXRKRDJrOA?oc=5"
+   "note": "The United States (US) and Israel launch joint Operation True Alliance strikes across Iran, drawing retaliatory missile strikes.",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEZ0JqNWlkYlZsUHVwSS15Nm1UUTRaOHpENlhxNnNRV05TRWVwLTdkZlhuTUlweXFyY3AzdjlmM3RyMkxjcExkU3dlRUJHTVk1OG9rS0dIZXNhLTJQYzhhWThaVl9JTGQzSGZORlFn?oc=5"
   },
   "SAU-YEM": {
    "a": "SAU",
@@ -1965,9 +1980,9 @@
    "a": "EST",
    "b": "RUS",
    "s": "H",
-   "note": "Estonia completes a €167 million fortified border barrier along its frontier with Russia to counter hybrid security threats.",
-   "updated": "2026-12-19",
-   "source": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBzR1lva2hLX1VtSGNzb1RuTl9RSG5zclg3djlvdVhvSldwQm1fdUVkNU84clZyTjBKX0pWN3p3cGxaWGlPZXlGdVhSaWdGdFVvSW1MZXVIVHZRSUNmdHVjejlMV3VQRjByZWxsNGt4S2d0Z0sweHpz?oc=5"
+   "note": "Estonia permanently stations infantry troops in Narva along its border with Russia to reinforce defenses amid rising tensions.",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaVdkMUY2VzVYT0VNRmpIanhEUzB3eHI4bk9UYnFoaUlUVHBhcklnVTlYeE1naU5yc0YtV3I4YjQ0M1pkUjdqVE9mTzRXTndwZ04xQUxpSEJVSTdsRU9KRC1GS1diaVRlSEVDRTV3UXUwY05ZQ1NEaXQ4eTdGTE9ZTEVQVTJJMmV1bnlRS2hWeHJ4VUZpYi10RENqOXBKLWptaVpj?oc=5"
   },
   "KOR-PRK": {
    "a": "KOR",
@@ -3468,10 +3483,10 @@
   "IRN-KWT": {
    "a": "IRN",
    "b": "KWT",
-   "s": "H",
-   "note": "Kuwait intercepts missile and drone strikes after Iran's IRGC (Islamic Revolutionary Guard Corps) claims targeting a US Patriot site.",
-   "updated": "2026-12-22",
-   "source": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVk9iVEpIS3pCejA2bElsVWF6LUpzVU1xdkF6QnBkV0NsWG9tT09Ca2dKS1dQcHJQc2RTTlY5OGU0b190dGhzSHd4cGMzUlNwUEYycGpHMlBSZldnRDNvczFIZjhwd1hKSzBlbTlfb2JQQnFjOHJrSkN3aUpFZE9jeS1zNUthdHpzeXIzMVNnTUgxUmlHZ3duVlVOazNFU2JwTS1IVkphWjdfSFJs0gGyAUFVX3lxTE84MUNtZzlxckN6al9DYXNGVDBOempEaWJUcGlaSGF2SGJEelh4YzNaWWUycUc2NkY2Z2lnTHR1dlVyZm5NSXNNWnpJUlI5b2ZFQXQzNjhJUVZzMjlpLW1DZHRDd21mbFF1WEJ5OFExSkd1V2ljQVlabkZzaXJPYmt4Vm5uSkFIdGlhM3RCV1Q2RFo3Y2t6a0VDVlZpb081LW1mUWhTLUY3ZlExOTRxWVpHVGc?oc=5"
+   "s": "W",
+   "note": "Kuwait engages air defences against direct Iranian ballistic missile strikes as regional military conflict escalates.",
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW1UZ2t6WkxLTlAzdTlCSDRPSDZPME5QSVowTENoLWVudy1xTFFsenZzb2gxTm1ZRDRWeWM1aXVQei1TZUVDLTlWaFpTbWNuaUlJSFpxcmlSLVFkZ2dET0FPQjB6VnRyZWdYUGF6MVBuQ1l0ZE92dERVQzZ3VHpnZTFjRXJidEJwTHJDbmoxNGlKSEpUNHJNQ3YxblM1YWxiNUVlLWRHQ1NvVjZRbElORk9tZEZERlFpRWdkSlRRQzlZc1RVdTUxWdIBzgFBVV95cUxOZ0hkaFlKLTU2dUlJZ3prZFYzVlpGNGh3OWh6ZjVwbWVsM29tX0xockl6UENqMjcwdDVuVGdpZzg0TjNhUHR5VGVSNElQb091WU4wYjhocXdmUkFCcDgwMlJDTlVXTWNwNU1yc3E0ZThTd0hvSDJNZ05zVVFuLUM0NVZxYVNENTdGdzNubGl5WjZaNnVodG81Tm00aHBndWZEVTNNSzN5dzh2Wi1ndTc0RGY5NWtCTnhvdHRRS2N3UHJaeUhPdWh1UXg3bF9RZw?oc=5"
   },
   "CHL-PHL": {
    "a": "CHL",
@@ -5048,9 +5063,9 @@
   },
   "SRB": {
    "nextelec": "presidential 27 December 2026",
-   "updated": "2026-12-30",
-   "source": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUElGbzNmQVVhZk52ZkZpU3lLZXNxOS00S05vRXpibHdZZXBEZ1gwV0pza3VaVkhTSVBUSE5oaTlYMk5qYWo1SVBtbk1wQ0tTTnowcEtTNncyRHJ0akRfVGh1QjhhTG1yQklENUxlbk9mWFhrMjhnM2tGN0hyYWU1ejRRVFdvcGd3T3pxUHdoY1BmN24yOUNSVnpXQzEwWDduaFA5eU1tcG1aMUl4SVVidjBtTW0wZ2I3N1lCc2xkdTktQkhmd1E?oc=5",
-   "lastelec": "presidential, December 2026, Radomir Saičić"
+   "updated": "2027-01-02",
+   "source": "https://news.google.com/rss/articles/CBMimwFBVV95cUxONGF0LUZ4TEVQNDNGYlI5dXZMLW9UQkN3NFB0Tk10aW94d1R0Sk52NlVxWFRPSHdSQXlUT0pZRS1ISGdEMEZsNHgyYXVudUlTR2lsaXlMc0NTaTRHMlBuZlZESkdFWXVUcEFhZUtSOGlzYmdfSVlQVE1VUjlTQ29yakZvdmxVcHpCS0hRWTZaSDRfeWJQSVFYSVVsZw?oc=5",
+   "lastelec": "presidential, Jan 2027"
   },
   "CHE": {
    "lastelec": "referendum, Sep 2026, rejected stricter neutrality",
